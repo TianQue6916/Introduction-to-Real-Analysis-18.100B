@@ -7,6 +7,18 @@
 > <span style="color:#7f8c8d;">**格式：** 中文主体 + `English term（中文翻译）` 嵌入 · 深红标题 · 蓝色标签 · fenced math block · 无英文原句</span>
 > <span style="color:#7f8c8d;">**习题区**（各节 Exercises、6.9 Challenging Problems、Notes 提示区、第 5 章习题提示区 p.235–238）按约定跳过不收录</span>
 
+<!-- page 251: 书页 235, Chapter 5 Notes（第 5 章习题提示）, Problems -->
+> <span style="color:#7f8c8d;"> p 235 ｜ Chapter 5 Notes（第 5 章习题提示）, Problems</span>
+
+<!-- page 252: 书页 236, Chapter 5 Notes（第 5 章习题提示）, Problems -->
+> <span style="color:#7f8c8d;"> p 236 ｜ Chapter 5 Notes（第 5 章习题提示）, Problems</span>
+
+<!-- page 253: 书页 237, Chapter 5 Notes（第 5 章习题提示）, Problems -->
+> <span style="color:#7f8c8d;"> p 237 ｜ Chapter 5 Notes（第 5 章习题提示）, Problems</span>
+
+<!-- page 254: 书页 238, Chapter 5 Notes（第 5 章习题提示）, Problems -->
+> <span style="color:#7f8c8d;"> p 238 ｜ Chapter 5 Notes（第 5 章习题提示）, Problems</span>
+
 ---
 
 ## <span style="color:#c0392b;">Chapter 6. More on Continuous Functions and Sets（第 6 章 连续函数与集合的更多内容）</span>
@@ -16,6 +28,9 @@
 <!-- ===== 书页 239（PDF 页 5）===== -->
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 239 行内双语翻译*</span>
+
+<!-- page 255: 书页 239, Chapter 6 More on Continuous Functions and Sets（连续函数与集合的更多内容） -->
+> <span style="color:#7f8c8d;"> p 239 ｜ Chapter 6 More on Continuous Functions and Sets（连续函数与集合的更多内容）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">Chapter 6. More on Continuous Functions and Sets（连续函数与集合的更多内容）</span>
 
@@ -69,6 +84,9 @@ a < \frac{p}{q} < b.
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 240 行内双语翻译*</span>
 
+<!-- page 256: 书页 240, §6.2 Dense Sets（稠密集） -->
+> <span style="color:#7f8c8d;"> p 240 ｜ §6.2 Dense Sets（稠密集）</span>
+
 在此情形下 $a < -r < b$。
 
 上述讨论证明了每个开区间都含有一个有理数。我们常常用「有理数集合是稠密集（dense set）」这一说法来表达这个事实。
@@ -101,6 +119,9 @@ a < \frac{p}{q} < b.
 <!-- ===== 书页 241（PDF 页 7）===== -->
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 241 行内双语翻译*</span>
+
+<!-- page 257: 书页 241, §6.3 Nowhere Dense Sets（无处稠密集） -->
+> <span style="color:#7f8c8d;"> p 241 ｜ §6.3 Nowhere Dense Sets（无处稠密集）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">6.3 Nowhere Dense Sets（无处稠密集）</span>
 
@@ -168,6 +189,9 @@ a < \frac{p}{q} < b.
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 242 行内双语翻译*</span>
 
+<!-- page 258: 书页 242, §6.3 Nowhere Dense Sets（无处稠密集）, Problems -->
+> <span style="color:#7f8c8d;"> p 242 ｜ §6.3 Nowhere Dense Sets（无处稠密集）, Problems</span>
+
 <span style="color:#2471a3;">**[proof]**</span> *Proof（证明，续 Theorem 6.5）.*
 
 > 这列开区间满足对 $i = 1, \ldots, n$ 有 $A_i \cap I_i = \emptyset$。
@@ -192,6 +216,9 @@ a < \frac{p}{q} < b.
 <!-- ===== 书页 243（PDF 页 9）===== -->
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 243 行内双语翻译*</span>
+
+<!-- page 259: 书页 243, §6.4 The Baire Category Theorem（Baire 纲定理） -->
+> <span style="color:#7f8c8d;"> p 243 ｜ §6.4 The Baire Category Theorem（Baire 纲定理）</span>
 
 （本页为书页 243，正文为 6.4 节 The Baire Category Theorem。）
 
@@ -246,6 +273,9 @@ A \cap \bigcap_{n=1}^{\infty} I_n \neq \varnothing ,
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 243 行内双语翻译*</span>
 
+<!-- page 260: 书页 244, §6.4 The Baire Category Theorem（Baire 纲定理） -->
+> <span style="color:#7f8c8d;"> p 244 ｜ §6.4 The Baire Category Theorem（Baire 纲定理）</span>
+
 （本页为书页 244，接续 Example 6.7 与 6.4.2 节。）
 
 <span style="color:#2471a3;">**[example]**</span> **Example 6.7（续，例 6.7）**
@@ -286,6 +316,10 @@ I \cap (Q_1 \cup Q_2 \cup \cdots \cup Q_n) = \varnothing .
 ---
 <!-- ===== 书页 245（PDF 页 11）===== -->
 ---
+
+<!-- page 261: 书页 245, §6.4 The Baire Category Theorem（Baire 纲定理） -->
+> <span style="color:#7f8c8d;"> p 245 ｜ §6.4 The Baire Category Theorem（Baire 纲定理）</span>
+
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">6.4 The Baire Category Theorem（Baire 纲定理）</span>
 
 为了表述 Baire category theorem（Baire 纲定理），我们需要一些定义。这正是 Baire 最初使用的语言，并且它一直沿用至今；他只是简单地把集合归入两种类型或纲（category）之中。他把那些应当被视为「小」的集合放进第一纲（first category），把其余（不「小」）的集合放进第二纲（second category）。
@@ -342,6 +376,10 @@ $\mathbb{R}$ 的每一个剩余子集都在 $\mathbb{R}$ 中稠密（dense）。
 ---
 <!-- ===== 书页 246（PDF 页 12）===== -->
 ---
+
+<!-- page 262: 书页 246, §6.4 The Baire Category Theorem（Baire 纲定理） -->
+> <span style="color:#7f8c8d;"> p 246 ｜ §6.4 The Baire Category Theorem（Baire 纲定理）</span>
+
 ### <span style="color:#2471a3;">**[subsection]**</span> <span style="color:#c0392b">6.4.3 Uniform Boundedness（一致有界性）</span>
 
 > *Advanced section（进阶章节），可略过。*
@@ -376,6 +414,9 @@ Baire 纲定理在分析学中有许多应用。现在，我们只介绍一个�
 <!-- ===== 书页 247（PDF 页 13）===== -->
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 247 行内双语翻译*</span>
+
+<!-- page 263: 书页 247, §6.5 Cantor Sets（康托集） -->
+> <span style="color:#7f8c8d;"> p 247 ｜ §6.5 Cantor Sets（康托集）</span>
 
 <span style="color:#7f8c8d">*（承接书页 246，Theorem 6.13 证明收尾续）*</span>
 
@@ -424,6 +465,9 @@ Baire 纲定理在分析学中有许多应用。现在，我们只介绍一个�
 <!-- ===== 书页 248（PDF 页 14）===== -->
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 247 行内双语翻译*</span>
+
+<!-- page 264: 书页 248, §6.5 Cantor Sets（康托集） -->
+> <span style="color:#7f8c8d;"> p 248 ｜ §6.5 Cantor Sets（康托集）</span>
 
 <span style="color:#2471a3;">**[figure]**</span> **Figure 6.1（图 6.1）** Cantor 三进制集构造的第三阶段。
 图中自上而下绘出 $K_1$、$K_2$、$K_3$ 三层区间带，横轴刻度依次为 $0,\ \frac{1}{9},\ \frac{2}{9},\ \frac{1}{3},\ \frac{2}{3},\ \frac{7}{9},\ \frac{8}{9},\ 1$。
@@ -479,6 +523,9 @@ K = [0, 1] \setminus G = \bigcap_{n=1}^{\infty} K_n.
 <!-- ===== 书页 249（PDF 页 15）===== -->
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 249 行内双语翻译*</span>
+
+<!-- page 265: 书页 249, §6.5 Cantor Sets（康托集） -->
+> <span style="color:#7f8c8d;"> p 249 ｜ §6.5 Cantor Sets（康托集）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">6.5 Cantor Sets（康托集）</span>
 
@@ -537,6 +584,9 @@ K = [0, 1] \setminus G = \bigcap_{n=1}^{\infty} K_n.
 
 <!-- 习题 6.5.3(b)(c)–6.5.6，按约定跳过 -->
 
+<!-- page 266: 书页 250, §6.5 Cantor Sets（康托集） -->
+> <span style="color:#7f8c8d;"> p 250 ｜ §6.5 Cantor Sets（康托集）</span>
+
 ### <span style="color:#2471a3;">**[subsection]**</span> <span style="color:#c0392b">6.5.2 An Arithmetic Construction of K（$K$ 的算术构造）</span>
 
 > 富余内容（enrichment section），可略过。
@@ -586,6 +636,9 @@ x = .a_1 a_2 \ldots , \quad a_i = 0 \ \text{或} \ 2 .
 
 <span style="color:#7f8c8d">Section 6.5 Cantor Sets（康托集）· 收尾</span>
 
+<!-- page 267: 书页 251, §6.5 Cantor Sets（康托集） -->
+> <span style="color:#7f8c8d;"> p 251 ｜ §6.5 Cantor Sets（康托集）</span>
+
 对于集合 $K$ 中的元素，令其对应数 $y = .b_1 b_2 b_3 \ldots$（以 2 为底，base 2），其中 $b_i = a_i/2$。
 
 这样便在 $K$（去掉互补区间的端点）与 $[0,1]$（去掉拥有两种基 2 表示形式的数的可数集，countable set）之间建立了一一对应（1-1 correspondence）。
@@ -627,6 +680,9 @@ $G_0$ 的“测度”应当是 $1/2$；$[0,1]$ 的“测度”应当是 1。
 ### <span style="color:#2471a3;">**[subsection]**</span> <span style="color:#c0392b">6.5.3 The Cantor Function（康托函数）</span>
 
 *高级小节（Advanced section）。可略过。*
+
+<!-- page 268: 书页 252, §6.5 Cantor Sets（康托集） -->
+> <span style="color:#7f8c8d;"> p 252 ｜ §6.5 Cantor Sets（康托集）</span>
 
 康托集（Cantor set）使得我们可以构造一个相当奇特的函数，它在区间 $[0,1]$ 上连续且非递减（nondecreasing）。
 
@@ -696,6 +752,9 @@ $G_0$ 的“测度”应当是 $1/2$；$[0,1]$ 的“测度”应当是 1。
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 253 行内双语翻译*</span>
 
+<!-- page 269: 书页 253, §6.6 Borel Sets（Borel 集） -->
+> <span style="color:#7f8c8d;"> p 253 ｜ §6.6 Borel Sets（Borel 集）</span>
+
 **Figure 6.2（图 6.2）**：Cantor function（康托函数）构造的第三阶段。
 
 <span style="color:#1e8449">*译者注：*</span> 图中纵轴标注的是台阶取值（依次为 1/8、1/4、3/8、1/2、5/8、3/4、7/8 等），横轴为相应三分区间的端点（1/9、2/9、1/3、2/3、7/9、8/9）。
@@ -725,6 +784,9 @@ E. Borel（1871–1956）认识到，对于分析的许多运算，我们需要�
 <!-- ===== 书页 254（PDF 页 20）===== -->
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 254 行内双语翻译*</span>
+
+<!-- page 270: 书页 254, §6.6 Borel Sets（Borel 集） -->
+> <span style="color:#7f8c8d;"> p 254 ｜ §6.6 Borel Sets（Borel 集）</span>
 
 （承上页）……集合类的并。Borel set（Borel 集）这一集合族正是为了允许这些运算而引入的。
 
@@ -816,6 +878,9 @@ $\mathbb{R}$ 中的每一个开集和每一个闭集都是 Gδ 型。
 
 <span style="color:#1e8449;">*译者注：* 本页开头承接上一页 Theorem 6.16 的证明。</span>
 
+<!-- page 271: 书页 255, §6.6 Borel Sets（Borel 集） -->
+> <span style="color:#7f8c8d;"> p 255 ｜ §6.6 Borel Sets（Borel 集）</span>
+
 其中区间 $(a_k, b_k)$ 两两不相交（pairwise disjoint）。现在，对每个 $k \in \mathbb{N}$，都存在序列 $\{c_{kj}\}$ 与 $\{d_{kj}\}$，使得序列 $\{c_{kj}\}$ 递减趋于 $a_k$，序列 $\{d_{kj}\}$ 递增趋于 $b_k$，并且对每个 $j \in \mathbb{N}$ 都有 $c_{kj} < d_{kj}$。因此
 
 ```math
@@ -848,6 +913,9 @@ G = \bigcup_{k=1}^{\infty}\bigcup_{j=1}^{\infty} [c_{kj}, d_{kj}] = \bigcup_{j,k
 <!-- ===== 书页 256（PDF 页 22）===== -->
 ---
 > Part006 · 第 6 章 · 书页 256 行内双语翻译
+
+<!-- page 272: 书页 256, §6.6 Borel Sets（Borel 集） -->
+> <span style="color:#7f8c8d;"> p 256 ｜ §6.6 Borel Sets（Borel 集）</span>
 
 ### <span style="color:#2471a3;">**[subsection]**</span> <span style="color:#c0392b">6.6.2 Sets of Type Fσ（Fσ 型集合）</span>
 
@@ -914,6 +982,9 @@ $\mathbb{R}$ 中每个开集和每个闭集都既是 Fσ 型也是 Gδ 型。
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 257 行内双语翻译*</span>
 
+<!-- page 273: 书页 257, §6.7 Oscillation and Continuity（振幅与连续性） -->
+> <span style="color:#7f8c8d;"> p 257 ｜ §6.7 Oscillation and Continuity（振幅与连续性）</span>
+
 <span style="color:#7f8c8d">本页开头为习题区（Exercise 6.6.4–6.6.7），按约定跳过。</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">6.7 Oscillation and Continuity（振幅与连续性）</span>
@@ -966,6 +1037,9 @@ f(x) = \begin{cases} 1/k, & \text{if } x = q_k \\ 0, & \text{if } x \in \mathbb{
 <!-- ===== 书页 258（PDF 页 24）===== -->
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 258 行内双语翻译*</span>
+
+<!-- page 274: 书页 258, §6.7 Oscillation and Continuity（振幅与连续性） -->
+> <span style="color:#7f8c8d;"> p 258 ｜ §6.7 Oscillation and Continuity（振幅与连续性）</span>
 
 ——也就是说，是否存在一个函数 $f$，在 $\mathbb{Q}$ 上连续而在 $\mathbb{R} \setminus \mathbb{Q}$ 上不连续？
 
@@ -1050,6 +1124,9 @@ f(x) = \begin{cases} 1/k, & \text{if } x = q_k \\ 0, & \text{if } x \in \mathbb{
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 259 行内双语翻译*</span>
 
+<!-- page 275: 书页 259, §6.7 Oscillation and Continuity（振幅与连续性） -->
+> <span style="color:#7f8c8d;"> p 259 ｜ §6.7 Oscillation and Continuity（振幅与连续性）</span>
+
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">6.7 Oscillation and Continuity（振幅与连续性）</span>
 
 ### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 6.25（定理 6.25）</span>
@@ -1128,6 +1205,9 @@ f(x) = \begin{cases} 1/k, & \text{if } x = q_k \\ 0, & \text{if } x \in \mathbb{
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 260 行内双语翻译*</span>
 
+<!-- page 276: 书页 260, §6.7 Oscillation and Continuity（振幅与连续性） -->
+> <span style="color:#7f8c8d;"> p 260 ｜ §6.7 Oscillation and Continuity（振幅与连续性）</span>
+
 <span style="color:#2471a3;">**[proof]**</span> *Proof（证明，续接上页）.*
 
 > 从而 $x \in A$。这就证明了 $A$ 是开集。由此进一步推出，$A$ 在 $I$ 中的补集（complement），即集合 $\{ x : \omega_f(x) \geq \gamma \}$，必为闭集。$\blacksquare$
@@ -1147,6 +1227,9 @@ f(x) = \begin{cases} 1/k, & \text{if } x = q_k \\ 0, & \text{if } x \in \mathbb{
 <!-- ===== 书页 261（PDF 页 27）===== -->
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 261 行内双语翻译*</span>
+
+<!-- page 277: 书页 261, §6.7 Oscillation and Continuity（振幅与连续性） -->
+> <span style="color:#7f8c8d;"> p 261 ｜ §6.7 Oscillation and Continuity（振幅与连续性）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">6.7 Oscillation and Continuity（振幅与连续性）</span>
 
@@ -1224,6 +1307,9 @@ f(x) = \begin{cases} 1/k, & \text{if } x = q_k \\ 0, & \text{if } x \in \mathbb{
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 262 行内双语翻译*</span>
 
+<!-- page 278: 书页 262, §6.7 Oscillation and Continuity（振幅与连续性） -->
+> <span style="color:#7f8c8d;"> p 262 ｜ §6.7 Oscillation and Continuity（振幅与连续性）</span>
+
 <span style="color:#2471a3;">**[proof]**</span> *Proof（证明，续接书页 261）.*
 
 > 由此我们看到 $x_0 \in G_n$。集合 $G_n$ 是开集，所以存在 $\delta > 0$ 使得 $(x_0 - \delta, x_0 + \delta) \subset G_n$。根据 $f$ 在 $G_n$ 上的定义可知，对所有 $x \in (x_0 - \delta, x_0 + \delta)$ 都有
@@ -1276,6 +1362,10 @@ f(x) = \begin{cases} 1/k, & \text{if } x = q_k \\ 0, & \text{if } x \in \mathbb{
 ---
 <!-- ===== 书页 263（PDF 页 29）===== -->
 ---
+
+<!-- page 279: 书页 263, §6.8 Sets of Measure Zero（零测集） -->
+> <span style="color:#7f8c8d;"> p 263 ｜ §6.8 Sets of Measure Zero（零测集）</span>
+
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">6.8 Sets of Measure Zero（零测集）</span>
 
 本节为 advanced section（进阶内容），可以略过。
@@ -1337,6 +1427,10 @@ f(x) = \begin{cases} 1/k, & \text{if } x = q_k \\ 0, & \text{if } x \in \mathbb{
 ---
 <!-- ===== 书页 264（PDF 页 30）===== -->
 ---
+
+<!-- page 280: 书页 264, §6.8 Sets of Measure Zero（零测集） -->
+> <span style="color:#7f8c8d;"> p 264 ｜ §6.8 Sets of Measure Zero（零测集）</span>
+
 #### <span style="color:#2471a3;">**[definition]**</span> <span style="color:#00838f">Definition 6.30（定义 6.30，续）</span>
 
 > <span style="color:#7f8c8d;">TBB §6.8, p.263–264</span>
@@ -1408,6 +1502,10 @@ f(x) = \begin{cases} 1/k, & \text{if } x = q_k \\ 0, & \text{if } x \in \mathbb{
 ---
 <!-- ===== 书页 265（PDF 页 31）===== -->
 ---
+
+<!-- page 281: 书页 265, §6.8 Sets of Measure Zero（零测集） -->
+> <span style="color:#7f8c8d;"> p 265 ｜ §6.8 Sets of Measure Zero（零测集）</span>
+
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">6.8 Sets of Measure Zero（零测集）</span>
 
 <span style="color:#2471a3;">**[example]**</span> **Example 6.33（例 6.33）** Cantor set（康托集）具有 measure zero（零测度）。
@@ -1483,6 +1581,10 @@ $\blacksquare$
 ---
 <!-- ===== 书页 266（PDF 页 32）===== -->
 ---
+
+<!-- page 282: 书页 266, §6.8 Sets of Measure Zero（零测集） -->
+> <span style="color:#7f8c8d;"> p 266 ｜ §6.8 Sets of Measure Zero（零测集）</span>
+
 （续上页）任何有限个区间的集合都必然无法覆盖那个集合，事实上连接近覆盖全部有理数都做不到。
 
 对什么样的集合才能选取长度很小的有限覆盖呢？
@@ -1543,6 +1645,18 @@ $\blacksquare$
 
 <!-- page_032：末尾为 Exercises 6.8.1–6.8.2 习题区，按约定跳过 -->
 
+<!-- page 283: 书页 267, §6.8 Sets of Measure Zero（零测集）, Problems -->
+> <span style="color:#7f8c8d;"> p 267 ｜ §6.8 Sets of Measure Zero（零测集）, Problems</span>
+
+<!-- page 284: 书页 268, §6.9 Challenging Problems（第 6 章挑战题） -->
+> <span style="color:#7f8c8d;"> p 268 ｜ §6.9 Challenging Problems（第 6 章挑战题）</span>
+
+<!-- page 285: 书页 269, Chapter 6 Notes（第 6 章习题提示）, Problems -->
+> <span style="color:#7f8c8d;"> p 269 ｜ Chapter 6 Notes（第 6 章习题提示）, Problems</span>
+
+<!-- page 286: 书页 270, Chapter 6 Notes（第 6 章习题提示）, Problems -->
+> <span style="color:#7f8c8d;"> p 270 ｜ Chapter 6 Notes（第 6 章习题提示）, Problems</span>
+
 ---
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> Theorem 6.35 揭示了紧性（compactness）与零测度的一个精妙交互：对于零测的紧集，无限覆盖可以「压缩」成有限覆盖。证明中使用 Bolzano–Weierstrass 定理的反证法值得细品：假设不存在有限子覆盖，则对每个 $k$ 可选取 $x_k\in E$ 不属于前 $k$ 个区间——由此构造有界序列→收敛子序列→极限 $z\in E$→$z$ 必属于某个 $(a_M,b_M)$→对充分大的 $n_j\ge M$，$x_{n_j}$ 也不得不落入 $(a_M,b_M)$，与构造矛盾。这个论证本质上是 Heine–Borel 定理的另一条证明路线。如果回到你的已知工具：你学过 Bolzano–Weierstrass（有界序列必有收敛子序列），而紧集的 Heine–Borel 刻画（$\mathbb{R}$ 中紧 ⇔ 有界闭）正好是 Theorem 4.33。这里的核心教训是：紧集迫使「无穷覆盖」退化为「有限覆盖」——这为后续测度论中「紧集的正则性」（regularity）概念埋下伏笔。
 ---
@@ -1551,6 +1665,9 @@ $\blacksquare$
 <!-- ===== 书页 271（PDF 页 37）===== -->
 ---
 > Part006 · 第 7 章 · 书页 271 行内双语翻译
+
+<!-- page 287: 书页 271, Chapter 7 Differentiation（第 7 章 微分） -->
+> <span style="color:#7f8c8d;"> p 271 ｜ Chapter 7 Differentiation（第 7 章 微分）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">Chapter 7 Differentiation（第 7 章 微分）</span>
 
@@ -1601,6 +1718,9 @@ $\blacksquare$
 <!-- ===== 书页 272（PDF 页 38）===== -->
 ---
 > Part006 · 第 7 章 · 书页 272 行内双语翻译
+
+<!-- page 288: 书页 272, §7.2 The Derivative（导数） -->
+> <span style="color:#7f8c8d;"> p 272 ｜ §7.2 The Derivative（导数）</span>
 
 （接前页）即该点在时间区间 $[x_0,x]$ 内移动的（净）距离；而差商 (1) 就表示该时间区间内的平均速度（average velocity）。
 
@@ -1685,6 +1805,10 @@ Definition 7.1 的表述看似与你在大一高数中学过的完全一样：$f
 ---
 <!-- ===== 书页 273（PDF 页 39）===== -->
 ---
+
+<!-- page 289: 书页 273, §7.2 The Derivative（导数） -->
+> <span style="color:#7f8c8d;"> p 273 ｜ §7.2 The Derivative（导数）</span>
+
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">7.2 The Derivative（导数）</span>
 
 我们花一点时间来澄清定义：当区间 $I$ 包含其中一个或全部两个端点时，定义应如何理解。
@@ -1775,6 +1899,10 @@ Definition 7.3 引入了右导数 $f'_+(x_0)$ 和左导数 $f'_-(x_0)$。这与�
 ---
 <!-- ===== 书页 274（PDF 页 40）===== -->
 ---
+
+<!-- page 290: 书页 274, §7.2 The Derivative（导数） -->
+> <span style="color:#7f8c8d;"> p 274 ｜ §7.2 The Derivative（导数）</span>
+
 <span style="color:#7f8c8d">**Figure 7.2（图 7.2）**：一个被夹在 $x^2$ 与 $-x^2$ 之间的函数。</span>
 
 因此
@@ -1816,6 +1944,10 @@ Definition 7.3 引入了右导数 $f'_+(x_0)$ 和左导数 $f'_-(x_0)$。这与�
 试想，例如用罗马数字 (CIV)(XC) 去做像 $(104)(90)$ 这样简单的乘法运算会有多困难！
 
 > 本页习题区（Exercise 7.2.1 及其 Note 提示）按约定跳过。
+
+<!-- page 291: 书页 275, §7.2 The Derivative（导数）, Problems -->
+> <span style="color:#7f8c8d;"> p 275 ｜ §7.2 The Derivative（导数）, Problems</span>
+
 ---
 > <span style="color:#1e8449;">**[note] Note（译者注）：Trapping Principle——用已知函数夹逼未知函数导数的技巧**</span>
 
@@ -1828,6 +1960,9 @@ Example 7.5 展示了一个你可能不熟悉的技巧：如果对所有 $x$ 都
 <!-- ===== 书页 276（PDF 页 42）===== -->
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 276 行内双语翻译*</span>
+
+<!-- page 292: 书页 276, §7.2 The Derivative（导数） -->
+> <span style="color:#7f8c8d;"> p 276 ｜ §7.2 The Derivative（导数）</span>
 
 ### <span style="color:#2471a3;">**[subsection]**</span> <span style="color:#c0392b">7.2.2 Differentiability and Continuity（可微性与连续性）</span>
 
@@ -1884,6 +2019,9 @@ Theorem 7.6（可微 ⇒ 连续）的证明结构极其简洁：$f(x)-f(x_0) = \
 
 <!-- page_043：页首习题区 7.2.17–7.2.23 按约定跳过。 -->
 
+<!-- page 293: 书页 277, §7.2 The Derivative（导数） -->
+> <span style="color:#7f8c8d;"> p 277 ｜ §7.2 The Derivative（导数）</span>
+
 ### <span style="color:#2471a3;">**[subsection]**</span> <span style="color:#c0392b">7.2.3 The Derivative as a Magnification（作为放大因子的导数）</span>
 
 提高内容（enrichment section），可以省略。
@@ -1924,6 +2062,9 @@ Theorem 7.6（可微 ⇒ 连续）的证明结构极其简洁：$f(x)-f(x_0) = \
 
 <!-- page_044：习题区 7.2.24–7.2.26 按约定跳过；本页含 7.2.3 节末段与 7.3 节开头。 -->
 
+<!-- page 294: 书页 278, §7.2 The Derivative（导数） -->
+> <span style="color:#7f8c8d;"> p 278 ｜ §7.2 The Derivative（导数）</span>
+
 （接上页 7.2.3 节正文。）
 
 若 $J$ 是以 $x_0$ 为端点的足够小的区间，则比值 $|f(J)|/|J|$ 近似等于 $|f'(x_0)|$，且该近似在极限意义下变得「精确」。
@@ -1963,6 +2104,9 @@ Theorem 7.6（可微 ⇒ 连续）的证明结构极其简洁：$f(x)-f(x_0) = \
 > Part006 · 第 7 章 · 书页 279 行内双语翻译
 
 <span style="color:#7f8c8d">*第 7 章 Differentiation（微分）· 7.3 节 Computations of Derivatives（导数的计算）续*</span>
+
+<!-- page 295: 书页 279, §7.3 Computations of Derivatives（导数的计算） -->
+> <span style="color:#7f8c8d;"> p 279 ｜ §7.3 Computations of Derivatives（导数的计算）</span>
 
 （承接前页正文）……这些函数之中，有一些是我们已经知道其导数的。在这些情形下，本节的技术或许会派上用场。
 
@@ -2043,6 +2187,9 @@ Theorem 7.7 罗列了四条法则：(i) 常数倍 $cf$、(ii) 和 $f+g$、(iii) 
 
 <span style="color:#7f8c8d">*第 7 章 Differentiation（微分）· Theorem 7.7 证明续*</span>
 
+<!-- page 296: 书页 280, §7.3 Computations of Derivatives（导数的计算） -->
+> <span style="color:#7f8c8d;"> p 280 ｜ §7.3 Computations of Derivatives（导数的计算）</span>
+
 最后，为确立定理的部分 (iv)，令 $h = f/g$。
 直接的代数运算表明
 
@@ -2091,6 +2238,9 @@ h'(x) = (x^3 + 1)\,3x^2 + (x^3 + 1)\,3x^2 = 6x^5 + 6x^2. \qquad \blacksquare
 <!-- ===== 书页 281（PDF 页 47）===== -->
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 281 行内双语翻译*</span>
+
+<!-- page 297: 书页 281, §7.3 Computations of Derivatives（导数的计算） -->
+> <span style="color:#7f8c8d;"> p 281 ｜ §7.3 Computations of Derivatives（导数的计算）</span>
 
 <span style="color:#7f8c8d">**Figure 7.3（图 7.3）**：f 与 g 在若干点处的取值。</span>
 
@@ -2144,6 +2294,9 @@ h'(x) = g'(f(x)) f'(x) = g'(x^3 + 1) \cdot 3x^2
 ---
 <span style="color:#7f8c8d">*Part006 · 书页 282 行内双语翻译*</span>
 
+<!-- page 298: 书页 282, §7.3 Computations of Derivatives（导数的计算） -->
+> <span style="color:#7f8c8d;"> p 282 ｜ §7.3 Computations of Derivatives（导数的计算）</span>
+
 （接上页）这是通过换元（substitution）$u = x^3 + 1$、$y = u^2$ 实现的。$\blacksquare$
 
 链式法则就是那个熟悉的微积分公式
@@ -2190,6 +2343,9 @@ h'(x) = g'(f(x)) f'(x) = g'(x^3 + 1) \cdot 3x^2
 ---
 > Part006 · 第 7 章 · 书页 283 行内双语翻译
 
+<!-- page 299: 书页 283, §7.3 Computations of Derivatives（导数的计算） -->
+> <span style="color:#7f8c8d;"> p 283 ｜ §7.3 Computations of Derivatives（导数的计算）</span>
+
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">7.3 Computations of Derivatives（导数的计算）</span>
 
 **Figure 7.4（图 7.4）** $f$ 将 $J$ 映射到 $f(J)$，$g$ 再将后者映射到 $h(J)$。此处 $h = g \circ f$，$x_0 = 1$，且 $J = [0.9, 1.1]$。（图中 $f$ 与 $g$ 为两条带箭头的曲线，横轴刻度为 1 至 6。）
@@ -2227,6 +2383,9 @@ h'(x_0) = (g \circ f)'(x_0) = g'(f(x_0)) f'(x_0).
 > Part006 · 第 7 章 · 书页 284 行内双语翻译
 
 <span style="color:#2471a3;">**[proof]**</span> *Proof (continued)（证明续）.*
+
+<!-- page 300: 书页 284, §7.3 Computations of Derivatives（导数的计算） -->
+> <span style="color:#7f8c8d;"> p 284 ｜ §7.3 Computations of Derivatives（导数的计算）</span>
 
 > 注意，若 $f(x_n) \neq f(x_0)$，则可记 $y_n = f(x_n)$、$y_0 = f(x_0)$，并把 $S_n$ 写成
 > ```math

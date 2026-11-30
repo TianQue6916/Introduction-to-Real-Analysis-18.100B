@@ -18,6 +18,8 @@
 <!-- ===== W1 · 书页 285–286 · §7.3.3 Inverse Functions / 例 7.12 / §7.3.4 The Power Rule ===== -->
 
 <span style="color:#7f8c8d">书页 285 · §7.3 Computations of Derivatives</span>
+<!-- page 301: 书页 285, §7.3 Computations of Derivatives（导数的计算） -->
+> <span style="color:#7f8c8d;"> p 285 ｜ §7.3 Computations of Derivatives（导数的计算）</span>
 
 <span style="color:#7f8c8d">*（本页开头为习题 7.3.16 及图 7.3.16（Figure 7.5，函数 $f$ 与 $g$ 在若干点处的取值表），按约定跳过。）*</span>
 
@@ -72,6 +74,8 @@ L'(f(x))=\frac{1}{f'(x)}=\frac{1}{f(x)}.
 <!-- ===== 书页 286 ===== -->
 
 <span style="color:#7f8c8d">书页 286</span>
+<!-- page 302: 书页 286, §7.3 Computations of Derivatives（导数的计算） -->
+> <span style="color:#7f8c8d;"> p 286 ｜ §7.3 Computations of Derivatives（导数的计算）</span>
 
 <span style="color:#7f8c8d">*（接前页，例 7.12 继续。）*</span>
 
@@ -116,6 +120,8 @@ $\blacksquare$
 <!-- ===== W2 ===== -->
 
 <span style="color:#7f8c8d">书页 287 · §7.3.4 幂法则（The Power Rule）续</span>
+<!-- page 303: 书页 287, §7.3 Computations of Derivatives（导数的计算） -->
+> <span style="color:#7f8c8d;"> p 287 ｜ §7.3 Computations of Derivatives（导数的计算）</span>
 
 <span style="color:#2471a3;">**[section]**</span>
 
@@ -196,6 +202,8 @@ R(x) = \frac{p(x)}{q(x)} .
 <span style="color:#7f8c8d">*（例 7.16 续于下页 288。）*</span>
 
 <span style="color:#7f8c8d">书页 288 · §7.3 续 · Example 7.16 · §7.4 开头（Continuity of the Derivative?）</span>
+<!-- page 304: 书页 288, §7.3 Computations of Derivatives（导数的计算） -->
+> <span style="color:#7f8c8d;"> p 288 ｜ §7.3 Computations of Derivatives（导数的计算）</span>
 
 <span style="color:#7f8c8d">*（承接上页 287 之例 7.16。）*</span>
 
@@ -243,6 +251,9 @@ f'(x) = -\cos x^{-1} + 2x \sin x^{-1}.
 <!-- ===== W3 ===== -->
 
 <span style="color:#7f8c8d">书页 289 · §7.4 Continuity of the Derivative?</span>
+<!-- page 305: 书页 289, §7.4 Continuity of the Derivative?（导数的连续性？） -->
+> <span style="color:#7f8c8d;"> p 289 ｜ §7.4 Continuity of the Derivative?（导数的连续性？）</span>
+
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 例 7.17 的可微却导函数不连续，是分析里最著名的「反直觉标本」。第一性原理是夹逼：$|f(x)|\le x^2$ 把 x=0 处的差商 (f(x)−f(0))/(x−0) 逼进零，故 f′(0)=0；但 f′(x)=−cos(1/x)+2x·sin(1/x) 中那个 −cos(1/x) 在原点附近无限频率振荡，沿 x_n=1/(πn) 取值交错为 ±1，极限根本不存在。这里有个经典卡点可诊断：「可微⇒连续」说的是 f 连续，而这里的「导函数不连续」说的是 f′ 连续——两者针对的对象不同，切勿混淆。命名证明策略模板「振荡夹逼法」：用快速振荡项（cos(1/x)）制造不连续，用衰减因子（$x^2$）保证可微，一乘一减恰到好处。跨课程连接：$x^2$·(高速振荡) 与信号处理中「包络×载波」同构——包络衰减快则平滑、慢则毛糙。向前张望一步：教材预告尽管 f′ 可在稠密格点上振荡，它仍保有介值性质（即 Darboux 性质，第 7.9 节），这正解释了「每一点都不连续」其实不可能。
 
 
@@ -276,6 +287,9 @@ x_n=\frac{1}{\pi n}.
 ---
 
 <span style="color:#7f8c8d">书页 290 · §7.5 Local Extrema（局部极值）</span>
+<!-- page 306: 书页 290, §7.5 Local Extrema（局部极值） -->
+> <span style="color:#7f8c8d;"> p 290 ｜ §7.5 Local Extrema（局部极值）</span>
+
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 定理 7.18 是微分通优化的大门钥匙，其结论——局部极值处 f′(x0)=0——是必要条件而非充分条件。证明的骨架可提炼成可复用的命名模板「两侧斜率夹逼法」：因为 x0 是局部极大点，左邻域差商 (f(x)−f(x0))/(x−x0)≥0，右邻域差商≤0；若 f′(x0) 是导数，它须同时等于左、右极限，一侧≥0、一侧≤0，唯有撞成 0。这个论证第一次把「导数符号」与「极值」这两个看似无关的概念焊在一起。跨课程连接：CLRS 里最优化常说「局部最优必是候选最优」，Strang 的梯度下降以驻点（∇f=0）为目标；反方向，如习题 7.5.1 所示，$f(x)=x^3$ 在 0 处 f′(0)=0 却非极值，所以驻点只是「候选集」。第一性原理一句话：极值点正是斜率符号复合的支点。配合随后的端点分析，你得到寻找全局极值的完整三件套：驻点、不可微点、端点。
 
 
@@ -344,6 +358,8 @@ f'(x_0)=\lim_{x\to x_0^-}\frac{f(x)-f(x_0)}{x-x_0}=\lim_{x\to x_0^+}\frac{f(x)-f
 ---
 
 <span style="color:#7f8c8d">书页 291 · §7.5 Local Extrema（局部极值）</span>
+<!-- page 307: 书页 291, §7.5 Local Extrema（局部极值） -->
+> <span style="color:#7f8c8d;"> p 291 ｜ §7.5 Local Extrema（局部极值）</span>
 
 <span style="color:#7f8c8d">*（本页开头承接书页 290 关于「如何寻找局部极值」的讨论，自句中段跨页续接。）*</span>
 
@@ -368,6 +384,8 @@ f'(x_0)=\lim_{x\to x_0^-}\frac{f(x)-f(x_0)}{x-x_0}=\lim_{x\to x_0^+}\frac{f(x)-f
 
 
 <span style="color:#7f8c8d">书页 292 · Differentiation（微分）· Chapter 7（第 7 章）· §7.6 开头</span>
+<!-- page 308: 书页 292, §7.5 Local Extrema, Problems（局部极值） -->
+> <span style="color:#7f8c8d;"> p 292 ｜ §7.5 Local Extrema, Problems（局部极值）</span>
 
 > <span style="color:#7f8c8d">*（本页开头为 §7.5 Exercises（习题）区 7.5.6–7.5.8，按约定跳过；其中涉及：7.5.6 证明 $f:\mathbb{R}\to\mathbb{R}$ 的严格极大值点之集可数（见 Note 181）；7.5.7 对在每个点取到局部极大值的 $f:\mathbb{R}\to\mathbb{R}$ 证其值域可数（见 Note 182）；7.5.8 论类的无处单调（nowhere monotonic）连续甚至可微函数，其极大值与极小值之集在 $\mathbb{R}$ 中稠密，此类构造见后文 13.14.2。*</span>
 
@@ -426,6 +444,8 @@ f'(x_0)=\lim_{x\to x_0^-}\frac{f(x)-f(x_0)}{x-x_0}=\lim_{x\to x_0^+}\frac{f(x)-f
 <!-- ===== W5 ===== -->
 
 <span style="color:#7f8c8d">书页 293 · §7.6 Mean Value Theorem（中值定理）</span>
+<!-- page 309: 书页 293, §7.6 Mean Value Theorem（中值定理） -->
+> <span style="color:#7f8c8d;"> p 293 ｜ §7.6 Mean Value Theorem（中值定理）</span>
 
 <span style="color:#7f8c8d">（本页承接书页 292，续定理 7.19 Rolle 定理的证明。）</span>
 
@@ -448,6 +468,8 @@ f'(x_0)=\lim_{x\to x_0^-}\frac{f(x)-f(x_0)}{x-x_0}=\lim_{x\to x_0^+}\frac{f(x)-f
 ---
 
 <span style="color:#7f8c8d">书页 294 · §7.6 Mean Value Theorem（续）</span>
+<!-- page 310: 书页 294, §7.6 Mean Value Theorem（中值定理） -->
+> <span style="color:#7f8c8d;"> p 294 ｜ §7.6 Mean Value Theorem（中值定理）</span>
 
 <span style="color:#7f8c8d">（本页承接书页 293，先续习题区尾部，再进入 §7.6.2。）</span>
 
@@ -488,6 +510,8 @@ L(x)=f(a)+\frac{f(b)-f(a)}{b-a}\,(x-a).
 <!-- ===== W6 ===== -->
 
 <span style="color:#7f8c8d">书页 295 · §7.6 中值定理（续）</span>
+<!-- page 311: 书页 295, §7.6 Mean Value Theorem（中值定理） -->
+> <span style="color:#7f8c8d;"> p 295 ｜ §7.6 Mean Value Theorem（中值定理）</span>
 
 <span style="color:#2471a3;">**[proof · 续]**</span> 紧接上一页 Theorem 7.20（中值定理 Mean Value Theorem，MVT）的证明。
 
@@ -514,6 +538,8 @@ Rolle 定理与中值定理都易于证明，它们的证明依赖于这些定�
 ---
 
 <span style="color:#7f8c8d">书页 296 · §7.6 中值定理（习题区）</span>
+<!-- page 312: 书页 296, §7.6 Mean Value Theorem, Problems（中值定理） -->
+> <span style="color:#7f8c8d;"> p 296 ｜ §7.6 Mean Value Theorem, Problems（中值定理）</span>
 
 <span style="color:#7f8c8d">*（本页 7.6.12–7.6.18 为本节习题区，按约定跳过。）*</span>
 
@@ -521,6 +547,9 @@ Rolle 定理与中值定理都易于证明，它们的证明依赖于这些定�
 <!-- ===== W7 ===== -->
 
 <span style="color:#7f8c8d">书页 297 · §7.6 Mean Value Theorem（中值定理）</span>
+<!-- page 313: 书页 297, §7.6 Mean Value Theorem（中值定理） -->
+> <span style="color:#7f8c8d;"> p 297 ｜ §7.6 Mean Value Theorem（中值定理）</span>
+
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> Cauchy MVT 是 MVT 的参数化升级：把曲线写成 (x,y)=(g(t),f(t))，弦的斜率变成 (f(b)−f(a))/(g(b)−g(a))。🎥 讲者 Tobias Colding 在课上用一句话点破它——他说中值定理有两种版本，一种是普通 MVT，另一种「更高配的版本」是同时摆弄两个函数，那就是 Cauchy 中值定理（原文：the other is like a fancy version of it, where you have two functions in play at the same time. And that's called the Cauchy mean value theorem.）。核心第一性原理是「两变量共用同一个参数 t」：导数不再只告诉你「陡不陡」，而告诉你曲线沿 (g′,f′) 的方向如何铺展。式 (12) 特意写成跨乘形式而非直接相除，是为了规避 g(a)=g(b) 或 g′(c)=0 时除零的退化，这是「用乘法代替除法以免踩空」的工程智慧，也直接为 §7.11 的 L'Hôpital 法则铺路。跨课程连接：把 t 当作时间，(x,y) 是质点轨迹，Cauchy MVT 说的正是「平均速度向量必在某时刻被瞬时速度向量平行穿过」。一个自检路标：把 g 替换成恒等函数 t，你会自动回到普通 MVT。
 
 
@@ -584,6 +613,8 @@ Cauchy 形式的中值定理断言：在 $C$ 上存在一点 $(x,y)$，使得该
 ---
 
 <span style="color:#7f8c8d">书页 298 · §7.7 Monotonicity（单调性）</span>
+<!-- page 314: 书页 298, §7.7 Monotonicity（单调性） -->
+> <span style="color:#7f8c8d;"> p 298 ｜ §7.7 Monotonicity（单调性）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">7.7 Monotonicity（单调性）</span>
 
@@ -661,6 +692,8 @@ f(x)=\begin{cases} x, & x<0\\ x+1, & x\ge 0,\end{cases}
 <!-- ===== W8 ===== -->
 
 <span style="color:#7f8c8d">书页 299 · §7.7 单调性</span>
+<!-- page 315: 书页 299, §7.7 Monotonicity（单调性） -->
+> <span style="color:#7f8c8d;"> p 299 ｜ §7.7 Monotonicity（单调性）</span>
 
 <span style="color:#7f8c8d">（本页承接书页 298，续 Theorem 7.24 的陈述与证明；定理第一部分的 (i)–(iii) 已在上一页给出。）</span>
 
@@ -683,6 +716,8 @@ f(x_2)-f(x_1)=f'(c)(x_2-x_1).
 ---
 
 <span style="color:#7f8c8d">书页 300 · 第 7 章 微分（Differentiation）</span>
+<!-- page 316: 书页 300, §7.7 Monotonicity（单调性） -->
+> <span style="color:#7f8c8d;"> p 300 ｜ §7.7 Monotonicity（单调性）</span>
 
 <span style="color:#7f8c8d">（本页承接书页 299，先给出图 7.9，其后为本节习题区尾部，再进入 §7.8。）*</span>
 
@@ -739,6 +774,8 @@ $f$ 的振荡行为使得集合
 ## §7.8 Dini 导数（Dini Derivates）
 
 <span style="color:#7f8c8d">书页 301 · §7.8 Dini Derivates</span>
+<!-- page 317: 书页 301, §7.8 Dini Derivates（Dini 导数） -->
+> <span style="color:#7f8c8d;"> p 301 ｜ §7.8 Dini Derivates（Dini 导数）</span>
 
 <span style="color:#7f8c8d">（续接上一页例 7.25 的讨论。）</span>
 
@@ -791,6 +828,8 @@ D^- f(x_0)=\limsup_{x\to x_0^-}\frac{f(x)-f(x_0)}{x-x_0}
 ```
 
 <span style="color:#7f8c8d">书页 302 · §7.8 定义 7.27 续接</span>
+<!-- page 318: 书页 302, §7.8 Dini Derivates（Dini 导数） -->
+> <span style="color:#7f8c8d;"> p 302 ｜ §7.8 Dini Derivates（Dini 导数）</span>
 
 <span style="color:#7f8c8d">*（定义 7.27 的第 4 项续接下一页。）*</span>
 
@@ -856,6 +895,8 @@ x_0=\sup\,\{x:\,c\leq x\leq d \text{ 且 } f(x)=y\}.
 
 
 <span style="color:#7f8c8d">书页 303 · §7.8 Dini Derivates（Dini 导数），接上一页 302</span>
+<!-- page 319: 书页 303, §7.8 Dini Derivates（Dini 导数） -->
+> <span style="color:#7f8c8d;"> p 303 ｜ §7.8 Dini Derivates（Dini 导数）</span>
 
 <span style="color:#2471a3;">**[proof]**</span>（接上页，定理 7.30 证明之收尾）
 
@@ -875,6 +916,9 @@ $\blacksquare$
 
 ---
 <span style="color:#7f8c8d">书页 304 · §7.9 The Darboux Property of the Derivative（导数的 Darboux 性质）</span>
+<!-- page 320: 书页 304, §7.8 Dini Derivates, Problems（Dini 导数） -->
+> <span style="color:#7f8c8d;"> p 304 ｜ §7.8 Dini Derivates, Problems（Dini 导数）</span>
+
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 定理 7.31 是全书最「反直觉却又必然」的结论之一：可微函数 $f$ 的导数 $f'$ 不必连续，却一定具备介值性质（Darboux 性质）。第一性原理在于「斜率是差商族的极限」：若在 $a$ 处斜率为负、在 $b$ 处斜率为正，那么沿曲线从 $(a,f(a))$ 走到 $(b,f(b))$，为了完成「由下转上」，途中必有一点斜率为零——这条曲线必须水平地翻转方向，无法凭空跳过水平态。其证明手法与连续函数介值定理相通，差别只在对象：$f$ 的连续靠「值没有裂缝」，而 $f'$ 的介值靠「差商族极限没有沟壑」。由此可推出 $f'$ 只能有振荡型间断，不能有跳跃或可去间断。这正好回应 §7.4 例 7.17 的 $x^2\sin(1/x)$：它的 $f'$ 在原点附近无限振荡、极限不存在，却又处处穿过任意给定值 $\gamma$——振荡得越密，越把「每个中间值都被取到」执行得越彻底。命名模板「微分不连续却保介值」；跨结构上与你泛函地体会的「场的方向由负转正必遇零」同出一辙，也解释了为什么「每一点都不连续」的导函数在数学上不可能出现。
 
 
@@ -932,6 +976,8 @@ $\blacksquare$
 
 
 <span style="color:#7f8c8d">书页 305 · §7.9 The Darboux Property of the Derivative（导数的 Darboux 性质）</span>
+<!-- page 321: 书页 305, §7.9 The Darboux Property of the Derivative（导数的 Darboux 性质） -->
+> <span style="color:#7f8c8d;"> p 305 ｜ §7.9 The Darboux Property of the Derivative（导数的 Darboux 性质）</span>
 
 <span style="color:#7f8c8d">*（本页承接书页 304：Theorem 7.31 关于导数 Darboux 性质的证明在此收尾。）*</span>
 
@@ -1010,6 +1056,8 @@ $\blacksquare$
 $\blacksquare$
 
 <span style="color:#7f8c8d">书页 306 · §7.9 习题区</span>
+<!-- page 322: 书页 306, §7.9 The Darboux Property of the Derivative, Problems（导数的 Darboux 性质） -->
+> <span style="color:#7f8c8d;"> p 306 ｜ §7.9 The Darboux Property of the Derivative, Problems（导数的 Darboux 性质）</span>
 
 > <span style="color:#7f8c8d">*（书页 306 为 §7.9 习题区 Exercises 7.9.1–7.9.5，按约定整页跳过。）*</span>
 
@@ -1021,6 +1069,8 @@ $\blacksquare$
 
 
 <span style="color:#7f8c8d">书页 307 · §7.10 Convexity（凸性）</span>
+<!-- page 323: 书页 307, §7.10 Convexity（凸性） -->
+> <span style="color:#7f8c8d;"> p 307 ｜ §7.10 Convexity（凸性）</span>
 
 #### <span style="color:#2471a3;">**[figure]**</span> <span style="color:#c0392b">Figure 7.10（图 7.10）</span>
 
@@ -1064,6 +1114,8 @@ f(\alpha x_1 + (1-\alpha) x_2) \le \alpha f(x_1) + (1-\alpha) f(x_2)  \tag{13}
 ---
 
 <span style="color:#7f8c8d">书页 308 · Differentiation 第 7 章（续）</span>
+<!-- page 324: 书页 308, §7.10 Convexity（凸性） -->
+> <span style="color:#7f8c8d;"> p 308 ｜ §7.10 Convexity（凸性）</span>
 
 #### <span style="color:#2471a3;">**[figure]**</span> <span style="color:#c0392b">Figure 7.11（图 7.11）</span>
 
@@ -1119,6 +1171,8 @@ M(x) = \alpha f(x_1) + (1-\alpha) f(x_2).
 <!-- ===== W13 ===== -->
 
 <span style="color:#7f8c8d">书页 309 · §7.10 Convexity（凸性）（续）</span>
+<!-- page 325: 书页 309, §7.10 Convexity（凸性） -->
+> <span style="color:#7f8c8d;"> p 309 ｜ §7.10 Convexity（凸性）</span>
 
 > <span style="color:#1e8449;">**[note] Note（译者注）**</span>
 
@@ -1223,6 +1277,8 @@ f'_-(x) \le f'_+(x) \quad \text{对所有 } x \in I, \qquad (15)
 ---
 
 <span style="color:#7f8c8d">书页 310 · Differentiation（微分）· 第 7 章</span>
+<!-- page 326: 书页 310, §7.10 Convexity, Problems（凸性） -->
+> <span style="color:#7f8c8d;"> p 310 ｜ §7.10 Convexity, Problems（凸性）</span>
 
 <span style="color:#7f8c8d">*（书页 310 为 §7.10 的习题区 Exercises 7.10.1–7.10.12，按约定跳过，不翻译、不收录。）*</span>
 
@@ -1234,6 +1290,8 @@ f'_-(x) \le f'_+(x) \quad \text{对所有 } x \in I, \qquad (15)
 <!-- ===== W14 · 书页 311–312 · §7.10 习题边界 / §7.11 L'Hôpital's Rule 开头 + 例 7.36、7.37 ===== -->
 
 <span style="color:#7f8c8d">书页 311 · §7.10 Convexity（凸性）（续）</span>
+<!-- page 327: 书页 311, §7.10 Convexity, Problems（凸性） -->
+> <span style="color:#7f8c8d;"> p 311 ｜ §7.10 Convexity, Problems（凸性）</span>
 
 <span style="color:#7f8c8d">*（书页 311 为 §7.10 的习题区 Exercises 7.10.13–7.10.16，按约定跳过，不翻译、不收录。）*</span>
 
@@ -1246,6 +1304,9 @@ f'_-(x) \le f'_+(x) \quad \text{对所有 } x \in I, \qquad (15)
 ---
 
 <span style="color:#7f8c8d">书页 312 · Differentiation（微分）· 第 7 章 · §7.11</span>
+<!-- page 328: 书页 312, §7.11 L'Hôpital's Rule（洛必达法则） -->
+> <span style="color:#7f8c8d;"> p 312 ｜ §7.11 L'Hôpital's Rule（洛必达法则）</span>
+
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 例 7.36 与例 7.37 是洛必达法则的思想启蒙课：当分子分母都趋零时，比值不再由「极限之比」（$0/0$ 无意义）决定，而取决于「谁更快地趋零」。例 7.36 里 $6x/3x$ 恒等于 $2$，是两条直线速率的纯比；例 7.37 的 $\frac{6x+x^2}{3x+5x^3}$ 则把高阶小项 $x^2$、$5x^3$ 当作可忽略的噪声，主导项系数之比 $6/3=2$ 就是极限。第一性原理是「一次近似用线性主导」：在原点近旁 $f(x)=6x+x^2\approx 6x$，因为 $x^2$ 比 $x$ 小得多；而 $f'(0)=6$ 正是这一点的局部伸缩率，分子分母的速率比也就是它俩在原点的斜率之比。命名模板「线性主导定比率」：任何 $0/0$ 型都在悄悄比较一阶 Taylor 系数。跨课程连接：这就是你在 CSAPP 里见惯的「首项决定渐近」的数学版，也是级数与积分里「主导收敛项」判断的原型——速率之争，实为整条实分析的潜台词。
 
 
@@ -1333,6 +1394,9 @@ $\blacksquare$
 <!-- ===== W15 ===== -->
 
 <span style="color:#7f8c8d">书页 313 · §7.11 L'Hôpital's Rule（洛必达法则）</span>
+<!-- page 329: 书页 313, §7.11 L'Hôpital's Rule（洛必达法则） -->
+> <span style="color:#7f8c8d;"> p 313 ｜ §7.11 L'Hôpital's Rule（洛必达法则）</span>
+
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 洛必达法则是数学史上最著名的一桩「名实不符」。G. de L'Hôpital（1661–1704）是法国贵族数学家，1696 年出版《无穷小分析》（Analyse des Infiniment Petits），这是首部系统化的微积分教材，其中便载有此法则；但这条法则其实源自 Johann Bernoulli（1667–1748）的讲授。史实：1694 年 Bernoulli 与 L'Hôpital 签下每年 300 里弗尔（livres）的协议，把研究成果卖给后者供其出版获名。而直到 1921 年，Schafheitlin 在巴塞尔大学图书馆发现 Bernoulli 1691–92 年的微分学讲义手稿，学者方据此确认法则确系出自 Bernoulli 的讲授——一项延宕二百余载的历史正名就此落定（该手稿后于 1922–23 年作为《Lectiones de calculo differentialium》出版）。工程视角上看，$0/0$ 型是「分子分母同时趋于零」的消隐之争，$\infty/\infty$ 型则是「双雄竞速」的比率赛：两者都要先改写为能套 Cauchy 中值定理的标准形，再取极限。还要记牢方向性：法则只保证「若 $f'/g'$ 收敛，则 $f/g$ 同极限」，反过来说并不成立——定理 7.38 的注与习题 7.11.5 正提醒这一点，滥用方向会踩空。
 
 
@@ -1370,6 +1434,8 @@ $\blacksquare$
 (ii) $\lim_{x\to a}g(x)=0$，
 
 <span style="color:#7f8c8d">书页 314 · §7.11 L'Hôpital's Rule（续）</span>
+<!-- page 330: 书页 314, §7.11 L'Hôpital's Rule（洛必达法则） -->
+> <span style="color:#7f8c8d;"> p 314 ｜ §7.11 L'Hôpital's Rule（洛必达法则）</span>
 
 (iii) 对每个 $x\in N$，都有 $g'(x)\ne 0$，且
 
@@ -1419,6 +1485,8 @@ f(x)g'(c_x)=g(x)f'(c_x). \tag{18}
 <!-- ===== 书页 315（PDF 页 31）===== -->
 ---
 <span style="color:#7f8c8d">书页 315 · §7.11 L'Hôpital's Rule（洛必达法则·续）</span>
+<!-- page 331: 书页 315, §7.11 L'Hôpital's Rule（洛必达法则） -->
+> <span style="color:#7f8c8d;"> p 315 ｜ §7.11 L'Hôpital's Rule（洛必达法则）</span>
 
 于是
 
@@ -1546,6 +1614,9 @@ F(t)=f\!\left(-\frac{1}{t}\right),\qquad G(t)=g\!\left(-\frac{1}{t}\right) .
 <!-- ===== 书页 316（PDF 页 32）===== -->
 ---
 <span style="color:#7f8c8d">书页 316 · 第 7 章 Differentiation（微分）· §7.11 续</span>
+<!-- page 332: 书页 316, §7.11 L'Hôpital's Rule（洛必达法则） -->
+> <span style="color:#7f8c8d;"> p 316 ｜ §7.11 L'Hôpital's Rule（洛必达法则）</span>
+
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 定理 7.41、7.42 把洛必达法则从 $0/0$ 一贯推广到两个新战场：极点逃到 $a=\pm\infty$，或分母 $g(x)\to\infty$。第一性原理是「换元把无穷远拉回有限点」：定理 7.41 用代换 $x=-1/t$ 把「$x\to-\infty$」翻译回「$t\to 0^+$」，将无穷原点的问题压缩回原点邻域，从而复用已证的定理 7.38；定理 7.42 则在 $\infty/\infty$ 情形下改用 Cauchy 中值定理，借助 $p\lt f(x)/g(x)\lt q$ 的夹逼——本质上就是极限定义的 $\varepsilon$-$\delta$——把结论压进去心邻域。工程视角恰似「把每种异常输入归一化为标准输入」：所谓不定型并非真歧义，而是「零点形如 $0/0$ 时谁主导速率」的标准化；本书把这四种直觉（$0/0$、$\infty/\infty$、$1^\infty$、$0\cdot\infty$）逐一归约到可求导的基础脚手架。跨课程连接：与 CSAPP 把特殊情形归一化到通用路径、Strang 先解标准形再回代同构；命名模板「换元归约到基础情形」可留给以后的级数与积分判据复用。
 
 
@@ -1590,6 +1661,8 @@ F(t)=f\!\left(-\frac{1}{t}\right),\qquad G(t)=g\!\left(-\frac{1}{t}\right) .
 <!-- ===== W17 ===== -->
 
 <span style="color:#7f8c8d">书页 317 · §7.11 洛必达法则</span>
+<!-- page 333: 书页 317, §7.11 L'Hôpital's Rule（洛必达法则） -->
+> <span style="color:#7f8c8d;"> p 317 ｜ §7.11 L'Hôpital's Rule（洛必达法则）</span>
 
 ### 定理 7.42 之证明（续）
 
@@ -1659,6 +1732,8 @@ p<\frac{f(x)}{g(x)}<q.
 ```
 
 <span style="color:#7f8c8d">书页 318 · §7.11 洛必达法则（续）</span>
+<!-- page 334: 书页 318, §7.11 L'Hôpital's Rule（洛必达法则） -->
+> <span style="color:#7f8c8d;"> p 318 ｜ §7.11 L'Hôpital's Rule（洛必达法则）</span>
 
 <span style="color:#2471a3;">**[proof]**</span> ……于是上述结论随之成立。$\blacksquare$
 
@@ -1670,6 +1745,8 @@ p<\frac{f(x)}{g(x)}<q.
 <!-- ===== W18 ===== -->
 
 <span style="color:#7f8c8d">书页 319 · §7.12 Taylor Polynomials（泰勒多项式）</span>
+<!-- page 335: 书页 319, §7.12 Taylor Polynomials（泰勒多项式） -->
+> <span style="color:#7f8c8d;"> p 319 ｜ §7.12 Taylor Polynomials（泰勒多项式）</span>
 
 <span style="color:#7f8c8d">*（本页页首为 §7.11 L'Hôpital 法则的习题区末尾——习题 7.11.8 的末两小题与 7.11.9、7.11.10，按约定跳过。）*</span>
 
@@ -1698,6 +1775,9 @@ P_n(c)=f(c),\quad P_n'(c)=f'(c),\quad \ldots,\quad P_n^{(n)}(c)=f^{(n)}(c).
 <span style="color:#7f8c8d">（本页到此为止，内容续至下页。）</span>
 
 <span style="color:#7f8c8d">书页 320 · §7.12 泰勒多项式（续） · 第 7 章 Differentiation（微分）</span>
+<!-- page 336: 书页 320, §7.12 Taylor Polynomials（泰勒多项式） -->
+> <span style="color:#7f8c8d;"> p 320 ｜ §7.12 Taylor Polynomials（泰勒多项式）</span>
+
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 定理 7.43 陈说的背后是全书最漂亮的一种「造多项式再压缩误差」策略：要求 $n$ 次多项式 $P_n$ 在点 $c$ 处与前 $n$ 阶导数全部对齐，于是只需管控余项 $R_n=f-P_n$ 的大小。证明骨架是命名模板「Rolle 定理递归定位」：先取常数 $M$ 使 $g(t)=f(t)-P_n(t)-M(t-c)^{n+1}$ 在 $x$ 处也取零；因端点 $c$、$x$ 处 $g$ 皆零，对 $g$ 用 Rolle 得 $z_1$ 使 $g'(z_1)=0$，再把 Rolle 套到 $g'$ 上得 $g''(z_2)=0$，如此反复 $n+1$ 次，最终敲出 $g^{(n+1)}(z)=0$，即 $f^{(n+1)}(z)=(n+1)!M$。🎥 Colding 在 V16 里一句话点破本质：「它就是反复套用 Rolle 定理（特殊情形套两次）……其实你可以套用 k 次，套 k 次你就得到 k 阶泰勒展开」（原文：it's applying Rolle's theorem twice… you can actually apply Rolle's theorem k times—getting the k Taylor expansion）。当 $n=0$ 时 $M$ 恰回落到普通 MVT：Lagrange 余项是中值定理的 $n$ 次推广；你把它当作「在某个正确取点 z 处求 $n+1$ 阶导」的普适表达式即可。
 
 
@@ -1757,6 +1837,9 @@ g^{(k)}(c)=0,\quad \text{对 } k=0,1,2,\ldots,n.\tag{26}
 <!-- ===== 书页 321（PDF 页 37）===== -->
 ---
 <span style="color:#7f8c8d">书页 321 · §7.12 Taylor Polynomials（泰勒多项式·续）</span>
+<!-- page 337: 书页 321, §7.12 Taylor Polynomials（泰勒多项式） -->
+> <span style="color:#7f8c8d;"> p 321 ｜ §7.12 Taylor Polynomials（泰勒多项式）</span>
+
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 例 7.44 展示 Lagrange 余项最常被使用的场景——给误差一个只依赖「界」而不依赖「到底选中哪个 $z$」的上限。对 $f(x)=\sin x$ 在 $c=0$ 处展开至三阶，得 $P_3(x)=x-x^3/6$，余项 $R_3(x)=\frac{\sin z}{4!}x^4$ 中那个神秘的 $z$ 我们并不知道，但 $|\sin z|\le 1$ 对一切 $z$ 成立，于是立即得到 $|R_3(x)|\le a^4/24$，逼近误差被牢牢锁住。第一性原理是「不知道精确定位没关系，只要知道 $f^{(n+1)}$ 的整体上界」——这是控误差（bound the error）而非追误差的工程思维，正如 CSAPP 只在乎最坏情形复杂度、不在乎具体输入。🎥 Colding 在 V17 里把它讲得最抓人：「泰勒多项式说到底只是多项式，求值很容易，剩下的误差就被这个余项界定住」（原文：that's, after all, just a polynomial, so that's easy to evaluate… you get within this remainder term of the right answer）。跨课程上，$|R_3|\le a^4/24$ 是大 O 直觉的严格版模板「上界控余项」；当 $a$ 增大，更高次多项式的阶乘衰减 $|x^{n+1}|/(n+1)!$ 能补救精度，指向泰勒级数「余项趋于零才收敛」的方向。
 
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 定理 7.45 给出余项的积分型形式：$R_n(x)=\frac{1}{n!}\int_c^x f^{(n+1)}(t)(x-t)^n\,dt$。它与 Lagrange 形式各有千秋——Lagrange 把误差压在一个看不见的 $z$ 上，积分形式则把误差摊成一条连续累加。第一性原理是：积分型余项正是「反复运用微积分基本定理」的产物——对 $R_n$ 每次求导还原一步，其骨髓就是 FTC 的「积分还原导数」。它的出现强烈预告第 8 章：一旦积分机器就位，泰勒余项就能用积分累计误差表达，而不再需要那个神秘的 $z$。教学上请把它当作承前启后的公告板：教材特地「不加证明地陈述」并假定你已熟悉积分（习题侧更暗示读者到第 8 章可自行完成证明）。🎥 同讲 Colding 转到积分时预告：「这就是所谓的 Riemannese，以德国数学家 Riemann 命名积分的定义」（原文：this is what's called Riemannese—after German mathematician Riemann）。跨课程上，权重因子 $1/n!$ 说明高阶项影响随阶数锐减，呼应 6.042J 的组合阶乘直觉；本条可作为正式进入积分前的待办桩。
@@ -1860,6 +1943,8 @@ R_n(x)=\frac{1}{n!}\int_c^x f^{(n+1)}(t)(x-t)^n\,dt .
 <!-- ===== 书页 322（PDF 页 38）===== -->
 ---
 <span style="color:#7f8c8d">书页 322 · 第 7 章 Differentiation（微分）· §7.12 收尾与 §7.13 过渡</span>
+<!-- page 338: 书页 322, §7.12 Taylor Polynomials（泰勒多项式） -->
+> <span style="color:#7f8c8d;"> p 322 ｜ §7.12 Taylor Polynomials（泰勒多项式）</span>
 
 我们将在第 10 章研究 Taylor 级数（Taylor series）时再次见到这一形式的余项。
 
@@ -1871,25 +1956,44 @@ R_n(x)=\frac{1}{n!}\int_c^x f^{(n+1)}(t)(x-t)^n\,dt .
 <!-- ===== W20 ===== -->
 
 > <span style="color:#7f8c8d;font-style:italic;">书页 323–324：§7.13 Challenging Problems for Chapter 7（第 7 章挑战性习题区），按约定整页跳过、不翻译。</span>
+<!-- page 339: 书页 323, §7.13 Challenging Problems for Chapter 7, Problems（第 7 章挑战性问题） -->
+> <span style="color:#7f8c8d;"> p 323 ｜ §7.13 Challenging Problems for Chapter 7, Problems（第 7 章挑战性问题）</span>
+
+<!-- page 340: 书页 324, §7.13 Challenging Problems for Chapter 7, Problems（第 7 章挑战性问题） -->
+> <span style="color:#7f8c8d;"> p 324 ｜ §7.13 Challenging Problems for Chapter 7, Problems（第 7 章挑战性问题）</span>
 
 
 <!-- ===== W21 ===== -->
 
 > <span style="color:#7f8c8d;font-style:italic;">书页 325–326：第 7 章 NOTES（习题提示区），按约定整页跳过、不翻译。</span>
+<!-- page 341: 书页 325, §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示） -->
+> <span style="color:#7f8c8d;"> p 325 ｜ §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示）</span>
+
+<!-- page 342: 书页 326, §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示） -->
+> <span style="color:#7f8c8d;"> p 326 ｜ §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示）</span>
 
 
 <!-- ===== W22 ===== -->
 
 > <span style="color:#7f8c8d;font-style:italic;">书页 327–328：第 7 章 NOTES（习题提示区），按约定整页跳过、不翻译。</span>
+<!-- page 343: 书页 327, §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示） -->
+> <span style="color:#7f8c8d;"> p 327 ｜ §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示）</span>
+
+<!-- page 344: 书页 328, §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示） -->
+> <span style="color:#7f8c8d;"> p 328 ｜ §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示）</span>
 
 
 <!-- ===== W23 ===== -->
 
 <span style="color:#7f8c8d">书页 329 · NOTES</span>
+<!-- page 345: 书页 329, §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示） -->
+> <span style="color:#7f8c8d;"> p 329 ｜ §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示）</span>
 
 <span style="color:#7f8c8d">*（书页 329 为第 7 章 NOTES 习题提示区，按约定整页跳过。）*</span>
 
 <span style="color:#7f8c8d">书页 330 · NOTES</span>
+<!-- page 346: 书页 330, §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示） -->
+> <span style="color:#7f8c8d;"> p 330 ｜ §7.13 Challenging Problems for Chapter 7（第 7 章挑战性问题·章末提示）</span>
 
 <span style="color:#7f8c8d">*（书页 330 为第 7 章 NOTES 习题提示区，按约定整页跳过。）*</span>
 
@@ -1897,6 +2001,9 @@ R_n(x)=\frac{1}{n!}\int_c^x f^{(n+1)}(t)(x-t)^n\,dt .
 <!-- ===== W24 ===== -->
 
 <span style="color:#7f8c8d">书页 331 · 第 8 章 章题页 + §8.1 Introduction（导言）</span>
+<!-- page 347: 书页 331, §8.1 Introduction（导言） -->
+> <span style="color:#7f8c8d;"> p 331 ｜ §8.1 Introduction（导言）</span>
+
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 两种积分共用一个符号 ∫，却分属两套含义——不定积分是「反导数」（输出一族函数，如 $\int x^3\,dx = x^4/4 + C$），定积分是「面积极限」（输出一个数，如 $\int_1^2 x^3\,dx = 15/4$）。细究对象完全不同：前者给函数、后者给数，只因记号、术语几乎一致，二者才被搅成一团。这正是 Cauchy 要修的历史性的「分」：此前许多十八世纪数学家直接把定积分定义成原函数，对这个认知分裂不加分辨。历史注：1823 年，Cauchy 在巴黎综合理工的《无穷小演算课程概要》（Résumé des leçons sur le calcul infinitésimal）中首次把定积分定义为「和的极限」，完全独立于反导数概念，从而为严格化铺路。这恰好呼应本节原文点破的「归功于 Newton」：Newton 的功绩是发现面积可由反导数算出，而 Cauchy 的功绩恰是反手把定积分从反导数手里「赎」回来——两位大师各自补上了链条的一半。
 
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 穷竭法并非 Cauchy 首创，源头可溯至古希腊。Antiphon 与 Eudoxus 最早用它讨论圆面积；Archimedes 则用穷竭法精确算出抛物线弓形的面积恰为内接三角形面积的 4/3，堪称古代分析的巅峰。第一性原理一句话：全部积分理论的 DNA 就是「用已知去逼近未知」——把矩形面积（已知）叠加起来，逼近曲边图形的面积（未知），再取极限。🎥 讲者 Colding 在引入 Riemann 积分时把这个原理讲得极凝练：「你唯一有把握的，就是矩形的面积等于长乘宽……那就是我们手里仅有的东西」（原文：The only thing that you know for sure is—if you take a right angle—then you know that the area here is d times e. That's the only thing we have.）。他紧接着反问「那我们怎么定义曲线下方的面积?」——先确立唯一已知物，再设法用它去度量未知，这正是 Cauchy 借希腊几何重建定积分的同一思路。跨课程连接：这与 CSAPP 的「离散化」同源——计算机只能处理有限个矩形方块，把连续曲线切成 n 块矩形再求和，就是数值积分（矩形法、梯形法等）的原型；本节稍后正是这块脚手架的严格升级版。
@@ -1967,6 +2074,8 @@ R_n(x)=\frac{1}{n!}\int_c^x f^{(n+1)}(t)(x-t)^n\,dt .
 ---
 
 <span style="color:#7f8c8d">书页 332 · §8.1 Introduction（导言，续）</span>
+<!-- page 348: 书页 332, §8.1 Introduction（导言） -->
+> <span style="color:#7f8c8d;"> p 332 ｜ §8.1 Introduction（导言）</span>
 
 
 <span style="color:#2471a3;">**[figure]**</span> <span style="color:#2471a3">Figure 8.1（图 8.1）：由 $x=1$、$x=2$、$y=x^3$ 与 $y=0$ 界定的区域。</span>
@@ -2015,6 +2124,8 @@ R_n(x)=\frac{1}{n!}\int_c^x f^{(n+1)}(t)(x-t)^n\,dt .
 <!-- ===== W25 ===== -->
 
 <span style="color:#7f8c8d">书页 333 · §8.1 结尾（穷竭法·续）+ §8.2 Cauchy's First Method（Cauchy 第一方法）</span>
+<!-- page 349: 书页 333, §8.2 Cauchy's First Method（Cauchy 第一方法） -->
+> <span style="color:#7f8c8d;"> p 333 ｜ §8.2 Cauchy's First Method（Cauchy 第一方法）</span>
 
 <span style="color:#7f8c8d">*（本页开头承接上页 §8.1 关于极限的讨论，续写"分割求和"的思路。）*</span>
 
@@ -2096,6 +2207,8 @@ Cauchy 定义积分时的首要目标，是为连续函数（continuous function
 ---
 
 <span style="color:#7f8c8d">书页 334 · §8.2 续（Theorem 8.1 陈述收尾 + Definition 8.2 + 定理 8.1 的证明开头）</span>
+<!-- page 350: 书页 334, §8.2 Cauchy's First Method（Cauchy 第一方法） -->
+> <span style="color:#7f8c8d;"> p 334 ｜ §8.2 Cauchy's First Method（Cauchy 第一方法）</span>
 
 <span style="color:#7f8c8d">*（延续书页 333 的定理陈述。）*</span>
 

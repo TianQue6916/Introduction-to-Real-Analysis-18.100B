@@ -4,6 +4,10 @@
 
 ---
 
+
+<!-- page 201: 书页 185, §5.1 Introduction to Limits（极限导论） -->
+> <span style="color:#7f8c8d;"> p 185 ｜ §5.1 Introduction to Limits（极限导论）</span>
+
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.1.3 Limits (Mapping Definition)（极限的映射定义）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.1.3, p.185</span>
@@ -72,6 +76,10 @@ $\square$
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.1.4 One-Sided Limits（单侧极限）</span>
 
+
+<!-- page 202: 书页 186, §5.1 Introduction to Limits（极限导论） -->
+> <span style="color:#7f8c8d;"> p 186 ｜ §5.1 Introduction to Limits（极限导论）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.1.4, p.186</span>
 
 一个函数在某个点处可能不存在极限，却仍可能在某一侧看起来存在极限。
@@ -89,6 +97,10 @@ g(x) = f(x), \quad x < x_0.
 因此，极限 $\lim_{x \to x_0} g(x)$
 
 ---
+
+
+<!-- page 203: 书页 187, §5.1 Introduction to Limits（极限导论） -->
+> <span style="color:#7f8c8d;"> p 187 ｜ §5.1 Introduction to Limits（极限导论）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.1.4, p.187</span>
 
@@ -150,6 +162,10 @@ g(x) = f(x), \quad x < x_0.
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.1.5 Infinite Limits（无穷极限）</span>
 
+
+<!-- page 204: 书页 188, §5.1 Introduction to Limits（极限导论） -->
+> <span style="color:#7f8c8d;"> p 188 ｜ §5.1 Introduction to Limits（极限导论）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.1.5, p.188</span>
 
 我们容易验证，极限
@@ -186,6 +202,10 @@ g(x) = f(x), \quad x < x_0.
 
 ---
 
+
+<!-- page 205: 书页 189, §5.1 Introduction to Limits（极限导论） -->
+> <span style="color:#7f8c8d;"> p 189 ｜ §5.1 Introduction to Limits（极限导论）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.1.5, p.189</span>
 
 类似地，我们可以定义
@@ -205,6 +225,10 @@ g(x) = f(x), \quad x < x_0.
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.2 Properties of Limits（极限的性质）</span>
+
+
+<!-- page 206: 书页 190, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 190 ｜ §5.2 Properties of Limits（极限的性质）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.2, p.190</span>
 
@@ -233,6 +257,10 @@ g(x) = f(x), \quad x < x_0.
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.2.2 Boundedness of Limits（极限的有界性）</span>
+
+
+<!-- page 207: 书页 191, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 191 ｜ §5.2 Properties of Limits（极限的性质）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.2.2, p.191</span>
 
@@ -300,6 +328,10 @@ g(x) = f(x), \quad x < x_0.
 \lim_{x \to x_0} f(x)
 ```
 
+
+<!-- page 208: 书页 192, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 192 ｜ §5.2 Properties of Limits（极限的性质）</span>
+
 存在且不为零，则存在一个区间 $(x_0 - c, x_0 + c)$ 和一个正数 $m$，使得对位于该区间内、满足 $x \neq x_0$ 且属于 $f$ 的定义域的每一个值 $x$，都有
 
 ```math
@@ -348,6 +380,10 @@ g(x) = f(x), \quad x < x_0.
 呢？
 
 ---
+
+
+<!-- page 209: 书页 193, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 193 ｜ §5.2 Properties of Limits（极限的性质）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.2.3, p.193</span>
 
@@ -405,6 +441,10 @@ $\square$
 \lim_{x\to x_0} \frac{f(x)}{g(x)} = \frac{\lim_{x\to x_0} f(x)}{\lim_{x\to x_0} g(x)}.
 ```
 
+
+<!-- page 210: 书页 194, §5.2 Properties of Limits（极限的性质）, Problems -->
+> <span style="color:#7f8c8d;"> p 194 ｜ §5.2 Properties of Limits（极限的性质）, Problems</span>
+
 > <span style="color:#7f8c8d;">Exercises 5.2.8–5.2.16（习题区，跳过）（保留英文原文，不收录）</span>
 
 > <span style="color:#7f8c8d;">书页 p.194 Running head（除页眉）外无正文内容；自 Exercises 标题起为习题区（习题 5.2.8–5.2.16，组文件行 111–178），按翻译约定保留英文原文，未收录。</span>
@@ -420,6 +460,10 @@ $\square$
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.2.4 Order Properties（序性质）</span>
+
+
+<!-- page 211: 书页 195, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 195 ｜ §5.2 Properties of Limits（极限的性质）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.2.4, p.195</span>
 
@@ -468,6 +512,10 @@ $\square$
 > ```
 
 ---
+
+
+<!-- page 212: 书页 196, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 196 ｜ §5.2 Properties of Limits（极限的性质）</span>
 
 > <span style="color:#7f8c8d;">—— 书页 p.196 ——</span>
 
@@ -540,6 +588,10 @@ $\square$
 > <span style="color:#1e8449;">**[译者注]** 原文在本页末尾截断，示例 5.22 的后续推导见下一书页。</span>
 
 ---
+
+
+<!-- page 213: 书页 197, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 197 ｜ §5.2 Properties of Limits（极限的性质）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.2.4, p.197</span>
 
@@ -641,6 +693,10 @@ $\square$
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.2.5 Composition of Functions（函数的复合）</span>
 
+
+<!-- page 214: 书页 198, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 198 ｜ §5.2 Properties of Limits（极限的性质）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.2.5, p.198</span>
 
 在研究极限的过程中，你会注意到一个颇具吸引力的模式。下列例子提示出这种模式：
@@ -682,6 +738,10 @@ $\square$
 我们所期望的函数 $F$ 应具有的性质很简单：若 $z_n \to z_0$，则 $F(z_n) \to F(z_0)$。试想 $z_n = f(x_n)$；于是 $z_n \to L$，而所需要的性质就是：只要 $z_n \to L$，就有 $F(z_n) \to F(L)$。
 
 ---
+
+
+<!-- page 215: 书页 199, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 199 ｜ §5.2 Properties of Limits（极限的性质）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.2.5, p.199 —— 承接上一页：复合极限定理 Theorem 5.25 的收官与连续性的引入</span>
 
@@ -738,6 +798,10 @@ $\square$
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.2.6 Examples（例）</span>
+
+
+<!-- page 216: 书页 200, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 200 ｜ §5.2 Properties of Limits（极限的性质）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.2.6, p.200</span>
 
@@ -803,6 +867,10 @@ R(x) = \frac{p(x)}{q(x)}
 
 ---
 
+
+<!-- page 217: 书页 201, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 201 ｜ §5.2 Properties of Limits（极限的性质）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.2.6, p.201</span>
 
 由于我们可以自由地取 limit（极限）——唯一要排除的是分母为零的情形——我们已经发现 $\lim_{x \to x_0} R(x) = R(x_0)$，但在那些满足 $q(x_0) = 0$ 的点除外。
@@ -842,6 +910,10 @@ e^x = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \cdots + \frac{x^n}{n!} + \cdots
 ```
 
 不难验证，$\lim_{x \to x_0^+} \chi_{\mathbb{Q}}(x)$ 与 $\lim_{x \to x_0^-} \chi_{\mathbb{Q}}(x)$ 两者都不存在。
+
+
+<!-- page 218: 书页 202, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 202 ｜ §5.2 Properties of Limits（极限的性质）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.2.6, p.202</span>
 
@@ -917,6 +989,10 @@ F(x) = \sum_{i=1}^{k} H(x - c_i)
 
 ---
 
+
+<!-- page 219: 书页 203, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 203 ｜ §5.2 Properties of Limits（极限的性质）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.2.6, p.203</span>
 
 图 5.2（Figure 5.2）描绘了一个 step function（阶梯函数）的图像。
@@ -977,6 +1053,10 @@ d(x,C) = \inf\{|x - y| : y \in C\}.
 
 设 $K$ 为 Cantor set（康托集），$\chi_K$ 为其 characteristic function（特征函数）；也就是说，若 $x \in K$ 则 $\chi_K(x) = 1$，否则 $\chi_K(x) = 0$。
 
+
+<!-- page 220: 书页 204, §5.2 Properties of Limits（极限的性质） -->
+> <span style="color:#7f8c8d;"> p 204 ｜ §5.2 Properties of Limits（极限的性质）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.2.6, p.204</span>
 
 这个函数具有如下性质：
@@ -996,6 +1076,10 @@ d(x,C) = \inf\{|x - y| : y \in C\}.
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.3 Limits Superior and Inferior（上极限与下极限）</span>
+
+
+<!-- page 221: 书页 205, §5.3 Limits Superior and Inferior（上极限与下极限） -->
+> <span style="color:#7f8c8d;"> p 205 ｜ §5.3 Limits Superior and Inferior（上极限与下极限）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.3, p.205</span>
 
@@ -1033,6 +1117,10 @@ d(x,C) = \inf\{|x - y| : y \in C\}.
 
 由于本节面向更高阶的读者，我们已把这一概念的发展与展开留给习题处理。
 
+
+<!-- page 222: 书页 206, §5.3 Limits Superior and Inferior（上极限与下极限）, Problems -->
+> <span style="color:#7f8c8d;"> p 206 ｜ §5.3 Limits Superior and Inferior（上极限与下极限）, Problems</span>
+
 ---
 
 ---
@@ -1044,6 +1132,10 @@ d(x,C) = \inf\{|x - y| : y \in C\}.
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.4 Continuity（连续性）</span>
+
+
+<!-- page 223: 书页 207, §5.4 Continuity（连续性） -->
+> <span style="color:#7f8c8d;"> p 207 ｜ §5.4 Continuity（连续性）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.4, p.207</span>
 
@@ -1103,6 +1195,10 @@ d(x,C) = \inf\{|x - y| : y \in C\}.
 
 <span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b">**Example 5.28（例 5.28）**</span>
 
+
+<!-- page 224: 书页 208, §5.4 Continuity（连续性） -->
+> <span style="color:#7f8c8d;"> p 208 ｜ §5.4 Continuity（连续性）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.4.1, p.208</span>
 
 设
@@ -1136,6 +1232,10 @@ f(x_0) = \lim_{x \to x_0} f(x). \tag{2}
 
 ---
 
+
+<!-- page 225: 书页 209, §5.4 Continuity（连续性） -->
+> <span style="color:#7f8c8d;"> p 209 ｜ §5.4 Continuity（连续性）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.4, p.209</span>
 
 <span style="color:#1e8449;">**译者注：**</span> 本页开头这几段是 §5.4.1 "How to Define Continuity（如何定义连续性）" 正文的收尾，紧接上一页的方程 (2) $f(x_0) = \lim_{x \to x_0} f(x)$；随后的习题 5.4.1–5.4.6（含 Figure 5.5）按约定跳过，未收录。
@@ -1168,6 +1268,10 @@ f(x_0) = \lim_{x \to x_0} f(x). \tag{2}
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.4.2 Continuity at a Point（一点处的连续性）</span>
 
+
+<!-- page 226: 书页 210, §5.4 Continuity（连续性） -->
+> <span style="color:#7f8c8d;"> p 210 ｜ §5.4 Continuity（连续性）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.4.2, p.210</span>
 
 让我们来看一看 Cauchy（柯西）关于连续函数的概念。
@@ -1191,6 +1295,10 @@ f(x_0) = \lim_{x \to x_0} f(x). \tag{2}
 在习题中，我们请你验证……（原文此句在下一页继续）
 
 ---
+
+
+<!-- page 227: 书页 211, §5.4 Continuity（连续性） -->
+> <span style="color:#7f8c8d;"> p 211 ｜ §5.4 Continuity（连续性）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.4.2, p.211</span>
 
@@ -1227,6 +1335,10 @@ f(x_0) = \lim_{x \to x_0} f(x). \tag{2}
 > 所以 $x_0\in(a,b)=U$。此外，若 $c\in U$，则 $a\lt c\lt b$，且 $B>1/c=f(c)>A$，于是 $f(c)\in V$。这表明 $f(U)\subset V$，正合所需。$\blacksquare$
 
 ### <span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b">Example 5.31（例 5.31）</span>
+
+
+<!-- page 228: 书页 212, §5.4 Continuity（连续性） -->
+> <span style="color:#7f8c8d;"> p 212 ｜ §5.4 Continuity（连续性）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.4.2, p.212</span>
 
@@ -1292,6 +1404,10 @@ f(x_0) = \lim_{x \to x_0} f(x). \tag{2}
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.4.3 Continuity at an Arbitrary Point（任意点处的连续性）</span>
 
+
+<!-- page 229: 书页 213, §5.4 Continuity（连续性） -->
+> <span style="color:#7f8c8d;"> p 213 ｜ §5.4 Continuity（连续性）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.4.3, p.213</span>
 
 到目前为止，我们讨论的都是函数在其 interior point（定义域内点）处的 continuity（连续性）。如果 $x_0$ 不是内点，我们应当如何修改这些概念呢？
@@ -1317,6 +1433,10 @@ f(x_0) = \lim_{x \to x_0} f(x). \tag{2}
 关于连续性，我们有四种版本的定义。和以前一样，你应该自行验证它们确实彼此等价。由于 $x_0$ 可以是 $A$ 中任意一点，并可能在 $A$ 中孤立，这里需要格外小心。
 
 ### <span style="color:#2471a3;">**[definition]**</span> <span style="color:#c0392b">Definition 5.32: (ε-δ Version)（定义 5.32：（ε-δ 版本））</span>
+
+
+<!-- page 230: 书页 214, §5.4 Continuity（连续性） -->
+> <span style="color:#7f8c8d;"> p 214 ｜ §5.4 Continuity（连续性）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.4.3, p.214</span>
 
@@ -1371,6 +1491,10 @@ f(x_0) = \lim_{x \to x_0} f(x). \tag{2}
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.4.4 Continuity on a Set（集合上的连续性）</span>
 
+
+<!-- page 231: 书页 215, §5.4 Continuity（连续性） -->
+> <span style="color:#7f8c8d;"> p 215 ｜ §5.4 Continuity（连续性）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.4.4, p.215</span>
 
 enrichment section（本节为拓展内容），可以略过不读。
@@ -1415,6 +1539,10 @@ continuity（连续性）是在点上定义的。像 $f(x) = x^2$ 这样的函�
 
 ### <span style="color:#2471a3;">**[corollary]**</span> <span style="color:#c0392b">Corollary 5.38（推论 5.38）</span>
 
+
+<!-- page 232: 书页 216, §5.4 Continuity（连续性） -->
+> <span style="color:#7f8c8d;"> p 216 ｜ §5.4 Continuity（连续性）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.4.4, p.216</span>
 
 设 $f: A \to \mathbb{R}$。则 $f$ 是连续的，当且仅当对每一个区间 $(\alpha, \beta)$，$f^{-1}((\alpha, \beta))$ 都是（相对于 $A$ 的）开集。
@@ -1447,6 +1575,10 @@ f^{-1}((\alpha, \beta)) = \left(\frac{1}{\beta}, \frac{1}{\alpha}\right).
 
 由于 $(1/\beta, 1/\alpha)$ 是开集，可推出 $f$ 在 $(0, \infty)$ 上连续。$\blacksquare$
 
+
+<!-- page 233: 书页 217, §5.4 Continuity（连续性）, Problems -->
+> <span style="color:#7f8c8d;"> p 217 ｜ §5.4 Continuity（连续性）, Problems</span>
+
 ---
 
 ---
@@ -1458,6 +1590,10 @@ f^{-1}((\alpha, \beta)) = \left(\frac{1}{\beta}, \frac{1}{\alpha}\right).
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.5 Properties of Continuous Functions（连续函数的性质）</span>
+
+
+<!-- page 234: 书页 218, §5.5 Properties of Continuous Functions（连续函数的性质） -->
+> <span style="color:#7f8c8d;"> p 218 ｜ §5.5 Properties of Continuous Functions（连续函数的性质）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.5, p.218</span>
 
@@ -1545,6 +1681,10 @@ $\square$
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.6 Uniform Continuity（一致连续性）</span>
 
+
+<!-- page 235: 书页 219, §5.6 Uniform Continuity（一致连续性） -->
+> <span style="color:#7f8c8d;"> p 219 ｜ §5.6 Uniform Continuity（一致连续性）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.6, p.219–220 —— 起自 §5.6 开篇正文，止于定理 5.49</span>
 
 <span style="color:#2471a3;">**[paragraph]**</span> 让我们更仔细地审视一下函数 $f$ 在区间 $I$ 上 continuous（连续）的确切含义。
@@ -1618,6 +1758,10 @@ M &= \max\{ M_1, \ldots, M_n \}.
 
 ---
 
+
+<!-- page 236: 书页 220, §5.6 Uniform Continuity（一致连续性） -->
+> <span style="color:#7f8c8d;"> p 220 ｜ §5.6 Uniform Continuity（一致连续性）</span>
+
 > <span style="color:#7f8c8d;">书页 p.220</span>
 
 > 于是,对每个 $x \in I$,都有 $m \leq f(x) \leq M$,所以 $f$ 在 $I$ 上有界。$\square$
@@ -1660,6 +1804,10 @@ M &= \max\{ M_1, \ldots, M_n \}.
 
 设 $f$ 在 $[a, b]$ 上连续。则 $f$ 有界。
 
+
+<!-- page 237: 书页 221, §5.6 Uniform Continuity（一致连续性）, Problems -->
+> <span style="color:#7f8c8d;"> p 221 ｜ §5.6 Uniform Continuity（一致连续性）, Problems</span>
+
 ---
 
 ---
@@ -1670,6 +1818,10 @@ M &= \max\{ M_1, \ldots, M_n \}.
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.7 Extremal Properties（极值性质）</span>
+
+
+<!-- page 238: 书页 222, §5.7 Extremal Properties（极值性质） -->
+> <span style="color:#7f8c8d;"> p 222 ｜ §5.7 Extremal Properties（极值性质）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.7, p.222</span>
 
@@ -1738,6 +1890,10 @@ $\square$
 
 ### <span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b">Example 5.51（例 5.51）</span>
 
+
+<!-- page 239: 书页 223, §5.8 Darboux Property（达布性质） -->
+> <span style="color:#7f8c8d;"> p 223 ｜ §5.8 Darboux Property（达布性质）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.7, p.223</span>
 
 这个定理能否推广到 more general situations（更一般的情形）？如果把区间 $[a,b]$ 换成某个其他集合，conclusion（结论）是否仍然成立？例如，函数
@@ -1779,6 +1935,10 @@ f(x) = x \quad \text{for } x \in [0,\infty)
 
 ### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 5.53（定理 5.53）</span>
 
+
+<!-- page 240: 书页 224, §5.8 Darboux Property（达布性质） -->
+> <span style="color:#7f8c8d;"> p 224 ｜ §5.8 Darboux Property（达布性质）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.8, p.224</span>
 
 设 $f$ 在 $[a,b]$ 上连续，并设 $c \in \mathbb{R}$。若对一切 $x \in [a,b]$ 都有 $f(x) \neq c$，则要么对所有 $x \in [a,b]$ 有 $f(x) > c$，要么对所有 $x \in [a,b]$ 有 $f(x) < c$。
@@ -1798,6 +1958,10 @@ f(x) = x \quad \text{for } x \in [0,\infty)
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.9 Points of Discontinuity（不连续点）</span>
+
+
+<!-- page 241: 书页 225, §5.9 Points of Discontinuity（不连续点） -->
+> <span style="color:#7f8c8d;"> p 225 ｜ §5.9 Points of Discontinuity（不连续点）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.9, p.225</span>
 
@@ -1834,6 +1998,10 @@ f(x) = x \quad \text{for } x \in [0,\infty)
 最后，最难对付的一类不连续是这样的情形：$\lim_{x \to x_0} f(x)$ 不存在，并且两个 right-hand and left-hand limits（右极限与左极限）$\lim_{x \to x_0^+} f(x)$ 与 $\lim_{x \to x_0^-} f(x)$ 中至少有一个（也许两个都）也都不存在。同样，无论 $f(x_0)$ 取什么值，这总是一个不连续点。我们称此为 $f$ 的 essential discontinuity（本质不连续）。
 
 ### <span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b">Example 5.54（例 5.54）</span>
+
+
+<!-- page 242: 书页 226, §5.9 Points of Discontinuity（不连续点） -->
+> <span style="color:#7f8c8d;"> p 226 ｜ §5.9 Points of Discontinuity（不连续点）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.9.1, p.226</span>
 
@@ -1874,6 +2042,10 @@ f(x) = \frac{x+1}{x^2 - 1} \quad (x \ne \pm 1), \qquad f(1) = c_1, \quad f(-1) =
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.9.2 Monotonic Functions（单调函数）</span>
 
+
+<!-- page 243: 书页 227, §5.9 Points of Discontinuity（不连续点） -->
+> <span style="color:#7f8c8d;"> p 227 ｜ §5.9 Points of Discontinuity（不连续点）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.9.2, p.227–228 —— 书页 227 的习题 5.9.2–5.9.9 按约定跳过；本节含定义 5.56–5.59、定理 5.60 及其证明</span>
 
 一般而言，关于任意函数的 continuity（连续性），并没有太多可说的。一个函数有可能 discontinuous everywhere（处处不连续）。但若函数是 monotonic（单调）的，这种情况就不可能发生。我们先给出一些定义，这些定义无论在此处还是日后许多地方都会用到。
@@ -1911,6 +2083,10 @@ f(x) = \frac{x+1}{x^2 - 1} \quad (x \ne \pm 1), \qquad f(1) = c_1, \quad f(-1) =
 就连续性而言，单调函数类具有一个特别有趣的结构。这样的函数绝不会出现 essential discontinuity（本质不连续）。这是因为，若 $f$ 是单调非降或单调非增的，那么在任意一点，one-sided limit（单侧极限）$\lim_{x \to x_0^+} f(x)$ 与 $\lim_{x \to x_0^-} f(x)$ 都存在。
 
 ### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 5.60（定理 5.60）</span>
+
+
+<!-- page 244: 书页 228, §5.9 Points of Discontinuity（不连续点） -->
+> <span style="color:#7f8c8d;"> p 228 ｜ §5.9 Points of Discontinuity（不连续点）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.9.2, p.228</span>
 
@@ -1953,6 +2129,10 @@ J(x_0) = \lim_{x \to x_0^+} f(x) - \lim_{x \to x_0^-} f(x)
 **Monotonic Functions Have Countably Many Discontinuities（单调函数只有可数个不连续点）。**
 
 ---
+
+
+<!-- page 245: 书页 229, §5.9 Points of Discontinuity（不连续点） -->
+> <span style="color:#7f8c8d;"> p 229 ｜ §5.9 Points of Discontinuity（不连续点）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.9, p.229</span>
 
@@ -1999,6 +2179,10 @@ f(x) = \sum_{c_n < x} \frac{1}{2^n}.
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">5.9.3 How Many Points of Discontinuity?（不连续点知多少？）</span>
 
+
+<!-- page 246: 书页 230, §5.9 Points of Discontinuity（不连续点） -->
+> <span style="color:#7f8c8d;"> p 230 ｜ §5.9 Points of Discontinuity（不连续点）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.9.3, p.230</span>
 
 > <span style="color:#1e8449;">**[note] 原文标注（Advanced section）:**</span> 本节为 enrichment section（拓展节），可以略过（May be omitted）。
@@ -2030,6 +2214,10 @@ f(x) = \sum_{c_n < x} \frac{1}{2^n}.
 > <span style="color:#7f8c8d;">书页 p.229 习题 5.9.10–5.9.11 与书页 p.230 习题 5.9.12–5.9.20 按约定保留英文原文，不收录。</span>
 
 ---
+
+
+<!-- page 247: 书页 231, §5.9 Points of Discontinuity（不连续点） -->
+> <span style="color:#7f8c8d;"> p 231 ｜ §5.9 Points of Discontinuity（不连续点）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.9.3, p.231–232</span>
 
@@ -2108,6 +2296,10 @@ f(x) = \sum_{c_n < x} \frac{1}{2^n}.
 > 
 > 是 countable union of countable sets（可数多个可数集的并），因而也是可数的。但这个并集包含了 $J_+$ 的每一点，故 $J_+$ 同样可数。类似地，$J_-$ 也是可数的，从而具有跳跃不连续点的集合便是可数的。
 > 
+
+<!-- page 248: 书页 232, §5.9 Points of Discontinuity（不连续点） -->
+> <span style="color:#7f8c8d;"> p 232 ｜ §5.9 Points of Discontinuity（不连续点）</span>
+
 > 至于函数具有可去不连续点的集合同样可数这一点，则留作练习。此处的证明思路可用来以类似的方式证明它。
 > 
 > 请特别留意这种在两个不相等的数之间插入一个有理数的技巧。
@@ -2121,3 +2313,11 @@ f(x) = \sum_{c_n < x} \frac{1}{2^n}.
 ---
 
 > <span style="color:#7f8c8d;">本页下方为习题区（Exercises 区，书页 p.232，习题 5.9.21–5.9.23）以及 §5.10 Challenging Problems for Chapter 5（第 5 章挑战题），按约定保留英文原文、不收录。</span>
+
+<!-- page 249: 书页 233, §5.10 Challenging Problems（第 5 章挑战题） -->
+> <span style="color:#7f8c8d;"> p 233 ｜ §5.10 Challenging Problems（第 5 章挑战题）</span>
+
+
+<!-- page 250: 书页 234, NOTES（习题提示与答案） -->
+> <span style="color:#7f8c8d;"> p 234 ｜ NOTES（习题提示与答案）</span>
+

@@ -1,3 +1,6 @@
+<!-- page 351: 书页 335, §8.2 Cauchy's First Method（Cauchy 第一方法） -->
+> <span style="color:#7f8c8d;"> p 335 ｜ §8.2 Cauchy's First Method（Cauchy 第一方法）</span>
+
 <span style="color:#7f8c8d">书页 335 · §8.2 Cauchy 第一方法（定理 8.1 证明收尾 · 推论 8.3 · §8.2.1）</span>
 
 与此同时还有 $m(\pi_n) \le m(\pi_{n+1})$。（这些细节只须一些不等式运算，留作习题 8.2.17。）
@@ -33,6 +36,9 @@ f\!\left(a+\frac{k}{n}(b-a)\right).
 
 <span style="color:#7f8c8d">书页 336 · 第 8 章 积分（§8.2.1 论域讨论 · 习题）</span>
 
+<!-- page 352: 书页 336, §8.2 Cauchy's First Method（Cauchy 第一方法） -->
+> <span style="color:#7f8c8d;"> p 336 ｜ §8.2 Cauchy's First Method（Cauchy 第一方法）</span>
+
 Cauchy 与他同时代的许多数学家，对"函数（function）"一词的含义相当困惑，以至于他们也许根本就不会提出这样的问题。
 
 但我们能够提出这样的问题。许多年后 Riemann 也提出了，正如我们在第 8.6 节将要看到的。
@@ -52,11 +58,17 @@ Cauchy 与他同时代的许多数学家，对"函数（function）"一词的含
 
 最小翻译：证明定理 8.1 中的数 $I$ 是唯一的；即不存在两个数能被赋予符号 $\int_a^b f(x)\,dx$。（该习题在定理 8.1 的证明中被引用。）<span style="color:#7f8c8d">书页 337 · §8.2 Cauchy’s First Method</span>
 
+<!-- page 353: 书页 337, §8.2 Cauchy's First Method（Cauchy 第一方法）, Problems -->
+> <span style="color:#7f8c8d;"> p 337 ｜ §8.2 Cauchy's First Method（Cauchy 第一方法）, Problems</span>
+
 <span style="color:#7f8c8d">本页为 §8.2 的习题 8.2.7–8.2.16，均属非必要习题，按翻译规则跳过，不翻译、不收录。</span>
 
 ---
 
 <span style="color:#7f8c8d">书页 338 · §8.3 Properties of the Integral 开头</span>
+
+<!-- page 354: 书页 338, §8.2 Cauchy's First Method（Cauchy 第一方法）, Problems -->
+> <span style="color:#7f8c8d;"> p 338 ｜ §8.2 Cauchy's First Method（Cauchy 第一方法）, Problems</span>
 
 
 ---
@@ -118,6 +130,9 @@ m(f,\pi)=\sum_{k=1}^{n} \inf\{f(x): x\in[x_{k-1},x_k]\}(x_k-x_{k-1})
 每一种情形需要证明的正是所陈述的恒等式 identity 本身。
 
 为证明该恒等式，我们考虑一列分划 $\pi_n$，并将其分点选择得彼此更加靠近……<span style="color:#7f8c8d">书页 339 · §8.3 Properties of the Integral（积分性质）</span>
+
+<!-- page 355: 书页 339, §8.3 Properties of the Integral（积分的基本性质） -->
+> <span style="color:#7f8c8d;"> p 339 ｜ §8.3 Properties of the Integral（积分的基本性质）</span>
 
 
 ---
@@ -187,6 +202,9 @@ S(\pi_n, \alpha f + \beta g) \to \int_a^b [\alpha f(x) + \beta g(x)]\,dx。
 
 <span style="color:#7f8c8d">书页 340 · §8.3 Properties of the Integral（积分性质）</span>
 
+<!-- page 356: 书页 340, §8.3 Properties of the Integral（积分的基本性质） -->
+> <span style="color:#7f8c8d;"> p 340 ｜ §8.3 Properties of the Integral（积分的基本性质）</span>
+
 
 ---
 
@@ -247,6 +265,9 @@ F(x+h) - F(x) - h f(x) = \int_x^{x+h} (f(t) - f(x))\,dt
 ```
 （证明于下一页继续）<span style="color:#7f8c8d">书页 341 · §8.3 Properties of the Integral（积分性质）</span>
 
+<!-- page 357: 书页 341, §8.3 Properties of the Integral（积分的基本性质） -->
+> <span style="color:#7f8c8d;"> p 341 ｜ §8.3 Properties of the Integral（积分的基本性质）</span>
+
 （接上页——位于 §8.3 之前的性质 8.8 之证明末段；书中省略了该性质重述。）此处只需保证 $x+h \le b$ 即可。于是，利用习题 8.3.1，我们得到
 ```math
 |F(x+h)-F(x)-hf(x)| \le h\max\bigl\{|f(t)-f(x)|:\ t\in[x,x+h]\bigr\},
@@ -301,6 +322,9 @@ $\blacksquare$
 
 <span style="color:#7f8c8d">书页 342 · §8.3 Properties of the Integral（积分性质）</span>
 
+<!-- page 358: 书页 342, §8.3 Properties of the Integral（积分的基本性质）, Problems -->
+> <span style="color:#7f8c8d;"> p 342 ｜ §8.3 Properties of the Integral（积分的基本性质）, Problems</span>
+
 > <span style="color:#7f8c8d;">本页主体为 §8.3 的习题区（8.3.2–8.3.10），非必要条件，予以跳过，不逐条翻译。</span>
 
 <span style="color:#7f8c8d">本页习题概览（依规则跳过，仅供索引）：</span>
@@ -314,6 +338,9 @@ $\blacksquare$
 - 8.3.8 换元积分（Integration by substitution）。
 - 8.3.9 复合换元积分的条件。
 - 8.3.10（Schwarz 不等式）若 $f,g$ 均连续，证明 $\left(\int_a^b f(x)g(x)\,dx\right)^2\le\left(\int_a^b [f(x)]^2\,dx\right)\left(\int_a^b [g(x)]^2\,dx\right)$。<span style="color:#7f8c8d">书页 343 · §8.4 Cauchy's Second Method（Cauchy 第二方法）</span>
+
+<!-- page 359: 书页 343, §8.4 Cauchy's Second Method（Cauchy 第二方法） -->
+> <span style="color:#7f8c8d;"> p 343 ｜ §8.4 Cauchy's Second Method（Cauchy 第二方法）</span>
 
 
 ---
@@ -373,6 +400,9 @@ Cauchy 第一方法（Cauchy's first method）可以应用于它们。
 
 <span style="color:#7f8c8d">书页 344 · §8.4 Cauchy's Second Method（Cauchy 第二方法）</span>
 
+<!-- page 360: 书页 344, §8.4 Cauchy's Second Method（Cauchy 第二方法） -->
+> <span style="color:#7f8c8d;"> p 344 ｜ §8.4 Cauchy's Second Method（Cauchy 第二方法）</span>
+
 然而，我们确实需要一些语言（language）。
 
 通过取极限来获得积分的最终值的这一过程，可能起作用也可能不起作用。
@@ -423,6 +453,9 @@ Cauchy 第一方法（Cauchy's first method）可以应用于它们。
 
 注意到积分 $\int_0^1 x^{-1/2}\,dx$ 既是收敛的也是绝对收敛的，仅仅因为被积函数是非负的（nonnegative）。<span style="color:#7f8c8d">书页 345 · §8.4 反常积分 / §8.5</span>
 
+<!-- page 361: 书页 345, §8.5 Cauchy's Second Method (Continued)（Cauchy 第二方法续）, Problems -->
+> <span style="color:#7f8c8d;"> p 345 ｜ §8.5 Cauchy's Second Method (Continued)（Cauchy 第二方法续）, Problems</span>
+
 **§8.4 习题（部分保留）· 柯西第二方法（续）**
 
 > <span style="color:#7f8c8d;">习题 8.4.1 与 8.4.2 给出了两种重要的反常积分定义，正文中会引述，故在此完整保留英文原题并附最小翻译。</span>
@@ -454,6 +487,9 @@ Cauchy 第一方法（Cauchy's first method）可以应用于它们。
 
 <span style="color:#7f8c8d">书页 346 · §8.5 柯西第二方法（续）</span>
 
+<!-- page 362: 书页 346, §8.5 Cauchy's Second Method (Continued)（Cauchy 第二方法续） -->
+> <span style="color:#7f8c8d;"> p 346 ｜ §8.5 Cauchy's Second Method (Continued)（Cauchy 第二方法续）</span>
+
 **图 8.4 · [example] 计算 $\int_1^\infty x^{-2}\,dx=1$**
 
 在图 8.4 中，我们以图形方式展示了如何计算由 $\int_1^\infty x^{-2}\,dx$ 所表示的面积（area）。注意到
@@ -483,6 +519,9 @@ Cauchy 第一方法（Cauchy's first method）可以应用于它们。
 
 > <span style="color:#7f8c8d;">习题 8.5.1–8.5.2：为连续于 $(-\infty,b]$ 的函数给出 $\int_{-\infty}^b f(x)\,dx$ 的定义（含收敛与发散之例子），并讨论 $(-\infty,+\infty)$ 情形。依规则跳过，不逐条翻译。</span><span style="color:#7f8c8d">书页 347 · §8.6 The Riemann Integral（Riemann 积分）</span>
 
+<!-- page 363: 书页 347, §8.6 The Riemann Integral（Riemann 积分）, Problems -->
+> <span style="color:#7f8c8d;"> p 347 ｜ §8.6 The Riemann Integral（Riemann 积分）, Problems</span>
+
 **§8.6 The Riemann Integral（Riemann 积分）**
 
 > <span style="color:#7f8c8d;">页首为 §8.5 的习题区（8.5.2–8.5.13，涉及无穷区间上的反常积分（improper integral）），依规则非必要习题予以跳过，仅保留概览。</span>
@@ -505,6 +544,9 @@ Cauchy 第一方法（Cauchy's first method）可以应用于它们。
 正式正文自本节引言开始：到目前为止，在我们对积分的讨论中，我们已定义符号 $\int_a^b f(x)\,dx$ 的含义，首先对所有连续函数借助 Cauchy 第一方法（Cauchy's first method），然后对在有限个不连续点处无界的函数借助 Cauchy 第二方法（Cauchy's second method）。$\blacksquare$
 
 <span style="color:#7f8c8d">书页 348 · §8.6 The Riemann Integral（Riemann 积分）</span>
+
+<!-- page 364: 书页 348, §8.6 The Riemann Integral（Riemann 积分） -->
+> <span style="color:#7f8c8d;"> p 348 ｜ §8.6 The Riemann Integral（Riemann 积分）</span>
 
 
 ---
@@ -560,6 +602,9 @@ Cauchy 第一方法（Cauchy's first method）可以应用于它们。
 
 从先前的工作出发，我们立刻可以得到两点观察：<span style="color:#7f8c8d">书页 349 · §8.6 Riemann 积分</span>
 
+<!-- page 365: 书页 349, §8.6 The Riemann Integral（Riemann 积分） -->
+> <span style="color:#7f8c8d;"> p 349 ｜ §8.6 The Riemann Integral（Riemann 积分）</span>
+
 
 ---
 
@@ -606,6 +651,9 @@ Cauchy 第一方法（Cauchy's first method）可以应用于它们。
 
 <span style="color:#7f8c8d">书页 350 · §8.6 Riemann 积分</span>
 
+<!-- page 366: 书页 350, §8.6 The Riemann Integral（Riemann 积分） -->
+> <span style="color:#7f8c8d;"> p 350 ｜ §8.6 The Riemann Integral（Riemann 积分）</span>
+
 
 ---
 
@@ -647,6 +695,9 @@ M\delta + 1/q_0 < \varepsilon.\tag{4}
 \omega_f([c,d])=\sup_{x\in[c,d]} f(x)-\inf_{x\in[c,d]} f(x).
 ```
 这度量的是函数 $f$ 在区间 $[c,d]$ 内变化的幅度。对于连续函数而言，这正是 $f$ 在 $[c,d]$ 上最大值与最小值之差，并且只要区间 $[c,d]$ 足够小，它就将会很小。<span style="color:#7f8c8d">书页 351 · §8.6 Riemann 的判据（Riemann's Criteria）</span>
+
+<!-- page 367: 书页 351, §8.6 The Riemann Integral（Riemann 积分） -->
+> <span style="color:#7f8c8d;"> p 351 ｜ §8.6 The Riemann Integral（Riemann 积分）</span>
 
 
 ---
@@ -707,6 +758,9 @@ M\delta + 1/q_0 < \varepsilon.\tag{4}
 
 <span style="color:#7f8c8d">书页 352 · §8.6 Riemann 的判据（Riemann's Criteria）</span>
 
+<!-- page 368: 书页 352, §8.6 The Riemann Integral（Riemann 积分） -->
+> <span style="color:#7f8c8d;"> p 352 ｜ §8.6 The Riemann Integral（Riemann 积分）</span>
+
 设 $\varepsilon>0$。我们将找到一个数 $\delta$，使得定理 8.15 的判据被满足。设 $[x_0,x_1],[x_1,x_2],\ldots,[x_{n-1},x_n]$ 为题目所给的那个存在的分划。我们利用它来找出 $\delta$。选取 $\delta$ 足够小，使得
 ```math
 2Mn\delta<\varepsilon.
@@ -738,6 +792,9 @@ M\delta + 1/q_0 < \varepsilon.\tag{4}
 \sum_{k=1}^n \omega_f([x_{k-1},x_k])(x_k-x_{k-1})<\varepsilon
 ```
 暗示着其中发生的情形比这还要微妙。在 1901 年，亨利·Lebesgue（Henri Lebesgue）借助零测度（measure zero）集的概念补全了这个定理。回忆（见 §6.8）实数的一个集合 $E$ 是零测度的，若对每个 $\varepsilon>0$ 都存在一列区间（interval）$\{(c_i,d_i)\}$ 覆盖 $E$ 的所有点，且其总长度 $\sum_{i=1}^\infty (d_i-c_i)<\varepsilon$。 Riemann 可积函数的准确刻画正是如此：它们是有界的（如我们所熟知），而且它们的不连续点集为零测集——这正是下面定理 8.17 的内容。<span style="color:#7f8c8d">书页 353 · §8.6 Theorem 8.17（Riemann-Lebesgue）</span>
+
+<!-- page 369: 书页 353, §8.6 The Riemann Integral（Riemann 积分） -->
+> <span style="color:#7f8c8d;"> p 353 ｜ §8.6 The Riemann Integral（Riemann 积分）</span>
 
 
 ---
@@ -785,6 +842,9 @@ M\delta + 1/q_0 < \varepsilon.\tag{4}
 
 <span style="color:#7f8c8d">书页 354 · §8.6 Theorem 8.17（Riemann-Lebesgue）</span>
 
+<!-- page 370: 书页 354, §8.6 The Riemann Integral（Riemann 积分） -->
+> <span style="color:#7f8c8d;"> p 354 ｜ §8.6 The Riemann Integral（Riemann 积分）</span>
+
 区间 $[a,b]$ 的分划要满足
 ```math
 \sum_{k=1}^n \omega_f([x_{k-1},x_k])(x_k-x_{k-1})<\varepsilon.
@@ -831,6 +891,9 @@ M\delta + 1/q_0 < \varepsilon.\tag{4}
 
 定理 8.17 精确刻画了 Riemann 可积的到底是哪些函数：它们正是那些"没有太多不连续点"的有界函数这一类别。我们<span style="color:#7f8c8d">书页 355 · §8.6 Corollaries（推论）</span>
 
+<!-- page 371: 书页 355, §8.6 The Riemann Integral（Riemann 积分） -->
+> <span style="color:#7f8c8d;"> p 355 ｜ §8.6 The Riemann Integral（Riemann 积分）</span>
+
 
 ---
 
@@ -873,6 +936,9 @@ M\delta + 1/q_0 < \varepsilon.\tag{4}
 
 <span style="color:#7f8c8d">书页 356 · §8.6 习题（Exercises，按规范跳过）</span>
 
+<!-- page 372: 书页 356, §8.6 The Riemann Integral（Riemann 积分）, Problems -->
+> <span style="color:#7f8c8d;"> p 356 ｜ §8.6 The Riemann Integral（Riemann 积分）, Problems</span>
+
 
 ---
 
@@ -902,6 +968,9 @@ M\delta + 1/q_0 < \varepsilon.\tag{4}
 ```math
 \int_a^b f(x)\,dx + \int_b^c f(x)\,dx = \int_a^c f(x)\,dx .
 ```<span style="color:#7f8c8d">书页 357 · §8.7 Riemann 积分性质</span>
+
+<!-- page 373: 书页 357, §8.7 Properties of the Riemann Integral（Riemann 积分的性质） -->
+> <span style="color:#7f8c8d;"> p 357 ｜ §8.7 Properties of the Riemann Integral（Riemann 积分的性质）</span>
 
 
 ---
@@ -966,6 +1035,9 @@ M\delta + 1/q_0 < \varepsilon.\tag{4}
 为连续函数所作的那套证明在这里同样适用，因为我们已经在推论 8.21（Corollary 8.21）中证明：若 $f$ 在 $[a,b]$ 上 Riemann 可积，则 $|f|$ 亦然。$\blacksquare$
 
 <span style="color:#7f8c8d">书页 358 · §8.7 Riemann 积分性质</span>
+
+<!-- page 374: 书页 358, §8.7 Properties of the Riemann Integral（Riemann 积分的性质） -->
+> <span style="color:#7f8c8d;"> p 358 ｜ §8.7 Properties of the Riemann Integral（Riemann 积分的性质）</span>
 
 
 ---
@@ -1039,6 +1111,9 @@ F(x) = \int_a^x f(t)\,dt
 
 <span style="color:#7f8c8d">书页 359 · §8.8 反常 Riemann 积分（The Improper Riemann Integral）</span>
 
+<!-- page 375: 书页 359, §8.8 The Improper Riemann Integral（反常 Riemann 积分） -->
+> <span style="color:#7f8c8d;"> p 359 ｜ §8.8 The Improper Riemann Integral（反常 Riemann 积分）</span>
+
 > <span style="color:#7f8c8d">提高（Enrichment）小节，可略过。</span>
 
  Riemann 积分（Riemann integral）只适用于有界函数（bounded functions）。那么积分
@@ -1050,6 +1125,9 @@ F(x) = \int_a^x f(t)\,dt
 应当作何理解呢？由于被积函数（integrand）在 $[0,1]$ 上无界，这个积分作为 Riemann 积分并不存在，即便被积函数除一点之外处处连续（continuous）也是如此。
 
 <span style="color:#7f8c8d">书页 360 · §8.8 反常 Riemann 积分</span>
+
+<!-- page 376: 书页 360, §8.8 The Improper Riemann Integral（反常 Riemann 积分） -->
+> <span style="color:#7f8c8d;"> p 360 ｜ §8.8 The Improper Riemann Integral（反常 Riemann 积分）</span>
 
 
 ---
@@ -1098,6 +1176,9 @@ F(x) = \int_a^x f(t)\,dt
 下面给出一个只针对形如 $[a,\infty)$ 的无穷区间的正式定义（此定义完整陈述续于书页 361）。情形 $(-\infty,b]$ 与此类似。情形 $(-\infty,+\infty)$ 最好拆成 $(-\infty,a]$ 与 $[a,\infty)$ 两个积分之和，其中每一个都可用这种方式处理。
 
 > <span style="color:#7f8c8d;">*（定义 8.29 的完整陈述与收敛/发散/绝对收敛讨论，见书页 361–362 的 W14 翻译。）*</span><span style="color:#7f8c8d">书页 361 · §8.8/§8.9 反常积分</span>
+
+<!-- page 377: 书页 361, §8.9 More on the Fundamental Theorem of Calculus（微积分基本定理续论） -->
+> <span style="color:#7f8c8d;"> p 361 ｜ §8.9 More on the Fundamental Theorem of Calculus（微积分基本定理续论）</span>
 
 ## §8.8 反常 Riemann 积分（续）
 
@@ -1152,6 +1233,9 @@ F(x) = \int_a^x f(t)\,dt
 在 §9.7 中我们将展示如何构造一个函数 $F$，它在某区间上处处可微，其导数 $F'$ 有界，却在任一子区间上都不是 Riemann 可积的。
 
 <span style="color:#7f8c8d">书页 362 · §8.9 微积分基本定理续论</span>
+
+<!-- page 378: 书页 362, §8.9 More on the Fundamental Theorem of Calculus（微积分基本定理续论） -->
+> <span style="color:#7f8c8d;"> p 362 ｜ §8.9 More on the Fundamental Theorem of Calculus（微积分基本定理续论）</span>
 
 让我们换一个角度来审视导数的可积性，看看能否发现究竟哪里出了问题。
 
@@ -1211,6 +1295,9 @@ R = \sum_{i=1}^{n}\Bigl(F(x_i)-F(x_{i-1})-f(\xi_i)(x_i-x_{i-1})\Bigr)
 
 因此这个新积分是旧积分的推广。<span style="color:#7f8c8d">书页 363 · §8.9/§8.10 挑战题</span>
 
+<!-- page 379: 书页 363, §8.10 Challenging Problems for Chapter 8（第 8 章挑战题） -->
+> <span style="color:#7f8c8d;"> p 363 ｜ §8.10 Challenging Problems for Chapter 8（第 8 章挑战题）</span>
+
 <span style="color:#7f8c8d">注：定义 8.30（广义 Riemann 积分）已在书页 362 译出，此处不再重复。</span>
 
 （§8.9 收尾，续接定义 8.30）该定义要求知道：对任意这样的正函数 $\delta$，这样的分划确实存在；这一事实由 Cousin 定理（Cousin theorem）（引理 4.26）来保证。
@@ -1235,6 +1322,9 @@ R = \sum_{i=1}^{n}\Bigl(F(x_i)-F(x_{i-1})-f(\xi_i)(x_i-x_{i-1})\Bigr)
 
 <span style="color:#7f8c8d">书页 364 · 第八章挑战题与注记</span>
 
+<!-- page 380: 书页 364, NOTES（注记） -->
+> <span style="color:#7f8c8d;"> p 364 ｜ NOTES（注记）</span>
+
 挑战题 8.10.2 按既定格式规则省略不译。
 
 **注记（Notes）**
@@ -1255,7 +1345,13 @@ R = \sum_{i=1}^{n}\Bigl(F(x_i)-F(x_{i-1})-f(\xi_i)(x_i-x_{i-1})\Bigr)
 
 **233（习题 8.6.3）** 答案是否定的。若处处有 $|f|>c>0$，则为真；等价地，当 $1/f$ 有界时亦为真。<span style="color:#7f8c8d">书页 365 · 第 8 章 NOTES（习题提示，跳过）</span>
 
+<!-- page 381: 书页 365, NOTES（注记） -->
+> <span style="color:#7f8c8d;"> p 365 ｜ NOTES（注记）</span>
+
 <span style="color:#7f8c8d">书页 366 · 第 9 章 Sequences and Series of Functions（函数序列与级数）</span>
+
+<!-- page 382: 书页 366, Chapter 9 Sequences and Series of Functions（第 9 章 函数序列与级数） -->
+> <span style="color:#7f8c8d;"> p 366 ｜ Chapter 9 Sequences and Series of Functions（第 9 章 函数序列与级数）</span>
 
 ## 第 9 章 函数序列与级数（Sequences and Series of Functions）
 
@@ -1282,6 +1378,9 @@ f=\sum_{k=0}^\infty f_k
 如果级数的每一项都是连续的，那么和函数是否也连续？导数能否通过对各项求导后逐项求和得到？积分能否通过对各项积分后逐项求和得到？我们在本章中研究这类问题。
 
 这些问题具有相当大的实际重要性。例如，如果我们被允许自由地取极限、积分和微分，那么下面例子中的所有计算都将成立。<span style="color:#7f8c8d">书页 367 · §9.2 Pointwise Limits（逐点极限）</span>
+
+<!-- page 383: 书页 367, §9.2 Pointwise Limits（逐点极限） -->
+> <span style="color:#7f8c8d;"> p 367 ｜ §9.2 Pointwise Limits（逐点极限）</span>
 
 
 ---
@@ -1347,6 +1446,9 @@ f(x)=\lim_{n\to\infty} f_n(x)
 
 <span style="color:#7f8c8d">书页 368 · §9.1 Pointwise Convergence（逐点收敛）</span>
 
+<!-- page 384: 书页 368, §9.2 Pointwise Limits（逐点极限） -->
+> <span style="color:#7f8c8d;"> p 368 ｜ §9.2 Pointwise Limits（逐点极限）</span>
+
 
 ---
 
@@ -1402,6 +1504,9 @@ f'(x)=\sum_{k=1}^\infty f'_k(x)?
 |f_n(x_0)-0|=(x_0)^n<(x_0)^N\leq\varepsilon \blacksquare
 ```<span style="color:#7f8c8d">书页 369 · §9.1 Pointwise Convergence（逐点收敛）</span>
 
+<!-- page 385: 书页 369, §9.2 Pointwise Limits（逐点极限） -->
+> <span style="color:#7f8c8d;"> p 369 ｜ §9.2 Pointwise Limits（逐点极限）</span>
+
 于是逐点极限 $f$ 为 $f(x)=\lim_n f_n(x)$，其中
 
 ```math
@@ -1452,6 +1557,9 @@ f(x)=\begin{cases}0 & 0\le x<1\\ 1 & x=1\end{cases}
 
 <span style="color:#7f8c8d">书页 370 · §9.1 Pointwise Convergence（逐点收敛）</span>
 
+<!-- page 386: 书页 370, §9.2 Pointwise Limits（逐点极限） -->
+> <span style="color:#7f8c8d;"> p 370 ｜ §9.2 Pointwise Limits（逐点极限）</span>
+
 
 ---
 
@@ -1490,6 +1598,9 @@ f(x)=\begin{cases}0 & 0\le x<1\\ 1 & x=1\end{cases}
 ```math
 S_{mn}=\begin{cases}0 & m\le n\\ 1 & m>n\end{cases}
 ```
+
+<!-- page 387: 书页 371, §9.2 Pointwise Limits（逐点极限） -->
+> <span style="color:#7f8c8d;"> p 371 ｜ §9.2 Pointwise Limits（逐点极限）</span>
 
 将 $\{S_{mn}\}$ 视作一个矩阵（matrix），
 
@@ -1556,6 +1667,9 @@ f(x)=\begin{cases} 1, & \text{若 } x\in\mathbb{Q}\\ 0, & \text{否则} \end{cas
 
 <span style="color:#7f8c8d">书页 372 · §9.2 习题（续）</span>
 
+<!-- page 388: 书页 372, §9.2 Pointwise Limits（逐点极限）, Problems -->
+> <span style="color:#7f8c8d;"> p 372 ｜ §9.2 Pointwise Limits（逐点极限）, Problems</span>
+
 ##### 9.2.7（a）——（h）
 - （a）若每个 $f_n$ 在 $[a,b]$ 上递增（increasing），则 $f$ 也递增。
 - （b）若每个 $f_n$ 在 $[a,b]$ 上非递减（nondecreasing），则 $f$ 也非递减。
@@ -1590,6 +1704,9 @@ f(x)=\begin{cases} 1, & \text{若 } x\in\mathbb{Q}\\ 0, & \text{否则} \end{cas
 E=\bigcap_{k=1}^{\infty}\bigcup_{N=1}^{\infty}\bigcap_{n=N}^{\infty}\bigcap_{m=N}^{\infty}
 \Bigl\{x : |f_n(x)-f_m(x)|\le \tfrac1k\Bigr\}.
 ```<span style="color:#7f8c8d">书页 373 · §9.3 Uniform Convergence（一致收敛）</span>
+
+<!-- page 389: 书页 373, §9.3 Uniform Limits（一致极限） -->
+> <span style="color:#7f8c8d;"> p 373 ｜ §9.3 Uniform Limits（一致极限）</span>
 
 
 ---
@@ -1663,6 +1780,9 @@ f_n\to f\ [\text{unif}]\quad\text{或}\quad\lim_n f_n=f\ [\text{unif}] .
 
 <span style="color:#7f8c8d">书页 374 · §9.3 Uniform Convergence（一致收敛）</span>
 
+<!-- page 390: 书页 374, §9.3 Uniform Limits（一致极限） -->
+> <span style="color:#7f8c8d;"> p 374 ｜ §9.3 Uniform Limits（一致极限）</span>
+
 图 9.4（Figure 9.4）。序列 $\{x^n\}$ 在 $[0,1]$ 上无限缓慢地收敛。图中分别画出了 $n=2,4,22,100$ 的函数 $y=x^n$，并取 $x_0=.1,.5,.9,.99$，$\varepsilon=.1$。
 
 <span style="color:#c0392b">**[example] Example 9.10**</span>
@@ -1694,6 +1814,9 @@ $\blacksquare$
 > <span style="color:#7f8c8d;">[2] 有关一致收敛历史的更多内容，可参见 Thomas Hawkins 那本有趣的历史专著 *Lebesgue's Theory of Integration: Its Origins and Development*, Univ. of Wisconsin Press (Madison, 1970)。</span>
 
 <span style="color:#7f8c8d">书页 375 · §9.3 Uniform Limits（一致极限）</span>
+
+<!-- page 391: 书页 375, §9.3 Uniform Limits（一致极限） -->
+> <span style="color:#7f8c8d;"> p 375 ｜ §9.3 Uniform Limits（一致极限）</span>
 
 
 ---
@@ -1730,6 +1853,9 @@ $\blacksquare$
 $\blacksquare$
 
 <span style="color:#7f8c8d">书页 376 · §9.3 Uniform Limits（一致极限）</span>
+
+<!-- page 392: 书页 376, §9.3 Uniform Limits（一致极限） -->
+> <span style="color:#7f8c8d;"> p 376 ｜ §9.3 Uniform Limits（一致极限）</span>
 
 <span style="color:#2471a3">**[proof] 证明**</span>
 
@@ -1806,6 +1932,9 @@ $\blacksquare$
 由 Cauchy 判据可得，级数 $1+x+x^2+x^3+x^4+\cdots$ 在任意区间 $[0,\eta]$（$0<\eta<1$）上一致收敛。
 
 $\blacksquare$<span style="color:#7f8c8d">书页 377 · §9.3 The Weierstrass M-Test / Abel Theorem</span>
+
+<!-- page 393: 书页 377, §9.3 Uniform Limits（一致极限） -->
+> <span style="color:#7f8c8d;"> p 377 ｜ §9.3 Uniform Limits（一致极限）</span>
 
 
 ---
@@ -1893,6 +2022,9 @@ $\blacksquare$
 
 <span style="color:#7f8c8d">书页 378 · §9.3 The Weierstrass M-Test / Abel Theorem</span>
 
+<!-- page 394: 书页 378, §9.3 Uniform Limits（一致极限） -->
+> <span style="color:#7f8c8d;"> p 378 ｜ §9.3 Uniform Limits（一致极限）</span>
+
 
 ---
 
@@ -1943,6 +2075,9 @@ M-判别法是检验级数一致收敛性的一种极有用的工具。然而就
 
 设 $\{a_k\}$ 与 $\{b_k\}$ 为定义在集合 $E\subset\mathbb{R}$ 上的函数序列。<span style="color:#7f8c8d">书页 379 · §9.3 Abel 定理 / M-判别法应用</span>
 
+<!-- page 395: 书页 379, §9.3 Uniform Limits（一致极限） -->
+> <span style="color:#7f8c8d;"> p 379 ｜ §9.3 Uniform Limits（一致极限）</span>
+
 **[theorem] 定理 9.19（续）**
 > <span style="color:#7f8c8d;">TBB §9.3, p.379</span>
 
@@ -1990,6 +2125,9 @@ M-判别法是检验级数一致收敛性的一种极有用的工具。然而就
 
 <span style="color:#7f8c8d">书页 380 · §9.3 Abel 判别法应用（续）</span>
 
+<!-- page 396: 书页 380, §9.3 Uniform Limits（一致极限） -->
+> <span style="color:#7f8c8d;"> p 380 ｜ §9.3 Uniform Limits（一致极限）</span>
+
 **[proof] 证明**：我们把 $\{b_k\}$ 视作定义在 $E$ 上的常数函数序列，然后应用上面的定理即可。$\blacksquare$
 
 在习题中还有若干定理 9.19 的其他变体，它们的证明类似，应用也类似。
@@ -2014,6 +2152,9 @@ M-判别法是检验级数一致收敛性的一种极有用的工具。然而就
 > <span style="color:#7f8c8d;">TBB §9.3, p.380</span>
 
 <span style="color:#7f8c8d">书页 381 · §9.3 Uniform Limits（一致极限）收尾 · 习题 9.3.1–9.3.23</span>
+
+<!-- page 397: 书页 381, §9.3 Uniform Limits（一致极限） -->
+> <span style="color:#7f8c8d;"> p 381 ｜ §9.3 Uniform Limits（一致极限）</span>
 
 §9.3 一致极限（Uniform Limits）本节这一段收尾论证，说明了如何用 Cauchy 判据（Cauchy criterion）证明一个级数在特定集合上不一致收敛。
 
@@ -2071,9 +2212,15 @@ $\blacksquare$
 
 （本页在 §9.3 正文收尾处附带给出了关于 $\sum\sin k\theta/k$ 逐点收敛但不一致收敛的重要论证，已在上方完整翻译；其余全部为上述习题列表，均按规则跳过。）
 
+<!-- page 398: 书页 382, §9.3 Uniform Limits（一致极限）, Problems -->
+> <span style="color:#7f8c8d;"> p 382 ｜ §9.3 Uniform Limits（一致极限）, Problems</span>
+
 <span style="color:#7f8c8d">书页 382 · §9.3 习题 9.3.11–9.3.23（全页为习题区，已在上方合并说明，本页无需要翻译的正文）</span><span style="color:#7f8c8d">书页 383 · §9.4 Uniform Convergence and Continuity（一致收敛与连续性）</span>
 
 > 本页前半部分的习题 9.3.24–9.3.31 为 §9.3 一节后续的变式习题（Weierstrass M-test、Theorem 9.19 的不同变形、连续函数序列的一致收敛与序列极限交换等），非本章核心内容，此处省略。正文直接进入 §9.4 的开头。
+
+<!-- page 399: 书页 383, §9.4 Uniform Convergence and Continuity（一致收敛与连续性） -->
+> <span style="color:#7f8c8d;"> p 383 ｜ §9.4 Uniform Convergence and Continuity（一致收敛与连续性）</span>
 
 ## 9.4 一致收敛与连续性 Uniform Convergence and Continuity
 
@@ -2084,6 +2231,9 @@ $\blacksquare$
 ---
 
 <span style="color:#7f8c8d">书页 384 · §9.4 Continuity and Uniform Convergence（连续性与一致收敛）</span>
+
+<!-- page 400: 书页 384, §9.4 Uniform Convergence and Continuity（一致收敛与连续性） -->
+> <span style="color:#7f8c8d;"> p 384 ｜ §9.4 Uniform Convergence and Continuity（一致收敛与连续性）</span>
 
 ---
 
