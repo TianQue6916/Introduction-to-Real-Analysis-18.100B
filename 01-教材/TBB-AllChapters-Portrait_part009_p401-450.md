@@ -11,6 +11,8 @@
 
 
 <!-- ===== 书页 385（PDF 页 1）===== -->
+<!-- page 401: 书页 385, §9.4 Uniform Convergence and Continuity（一致收敛与连续性） -->
+> <span style="color:#7f8c8d;"> p 385 ｜ §9.4 Uniform Convergence and Continuity（一致收敛与连续性）</span>
 
 Part009 · 书页 385 行内双语翻译
 
@@ -79,6 +81,8 @@ f(x) = \lim_n f_n(x).
 ---
 
 <!-- ===== 书页 386（PDF 页 2）===== -->
+<!-- page 402: 书页 386, §9.4 Uniform Convergence and Continuity（一致收敛与连续性） -->
+> <span style="color:#7f8c8d;"> p 386 ｜ §9.4 Uniform Convergence and Continuity（一致收敛与连续性）</span>
 
 Part009 · 书页 386 行内双语翻译
 
@@ -106,6 +110,8 @@ monotone convergence（单调收敛）到某个函数 $f$。
 ---
 
 <!-- ===== 书页 387（PDF 页 3）===== -->
+<!-- page 403: 书页 387, §9.5 Uniform Convergence and the Integral（一致收敛与积分） -->
+> <span style="color:#7f8c8d;"> p 387 ｜ §9.5 Uniform Convergence and the Integral（一致收敛与积分）</span>
 
 Part009 · 书页 387 行内双语翻译
 
@@ -146,6 +152,8 @@ Fourier、Cauchy 和 Gauss 都是如此。
 ---
 
 <!-- ===== 书页 388（PDF 页 4）===== -->
+<!-- page 404: 书页 388, §9.5 Uniform Convergence and the Integral（一致收敛与积分） -->
+> <span style="color:#7f8c8d;"> p 388 ｜ §9.5 Uniform Convergence and the Integral（一致收敛与积分）</span>
 
 Part009 · 书页 388 行内双语翻译
 ### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 9.26（定理 9.26）</span>
@@ -214,6 +222,8 @@ Part009 · 书页 388 行内双语翻译
 ---
 
 <!-- ===== 书页 389（PDF 页 5）===== -->
+<!-- page 405: 书页 389, §9.5 Uniform Convergence and the Integral（一致收敛与积分） -->
+> <span style="color:#7f8c8d;"> p 389 ｜ §9.5 Uniform Convergence and the Integral（一致收敛与积分）</span>
 
 Part009 · 书页 389 行内双语翻译
 
@@ -277,6 +287,8 @@ Part009 · 书页 389 行内双语翻译
 ---
 
 <!-- ===== 书页 390（PDF 页 6）===== -->
+<!-- page 406: 书页 390, §9.5 Uniform Convergence and the Integral（一致收敛与积分） -->
+> <span style="color:#7f8c8d;"> p 390 ｜ §9.5 Uniform Convergence and the Integral（一致收敛与积分）</span>
 
 Part009 · 书页 390 行内双语翻译
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">9.5 Uniform Convergence and the Integral（一致收敛与积分）</span>
@@ -343,6 +355,8 @@ Part009 · 书页 390 行内双语翻译
 ---
 
 <!-- ===== 书页 391（PDF 页 7）===== -->
+<!-- page 407: 书页 391, §9.5 Uniform Convergence and the Integral（一致收敛与积分） -->
+> <span style="color:#7f8c8d;"> p 391 ｜ §9.5 Uniform Convergence and the Integral（一致收敛与积分）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">9.5 Uniform Convergence and the Integral（一致收敛与积分）</span>
 
@@ -384,6 +398,8 @@ Part009 · 书页 390 行内双语翻译
 ---
 
 <!-- ===== 书页 392（PDF 页 8）===== -->
+<!-- page 408: 书页 392, §9.5 Uniform Convergence and the Integral（一致收敛与积分） -->
+> <span style="color:#7f8c8d;"> p 392 ｜ §9.5 Uniform Convergence and the Integral（一致收敛与积分）</span>
 
 ### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 9.33（定理 9.33）</span>
 > <span style="color:#7f8c8d;">TBB §9.5, p.392</span>
@@ -421,6 +437,8 @@ Part009 · 书页 390 行内双语翻译
 ---
 
 <!-- ===== 书页 393（PDF 页 9）===== -->
+<!-- page 409: 书页 393, §9.6 Uniform Convergence and Derivatives（一致收敛与导数） -->
+> <span style="color:#7f8c8d;"> p 393 ｜ §9.6 Uniform Convergence and Derivatives（一致收敛与导数）</span>
 
 Part009 · 书页 393 行内双语翻译
 
@@ -448,6 +466,8 @@ f'(x) = \lim_{n\to\infty} f_n'(x) \quad (x \in [a,b]).
 ---
 
 <!-- ===== 书页 394（PDF 页 10）===== -->
+<!-- page 410: 书页 394, §9.6 Uniform Convergence and Derivatives（一致收敛与导数） -->
+> <span style="color:#7f8c8d;"> p 394 ｜ §9.6 Uniform Convergence and Derivatives（一致收敛与导数）</span>
 
 <span style="color:#2471a3;">**[proof]**</span> *Proof（证明）.*
 
@@ -518,6 +538,8 @@ f'(x) = \lim_{n\to\infty} f_n'(x) \quad (x \in [a,b]).
 ---
 
 <!-- ===== 书页 395（PDF 页 11）===== -->
+<!-- page 411: 书页 395, §9.6 Uniform Convergence and Derivatives（一致收敛与导数） -->
+> <span style="color:#7f8c8d;"> p 395 ｜ §9.6 Uniform Convergence and Derivatives（一致收敛与导数）</span>
 
 Part009 · 书页 395 行内双语翻译
 
@@ -577,6 +599,8 @@ f'(x) = \lim_{n\to\infty} f'_n(x).
 ---
 
 <!-- ===== 书页 396（PDF 页 12）===== -->
+<!-- page 412: 书页 396, §9.6 Uniform Convergence and Derivatives（一致收敛与导数） -->
+> <span style="color:#7f8c8d;"> p 396 ｜ §9.6 Uniform Convergence and Derivatives（一致收敛与导数）</span>
 
 Part009 · 书页 396 行内双语翻译
 
@@ -628,6 +652,8 @@ F'(x) = \sum_{k=0}^{\infty} f'_k(x).
 ---
 
 <!-- ===== 书页 397（PDF 页 13）===== -->
+<!-- page 413: 书页 397, §9.7 Pompeiu's Function（Pompeiu 函数） -->
+> <span style="color:#7f8c8d;"> p 397 ｜ §9.7 Pompeiu's Function（Pompeiu 函数）</span>
 
 Part009 · 书页 397 行内双语翻译
 
@@ -666,6 +692,8 @@ f(x) = \sum_{k=1}^{\infty} \frac{\sqrt[3]{x - q_k}}{10^k}.
 ---
 
 <!-- ===== 书页 398（PDF 页 14）===== -->
+<!-- page 414: 书页 398, §9.7 Pompeiu's Function（Pompeiu 函数） -->
+> <span style="color:#7f8c8d;"> p 398 ｜ §9.7 Pompeiu's Function（Pompeiu 函数）</span>
 
 Part009 · 书页 398 行内双语翻译
 
@@ -690,6 +718,8 @@ g(x) - g(a) = \int_a^x g'(t)\, dt,
 ---
 
 <!-- ===== 书页 399（PDF 页 15）===== -->
+<!-- page 415: 书页 399, §9.8 Continuity and Pointwise Limits（连续性与逐点极限） -->
+> <span style="color:#7f8c8d;"> p 399 ｜ §9.8 Continuity and Pointwise Limits（连续性与逐点极限）</span>
 
 Part009 · 书页 399 行内双语翻译
 
@@ -730,6 +760,8 @@ f_n(x) = \frac{F\left(x + \frac{1}{n}\right) - F(x)}{\frac{1}{n}},
 ---
 
 <!-- ===== 书页 400（PDF 页 16）===== -->
+<!-- page 416: 书页 400, §9.8 Continuity and Pointwise Limits（连续性与逐点极限） -->
+> <span style="color:#7f8c8d;"> p 400 ｜ §9.8 Continuity and Pointwise Limits（连续性与逐点极限）</span>
 
 Part009 · 书页 400 行内双语翻译
 
@@ -771,6 +803,8 @@ Part009 · 书页 400 行内双语翻译
 ---
 
 <!-- ===== 书页 401（PDF 页 17）===== -->
+<!-- page 417: 书页 401, §9.8 Continuity and Pointwise Limits（连续性与逐点极限） -->
+> <span style="color:#7f8c8d;"> p 401 ｜ §9.8 Continuity and Pointwise Limits（连续性与逐点极限）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">Section 9.8 Continuity and Pointwise Limits（第 9.8 节 连续性与逐点极限）</span>
 
@@ -823,6 +857,8 @@ Part009 · 书页 400 行内双语翻译
 ---
 
 <!-- ===== 书页 402（PDF 页 18）===== -->
+<!-- page 418: 书页 402, NOTES（第 9 章章末习题与提示）, Problems -->
+> <span style="color:#7f8c8d;"> p 402 ｜ NOTES（第 9 章章末习题与提示）, Problems</span>
 
 <!-- page_018：习题区，按约定跳过 -->
 
@@ -830,6 +866,8 @@ Part009 · 书页 400 行内双语翻译
 ---
 
 <!-- ===== 书页 403（PDF 页 19）===== -->
+<!-- page 419: 书页 403, NOTES（第 9 章习题提示与答案） -->
+> <span style="color:#7f8c8d;"> p 403 ｜ NOTES（第 9 章习题提示与答案）</span>
 
 <!-- page_019：NOTES/习题区，按约定跳过 -->
 
@@ -837,6 +875,8 @@ Part009 · 书页 400 行内双语翻译
 ---
 
 <!-- ===== 书页 404（PDF 页 20）===== -->
+<!-- page 420: 书页 404, Chapter 10 Power Series（幂级数） -->
+> <span style="color:#7f8c8d;"> p 404 ｜ Chapter 10 Power Series（幂级数）</span>
 
 Part009 · 书页 404 行内双语翻译
 
@@ -885,6 +925,8 @@ radius of convergence（收敛半径）这一概念天然地依赖于这些概�
 ---
 
 <!-- ===== 书页 405（PDF 页 21）===== -->
+<!-- page 421: 书页 405, §10.2 Power Series: Convergence（幂级数：收敛） -->
+> <span style="color:#7f8c8d;"> p 405 ｜ §10.2 Power Series: Convergence（幂级数：收敛）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">Section 10.2 Power Series: Convergence（幂级数：收敛性）</span>
 
@@ -940,6 +982,8 @@ s = \limsup_{k \to \infty} \sqrt[k]{|x|^k / k} = |x|.
 ---
 
 <!-- ===== 书页 406（PDF 页 22）===== -->
+<!-- page 422: 书页 406, §10.2 Power Series: Convergence（幂级数：收敛） -->
+> <span style="color:#7f8c8d;"> p 406 ｜ §10.2 Power Series: Convergence（幂级数：收敛）</span>
 
 <span style="color:#2471a3;">**[example]**</span> **Example 10.5（例 10.5）**
 > <span style="color:#7f8c8d;">TBB §10.2, p.406</span>
@@ -997,6 +1041,8 @@ s = \limsup_{k \to \infty} \sqrt[k]{|a_k|}.
 ---
 
 <!-- ===== 书页 407（PDF 页 23）===== -->
+<!-- page 423: 书页 407, §10.2 Power Series: Convergence（幂级数：收敛） -->
+> <span style="color:#7f8c8d;"> p 407 ｜ §10.2 Power Series: Convergence（幂级数：收敛）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">10.2 Power Series: Convergence（幂级数：收敛）</span>
 
@@ -1051,6 +1097,8 @@ R = \frac{1}{\limsup_{k\to\infty} \sqrt[k]{|a_k|}}
 ---
 
 <!-- ===== 书页 408（PDF 页 24）===== -->
+<!-- page 424: 书页 408, §10.2 Power Series: Convergence（幂级数：收敛） -->
+> <span style="color:#7f8c8d;"> p 408 ｜ §10.2 Power Series: Convergence（幂级数：收敛）</span>
 
 <span style="color:#2471a3;">**[proof]**</span> *Proof（证明）.*
 
@@ -1083,6 +1131,8 @@ R = \frac{1}{\limsup_{k\to\infty} \sqrt[k]{|a_k|}}
 ---
 
 <!-- ===== 书页 409（PDF 页 25）===== -->
+<!-- page 425: 书页 409, §10.2 Power Series: Convergence（幂级数：收敛）, Problems -->
+> <span style="color:#7f8c8d;"> p 409 ｜ §10.2 Power Series: Convergence（幂级数：收敛）, Problems</span>
 
 <!-- page_025：习题区，按约定跳过 -->
 
@@ -1090,6 +1140,8 @@ R = \frac{1}{\limsup_{k\to\infty} \sqrt[k]{|a_k|}}
 ---
 
 <!-- ===== 书页 410（PDF 页 26）===== -->
+<!-- page 426: 书页 410, §10.3 Uniform Convergence（一致收敛） -->
+> <span style="color:#7f8c8d;"> p 410 ｜ §10.3 Uniform Convergence（一致收敛）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">10.3 Uniform Convergence（一致收敛）</span>
 
@@ -1143,6 +1195,8 @@ R = \frac{1}{\limsup_{k\to\infty} \sqrt[k]{|a_k|}}
 ---
 
 <!-- ===== 书页 411（PDF 页 27）===== -->
+<!-- page 427: 书页 411, §10.3 Uniform Convergence（一致收敛） -->
+> <span style="color:#7f8c8d;"> p 411 ｜ §10.3 Uniform Convergence（一致收敛）</span>
 
 Part009 · 书页 411 行内双语翻译
 
@@ -1187,6 +1241,8 @@ Part009 · 书页 411 行内双语翻译
 ---
 
 <!-- ===== 书页 412（PDF 页 28）===== -->
+<!-- page 428: 书页 412, §10.3 Uniform Convergence（一致收敛） -->
+> <span style="color:#7f8c8d;"> p 412 ｜ §10.3 Uniform Convergence（一致收敛）</span>
 
 Part009 · 书页 412 行内双语翻译
 
@@ -1241,6 +1297,8 @@ f(x) = \sum_{k=1}^{\infty} \frac{x^k}{k}
 ---
 
 <!-- ===== 书页 413（PDF 页 29）===== -->
+<!-- page 429: 书页 413, §10.4 Functions Represented by Power Series（用幂级数表示的函数） -->
+> <span style="color:#7f8c8d;"> p 413 ｜ §10.4 Functions Represented by Power Series（用幂级数表示的函数）</span>
 
 该级数在区间 $[-1, 1)$ 的每一点处收敛，因此这个函数在该区间的每一点都连续。我们将在下一节证明恒等式
 
@@ -1302,6 +1360,8 @@ f(x) = \sum_{k=0}^{\infty} a_k (x-c)^k
 ---
 
 <!-- ===== 书页 414（PDF 页 30）===== -->
+<!-- page 430: 书页 414, §10.4 Functions Represented by Power Series（用幂级数表示的函数） -->
+> <span style="color:#7f8c8d;"> p 414 ｜ §10.4 Functions Represented by Power Series（用幂级数表示的函数）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">10.4.3 Differentiation of Power Series（幂级数的求导）</span>
 
@@ -1354,6 +1414,8 @@ f'(x) = \sum_{k=1}^{\infty} k a_k (x-c)^{k-1}
 ---
 
 <!-- ===== 书页 415（PDF 页 31）===== -->
+<!-- page 431: 书页 415, §10.4 Functions Represented by Power Series（用幂级数表示的函数） -->
+> <span style="color:#7f8c8d;"> p 415 ｜ §10.4 Functions Represented by Power Series（用幂级数表示的函数）</span>
 
 Part009 · 书页 415 行内双语翻译
 
@@ -1420,6 +1482,8 @@ f(x) = \sum_{k=0}^{\infty} a_k (x-c)^k \qquad \text{与} \qquad g(x) = \sum_{k=0
 ---
 
 <!-- ===== 书页 416（PDF 页 32）===== -->
+<!-- page 432: 书页 416, §10.4 Functions Represented by Power Series（用幂级数表示的函数） -->
+> <span style="color:#7f8c8d;"> p 416 ｜ §10.4 Functions Represented by Power Series（用幂级数表示的函数）</span>
 
 Part009 · 书页 416 行内双语翻译
 
@@ -1485,6 +1549,8 @@ Corollary 10.18 表明：如果我们能以任何手段得到函数 $f$ 的一�
 ---
 
 <!-- ===== 书页 417（PDF 页 33）===== -->
+<!-- page 433: 书页 417, §10.4 Functions Represented by Power Series（用幂级数表示的函数） -->
+> <span style="color:#7f8c8d;"> p 417 ｜ §10.4 Functions Represented by Power Series（用幂级数表示的函数）</span>
 
 Part009 · 书页 417 行内双语翻译
 
@@ -1544,6 +1610,8 @@ e^{x^2} = 1 + x^2 + \frac{x^4}{2!} + \frac{x^6}{3!} + \cdots = \sum_{k=0}^{\inft
 ---
 
 <!-- ===== 书页 418（PDF 页 34）===== -->
+<!-- page 434: 书页 418, §10.4 Functions Represented by Power Series（用幂级数表示的函数） -->
+> <span style="color:#7f8c8d;"> p 418 ｜ §10.4 Functions Represented by Power Series（用幂级数表示的函数）</span>
 
 Part009 · 书页 418 行内双语翻译
 
@@ -1566,6 +1634,8 @@ a_k = \frac{f^{(k)}(c)}{k!}.
 ---
 
 <!-- ===== 书页 419（PDF 页 35）===== -->
+<!-- page 435: 书页 419, §10.5 The Taylor Series（Taylor 级数） -->
+> <span style="color:#7f8c8d;"> p 419 ｜ §10.5 The Taylor Series（Taylor 级数）</span>
 
 Part009 · 书页 419 行内双语翻译
 
@@ -1632,6 +1702,8 @@ Exercise 10.5.4 给出了证明的梗概：$f$ 在实数轴上无穷可微，并
 ---
 
 <!-- ===== 书页 420（PDF 页 36）===== -->
+<!-- page 436: 书页 420, §10.5 The Taylor Series（Taylor 级数） -->
+> <span style="color:#7f8c8d;"> p 420 ｜ §10.5 The Taylor Series（Taylor 级数）</span>
 
 Part009 · 书页 420 行内双语翻译
 
@@ -1690,6 +1762,8 @@ P_n(x) = \sum_{k=0}^{n} \frac{f^{(k)}(c)}{k!}(x-c)^k .
 ---
 
 <!-- ===== 书页 421（PDF 页 37）===== -->
+<!-- page 437: 书页 421, §10.5 The Taylor Series（Taylor 级数） -->
+> <span style="color:#7f8c8d;"> p 421 ｜ §10.5 The Taylor Series（Taylor 级数）</span>
 
 Part009 · 书页 421 行内双语翻译
 
@@ -1745,6 +1819,8 @@ R_n(x) = \frac{f^{(n+1)}(z)}{(n+1)!} x^{n+1}.
 ---
 
 <!-- ===== 书页 422（PDF 页 38）===== -->
+<!-- page 438: 书页 422, §10.5 The Taylor Series（Taylor 级数） -->
+> <span style="color:#7f8c8d;"> p 422 ｜ §10.5 The Taylor Series（Taylor 级数）</span>
 
 Part009 · 书页 422 行内双语翻译
 
@@ -1800,6 +1876,8 @@ Part009 · 书页 422 行内双语翻译
 ---
 
 <!-- ===== 书页 423（PDF 页 39）===== -->
+<!-- page 439: 书页 423, §10.5 The Taylor Series（Taylor 级数） -->
+> <span style="color:#7f8c8d;"> p 423 ｜ §10.5 The Taylor Series（Taylor 级数）</span>
 
 > <span style="color:#2471a3;">**[proof]**</span> *Proof（证明，续接 Theorem 10.28 之证明）.*
 > 利用我们对所有 $t \in [c, x]$ 均有 $|f^{(n+1)}(t)| \le M$ 的假设，由 (7) 式推知
@@ -1830,6 +1908,8 @@ Part009 · 书页 422 行内双语翻译
 ---
 
 <!-- ===== 书页 424（PDF 页 40）===== -->
+<!-- page 440: 书页 424, §10.5 The Taylor Series（Taylor 级数） -->
+> <span style="color:#7f8c8d;"> p 424 ｜ §10.5 The Taylor Series（Taylor 级数）</span>
 
 <!-- 页首 Exercises 10.5.7–10.5.8 为习题区，按约定跳过 -->
 
@@ -1889,6 +1969,8 @@ f(x) = \sum_{k=0}^{\infty} a_k x^k
 ---
 
 <!-- ===== 书页 425（PDF 页 41）===== -->
+<!-- page 441: 书页 425, §10.6 Products of Power Series（幂级数的乘积） -->
+> <span style="color:#7f8c8d;"> p 425 ｜ §10.6 Products of Power Series（幂级数的乘积）</span>
 
 Part009 · 书页 425 行内双语翻译
 
@@ -1937,6 +2019,8 @@ b_0 c_k + b_1 c_{k-1} + b_2 c_{k-2} + \cdots + b_k c_0 = a_k .
 ---
 
 <!-- ===== 书页 426（PDF 页 42）===== -->
+<!-- page 442: 书页 426, §10.6 Products of Power Series（幂级数的乘积） -->
+> <span style="color:#7f8c8d;"> p 426 ｜ §10.6 Products of Power Series（幂级数的乘积）</span>
 
 Part009 · 书页 426 行内双语翻译
 
@@ -1970,6 +2054,8 @@ e^x = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \cdots
 ---
 
 <!-- ===== 书页 427（PDF 页 43）===== -->
+<!-- page 443: 书页 427, §10.7 Composition of Power Series（幂级数的复合） -->
+> <span style="color:#7f8c8d;"> p 427 ｜ §10.7 Composition of Power Series（幂级数的复合）</span>
 
 Part009 · 书页 427 行内双语翻译
 
@@ -2022,6 +2108,8 @@ f(g(x)) = \sum_{k=0}^{\infty} b_k \left( \sum_{j=1}^{\infty} a_j (x - x_0)^j \ri
 ---
 
 <!-- ===== 书页 428（PDF 页 44）===== -->
+<!-- page 444: 书页 428, §10.7 Composition of Power Series（幂级数的复合） -->
+> <span style="color:#7f8c8d;"> p 428 ｜ §10.7 Composition of Power Series（幂级数的复合）</span>
 
 Part009 · 书页 428 行内双语翻译
 
@@ -2080,6 +2168,8 @@ a_j = \frac{1}{\pi}\int_{-\pi}^{\pi} f(t)\cos jt\,dt \qquad\text{与}\qquad b_j 
 ---
 
 <!-- ===== 书页 429（PDF 页 45）===== -->
+<!-- page 445: 书页 429, §10.8 Trigonometric Series（三角级数） -->
+> <span style="color:#7f8c8d;"> p 429 ｜ §10.8 Trigonometric Series（三角级数）</span>
 
 Part009 · 书页 429 行内双语翻译
 
@@ -2144,6 +2234,8 @@ f(t) \sim \frac12 a_0 + \sum_{j=1}^{\infty} (a_j \cos jt + b_j \sin jt).
 ---
 
 <!-- ===== 书页 430（PDF 页 46）===== -->
+<!-- page 446: 书页 430, §10.8 Trigonometric Series（三角级数） -->
+> <span style="color:#7f8c8d;"> p 430 ｜ §10.8 Trigonometric Series（三角级数）</span>
 
 Part009 · 书页 430 行内双语翻译
 
@@ -2199,6 +2291,8 @@ Part009 · 书页 430 行内双语翻译
 ---
 
 <!-- ===== 书页 431（PDF 页 47）===== -->
+<!-- page 447: 书页 431, §10.8 Trigonometric Series（三角级数） -->
+> <span style="color:#7f8c8d;"> p 431 ｜ §10.8 Trigonometric Series（三角级数）</span>
 
 Part009 · 书页 431 行内双语翻译（Section 10.8 Trigonometric Series）
 
@@ -2260,6 +2354,8 @@ K_n(t)=\frac{1}{2(n+1)}\left(\frac{\sin\frac12(n+1)t}{\sin\frac12 t}\right)^2.
 ---
 
 <!-- ===== 书页 432（PDF 页 48）===== -->
+<!-- page 448: 书页 432, §10.8 Trigonometric Series（三角级数） -->
+> <span style="color:#7f8c8d;"> p 432 ｜ §10.8 Trigonometric Series（三角级数）</span>
 
 Part009 · 书页 432 行内双语翻译（Chapter 10 Power Series，§10.8 续）
 
@@ -2311,6 +2407,8 @@ Part009 · 书页 432 行内双语翻译（Chapter 10 Power Series，§10.8 续�
 ---
 
 <!-- ===== 书页 433（PDF 页 49）===== -->
+<!-- page 449: 书页 433, §10.8 Trigonometric Series（三角级数） -->
+> <span style="color:#7f8c8d;"> p 433 ｜ §10.8 Trigonometric Series（三角级数）</span>
 
 Part009 · 书页 433 行内双语翻译（本页顶部 (d)–(g) 性质列表与 Figure 10.2 属习题区，按约定跳过）
 
@@ -2353,6 +2451,8 @@ g(x) = \alpha_n x^n + \alpha_{n-1} x^{n-1} + \cdots + \alpha_1 x + \alpha_0
 ---
 
 <!-- ===== 书页 434（PDF 页 50）===== -->
+<!-- page 450: 书页 434, §10.8 Trigonometric Series（三角级数） -->
+> <span style="color:#7f8c8d;"> p 434 ｜ §10.8 Trigonometric Series（三角级数）</span>
 
 Part009 · 书页 434 行内双语翻译
 

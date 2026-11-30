@@ -11,6 +11,18 @@
 
 
 
+<!-- page 451: 书页 435, §— Notes（第 10 章习题提示 Notes） -->
+
+> <span style="color:#7f8c8d;"> p 435 ｜ §— Notes（第 10 章习题提示 Notes）</span>
+
+<!-- page 452: 书页 436, §— Notes（第 10 章习题提示 Notes） -->
+
+> <span style="color:#7f8c8d;"> p 436 ｜ §— Notes（第 10 章习题提示 Notes）</span>
+
+<!-- page 453: 书页 437, §11.1 The Algebraic Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的代数结构） -->
+
+> <span style="color:#7f8c8d;"> p 437 ｜ §11.1 The Algebraic Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的代数结构）</span>
+
 <!-- ===== W1 ===== -->
 
 <span style="color:#2471a3;">**[section]**</span>
@@ -76,6 +88,10 @@ x + y = (x_1 + y_1, \ldots, x_n + y_n). \tag{1}
 <span style="color:#c0392b;">**定理 11.1（Theorem 11.1）**</span>：若 $\mathbb{R}^n$ 上的加法与数乘分别由 (1) 与 (2) 定义，则对一切 $x, y, z \in \mathbb{R}^n$ 及一切 $\alpha, \beta \in \mathbb{R}$，下列各条全部成立：
 
 ---
+
+<!-- page 454: 书页 438, §11.1 The Algebraic Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的代数结构） -->
+
+> <span style="color:#7f8c8d;"> p 438 ｜ §11.1 The Algebraic Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的代数结构）</span>
 
 <span style="color:#c0392b;">**定理 11.1（续）**</span>：所列性质如下：
 
@@ -148,6 +164,10 @@ x \cdot (y + z) &= x \cdot y + x \cdot z \quad (\text{分配律 distributive law
 <span style="color:#7f8c8d">*（本页其余部分为 §11.1 节习题区，按约定跳过。）*</span>
 
 
+<!-- page 455: 书页 439, §11.2 The Metric Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的度量结构） -->
+
+> <span style="color:#7f8c8d;"> p 439 ｜ §11.2 The Metric Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的度量结构）</span>
+
 <!-- ===== W2 ===== -->
 
 # 11.2 The Metric Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的度量结构）
@@ -194,6 +214,10 @@ d(x, y) = \|x - y\|.
 ```math
 \|x\|^2 = x \cdot x \quad \text{或} \quad \|x\| = \sqrt{x \cdot x}.
 ```
+
+<!-- page 456: 书页 440, §11.2 The Metric Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的度量结构） -->
+
+> <span style="color:#7f8c8d;"> p 440 ｜ §11.2 The Metric Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的度量结构）</span>
 
 # 11 The Euclidean Spaces $\mathbb{R}^n$（欧几里得空间 $\mathbb{R}^n$）
 
@@ -268,6 +292,10 @@ d : \mathbb{R}^n \times \mathbb{R}^n \to \mathbb{R}
 （其余条件 (ii)、(iii) 续于下一页。）
 
 
+<!-- page 457: 书页 441, §11.2 The Metric Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的度量结构） -->
+
+> <span style="color:#7f8c8d;"> p 441 ｜ §11.2 The Metric Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的度量结构）</span>
+
 <!-- ===== W3 ===== -->
 
 # <span style="color:#c0392b;">Section 11.2. The Metric Structure of $\mathbb{R}^n$（$\mathbb{R}^n$ 的度量结构）</span>
@@ -330,6 +358,10 @@ $\square$
 以简化并澄清论证。
 
 <span style="color:#7f8c8d">*（本页其余部分为 §11.2 节习题区 Exercises，按约定跳过。）*</span>
+
+<!-- page 458: 书页 442, §11.3 Elementary Topology of $\mathbb{R}^n$（$\mathbb{R}^n$ 的初等拓扑） -->
+
+> <span style="color:#7f8c8d;"> p 442 ｜ §11.3 Elementary Topology of $\mathbb{R}^n$（$\mathbb{R}^n$ 的初等拓扑）</span>
 
 <!-- 书页 442：§11.3 开篇，开头为习题 11.2.7–11.2.8 -->
 
@@ -406,6 +438,10 @@ B(x_0, r) = \{x : \|x - x_0\| < r\}
 我们将互换地使用「聚点」与「极限点」这两个术语。
 
 
+<!-- page 459: 书页 443, §11.3 Elementary Topology of $\mathbb{R}^n$（$\mathbb{R}^n$ 的初等拓扑） -->
+
+> <span style="color:#7f8c8d;"> p 443 ｜ §11.3 Elementary Topology of $\mathbb{R}^n$（$\mathbb{R}^n$ 的初等拓扑）</span>
+
 <!-- ===== W4 ===== -->
 
 # <span style="color:#c0392b;">书页 443 — §11.3 $\mathbb{R}^n$ 的初等拓扑（例 11.8–11.11）</span>
@@ -458,10 +494,18 @@ $E_4$ 的边界点是那些满足 $x^2 + y^2 = 1$ 或 $x^2 + y^2 = 2$ 的点 $(x
 
 <span style="color:#7f8c8d">*（本页其余部分为 §11.3 习题区，含习题 11.3.1–11.3.3，按约定跳过。）*</span>
 
+<!-- page 460: 书页 444, §11.3 Elementary Topology of $\mathbb{R}^n$（$\mathbb{R}^n$ 的初等拓扑）, Problems -->
+
+> <span style="color:#7f8c8d;"> p 444 ｜ §11.3 Elementary Topology of $\mathbb{R}^n$（$\mathbb{R}^n$ 的初等拓扑）, Problems</span>
+
 # <span style="color:#c0392b;">书页 444 — §11.3 习题区（跳过）</span>
 
 <span style="color:#7f8c8d">*（书页 444 为 §11.3 习题区，含习题 11.3.4–11.3.8，按约定跳过。）*</span>
 
+
+<!-- page 461: 书页 445, §11.4 Sequences in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的序列） -->
+
+> <span style="color:#7f8c8d;"> p 445 ｜ §11.4 Sequences in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的序列）</span>
 
 <!-- ===== W5 ===== -->
 
@@ -505,6 +549,10 @@ $\mathbf{x}_k = (x_{k1}, \ldots, x_{kn})$。
 ```math
 x_j^2 \le \sum_{i=1}^{n} x_i^2 = \|\mathbf{x}\|^2 \le \left( \sum_{i=1}^{n} |x_i| \right)^2.
 ```
+
+<!-- page 462: 书页 446, §11.4 Sequences in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的序列） -->
+
+> <span style="color:#7f8c8d;"> p 446 ｜ §11.4 Sequences in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的序列）</span>
 
 # <span style="color:#c0392b;">书页 446 — §11.4（续：定理 11.15–11.17）</span>
 
@@ -561,6 +609,10 @@ x_j^2 \le \sum_{i=1}^{n} x_i^2 = \|\mathbf{x}\|^2 \le \left( \sum_{i=1}^{n} |x_i
 使得 $\lim_{k \to \infty} \mathbf{x}_k = \mathbf{x}$。
 
 
+<!-- page 463: 书页 447, §11.4 Sequences in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的序列） -->
+
+> <span style="color:#7f8c8d;"> p 447 ｜ §11.4 Sequences in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的序列）</span>
+
 <!-- ===== W6 ===== -->
 
 # <span style="color:#c0392b;">书页 447 — §11.4 $\mathbb{R}^n$ 中的序列（定理 11.17 证明收尾、11.18、11.19）</span>
@@ -611,6 +663,10 @@ x_j^2 \le \sum_{i=1}^{n} x_i^2 = \|\mathbf{x}\|^2 \le \left( \sum_{i=1}^{n} |x_i
 
 ---
 
+<!-- page 464: 书页 448, §11.4 Sequences in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的序列） -->
+
+> <span style="color:#7f8c8d;"> p 448 ｜ §11.4 Sequences in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的序列）</span>
+
 # <span style="color:#c0392b;">书页 448 — §11.4 习题区（跳过）与 §11.5 开头</span>
 
 <span style="color:#7f8c8d">*（本页其余部分为 §11.4 习题区，含习题 11.4.1–11.4.10，按约定跳过，不翻译、不收录。）*</span>
@@ -622,6 +678,10 @@ x_j^2 \le \sum_{i=1}^{n} x_i^2 = \|\mathbf{x}\|^2 \le \left( \sum_{i=1}^{n} |x_i
 这些函数的定义域通常都是区间（interval）。
 在本章与下一章中，我们关心的是……（原文到此换页，此句在书页 449 继续）。
 
+
+<!-- page 465: 书页 449, §11.5 Functions and Mappings（函数与映射） -->
+
+> <span style="color:#7f8c8d;"> p 449 ｜ §11.5 Functions and Mappings（函数与映射）</span>
 
 <!-- ===== W7 ===== -->
 
@@ -678,6 +738,10 @@ $h$ 的一个自然定义域是集合 $E = \{(x, y) : xy > 0\}$，因此 $E$ 由
 那么我们就能把面积表示为函数 $g : \mathbb{R}^6 \to \mathbb{R}$，其中 $g(a, b, c, d, e, f) = A(T)$。
 （习题 11.5.2 要求给出该面积的解析公式。）
 
+<!-- page 466: 书页 450, §11.5 Functions and Mappings（函数与映射） -->
+
+> <span style="color:#7f8c8d;"> p 450 ｜ §11.5 Functions and Mappings（函数与映射）</span>
+
 # <span style="color:#c0392b;">书页 450 — §11.5 函数与映射（续，图 11.2，例 11.24–11.25）</span>
 
 <span style="color:#2471a3;">**[figure]**</span> **图 11.2（Figure 11.2）：** 多项式 $f(x, y) = x^2 + xy + y^2 + 5$ 的图像（坐标轴为 z、y、x）。
@@ -702,6 +766,10 @@ $h$ 的一个自然定义域是集合 $E = \{(x, y) : xy > 0\}$，因此 $E$ 由
 
 <span style="color:#7f8c8d">*（本页其余部分为 §11.5 习题区，含习题 11.5.1–11.5.3，按约定跳过。）*</span>
 
+
+<!-- page 467: 书页 451, §11.5 Functions and Mappings（函数与映射） -->
+
+> <span style="color:#7f8c8d;"> p 451 ｜ §11.5 Functions and Mappings（函数与映射）</span>
 
 <!-- ===== W8 ===== -->
 
@@ -770,6 +838,10 @@ y_m &= a_{m1}x_1 + \cdots + a_{mn}x_n
 变换 $A$ 可以用一个矩阵 $A = (a_{ij})$ 来表示，它是系数组成的 $m \times n$ 矩阵。
 于是我们得到 $A(x) = Ax$。
 
+<!-- page 468: 书页 452, §11.5 Functions and Mappings（函数与映射） -->
+
+> <span style="color:#7f8c8d;"> p 452 ｜ §11.5 Functions and Mappings（函数与映射）</span>
+
 # <span style="color:#c0392b;">书页 452 — §11.5 函数与映射（例 11.27 续–例 11.28）</span>
 
 这个乘积就是矩阵乘法（matrix multiplication）：
@@ -819,6 +891,10 @@ A(\alpha x_1 + \beta x_2) = \alpha A(x_1) + \beta A(x_2)
 
 <span style="color:#7f8c8d">*（本页其余部分为 §11.5 习题区，含习题 11.5.4–11.5.6，按约定跳过。）*</span>
 
+
+<!-- page 469: 书页 453, §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限） -->
+
+> <span style="color:#7f8c8d;"> p 453 ｜ §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限）</span>
 
 <!-- ===== W9 ===== -->
 
@@ -875,6 +951,10 @@ A(\alpha x_1 + \beta x_2) = \alpha A(x_1) + \beta A(x_2)
 这个邻域 $U$ 满足：$f$ 把 $(U \cap E) \setminus \{x_0\}$ 映入 $V$。
 
 （这个定义以及这段讨论，应当与第 5 章中对一元实函数极限的处理相对照。）
+
+<!-- page 470: 书页 454, §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限） -->
+
+> <span style="color:#7f8c8d;"> p 454 ｜ §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限）</span>
 
 # <span style="color:#c0392b;">书页 454 — §11.6 引理 11.30（序列刻画）＋ 例 11.31、例 11.32</span>
 
@@ -969,6 +1049,10 @@ f(x, y) = \frac{2xy}{x^2 + y^2}, \qquad f(0, 0) = 0.
 （本函数在该点极限不存在的讨论，续于下一页。）
 
 
+<!-- page 471: 书页 455, §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限） -->
+
+> <span style="color:#7f8c8d;"> p 455 ｜ §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限）</span>
+
 <!-- ===== W10 ===== -->
 
 # <span style="color:#c0392b;">书页 455 — §11.6 函数极限（续）：例 11.32 尾声、例 11.33、§11.6.2 坐标式收敛</span>
@@ -1021,6 +1105,10 @@ $\mathbb{R}^n$ 上还有更多范数（norm）可用于研究收敛（convergenc
 
 这将使我们更深入地洞察极限概念的本质，
 尤其能让我们证明：收敛可以按坐标逐分量地（coordinate-wise）加以解释。
+
+<!-- page 472: 书页 456, §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限） -->
+
+> <span style="color:#7f8c8d;"> p 456 ｜ §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限）</span>
 
 # <span style="color:#c0392b;">书页 456 — §11.6.2 坐标式收敛：图 11.4、$\|\cdot\|_\infty$ 与引理 11.34 及其证明</span>
 
@@ -1104,6 +1192,10 @@ $\|x\|_\infty = \max\{|x_1|, |x_2|, \ldots, |x_n|\}$。
 现在，存在 $N \in \mathbb{N}$，使得当 $k \geq N$ 时，……
 （本页在证明中途截断，证明剩余部分续于书页 457。）
 
+
+<!-- page 473: 书页 457, §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限） -->
+
+> <span style="color:#7f8c8d;"> p 457 ｜ §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限）</span>
 
 <!-- ===== W11 ===== -->
 
@@ -1193,6 +1285,10 @@ $\square$
 
 <span style="color:#7f8c8d">*（本页其余部分为 §11.6 习题区，含习题 11.6.4–11.6.5，按约定跳过。）*</span>
 
+<!-- page 474: 书页 458, §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限） -->
+
+> <span style="color:#7f8c8d;"> p 458 ｜ §11.6 Limits of Functions from $\mathbb{R}^n \to \mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数极限）</span>
+
 # <span style="color:#c0392b;">书页 458 — §11.6 代数性质：定理 11.37、定理 11.38 与 §11.7 连续函数开端（定义 11.39）</span>
 
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 定义 11.39 与一元第 5 章的定义只差一个记号：绝对值 $|x-x_0|$ 换成范数 $\|x-x_0\|$，其余逐字相同。这个"只换范数"的动作正是本章的方法论宣言——凡是一元里只用绝对值本质（三角不等式）就能证的东西，升到 $\mathbb{R}^n$ 只需机械替换。紧接着教材指出"孤立点处函数自动连续"，值得单独想想：若 $x_0\in E$ 不是聚点，就存在 $\delta_0$ 使球 $B(x_0,\delta_0)$ 里没有 $E$ 的其他点，此时对任何 $\varepsilon$ 取 $\delta=\delta_0$ 即满足定义——这是空真（vacuously true）命题，与 CSAPP 里"对空输入任何行为都不算错误"的逻辑同构。连续性还有两个等价刻画：$\lim_{x\to x_0}f(x)=f(x_0)$（极限刻画，要求 $x_0$ 是聚点）与序列刻画（$x_k\to x_0 \Rightarrow f(x_k)\to f(x_0)$）。三句话描述同一件事——"$E$ 中靠近 $x_0$ 的点都被映到靠近 $f(x_0)$ 的点"——分别适合不同场景：$\varepsilon$-$\delta$ 用于理论、序列用于反证、邻域用于拓扑推广。
@@ -1270,6 +1366,10 @@ $\alpha \in \mathbb{R}$，且 $x_0$ 是 $E$ 的一个聚点（accumulation point
 使得对所有满足 $\|x - x_0\| < \delta$ 的 $x \in E$，
 都有 $\|f(x) - f(x_0)\| < \varepsilon$。</span>
 
+
+<!-- page 475: 书页 459, §11.7 Continuity of Functions from $\mathbb{R}^n$ to $\mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数的连续性） -->
+
+> <span style="color:#7f8c8d;"> p 459 ｜ §11.7 Continuity of Functions from $\mathbb{R}^n$ to $\mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数的连续性）</span>
 
 <!-- ===== W12 ===== -->
 
@@ -1371,10 +1471,18 @@ f(x, y) = \frac{2xy}{x^2 + y^2}, \qquad f(0, 0) = 0.
 
 （本页末尾的记号 $J$ 为原书的排版符号。）
 
+<!-- page 476: 书页 460, §11.7 Continuity of Functions from $\mathbb{R}^n$ to $\mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数的连续性）, Problems -->
+
+> <span style="color:#7f8c8d;"> p 460 ｜ §11.7 Continuity of Functions from $\mathbb{R}^n$ to $\mathbb{R}^m$（从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数的连续性）, Problems</span>
+
 # <span style="color:#c0392b;">书页 460 — §11.7 习题区</span>
 
 <span style="color:#7f8c8d">*（本页为 §11.7 习题区，含习题 11.7.1–11.7.13，按约定跳过。其中 11.7.1 要求证明各连续性定义等价，11.7.3 要求证明定理 11.41，11.7.13 辨析"逐变量连续则连续"这一错误命题的证明。）*</span>
 
+
+<!-- page 477: 书页 461, §11.8 Compact Sets in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的紧致集） -->
+
+> <span style="color:#7f8c8d;"> p 461 ｜ §11.8 Compact Sets in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的紧致集）</span>
 
 <!-- ===== W13 ===== -->
 
@@ -1448,6 +1556,10 @@ $\{x_k\}$ 有一个收敛的子序列 $\{x_{k_j}\}$。
 使得对所有 $k \in \mathbb{N}$ 都有 $\|x_k\| \geq k$。
 
 这个序列没有收敛的子序列，故 $E$ 必有界。$\square$
+
+<!-- page 478: 书页 462, §11.8 Compact Sets in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的紧致集） -->
+
+> <span style="color:#7f8c8d;"> p 462 ｜ §11.8 Compact Sets in $\mathbb{R}^n$（$\mathbb{R}^n$ 中的紧致集）</span>
 
 # <span style="color:#c0392b;">书页 462 — 推论 11.45、§11.9 紧致集上的连续函数：定理 11.46、推论 11.47 及其证明</span>
 
@@ -1536,6 +1648,10 @@ $\{x_{k_j}\}$，它收敛到某点 $x_0 \in E$。
 数 $d$ 就是 $f$ 在 $E$ 上的绝对最大值。$\square$
 
 
+<!-- page 479: 书页 463, §11.10 Additional Remarks（补充注记） -->
+
+> <span style="color:#7f8c8d;"> p 463 ｜ §11.10 Additional Remarks（补充注记）</span>
+
 <!-- ===== W14 ===== -->
 
 # <span style="color:#c0392b;">书页 463 — §11.9 收尾：一致连续（定义 11.48、定理 11.49）＋ §11.10 补充注记开篇</span>
@@ -1586,6 +1702,10 @@ $\{x_{k_j}\}$，它收敛到某点 $x_0 \in E$。
 在本小节中，我们提到一些条目（items），
 
 它们在下一章中不会被用到，但或许值得读者关注。
+
+<!-- page 480: 书页 464, §11.10 Additional Remarks（补充注记） -->
+
+> <span style="color:#7f8c8d;"> p 464 ｜ §11.10 Additional Remarks（补充注记）</span>
 
 # <span style="color:#c0392b;">书页 464 — §11.10 补充注记（续）：$\mathbb{R}^n$ 中的开集与闭集、四色问题、叉积</span>
 
@@ -1686,6 +1806,10 @@ x \times y = (x_2 y_3 - x_3 y_2, \ x_3 y_1 - x_1 y_3, \ x_1 y_2 - x_2 y_1).
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 叉积的历史是数学史上最著名的"灵感时刻"之一：1843 年 10 月 16 日，Hamilton 在都柏林散步至皇家运河上的 Brougham 桥时突然悟出四元数，当场把公式 $i^2=j^2=k^2=ijk=-1$ 刻在桥石上——叉积正是从四元数乘积的"向量部分"剥离出来的（两个纯四元数 $[0,u]$、$[0,v]$ 相乘得 $[-u\cdot v,\ u\times v]$，点积与叉积同时出现）。1880 年代 Gibbs 与 Heaviside 分别从四元数中提取出独立的"向量分析"，Wilson 1901 年的教材定型了今天的记法，从此点积+叉积成为物理与工程的标准工具。Strang 视角下叉积是"行列式的几何化"：$\|x\times y\|$ 恰是以 $x,y$ 为邻边的平行四边形面积，而 $x\times y$ 的三个分量分别是对应坐标平面上的 $2\times2$ 符号行列式（删去某坐标后）。教材只说"垂直于平面"，你可以自己验证 $x\cdot(x\times y)=y\cdot(x\times y)=0$——这正是 Strang 里"向量正交"的代数检验。注意叉积本质上只在 $\mathbb{R}^3$ 存在（除 $\mathbb{R}^0$、$\mathbb{R}^1$ 与源于八元数的 $\mathbb{R}^7$ 特例外，高维不再有类似的叉积，通常的推广是外积），这是它最容易被忽视的"维度怪癖"，也是它和点积最大的不对称之处。
 
 
+<!-- page 481: 书页 465, §11.10 Additional Remarks（补充注记） -->
+
+> <span style="color:#7f8c8d;"> p 465 ｜ §11.10 Additional Remarks（补充注记）</span>
+
 <!-- ===== W15 ===== -->
 
 # 第465页 · §11.10——连通性（Connectedness）与页顶叉积补充说明
@@ -1728,6 +1852,10 @@ A = \{\,(x,y) : x^2 \leq y \leq 2x^2\,\}
 
 ---
 
+<!-- page 482: 书页 466, §— Notes（注释 262–274） -->
+
+> <span style="color:#7f8c8d;"> p 466 ｜ §— Notes（注释 262–274）</span>
+
 # 第466页 · Notes（注释 262–274）
 
 <span style="color:#2471a3;">**[note]**</span> **注释（Notes）** ▸ 本页为作者对前文各习题（Exercise）的提示性注释（hints），编号自 262 至 274，逐条给出解题线索或进一步说明。另含习题 11.10.8（验证叉积 $x \times y$ 的正交性等性质）的跳过标注。
@@ -1768,6 +1896,10 @@ A_k = \{(0,0)\} \cup \{(1,0)\} \cup \Big\{\,(x,y) : 0 < y < \tfrac{1}{k}\,\Big\}
 ---
 <span style="color:#7f8c8d">▸ 本页（bp466）为习题提示性注释页，逐条按 Note 翻译如上。bp465 之 §11.10 正文与定义 11.50 均已完整翻译，习题区按约定跳过。</span>
 
+
+<!-- page 483: 书页 467, §12.1 Introduction（引言） -->
+
+> <span style="color:#7f8c8d;"> p 467 ｜ §12.1 Introduction（引言）</span>
 
 <!-- ===== W16 ===== -->
 
@@ -1827,6 +1959,10 @@ A_k = \{(0,0)\} \cup \{(1,0)\} \cup \Big\{\,(x,y) : 0 < y < \tfrac{1}{k}\,\Big\}
 
 ---
 
+<!-- page 484: 书页 468, §12.1 Introduction（引言） -->
+
+> <span style="color:#7f8c8d;"> p 468 ｜ §12.1 Introduction（引言）</span>
+
 <span style="color:#2471a3;">**[figure]**</span> 图 12.1（Figure 12.1）　对于函数 $f(x, y) = \tfrac{1}{3}\sqrt{\,36 - 4x^2 - y^2\,}$ 在点 $\left(1,\,3,\,\tfrac{\sqrt{23}}{3}\right)$ 处的切线（Tangent lines）。（图中 $x$、$y$、$z$ 轴如图所示。）
 
 <span style="color:#2471a3;">**[example]**</span> 例 12.1（Example 12.1）：设 $f(x, y) = \big(\sqrt{36 - 4x^2 - y^2}\big)/3$。
@@ -1881,6 +2017,10 @@ $f$ 的偏导数为
 
 
 <!-- ===== W17 ===== -->
+
+<!-- page 485: 书页 469, §12.2 Partial and Directional Derivatives（偏导数与方向导数） -->
+
+> <span style="color:#7f8c8d;"> p 469 ｜ §12.2 Partial and Directional Derivatives（偏导数与方向导数）</span>
 
 # <span style="color:#c0392b;">书页 469 — §12.2 开篇：偏导数（Partial Derivatives）的定义与记号、二阶偏导数</span>
 
@@ -1964,6 +2104,10 @@ f_i(x) = \lim_{h \to 0} \frac{f(x_1, \ldots, x_i + h, \ldots, x_n) - f(x_1, \ldo
 
 并要从记号中辨别出到底哪一个导数先被求（performed first）。
 
+<!-- page 486: 书页 470, §12.2 Partial and Directional Derivatives（偏导数与方向导数） -->
+
+> <span style="color:#7f8c8d;"> p 470 ｜ §12.2 Partial and Directional Derivatives（偏导数与方向导数）</span>
+
 # <span style="color:#c0392b;">书页 470 — §12.2 续：二阶偏导记号 $f_{12}$、高阶偏导（Higher-Order Partial Derivatives）</span>
 
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 这里有一个必须绕开的记号陷阱：$f_{12}$ 表示 $(f_1)_2$——先对 $x$ 再对 $y$；按 TBB 约定，它对应的分数记号是 $\frac{\partial^2 f}{\partial y\,\partial x}$，其中求导从右往左复合。于是同一操作在两种记号里书写方向相反：$f_{12}$ 从左往右读，分数记号从右往左读。TBB 花两页强调"看清哪个导先求"，因为不同教材的约定可能相反（有的把 $\frac{\partial^2 f}{\partial x\,\partial y}$ 定义为 $(f_x)_y$）。这就像 CSAPP 里大端/小端存储：字节序列相同、解释顺序相反，跨平台读代码前必须先确认约定。用 6.042J 的组合语言说：$n$ 元函数 $k$ 阶偏导最多 $n^k$ 个（从 $n$ 个坐标有放回取 $k$ 次），因为每次求导都独立地"任选一个坐标"，例如 $f_{221}$ 就是"先两次 $y$ 再一次 $x$"的有序序列。规则一句话：用哪套记号都行，但自己写 $\frac{\partial^2 f}{\partial x\,\partial y}$ 时必须明确它是 $(f_x)_y$ 还是 $(f_y)_x$——这正是例 12.4 混合偏导不等问题的伏笔。
@@ -2025,6 +2169,10 @@ f_i(x) = \lim_{h \to 0} \frac{f(x_1, \ldots, x_i + h, \ldots, x_n) - f(x_1, \ldo
 <span style="color:#7f8c8d">*（本页其余部分为 §12.2 习题区，含习题 12.2.1–12.2.3，按约定跳过。）*</span>
 
 
+<!-- page 487: 书页 471, §12.2 Partial and Directional Derivatives（偏导数与方向导数） -->
+
+> <span style="color:#7f8c8d;"> p 471 ｜ §12.2 Partial and Directional Derivatives（偏导数与方向导数）</span>
+
 <!-- ===== W18 ===== -->
 
 # §12.2 Partial and Directional Derivatives（偏导数与方向导数）
@@ -2060,6 +2208,10 @@ D_u f(x_0, y_0) = \lim_{t \to 0}
 - 即有 $f_1 = D_{(1,0)}$ 与 $f_2 = D_{(0,1)}$。
 
 ---
+
+<!-- page 488: 书页 472, §12.2 Partial and Directional Derivatives（偏导数与方向导数） -->
+
+> <span style="color:#7f8c8d;"> p 472 ｜ §12.2 Partial and Directional Derivatives（偏导数与方向导数）</span>
 
 # §12.2（续）Differentiation on $\mathbb{R}^n$（$\mathbb{R}^n$ 上的微分）
 
@@ -2101,6 +2253,10 @@ D_u f = (f_1, f_2) \cdot (u_1, u_2) = f_1 u_1 + f_2 u_2.
 
 
 <!-- ===== W19 ===== -->
+
+<!-- page 489: 书页 473, §12.2 Partial and Directional Derivatives（偏导数与方向导数） -->
+
+> <span style="color:#7f8c8d;"> p 473 ｜ §12.2 Partial and Directional Derivatives（偏导数与方向导数）</span>
 
 # <span style="color:#c0392b;">书页 473 — §12.2 续：交叉偏导（Cross Partials）与 Example 12.4</span>
 
@@ -2169,6 +2325,10 @@ f_{21}(0, 0) = \lim_{h \to 0} \frac{f_2(h, 0) - f_2(0, 0)}{h} = \lim_{h \to 0} \
 
 ---
 
+<!-- page 490: 书页 474, §12.2 Partial and Directional Derivatives（偏导数与方向导数） -->
+
+> <span style="color:#7f8c8d;"> p 474 ｜ §12.2 Partial and Directional Derivatives（偏导数与方向导数）</span>
+
 # <span style="color:#c0392b;">书页 474 — §12.2 续：混合偏导不等的原因与 Theorem 12.5</span>
 
 <span style="color:#2471a3;">**[section]**</span> §12.2（续）$\mathbb{R}^n$ 上的微分（Differentiation on $\mathbb{R}^n$）。
@@ -2233,6 +2393,10 @@ D_{hk} = f_{12}(\xi, \zeta)\, hk,
 
 ><span style="color:#7f8c8d">*（本页原文止于证明中段，证明在下一页继续。）*</span>
 
+
+<!-- page 491: 书页 475, §12.2 Partial and Directional Derivatives（偏导数与方向导数） -->
+
+> <span style="color:#7f8c8d;"> p 475 ｜ §12.2 Partial and Directional Derivatives（偏导数与方向导数）</span>
 
 <!-- ===== W20 ===== -->
 
@@ -2312,6 +2476,10 @@ $^1$ 此处"可微"指 §12.4 中稍后定义的意义。
 
 ---
 
+<!-- page 492: 书页 476, §12.2 Partial and Directional Derivatives（偏导数与方向导数） -->
+
+> <span style="color:#7f8c8d;"> p 476 ｜ §12.2 Partial and Directional Derivatives（偏导数与方向导数）</span>
+
 # §12.2（续）Differentiation on $\mathbb{R}^n$（$\mathbb{R}^n$ 上的微分）
 
 ><span style="color:#7f8c8d">*（本页上半部为 §12.2 收尾：定理 12.7 把定理 12.5 推广到 n 元函数；随后为 §12.2 习题区，按约定跳过；下半部进入 §12.3 含参变量积分。）*</span>
@@ -2361,6 +2529,10 @@ R = \{ (x, y) \in \mathbb{R}^2 : a \le x \le b,\ c \le y \le d \}
 F(y) = \int_a^b f(x, y)\,dx .\tag{13}
 ```
 
+
+<!-- page 493: 书页 477, §12.3 Integrals Depending on a Parameter（含参变量积分） -->
+
+> <span style="color:#7f8c8d;"> p 477 ｜ §12.3 Integrals Depending on a Parameter（含参变量积分）</span>
 
 <!-- ===== W21 ===== -->
 
@@ -2430,6 +2602,10 @@ F'(y) = \int_a^b \frac{\partial}{\partial y} f(x, y)\, dx.
 
 ---
 
+<!-- page 494: 书页 478, §12.3 Integrals Depending on a Parameter（含参变量积分） -->
+
+> <span style="color:#7f8c8d;"> p 478 ｜ §12.3 Integrals Depending on a Parameter（含参变量积分）</span>
+
 ><span style="color:#7f8c8d">*（本页为书页 478；定理 12.9 的陈述跨页至此页顶部收尾，以下直接进入其证明。）*</span>
 
 <span style="color:#2471a3;">**[proof]**</span><span style="color:#c0392b;">**证明（定理 12.9）**</span>
@@ -2483,6 +2659,10 @@ F'(y) = \int_a^b x \cos(xy)\, dx.
 ```
 - 我们不过是"穿过"（through）积分号求导罢了。$\blacksquare$
 
+
+<!-- page 495: 书页 479, §12.3 Integrals Depending on a Parameter（含参变量积分） -->
+
+> <span style="color:#7f8c8d;"> p 479 ｜ §12.3 Integrals Depending on a Parameter（含参变量积分）</span>
 
 <!-- ===== W22 ===== -->
 
@@ -2578,6 +2758,10 @@ u = y^2, \qquad v = y, \qquad G(u, v) = \int_0^u v x^3\, dx.
 
 这与我们先求积分 (19)、再对结果求导所得的结论完全一致。
 
+<!-- page 496: 书页 480, §12.3 Integrals Depending on a Parameter（含参变量积分） -->
+
+> <span style="color:#7f8c8d;"> p 480 ｜ §12.3 Integrals Depending on a Parameter（含参变量积分）</span>
+
 # <span style="color:#c0392b;">书页 480 — §12.3 收尾 + §12.4 可微函数（Differentiable Functions）开篇</span>
 
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> §12.4 开篇是一个"设计决策"现场：为什么不能把"每个变量都有有限偏导"定义为可微？答案在前面的例 11.42：那个函数在原点两个偏导都是 0，却不连续、更不可微。第一性原理：可微性的本质不是"每条坐标方向都能求导"，而是"存在一个线性映射同时拟合所有方向"——偏导数只是这个线性映射沿坐标方向的"采样值"，正如 Strang 里矩阵的一行或一列代表不了整个矩阵。所以教材不直接下定义，而是先退回一元情形，看清"切线比连续性给出更好的逼近"这个核心（(20) 与 (22) 的对比），再把"误差是 $o(|x-x_0|)$ 的线性逼近"翻译成多元语言。这是构建主义的写法：定义不是天降的公理，是从"我们需要什么样的逼近"倒推出来的需求。这也解释了为什么下一节要从 $L(x)=a_0x+a_1$ 这样最简单的仿射函数开始——切平面就是"所有过点且仿射的平面"里最贴合的那个。
@@ -2622,6 +2806,10 @@ u = y^2, \qquad v = y, \qquad G(u, v) = \int_0^u v x^3\, dx.
 
 
 <!-- ===== W23 ===== -->
+
+<!-- page 497: 书页 481, §12.4 Differentiable Functions（可微函数） -->
+
+> <span style="color:#7f8c8d;"> p 481 ｜ §12.4 Differentiable Functions（可微函数）</span>
 
 <!-- ===== 书页 481 ===== -->
 
@@ -2702,6 +2890,10 @@ f(x_0 + h) - f(x_0) = f'(x_0)h + \varepsilon h, \tag{23}
 我们希望表达这样的条件：与方程 $z = f(x, y)$ 对应的曲面在 $(x_0, y_0)$ 处有一个切平面（tangent plane）。
 
 于是切平面 $T$ 取代了单变量函数情形中的切线。
+
+<!-- page 498: 书页 482, §12.4 Differentiable Functions（可微函数） -->
+
+> <span style="color:#7f8c8d;"> p 482 ｜ §12.4 Differentiable Functions（可微函数）</span>
 
 <!-- ===== 书页 482 ===== -->
 
@@ -2788,6 +2980,10 @@ f(x_0 + h, y_0 + k) - f(x_0, y_0) = f_1(x_0, y_0)h + f_2(x_0, y_0)k + \varepsilo
 
 ---
 
+<!-- page 499: 书页 483, §12.4 Differentiable Functions（可微函数） -->
+
+> <span style="color:#7f8c8d;"> p 483 ｜ §12.4 Differentiable Functions（可微函数）</span>
+
 ## 第 483 页（书页 483 · §12.4 可微函数 Differentiable Functions）
 
 <span style="color:#2471a3;">**[figure]**</span> **图 12.3**：函数 $f(x, y) = \frac{1}{3}\sqrt{36 - 4x^2 - y^2}$ 在点 $\left(1, 3, \frac{\sqrt{23}}{3}\right)$ 处的 tangent plane（切平面）。
@@ -2853,6 +3049,10 @@ $\square$
 这显然是把我们刚刚针对二元函数情形给出的 Definition 12.13（定义 12.13）加以直接推广。
 
 ---
+
+<!-- page 500: 书页 484, §12.4 Differentiable Functions（可微函数） -->
+
+> <span style="color:#7f8c8d;"> p 484 ｜ §12.4 Differentiable Functions（可微函数）</span>
 
 ## 第 484 页（书页 484 · 第 12 章 在 $\mathbb{R}^n$ 上的微分 Differentiation on $\mathbb{R}^n$）
 

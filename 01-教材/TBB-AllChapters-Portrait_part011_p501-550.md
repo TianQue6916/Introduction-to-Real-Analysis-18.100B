@@ -1,5 +1,9 @@
 <span style="color:#7f8c8d">书页 485 · §12.4 Differentiable Functions（可微函数）</span>
 
+<!-- page 501: 书页 485, §12.4 Differentiable Functions（可微函数）, Problems -->
+> <span style="color:#7f8c8d;"> p 485 ｜ §12.4 Differentiable Functions（可微函数）, Problems</span>
+
+
 
 ---
 
@@ -52,6 +56,10 @@ f(x_1+h_1,\ldots,x_n+h_n)-f(x_1,\ldots,x_n)=L(h_1,\ldots,h_n)+\varepsilon\sqrt{h
 
 <span style="color:#7f8c8d">书页 486 · §12.4 Differentiable Functions（可微函数）</span>
 
+<!-- page 502: 书页 486, §12.4 Differentiable Functions（可微函数） -->
+> <span style="color:#7f8c8d;"> p 486 ｜ §12.4 Differentiable Functions（可微函数）</span>
+
+
 
 ---
 
@@ -96,6 +104,10 @@ f(x_0+h,y_0+k)-f(x_0,y_0)=f_1(x_0,y_0)h+f_2(x_0,y_0)k+\varepsilon(|h|+|k|),
 # 12.4.4 方向导数（Directional Derivatives）
 
 在例 12.15（Example 12.15）中我们看到，函数 $f(x,y)=\sqrt{|xy|}$ 在 $(0,0)$ 处的偏导数均为 0，却并不可微。我们在某一方向上找出了问题所在：该函数在这个方向上没有方向导数（directional derivative）（习题 12.4.11）。接下来我们将看到：可微函数在一切方向上都有方向导数，而且，更进一步地，所有的方向导数都可借助一个简单的公式由偏导数计算出来。<span style="color:#7f8c8d">书页 487 · §12.4 Differentiable Functions（可微函数）</span>
+
+<!-- page 503: 书页 487, §12.4 Differentiable Functions（可微函数） -->
+> <span style="color:#7f8c8d;"> p 487 ｜ §12.4 Differentiable Functions（可微函数）</span>
+
 
 
 ---
@@ -167,6 +179,10 @@ D_{\mathbf{u}}f(x_0,y_0)=(\nabla f(x_0,y_0))\cdot\mathbf{u}=\|\nabla f(x_0,y_0)\
 
 <span style="color:#7f8c8d">书页 488 · §12.4 Differentiable Functions（可微函数）</span>
 
+<!-- page 504: 书页 488, §12.4 Differentiable Functions（可微函数） -->
+> <span style="color:#7f8c8d;"> p 488 ｜ §12.4 Differentiable Functions（可微函数）</span>
+
+
 参考起见，我们将此陈述为一个定理，针对多变量函数来表达。
 
 ## 定理 12.19 <span style="color:#2471a3">[theorem]</span>
@@ -199,6 +215,10 @@ D_{\mathbf{u}}f(x_0,y_0)=(\nabla f(x_0,y_0))\cdot\mathbf{u}=\|\nabla f(x_0,y_0)\
 
 <span style="color:#7f8c8d">书页 489 · §12.4 Differentiable Functions（可微函数）</span>
 
+<!-- page 505: 书页 489, §12.4 Differentiable Functions（可微函数） -->
+> <span style="color:#7f8c8d;"> p 489 ｜ §12.4 Differentiable Functions（可微函数）</span>
+
+
 最后，在集合 $\{(x,y):|y|\lt x^{2}\}$ 上，我们以任意能使 $f$ 在 $\mathbb{R}^{2}$ 上连续（continuous）的方式定义 $f$。例如，$f$ 可以在每一条竖直片段上取线性函数（linear），该片段的两个端点分别取自抛物线 $y=x^{2}$ 或 $y=-x^{2}$ 上的点与 $x$ 轴上的点，且在抛物线上取值为 0、在 $x$ 轴上取值为 $x$。图 12.5 对此作了说明。
 
 > <span style="color:#7f8c8d;">TBB §12.4, p.489</span>
@@ -218,6 +238,10 @@ D_{\mathbf{u}} f(0,0)=f_1(0,0)u_1+f_2(0,0)u_2=1\cdot u_1+0\cdot u_2=u_1 .
 例 12.20 同时也表明：若我们去掉 $f$ 可微这一要求，定理 12.18 便不再成立。在去掉该假设之后，方向导数未必总能由公式 (29) 计算得出。（但参见习题 12.4.15。）
 
 <span style="color:#7f8c8d">书页 490 · §12.4.6 Sufficient Conditions for Differentiability</span>
+
+<!-- page 506: 书页 490, §12.4 Differentiable Functions（可微函数） -->
+> <span style="color:#7f8c8d;"> p 490 ｜ §12.4 Differentiable Functions（可微函数）</span>
+
 
 
 ---
@@ -252,6 +276,10 @@ f(x_0+h,\,y_0+k)-f(x_0,y_0)={}&\big[f(x_0+h,\,y_0+k)-f(x_0,y_0+k)\big]\\
 &+\big[f(x_0,y_0+k)-f(x_0,y_0)\big].\tag{32}
 \end{aligned}
 ```<span style="color:#7f8c8d">书页 491 · §12.4 Differentiable Functions（可微函数）</span>
+
+<!-- page 507: 书页 491, §12.4 Differentiable Functions（可微函数） -->
+> <span style="color:#7f8c8d;"> p 491 ｜ §12.4 Differentiable Functions（可微函数）</span>
+
 
 > <span style="color:#7f8c8d;">TBB §12.4, p.491 —— 定理 12.21 证明收尾（中值定理法）</span>
 
@@ -304,6 +332,10 @@ f(x_0+h,y_0+k)-f(x_0,y_0)=f_1(x_0,y_0)\,h+f_2(x_0,y_0)\,k+(\varepsilon_1 h+\vare
 
 <span style="color:#7f8c8d">书页 492 · §12.4.7 The Differential（全微分）</span>
 
+<!-- page 508: 书页 492, §12.4 Differentiable Functions（可微函数） -->
+> <span style="color:#7f8c8d;"> p 492 ｜ §12.4 Differentiable Functions（可微函数）</span>
+
+
 
 ---
 
@@ -335,6 +367,10 @@ df=f_1\,dx+f_2\,dy \quad\text{或}\quad dz=\frac{\partial z}{\partial x}\,dx+\fr
 **[definition]** 定义 12.22：设 $f$ 在点 $(x,y)$ 处可微。由下式 $df(x,y,dx,dy)=f_1(x,y)\,dx+f_2(x,y)\,dy$
 所定义的函数 $df$ 称为 $f$ 在 $(x,y)$ 处的全微分（total differential / differential）。
 > <span style="color:#7f8c8d;">TBB §12.4, p.492</span><span style="color:#7f8c8d">书页 493 · §12.4 Differentiable Functions（可微函数）</span>
+
+<!-- page 509: 书页 493, §12.4 Differentiable Functions（可微函数） -->
+> <span style="color:#7f8c8d;"> p 493 ｜ §12.4 Differentiable Functions（可微函数）</span>
+
 
 我们来看一个简单例子以说明上述概念。
 
@@ -409,6 +445,10 @@ d(uv)=\left(u\frac{\partial v}{\partial x_1}+v\frac{\partial u}{\partial x_1}\ri
 
 <span style="color:#7f8c8d">书页 494 · §12.4 Differentiable Functions（可微函数）</span>
 
+<!-- page 510: 书页 494, §12.4 Differentiable Functions（可微函数） -->
+> <span style="color:#7f8c8d;"> p 494 ｜ §12.4 Differentiable Functions（可微函数）</span>
+
+
 **例 12.25** [example]:
 > <span style="color:#7f8c8d;">TBB §12.4, p.494</span>
 
@@ -432,6 +472,10 @@ d(e^u)=\frac{\partial e^u}{\partial x_1}\,dx_1 + \cdots + \frac{\partial e^u}{\p
 本页随后列出习题（Exercises）12.4.19、12.4.20、12.4.21：分别是在例 12.23 中当 $\Delta x=0.001$、$\Delta y=0.002$ 时计算 $\Delta f$ 与 $df$ 并比较其误差；验证 (41) 中关于 $d(u+v)$ 与 $d(u/v)$ 的公式；以及证明当 $u,v$ 在 $(x_0,y_0)\in\mathbb{R}^2$ 处可微时，它们的和、积与商（商还需 $v(x_0,y_0)\neq 0$）也可微。因未被正文直接引用，按约定此处略去详细翻译。
 
 书页 494 末尾进入了下一节 12.5 链式法则（Chain Rules）的引言部分，属于后续翻译内容，此处不再展开。<span style="color:#7f8c8d">书页 495 · §12.5 Chain Rules（链式法则）</span>
+
+<!-- page 511: 书页 495, §12.5 Chain Rules（链式法则） -->
+> <span style="color:#7f8c8d;"> p 495 ｜ §12.5 Chain Rules（链式法则）</span>
+
 
 ---
 
@@ -510,6 +554,10 @@ G'(t) = \frac{dz}{dt} = \frac{\partial z}{\partial x}\frac{dx}{dt} + \frac{\part
 
 <span style="color:#7f8c8d">书页 496 · §12.5 Chain Rules（链式法则）</span>
 
+<!-- page 512: 书页 496, §12.5 Chain Rules（链式法则） -->
+> <span style="color:#7f8c8d;"> p 496 ｜ §12.5 Chain Rules（链式法则）</span>
+
+
 
 ---
 
@@ -578,6 +626,10 @@ $\blacksquare$
 
 当然，还有大量其他链条（chains）是可能的。<span style="color:#7f8c8d">书页 497 · §12.5 Chain Rules（链式法则）</span>
 
+<!-- page 513: 书页 497, §12.5 Chain Rules（链式法则） -->
+> <span style="color:#7f8c8d;"> p 497 ｜ §12.5 Chain Rules（链式法则）</span>
+
+
 > <span style="color:#7f8c8d;">TBB §12.5, p.497 —— 例 12.32 的链式法则 schema 与 12.5.2 非形式证明之引入</span>
 
 **[example]** 例 12.32：考虑一个由若干变量构成的依赖图（dependency schema / path schema）：四个源变量 $r,\,s,\,t,\,u$ 经由中间变量 $x,\,y$ 汇集到终极变量 $z$。具体而言，各条“路径”为 $r\to x\to z$、$s\to x\to z$ 与 $s\to y\to z$，以及 $u\to t\to y\to z$。也就是说：$r$ 只通向 $x$；$s$ 同时分叉通向 $x$ 与 $y$；而 $u$ 先通向 $t$，再由 $t$ 通向 $y$；最终 $x$ 与 $y$ 二者都通向 $z$。
@@ -603,6 +655,10 @@ t\;\longrightarrow\; y\;\longrightarrow\; z .
 ```
 
 <span style="color:#7f8c8d">书页 498 · §12.5.2 链式法则的非形式证明（续）</span>
+
+<!-- page 514: 书页 498, §12.5 Chain Rules（链式法则） -->
+> <span style="color:#7f8c8d;"> p 498 ｜ §12.5 Chain Rules（链式法则）</span>
+
 
 > <span style="color:#7f8c8d;">TBB §12.5, p.498 —— 例 12.30 的链式法则（非形式证明）</span>
 
@@ -646,6 +702,10 @@ t\;\longrightarrow\; y\;\longrightarrow\; z .
 ```math
 \frac{\partial z}{\partial x}\frac{\partial x}{\partial s}\quad\text{“看起来像”}\quad\frac{\partial z}{\partial s}.
 ```<span style="color:#7f8c8d">书页 499 · §12.5 Chain Rules（链式法则）</span>
+
+<!-- page 515: 书页 499, §12.5 Chain Rules（链式法则） -->
+> <span style="color:#7f8c8d;"> p 499 ｜ §12.5 Chain Rules（链式法则）</span>
+
 
 
 ---
@@ -700,6 +760,10 @@ t \rightarrow y \rightarrow z
 
 <span style="color:#7f8c8d">书页 500 · §12.5 Exercises（习题）</span>
 
+<!-- page 516: 书页 500, §12.5 Chain Rules（链式法则）, Problems -->
+> <span style="color:#7f8c8d;"> p 500 ｜ §12.5 Chain Rules（链式法则）, Problems</span>
+
+
 > <span style="color:#7f8c8d;">TBB §12.5, p.500 —— 习题区 12.5.6–12.5.8 与 §12.5.4 链式法则的严格证明引言</span>
 
 **[example]** 习题 12.5.6：设 $z=f(x,y)$ 且 $y=e^x$。由链式法则
@@ -744,6 +808,10 @@ t \rightarrow y \rightarrow z
 \end{array}
 ```
 现在我们给出这条链式法则的严格（precise）陈述与证明，它可作为如何推广到一般情形的范本。<span style="color:#7f8c8d">书页 501 · §12.5 Chain Rules（链式法则）</span>
+
+<!-- page 517: 书页 501, §12.5 Chain Rules（链式法则） -->
+> <span style="color:#7f8c8d;"> p 501 ｜ §12.5 Chain Rules（链式法则）</span>
+
 
 **[theorem]** 定理 12.34：设 $f$ 与 $g$ 是定义在 $t_0 \in \mathbb{R}$ 的一个邻域（neighborhood）上的实值函数（real-valued functions）。假定 $f$ 与 $g$ 都在 $t_0$ 处可微（differentiable）。设 $F$ 是定义在 $(x_0,y_0)\in\mathbb{R}^2$ 的一个邻域上的实值函数，其中 $x_0=f(t_0)$ 且 $y_0=g(t_0)$。假定 $F$ 在 $(x_0,y_0)$ 处可微。令 $G(t)=F(f(t),\,g(t))$。则 $G$ 在 $t_0$ 处可微，且
 ```math
@@ -794,6 +862,10 @@ $(52)$ 中最后一项是两个量的乘积。第一个量是 $\varepsilon(x,y)$
 ```
 
 <span style="color:#7f8c8d">书页 502 · §12.5 Chain Rules（链式法则）</span>
+
+<!-- page 518: 书页 502, §12.5 Chain Rules（链式法则） -->
+> <span style="color:#7f8c8d;"> p 502 ｜ §12.5 Chain Rules（链式法则）</span>
+
 
 
 ---
@@ -847,6 +919,10 @@ G'(t_0)=F(x_0+h,\,y_0+k)-F(x_0,y_0) . \tag{61}
 G'(t_0)=h\,F_1(x_0+t_0h,\,y_0+t_0k)+k\,F_2(x_0+t_0h,\,y_0+t_0k) . \tag{62}
 ```<span style="color:#7f8c8d">书页 503 · §12.5 Chain Rules（链式法则）</span>
 
+<!-- page 519: 书页 503, §12.5 Chain Rules（链式法则） -->
+> <span style="color:#7f8c8d;"> p 503 ｜ §12.5 Chain Rules（链式法则）</span>
+
+
 > <span style="color:#7f8c8d;">TBB §12.5, p.503 —— 定理 12.35 证明的收尾，与例 12.30 的链式示意图</span>
 
 将 (61) 与 (62) 结合，我们得到
@@ -879,6 +955,10 @@ G_2(s_0,t_0)=F_1(x_0,y_0)\,f_2(s_0,t_0)+F_2(x_0,y_0)\,g_2(s_0,t_0).
 3. 注意定理 12.34 与定理 12.36 两段证明在思路上彼此相似。
 
 <span style="color:#7f8c8d">书页 504 · §12.5.6 Proofs of Chain Rules (II)（链式法则的证明（二））</span>
+
+<!-- page 520: 书页 504, §12.5 Chain Rules（链式法则） -->
+> <span style="color:#7f8c8d;"> p 504 ｜ §12.5 Chain Rules（链式法则）</span>
+
 
 > <span style="color:#7f8c8d;">TBB §12.5, p.504 —— 定理 12.36 的证明与讨论</span>
 
@@ -917,6 +997,10 @@ G_1=F_1(x_0,y_0)\,f_1(s_0,t_0)+F_2(x_0,y_0)\,g_1(s_0,t_0).
 $\blacksquare$
 
 > 习题 12.5.11 要求证明链式法则 (63) 中的第二条；习题 12.5.12 要求补充 (66) 中 $\varepsilon(x,y)(\frac{|x-x_0|}{s-s_0}+\frac{|y-y_0|}{s-s_0})$ 这一项在 $s\to s_0$ 时趋于零的论证细节；习题 12.5.13 则要求对另一链式示意图陈述并证明相应的链式法则。这三题均为非必需的练习，此处跳过。<span style="color:#7f8c8d">书页 505 · §12.5 Chain Rules（链式法则）</span>
+
+<!-- page 521: 书页 505, §12.5 Chain Rules（链式法则） -->
+> <span style="color:#7f8c8d;"> p 505 ｜ §12.5 Chain Rules（链式法则）</span>
+
 
 
 ---
@@ -980,6 +1064,10 @@ t \rightarrow y \rightarrow z
 
 <span style="color:#7f8c8d">书页 506 · §12.5 Chain Rules（链式法则）</span>
 
+<!-- page 522: 书页 506, §12.5 Chain Rules（链式法则） -->
+> <span style="color:#7f8c8d;"> p 506 ｜ §12.5 Chain Rules（链式法则）</span>
+
+
 > <span style="color:#7f8c8d;">TBB §12.5, p.506 —— 混合偏导的代入重排得到公式 (74)，例 12.37、12.38（波动方程）</span>
 
 这最后一项表达式中含有两项尚需进一步展开，即 $\frac{d}{dt}\!\left(\frac{\partial z}{\partial x}\right)$ 与 $\frac{d}{dt}\!\left(\frac{\partial z}{\partial y}\right)$。现在 $\frac{\partial z}{\partial x}=F_1$、$\frac{\partial z}{\partial y}=F_2$，二者都是 $x$、$y$ 的函数。为求它们对 $t$ 的导数，我们注意到示意图 $(69)$ 再次适用，于是得到
@@ -1032,6 +1120,10 @@ t \rightarrow u \rightarrow z
 ```
 > <span style="color:#7f8c8d;">TBB §12.5, p.506</span><span style="color:#7f8c8d">书页 507 · §12.6 Implicit Function Theorems（隐函数定理）</span>
 
+<!-- page 523: 书页 507, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 507 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+
 于是合适的 chain rule（链式法则）变为 $f_1(x,t)=g_0(u)\frac{\partial u}{\partial x}=g_0(x+ct)$ 与 $f_2(x,t)=g_0(u)\frac{\partial u}{\partial t}=cg_0(x+ct)$。
 
 再次应用链式法则，我们得到 $f_{11}(x,t)=\frac{\partial}{\partial x}\left(g_0(x+ct)\right)=g_{00}(x+ct)$，以及 $f_{22}(x,t)=\frac{\partial}{\partial t}\left(cg_0(x+ct)\right)=c^2 g_{00}(x+ct)$。
@@ -1057,6 +1149,10 @@ t \rightarrow u \rightarrow z
 一个例子就足以唤起这些想法。
 
 <span style="color:#7f8c8d">书页 508 · §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+<!-- page 524: 书页 508, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 508 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
 
 
 ---
@@ -1107,6 +1203,10 @@ t \rightarrow u \rightarrow z
 > <span style="color:#7f8c8d;">TBB §12.6, p.508</span>
 
 注意该结论的 local（局部）性质：我们并不宣称存在全局解。<span style="color:#7f8c8d">书页 509 · §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+<!-- page 525: 书页 509, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 509 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
 
 
 ---
@@ -1195,6 +1295,10 @@ c<\varphi(x)<d.\qquad(81)
 
 <span style="color:#7f8c8d">书页 510 · §12.6 Implicit Function Theorems（隐函数定理）</span>
 
+<!-- page 526: 书页 510, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 510 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+
 
 ---
 
@@ -1247,6 +1351,10 @@ F_1(\xi,\eta)h+F_2(\xi,\eta)\big[\varphi(x+h)-\varphi(x)\big]=0.
 若 $(x_0,y_0)=(4,2)$，则所得函数为 $\varphi(x)=\sqrt{x}$，且 $\varphi'(x)=1/(2y)$。
 
 在此情形，区间 $I_0$ 可取为任意包含 $x_0=4$ 但不包含 $0$ 的区间。$\blacksquare$<span style="color:#7f8c8d">书页 511 · §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+<!-- page 527: 书页 511, §12.6 Implicit Function Theorems（隐函数定理）, Problems -->
+> <span style="color:#7f8c8d;"> p 511 ｜ §12.6 Implicit Function Theorems（隐函数定理）, Problems</span>
+
 
 
 ---
@@ -1313,6 +1421,10 @@ F(x_1, \ldots, x_n, \varphi(x_1, \ldots, x_n)) = 0
 
 <span style="color:#7f8c8d">书页 512 · §12.6 Implicit Function Theorems（隐函数定理）</span>
 
+<!-- page 528: 书页 512, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 512 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+
 对所有 $(x_1, \ldots, x_n) \in I_0$ 成立。此外，函数 $\varphi$ 关于每个变量 $(x_1, \ldots, x_n)$ 都具有连续偏导数，并且对每个 $i = 1, \ldots, n$ 以及对所有 $(x_1, \ldots, x_n) \subset I_0$，有
 ```math
 \varphi_i(x_1, \ldots, x_n) = -\frac{F_i(x_1, \ldots, x_n, z)}{F_{n+1}(x_1, \ldots, x_n, z)}. \tag{85}
@@ -1354,6 +1466,10 @@ J_1 = [z_1 - c_1, z_1 + c_1]
 ```
 
 <span style="color:#7f8c8d">书页 513 · §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+<!-- page 529: 书页 513, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 513 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
 
 > <span style="color:#7f8c8d;">TBB §12.6, p.513</span>
 
@@ -1433,6 +1549,10 @@ F(x,y,\varphi(x,y))=0.
 
 <span style="color:#7f8c8d">书页 514 · §12.6 Implicit Function Theorems（隐函数定理）</span>
 
+<!-- page 530: 书页 514, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 514 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+
 > <span style="color:#7f8c8d;">TBB §12.6, p.514</span>
 
 或等价地，
@@ -1487,6 +1607,10 @@ x = r\cos\theta,\qquad y = r\sin\theta
 第二种诠释只是给出 $r$、$\theta$ 关于 $x$、$y$ 的一个显式表示。
 
 第三种诠释则给出 $F$ 的一个 inverse function（反函数）：一个使得 $G(x,y)=(r,\theta)$ 的函数 $G$。<span style="color:#7f8c8d">书页 515 · §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+<!-- page 531: 书页 515, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 515 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
 
 
 ---
@@ -1563,6 +1687,10 @@ J =
 
 <span style="color:#7f8c8d">书页 516 · §12.6 Implicit Function Theorems（隐函数定理）</span>
 
+<!-- page 532: 书页 516, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 516 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+
 [theorem] 定理 12.48
 > <span style="color:#7f8c8d;">TBB §12.6, p.516</span>
 设 F 与 G 在开集 $D \subset \mathbb{R}^4$ 上具有连续的一阶偏导数，又设 $p_0 = (x_0, y_0, u_0, v_0) \in D$，且
@@ -1630,6 +1758,10 @@ H_3 = G_3 + G_4\, g_3 = G_3 - G_4 \frac{F_3}{F_4}
 u = \varphi(x, y) = g(x, y, \psi(x, y)).
 ```<span style="color:#7f8c8d">书页 517 · §12.6 Implicit Function Theorems（隐函数定理）</span>
 
+<!-- page 533: 书页 517, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 517 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+
 
 ---
 
@@ -1679,6 +1811,10 @@ x = f(u, v),\qquad y = g(u, v),
 
 <span style="color:#7f8c8d">书页 518 · §12.6 Implicit Function Theorems（隐函数定理）</span>
 
+<!-- page 534: 书页 518, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 518 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+
 
 ---
 
@@ -1725,6 +1861,10 @@ x = f(u, v),\qquad y = g(u, v).
 ```math
 u = \varphi(x, y),\qquad v = \psi(x, y).
 ```<span style="color:#7f8c8d">书页 519 · §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+<!-- page 535: 书页 519, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 519 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
 
 
 ---
@@ -1800,6 +1940,10 @@ x = r\cos\theta,\qquad y = r\sin\theta.
 
 <span style="color:#7f8c8d">书页 520 · §12.7 Functions From R → R^{m}（从 R 到 R^{m} 的函数）</span>
 
+<!-- page 536: 书页 520, §12.6 Implicit Function Theorems（隐函数定理） -->
+> <span style="color:#7f8c8d;"> p 520 ｜ §12.6 Implicit Function Theorems（隐函数定理）</span>
+
+
 这里我们关心的是定义在 $\mathbb{R}$ 的某个子集上、取值于 $\mathbb{R}^m$（$m > 1$）的函数 $f$ 的可微性（differentiability）。设给定两个方程
 
 ```math
@@ -1827,6 +1971,10 @@ f(t) = (x(t), y(t)).
 ```math
 T(t_0 + h) - T(t_0) = T(h)
 ```<span style="color:#7f8c8d">书页 521 · §12.7 Functions From R→R^m（从 R 到 R^m 的函数）</span>
+
+<!-- page 537: 书页 521, §12.7 Functions From R → R^m（从 R 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 521 ｜ §12.7 Functions From R → R^m（从 R 到 R^m 的函数）</span>
+
 
 #### <span style="color:#2471a3">**[section]**</span> <span style="color:#c0392b">12.7 从 R 到 R^m 的函数（Functions From R→R^m）</span>
 
@@ -1898,6 +2046,10 @@ x=x(t),\qquad y=y(t)\qquad(a\le t\le b),
 其中 $x_1,\dots,x_m$ 全都定义在 $t$ 的某个邻域上（续下页）。
 
 <span style="color:#7f8c8d">书页 522 · §12.7 Functions From R→R^m（从 R 到 R^m 的函数）</span>
+
+<!-- page 538: 书页 522, §12.7 Functions From R → R^m（从 R 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 522 ｜ §12.7 Functions From R → R^m（从 R 到 R^m 的函数）</span>
+
 
 
 ---
@@ -1973,6 +2125,10 @@ x=x(t),\qquad y=y(t)\qquad(a\le t\le b),
 
 但一个函数 $f:\mathbb{R}^n\to\mathbb{R}$ 有可能在一点处关于每个变量分别连续，却在该点并不连续。$\blacksquare$<span style="color:#7f8c8d">书页 523 · §12.8 Functions From R^n 到 R^m（从 R^n 到 R^m 的函数）</span>
 
+<!-- page 539: 书页 523, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 523 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）</span>
+
+
 
 ---
 
@@ -2012,6 +2168,10 @@ y(t)=t^2,\ \text{若 }-1\le t\le 1.
 我们迄今讨论的可微函数是 $\mathbb{R}^n\to\mathbb{R}$ 与 $\mathbb{R}\to\mathbb{R}^m$ 的情形。这些当然只是更一般设定——从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的函数——的特例。我们现在转向这一更一般的设定。事实上，此前的大量内容都在试图以温和的方式将我们引导到这个抽象层次。我们首先回顾，在 §12.4 与 §12.7 中我们的目标是以某种意义用线性函数（linear function）逼近一个函数。这里我们怀有类似的目标。对这一内容的自然阐述需要线性代数的视角。
 
 <span style="color:#7f8c8d">书页 524 · §12.8 Functions From R^n 到 R^m（从 R^n 到 R^m 的函数）</span>
+
+<!-- page 540: 书页 524, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 524 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）</span>
+
 
 
 ---
@@ -2064,6 +2224,10 @@ df(x,h)=\left(\frac{df_1}{dx},\frac{df_2}{dx},\ldots,\frac{df_m}{dx}\right)h,
 df(x,h)=\begin{pmatrix}\dfrac{df_1}{dx}\\[4pt]\dfrac{df_2}{dx}\\ \vdots\\ \dfrac{df_m}{dx}\end{pmatrix}(h).
 ```<span style="color:#7f8c8d">书页 525 · §12.8 Functions From R^n 到 R^m（从 R^n 到 R^m 的函数）</span>
 
+<!-- page 541: 书页 525, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 525 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）</span>
+
+
 下表概括了各情形中 $f'(x)$ 与 $df(x,h)=f'(x)h$ 这两种对象的具体形式：
 
 | 定义域 | 值域 | 导数 $A=f'(x)=$ | 微分 $df(x,h)=f'(x)h$ |
@@ -2101,6 +2265,10 @@ df(x,h)=A_x(h).
 **注意（Note）**：我们把 $f'(x)$ 和 $h$ 都看成表示线性变换的矩阵，而把 $df(x,h)$ 看成这些矩阵的乘积。（当处理定义在 $\mathbb{R}$ 上的实值函数时，两个数的乘积可以看成一元 $1\times 1$ 矩阵的乘积。）
 
 <span style="color:#7f8c8d">书页 526 · §12.8 Functions From R^n 到 R^m（从 R^n 到 R^m 的函数）</span>
+
+<!-- page 542: 书页 526, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 526 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）</span>
+
 
 
 ---
@@ -2163,6 +2331,10 @@ $f$ 的微分（differential），记作 $df$，在 $x$ 处定义为
 df(x,h)=T_x(h)
 ```
 对所有 $h\in\mathbb{R}^n$ 成立。<span style="color:#7f8c8d">书页 527 · §12.8 Functions From R^n 到 R^m（从 R^n 到 R^m 的函数）</span>
+
+<!-- page 543: 书页 527, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 527 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）</span>
+
 
 
 ---
@@ -2231,6 +2403,10 @@ f=(f_1,\ldots,f_m)，
 
 <span style="color:#7f8c8d">书页 528 · §12.8 Functions From R^n 到 R^m（从 R^n 到 R^m 的函数）</span>
 
+<!-- page 544: 书页 528, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 528 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）</span>
+
+
 雅可比矩阵表示如下：
 ```math
 T_x=f'(x)=
@@ -2286,6 +2462,10 @@ a_{ij}=\frac{\partial f_i}{\partial x_j}.
 ```
 
 <span style="color:#7f8c8d">书页 529 · §12.8 Functions From R^n 到 R^m（从 R^n 到 R^m 的函数）</span>
+
+<!-- page 545: 书页 529, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 529 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）</span>
+
 
 
 ---
@@ -2352,6 +2532,10 @@ E(h,k)=\frac{(hk,0)}{|h|+|k|}.
 
 <span style="color:#7f8c8d">书页 530 · §12.8.4 Chain Rules（链式法则）</span>
 
+<!-- page 546: 书页 530, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）, Problems -->
+> <span style="color:#7f8c8d;"> p 530 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）, Problems</span>
+
+
 
 ---
 
@@ -2413,6 +2597,10 @@ BA=
 ```
 在尝试证明这条链式法则公式（我们将在定理 12.58 中完成证明）之前，让我们先试着理解它为何成立。在 §7.3.2 中，我们通过考察某点处导数的绝对值来为从 $\mathbb{R}$ 到 $\mathbb{R}$ 的函数的链式法则提供动机<span style="color:#7f8c8d">书页 531 · §12.8 Functions From R^n→R^m（从 R^n 到 R^m 的函数）</span>
 
+<!-- page 547: 书页 531, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 531 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）</span>
+
+
 
 ---
 
@@ -2468,6 +2656,10 @@ f'(u,v)=\begin{pmatrix}a&0\\0&b\end{pmatrix},
 我们使用这个"范数"记号，是因为 $\|\cdot\|$ 事实上是从 $\mathbb{R}^n$ 到 $\mathbb{R}^m$ 的线性变换集合上的一个范数，不过我们并不需要这一事实。注意对所有 $\mathbf{x}\in\mathbb{R}^n$：
 
 <span style="color:#7f8c8d">书页 532 · §12.8 Functions From R^n→R^m（从 R^n 到 R^m 的函数）</span>
+
+<!-- page 548: 书页 532, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 532 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）</span>
+
 
 
 ---
@@ -2537,6 +2729,10 @@ g(\mathbf{y}_0+\mathbf{k})-g(\mathbf{y}_0)-B\mathbf{k}=E_2(\mathbf{k})\|\mathbf{
 ```math
 \|E_1(\mathbf{h})\|\to0\quad(\mathbf{h}\to0),\qquad \|E_2(\mathbf{k})\|\to0\quad(\mathbf{k}\to0).\tag{112}
 ```<span style="color:#7f8c8d">书页 533 · §12.8 Functions From R^n→R^m（从 R^n 到 R^m 的函数）</span>
+
+<!-- page 549: 书页 533, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数） -->
+> <span style="color:#7f8c8d;"> p 533 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）</span>
+
 
 下面我们估计 (110) 中的分子。对给定的 $\mathbf{h}$，设
 
@@ -2613,6 +2809,10 @@ BA=g'(f(\mathbf{x}_0))\,f'(\mathbf{x}_0),
 我们的证明至此完成。 $\blacksquare$
 
 <span style="color:#7f8c8d">书页 534 · §12.8 Functions From R^n→R^m（从 R^n 到 R^m 的函数）</span>
+
+<!-- page 550: 书页 534, §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）, Problems -->
+> <span style="color:#7f8c8d;"> p 534 ｜ §12.8 Functions From R^n → R^m（从 R^n 到 R^m 的函数）, Problems</span>
+
 
 
 ---

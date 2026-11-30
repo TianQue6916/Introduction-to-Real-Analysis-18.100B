@@ -11,7 +11,16 @@
 
 
 
+<!-- page 551: 书页 535, §— Notes（第 12 章章末注释） -->
+> <span style="color:#7f8c8d;"> p 535 ｜ §— Notes（第 12 章章末注释）</span>
+
+<!-- page 552: 书页 536, §— Notes（第 12 章章末注释） -->
+> <span style="color:#7f8c8d;"> p 536 ｜ §— Notes（第 12 章章末注释）</span>
+
 <!-- ===== W1 ===== -->
+
+<!-- page 553: 书页 537, §13.1 Introduction（引言） -->
+> <span style="color:#7f8c8d;"> p 537 ｜ §13.1 Introduction（引言）</span>
 
 <span style="color:#7f8c8d">书页 537 — 第 13 章章题 + §13.1 引言（开始）</span>
 
@@ -41,6 +50,9 @@
 
 ---
 
+<!-- page 554: 书页 538, §13.1 Introduction（引言） -->
+> <span style="color:#7f8c8d;"> p 538 ｜ §13.1 Introduction（引言）</span>
+
 <span style="color:#7f8c8d">书页 538 — 承上续句 + §13.1 习题区</span>
 
 <span style="color:#2471a3;">**[note]**</span> 续上页：……极限、连续函数等）。
@@ -51,6 +63,9 @@ $\mathbb{R}$ 中初等实分析学的整个学科从根本上依赖于距离这�
 
 
 <!-- ===== W2 ===== -->
+
+<!-- page 555: 书页 539, §13.2 Metric Spaces—Specific Examples（度量空间——具体例子） -->
+> <span style="color:#7f8c8d;"> p 539 ｜ §13.2 Metric Spaces—Specific Examples（度量空间——具体例子）</span>
 
 <span style="color:#7f8c8d">书页 539 · §13.2 度量空间——具体例子（Metric Spaces—Specific Examples）</span>
 
@@ -99,6 +114,9 @@ d : X \times X \to \mathbb{R}
 1. 对一切 $x, y \in X$，有 $d(x, y) \geq 0$。
 2. $d(x, y) = 0$ 当且仅当 $x = y$。
 3. 对一切 $x, y \in X$，有 $d(x, y) = d(y, x)$。
+
+<!-- page 556: 书页 540, §13.2 Metric Spaces—Specific Examples（度量空间——具体例子） -->
+> <span style="color:#7f8c8d;"> p 540 ｜ §13.2 Metric Spaces—Specific Examples（度量空间——具体例子）</span>
 
 <span style="color:#7f8c8d">书页 540 · §13.2 续（定义 13.1 完，例 13.2–13.4）</span>
 
@@ -153,6 +171,9 @@ d_2(x, y) = \sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2}。
 
 <!-- ===== W3 ===== -->
 
+<!-- page 557: 书页 541, §13.2 Metric Spaces—Specific Examples（度量空间——具体例子） -->
+> <span style="color:#7f8c8d;"> p 541 ｜ §13.2 Metric Spaces—Specific Examples（度量空间——具体例子）</span>
+
 <span style="color:#7f8c8d">书页 541 …</span>
 
 <span style="color:#2471a3;">**[section]**</span>
@@ -195,12 +216,18 @@ d(x, y) = |x - y|.
 
 <span style="color:#7f8c8d">\*（本页其余部分为 §13.2 节习题区，按约定跳过。）\*</span>
 
+<!-- page 558: 书页 542, §13.2 Metric Spaces—Specific Examples（度量空间——具体例子）, Problems -->
+> <span style="color:#7f8c8d;"> p 542 ｜ §13.2 Metric Spaces—Specific Examples（度量空间——具体例子）, Problems</span>
+
 <span style="color:#7f8c8d">书页 542 …</span>
 
 <span style="color:#7f8c8d">\*（本页全部为 §13.2 节习题区 13.2.3–13.2.10，按约定跳过。）\*</span>
 
 
 <!-- ===== W4 ===== -->
+
+<!-- page 559: 书页 543, §13.3 Additional Examples（补充例题） -->
+> <span style="color:#7f8c8d;"> p 543 ｜ §13.3 Additional Examples（补充例题）</span>
 
 <span style="color:#7f8c8d">书页 543 …</span>
 
@@ -251,6 +278,9 @@ d_2(x, y) = \sqrt{\sum_{k=1}^{\infty} (x_k - y_k)^2}.
 \sqrt{\sum_{k=1}^{\infty} (x_k - y_k)^2} \le \sqrt{\sum_{k=1}^{\infty} (x_k - z_k)^2} + \sqrt{\sum_{k=1}^{\infty} (z_k - y_k)^2}.
 ```
 <span style="color:#7f8c8d">（上式即原文标号 (1)。）</span>
+
+<!-- page 560: 书页 544, §13.3 Additional Examples（补充例题） -->
+> <span style="color:#7f8c8d;"> p 544 ｜ §13.3 Additional Examples（补充例题）</span>
 
 <span style="color:#7f8c8d">书页 544 …</span>
 
@@ -306,6 +336,9 @@ d_1(x, y) \ge d_2(x, y) \ge d_\infty(x, y).
 
 <!-- ===== W5 ===== -->
 
+<!-- page 561: 书页 545, §13.3 Additional Examples（补充例题） -->
+> <span style="color:#7f8c8d;"> p 545 ｜ §13.3 Additional Examples（补充例题）</span>
+
 <span style="color:#7f8c8d">书页 545 …</span>
 
 <span style="color:#7f8c8d">*（本节为 §13.3 补充例题（Additional Examples）的续页。）*</span>
@@ -350,6 +383,9 @@ d(f, g) = \sup_{a \le t \le b} |f(t) - g(t)|.
 
 <span style="color:#2471a3;">**[section]**</span>
 ## <span style="color:#c0392b;">子空间（Subspaces）</span>
+
+<!-- page 562: 书页 546, §13.3 Additional Examples（补充例题） -->
+> <span style="color:#7f8c8d;"> p 546 ｜ §13.3 Additional Examples（补充例题）</span>
 
 <span style="color:#7f8c8d">书页 546 …</span>
 
@@ -396,11 +432,17 @@ d(f, g) = \max_{0 \le t \le 1} |t - t^2| = 1/4.
 
 <!-- ===== W6 ===== -->
 
+<!-- page 563: 书页 547, §13.3 Additional Examples（补充例题）, Problems -->
+> <span style="color:#7f8c8d;"> p 547 ｜ §13.3 Additional Examples（补充例题）, Problems</span>
+
 <span style="color:#7f8c8d">书页 547 …</span>
 
 <span style="color:#7f8c8d">\*（本页为 §13.3 节「补充例题（Additional Examples）」习题区，按约定跳过。）\*</span>
 
 <span style="color:#7f8c8d">\*（页内含习题 13.3.5–13.3.10：其中 13.3.5 讨论定义在 $[0,1]$ 上全体可积函数构成的空间 $R[0,1]$ 及其上的度量候选 $d(f,g)=\int_0^1 |f(t)-g(t)|\,dt$；13.3.6 要求验证序列空间包含关系 $\ell_1 \subset \ell_2 \subset \ell_\infty$ 并判断彼此是否互为子空间；13.3.7 研究有界实值函数空间 $M(\mathbb{R})$ 及上确界度量（supremum metric）$d(f,g)=\sup\{|f(t)-g(t)|:t\in\mathbb{R}\}$，并考察常数函数、多项式、连续函数等是否为其子空间；13.3.8 讨论集合间距离 $\mathrm{dist}(A,B)=\inf\{|a-b|:a\in A,\ b\in B\}$ 并指出其并非度量；13.3.9 为 Hausdorff 度量（Hausdorff metric）的逐步构造练习；13.3.10 则以 $(0,1)$ 上连续函数相异点所成开区间的总长度定义度量。以上均为习题，按约定不翻译。）\*</span>
+
+<!-- page 564: 书页 548, §13.4 Convergence（收敛） -->
+> <span style="color:#7f8c8d;"> p 548 ｜ §13.4 Convergence（收敛）</span>
 
 <span style="color:#7f8c8d">书页 548 …</span>
 
@@ -474,6 +516,9 @@ d(f, g) = \sup_{a \le t \le b} |f(t) - g(t)|.
 
 <span style="color:#2471a3;">**[section]**</span> **收敛序列（Convergence）**
 
+<!-- page 565: 书页 549, §13.4 Convergence（收敛） -->
+> <span style="color:#7f8c8d;"> p 549 ｜ §13.4 Convergence（收敛）</span>
+
 > <span style="color:#7f8c8d">书页 549 · §13.4 收敛序列（Convergence）</span>
 
 <span style="color:#c0392b">**收敛（Convergence）**</span>
@@ -508,6 +553,9 @@ d(f, g) = \sup_{a \le t \le b} |f(t) - g(t)|.
 
 ---
 
+<!-- page 566: 书页 550, §13.4 Convergence（收敛）, Problems -->
+> <span style="color:#7f8c8d;"> p 550 ｜ §13.4 Convergence（收敛）, Problems</span>
+
 > <span style="color:#7f8c8d">书页 550 · 第 13 章 度量空间（Metric Spaces）</span>
 
 <span style="color:#7f8c8d">*(本页为 §13.4 习题区，按约定跳过，不翻译。以下仅列出各题题干要点供上下文参照：)*</span>
@@ -535,6 +583,9 @@ d(f, g) = \sup_{a \le t \le b} |f(t) - g(t)|.
 
 <!-- ===== W8 ===== -->
 
+<!-- page 567: 书页 551, §13.4 Convergence（收敛）, Problems -->
+> <span style="color:#7f8c8d;"> p 551 ｜ §13.4 Convergence（收敛）, Problems</span>
+
 <span style="color:#7f8c8d">书页 551 — §13.4 收敛（Convergence）习题区收尾</span>
 
 <span style="color:#7f8c8d">*（本页整页为 §13.4 节（收敛 Convergence）的习题区（Exercises 13.4.14–13.4.18），按约定跳过，不翻译、不收录。）*</span>
@@ -544,6 +595,9 @@ d(f, g) = \sup_{a \le t \le b} |f(t) - g(t)|.
 <span style="color:#7f8c8d">*（以上习题按约定跳过，全书习题均不翻译、不收录。）*</span>
 
 ---
+
+<!-- page 568: 书页 552, §13.5 Sets in a Metric Space（度量空间中的集合） -->
+> <span style="color:#7f8c8d;"> p 552 ｜ §13.5 Sets in a Metric Space（度量空间中的集合）</span>
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b;">§13.5 度量空间中的集合（Sets in a Metric Space）</span>
 
@@ -600,6 +654,9 @@ B[x_0, r] = \{x \in X : d(x_0, x) \le r\}
 
 
 <!-- ===== W9 ===== -->
+
+<!-- page 569: 书页 553, §13.5 Sets in a Metric Space（度量空间中的集合） -->
+> <span style="color:#7f8c8d;"> p 553 ｜ §13.5 Sets in a Metric Space（度量空间中的集合）</span>
 
 <span style="color:#7f8c8d">书页 553 — §13.5 度量空间中的集合（Sets in a Metric Space）· 框架定义收尾 + 例 13.18</span>
 
@@ -667,6 +724,9 @@ $\square$
 
 ---
 
+<!-- page 570: 书页 554, §13.5 Sets in a Metric Space（度量空间中的集合） -->
+> <span style="color:#7f8c8d;"> p 554 ｜ §13.5 Sets in a Metric Space（度量空间中的集合）</span>
+
 <span style="color:#7f8c8d">书页 554 — §13.5 例 13.19（Cantor 集子空间）与例 13.20（$C[a,b]$ 上确界度量开球）</span>
 
 ## 例 13.19（Cantor 集子空间）
@@ -731,6 +791,9 @@ $\square$
 
 ## §13.6 函数（例 13.21–13.25：积分、变上限积分、微分、Fourier 系数）
 
+<!-- page 571: 书页 555, §13.5 Sets in a Metric Space（度量空间中的集合） -->
+> <span style="color:#7f8c8d;"> p 555 ｜ §13.5 Sets in a Metric Space（度量空间中的集合）</span>
+
 <span style="color:#7f8c8d">书页 555：§13.5 度量空间中的集合（Sets in a Metric Space）</span>
 
 <span style="color:#2471a3;">**[section]**</span>
@@ -765,6 +828,9 @@ $\square$
 
 <span style="color:#7f8c8d">*（本页其余部分为 §13.5 习题区，含习题 13.5.1–13.5.5，按约定跳过、不翻译。列出题号以供检索：13.5.1 聚点（accumulation point）的等价刻画；13.5.2 每点非孤立即聚点；13.5.3 集合 $S=\{1/k:k=1,2,3,\ldots\}$ 的孤立/开/闭/边界/稠密/无处稠密结构；13.5.4 闭集 $E$ 外一点 $x$ 到 $E$ 的距离下确界为正；13.5.5 度量空间 $\ell_2$ 中单位方体的直径。）*</span>
 
+<!-- page 572: 书页 556, §13.5 Sets in a Metric Space（度量空间中的集合）, Problems -->
+> <span style="color:#7f8c8d;"> p 556 ｜ §13.5 Sets in a Metric Space（度量空间中的集合）, Problems</span>
+
 <span style="color:#7f8c8d">书页 556 — §13.5 习题区（续）</span>
 
 <span style="color:#7f8c8d">*（本页为 §13.5 习题区连续内容，按约定跳过、不翻译。题号索引：13.5.6 度量空间中序列收敛的等价条件；13.5.7 度量空间中是否有界序列必含收敛子序列（参照实数情形）；13.5.8 证明开球为开、闭球为闭，并构造闭球 $B[x,\varepsilon]$ 未必等于开球 $B(x,\varepsilon)$ 之闭包的度量空间例；13.5.9 三种闭集定义（补集开/含全部极限点/$A=\overline{A}$）的等价性；13.5.10 空集与全集、有限并交集、任意并交集的闭合性质；13.5.11 对 $X=\{0\}\cup\{1/k\}$ 的孤立/开闭/无界/边界/聚点/稠密/闭包分析；13.5.12 判断 $M[a,b]$ 的哪些子集（$C[a,b]$、$P[a,b]$、$\mathcal{R}[a,b]$、$P_n[a,b]$、$\mathcal{D}[a,b]$ 等）是闭集。）*</span>
@@ -772,11 +838,17 @@ $\square$
 
 <!-- ===== W11 ===== -->
 
+<!-- page 573: 书页 557, §13.5 Sets in a Metric Space（度量空间中的集合）, Problems -->
+> <span style="color:#7f8c8d;"> p 557 ｜ §13.5 Sets in a Metric Space（度量空间中的集合）, Problems</span>
+
 <span style="color:#7f8c8d">书页 557 …</span>
 
 <span style="color:#2471a3;">**[section]**</span> **13.5 度量空间中的集合（续）**（Sets in a Metric Space）
 
 <span style="color:#7f8c8d">*（本页整页为 §13.5 习题区，涵盖习题 13.5.13 – 13.5.18，按约定跳过。）*</span>
+
+<!-- page 574: 书页 558, §13.5 Sets in a Metric Space（度量空间中的集合）, Problems -->
+> <span style="color:#7f8c8d;"> p 558 ｜ §13.5 Sets in a Metric Space（度量空间中的集合）, Problems</span>
 
 <span style="color:#7f8c8d">书页 558 …</span>
 
@@ -807,6 +879,9 @@ $\square$
 
 
 <!-- ===== W12 ===== -->
+
+<!-- page 575: 书页 559, §13.6 Functions（函数） -->
+> <span style="color:#7f8c8d;"> p 559 ｜ §13.6 Functions（函数）</span>
 
 <span style="color:#7f8c8d">书页 559 — §13.6 函数（Functions）：例 13.22–13.25 与全节小结</span>
 
@@ -862,6 +937,9 @@ b_k = \frac{2}{\pi} \int_0^{\pi} f(t) \sin kt \, dt 。
 
 ---
 
+<!-- page 576: 书页 560, §13.6 Functions（函数） -->
+> <span style="color:#7f8c8d;"> p 560 ｜ §13.6 Functions（函数）</span>
+
 <span style="color:#7f8c8d">书页 560 — §13.6 度量空间（Metric Spaces）、第 13 章（Chapter 13）页眉、13.6.1 连续性（Continuity）</span>
 
 我们对度量空间之间函数的研究从连续性（continuity）开始。随后我们继续研究度量空间之间两种特殊的连续函数，即等距同构（isometries）与同胚（homeomorphisms）。同胚是这样一类函数：它们不仅自身连续，而且其逆函数（inverses）也连续。等距同构则是保持距离（preserve distances）的连续函数。
@@ -913,6 +991,9 @@ T^{-1}(G) = \{x : T(x) \in G\}
 <!-- ===== W13 ===== -->
 
 ## <span style="color:#2471a3;">**[section]**</span> §13.6 函数（Functions）
+
+<!-- page 577: 书页 561, §13.6 Functions（函数） -->
+> <span style="color:#7f8c8d;"> p 561 ｜ §13.6 Functions（函数）</span>
 
 你可以（在你熟悉的背景中用图画来）示意这些刻画，例如取 $\mathbb{R}^2$ 中的 $X=Y=\mathbb{R}^2$。
 
@@ -968,6 +1049,9 @@ d(S(f_k),S(f))=\max_t |(S(f_k))(t)-(S(f))(t)|
 \le (b-a)\max_t |f_k(t)-f(t)| = (b-a)d(f_k,f).
 ```
 
+<!-- page 578: 书页 562, §13.6 Functions（函数） -->
+> <span style="color:#7f8c8d;"> p 562 ｜ §13.6 Functions（函数）</span>
+
 由假设 $\lim_{k\to\infty} d(f_k,f)=0$，我们可得出 $\lim_{k\to\infty} d(S(f_k),S(f))=0$。因此 $S(f_k)\to S(f)$，从而 $S$ 连续。$\square$
 
 > <span style="color:#7f8c8d;">TBB §13.6, p.561</span>
@@ -997,11 +1081,17 @@ D(f_k)(t)=f_k'(t)=t^{k-1},
 
 # §13.6 续：同胚 Homeomorphisms（书页 563–564）
 
+<!-- page 579: 书页 563, §13.6 Functions（函数）, Problems -->
+> <span style="color:#7f8c8d;"> p 563 ｜ §13.6 Functions（函数）, Problems</span>
+
 <span style="color:#7f8c8d">书页 563 …</span>
 
 <span style="color:#2471a3">**[section]**</span> §13.6（续）。
 
 <span style="color:#7f8c8d">*（本页为 §13.6 习题区，含习题 13.6.8–13.6.19，按约定跳过。）*</span>
+
+<!-- page 580: 书页 564, §13.6 Functions（函数） -->
+> <span style="color:#7f8c8d;"> p 564 ｜ §13.6 Functions（函数）</span>
 
 <span style="color:#2471a3">**[section]**</span> 13.6.2 同胚（Homeomorphisms）——本节正文自此开始。
 
@@ -1028,6 +1118,9 @@ d_\infty(x,y) = \max\{|x_1 - y_1|, |x_2 - y_2|\},
 <!-- ===== W15 ===== -->
 
 # 第 13 章 度量空间（Metric Spaces）· §13.6
+
+<!-- page 581: 书页 565, §13.6 Functions（函数） -->
+> <span style="color:#7f8c8d;"> p 565 ｜ §13.6 Functions（函数）</span>
 
 <span style="color:#7f8c8d">书页 565 …（承接 §13.6 对函数与三种度量关系的讨论）</span>
 
@@ -1056,6 +1149,9 @@ B_\infty(x, s) \subset B_1(x, r). \tag{6}
 我们可以用一句话总结上面的例子：三个度量空间 $(\mathbb{R}^2, d_1)$、$(\mathbb{R}^2, d_2)$ 与 $(\mathbb{R}^2, d_\infty)$ 具有相同的「拓扑性质」（topological property）；从拓扑（topology）的观点看，它们是难以区分的。我们需要把这一概念弄精确。我们例子中的关键观察在于相对三种度量各自的开集。一个度量空间的拓扑，简单地说就是它的开集族。因此，粗略地讲，所谓拓扑性质，就是能够用开集来表达、而不必直接用该空间上定义的度量来表达的性质。
 
 在陈述我们的定义之前，先考虑第二个问题。假设两个度量空间 $(X, d)$ 与 $(Y, e)$ 密切相关，其含义是存在一个一一的、映上的函数 $h : X \to Y$。于是 $Y = h(X)$ 就是 $X$ 的一个「副本」，且每个点 $x \in X$ 对应到唯一的点 $y = h(x) \in Y$。问题是这样：$h$ 还应具备哪些额外性质，才能使 $X$ 的开集与 $Y$ 的开集之间维持同样的关系——即 $G$ 是 $X$ 的开子集当且仅当 $h(G)$ 是 $Y$ 的开子集？这个问题的答案蕴含在如下定义之中。
+
+<!-- page 582: 书页 566, §13.6 Functions（函数） -->
+> <span style="color:#7f8c8d;"> p 566 ｜ §13.6 Functions（函数）</span>
 
 <span style="color:#7f8c8d">书页 566 …</span>
 
@@ -1110,6 +1206,9 @@ $X = \{(x_1, x_2) \in \mathbb{R}^2 : x_2 = 1/x_1,\; x_1 > 0\}$
 
 # §13.6 函数（Functions）
 
+<!-- page 583: 书页 567, §13.6 Functions（函数） -->
+> <span style="color:#7f8c8d;"> p 567 ｜ §13.6 Functions（函数）</span>
+
 > <span style="color:#7f8c8d">书页 567</span>
 
 <span style="color:#2471a3;">**[example]**</span> **例 13.38（Example 13.38）**：例如，$\mathbb{R}$ 中的开区间 $(a,b)$ 不能与闭区间 $[c,d]$（就通常度量而言）同胚。
@@ -1130,12 +1229,18 @@ $X = \{(x_1, x_2) \in \mathbb{R}^2 : x_2 = 1/x_1,\; x_1 > 0\}$
 
 > <span style="color:#7f8c8d">*（书页 567 其余部分为 §13.6 习题区 Exercises 13.6.20–13.6.25，涉及拓扑等价为等价关系、开/闭/稠密/无处稠密/可数等拓扑性质的保持、有界与直径为 1 等非拓扑性质、同胚与闭集逆像、同胚下序列收敛的等价性，为练习内容，按约定跳过。）*</span>
 
+<!-- page 584: 书页 568, §13.6 Functions（函数）, Problems -->
+> <span style="color:#7f8c8d;"> p 568 ｜ §13.6 Functions（函数）, Problems</span>
+
 > <span style="color:#7f8c8d">书页 568</span>
 
 > <span style="color:#7f8c8d">*（书页 568 全部为 §13.6 习题区 Exercises 13.6.26–13.6.34，含 $\mathbb{R}$ 与 $(0,1)$、$(0,\infty)$ 的同胚与不同胚、构造有界直径的等价度量、离散度量与可分性、分段度量 $(X,d)$、$(X,e)$ 上的同胚构造、学生论证之缺陷辨析、离散度量下 $(0,1)$ 与 $(2,3)\cup(4,5)$ 的同胚性、连续函数图像与区间同胚、$\mathbb{R}^2$ 上 $d_p$ 度量之定义等，为练习内容，按约定跳过；个别题注 SEE NOTE 319–322 指向第 12 章习题提示。）*</span>
 
 
 <!-- ===== W17 ===== -->
+
+<!-- page 585: 书页 569, §13.6 Functions（函数）, Problems -->
+> <span style="color:#7f8c8d;"> p 569 ｜ §13.6 Functions（函数）, Problems</span>
 
 <span style="color:#7f8c8d">书页 569 …</span>
 
@@ -1146,6 +1251,9 @@ $X = \{(x_1, x_2) \in \mathbb{R}^2 : x_2 = 1/x_1,\; x_1 > 0\}$
 ---
 
 该批习题涉及：13.6.34 画 $\ell_p$ 的单位球并证明 $\lim_{p\to\infty} d_p(x,y)=d_\infty(x,y)$ 与各 $(\mathbb{R}^2,d_p)$ 拓扑等价；13.6.35 开区间 $(0,1)$ 与正弦曲线集 $\{x_2=\sin(1/x_1),\,x_1>0\}$ 同胚；13.6.36 拓扑等价于离散度量的等价刻画；13.6.37–13.6.42 连通性及其拓扑性质、连通度量空间不可数、中间值性质、曲线连通、$\mathbb{R}$ 与 $\mathbb{R}^2$ 不同胚、Cantor 集与 $K\times K$ 同胚；13.6.43 Cantor 空间 $2^{\mathbb{N}}$ 的度量空间验证与其同胚于 Cantor 集。*</span>
+
+<!-- page 586: 书页 570, §13.6 Functions（函数） -->
+> <span style="color:#7f8c8d;"> p 570 ｜ §13.6 Functions（函数）</span>
 
 <span style="color:#7f8c8d">书页 570 …</span>
 
@@ -1201,6 +1309,9 @@ e\big(h(x),\, h(y)\big) = d(x, y)
 
 <!-- ===== W18 ===== -->
 
+<!-- page 587: 书页 571, §13.6 Functions（函数） -->
+> <span style="color:#7f8c8d;"> p 571 ｜ §13.6 Functions（函数）</span>
+
 <span style="color:#7f8c8d">书页 571 — §13.6 续（等距同构 + 刚体运动注记）+ 图 13.3 + 例 13.41–13.44</span>
 
 > <span style="color:#1e8449;">**[note] Note（译者注）：**</span> 例 13.44 教的是等距否证中的不变量侦察法：等距同构必须保持有限点集的全部两两距离。TBB 的论证很妙：在 $(\mathbb{R}^2,d_\infty)$ 中取四点 $(\pm\frac12,\pm\frac12)$，任意两点（含对角两点）的 $d_\infty$ 距离都是 $1$，也就是说存在四个两两相距为 $1$ 的点；这四点可看成 $d_\infty$ 单位球面的顶点，构成一个每边长为 $1$ 的完全图 $K_4$。若存在等距同构 $h:(\mathbb{R}^2,d_\infty)\to(\mathbb{R}^2,d_2)$，这四个点的像在欧氏平面里也必须两两相距 $1$。但欧氏平面中两两距离相等的点集最多只有 $3$ 个：三点构成正三角形后，第四点必须同时落在以这三个顶点为圆心的三个单位圆上；这三个圆两两相交于原三角形的顶点，但三者没有公共点（画图或用余弦计算即可验证），故第四个点无论放哪都会破坏与某个顶点的等距性。这个例子的结论是 $d_\infty$ 与 $d_2$ 不等距，尽管它们拓扑等价（例 13.33）——拓扑等价与等距的差距在此量化可见。这与 CLRS/图论里判断两图是否同构的策略同源：先找不变量（顶点度数、边数、距离分布），一个不变量对不上就绝对不可能同构。第一性原理：等距同构不是逐点对照，而是保持整个「距离图」的嵌入结构，因此「最多能有几个点两两相距给定值」这类组合不变量成了最强有力的否定武器。这也解释为什么例 13.44 不直接构造映射：构造等距双射往往需要解坐标方程，而数出四点的组合结构只需一次观察。记住这个思路：证明两个空间不等距，通常比硬证等距容易——找到一个等距不变量不一致即可，这正是「否证优先于构造」的实战策略。
@@ -1253,6 +1364,9 @@ h(x_1,x_2)=\left(\frac{x_1+x_2}{2},\frac{x_1-x_2}{2}\right),\qquad (x_1,x_2)\in\
 
 ---
 
+<!-- page 588: 书页 572, §13.6 Functions（函数） -->
+> <span style="color:#7f8c8d;"> p 572 ｜ §13.6 Functions（函数）</span>
+
 <span style="color:#7f8c8d">书页 572 — 例 13.45 + 嵌入 Embeddings + §13.6 习题区</span>
 
 > <span style="color:#1e8449;">**[note] Note（译者注）：**</span> 嵌入（embedding）这个概念值得单独咀嚼。例 13.45 说 $\mathbb{R}$ 与 $\mathbb{R}^2$ 中的 $x$ 轴等距，但严格讲 $\mathbb{R}$ 并不等于那条 $x$ 轴：$x$ 轴的点是二维元组 $(x,0)$，$\mathbb{R}$ 的点是实数 $x$，身份不同，不能直接写 $\mathbb{R}\subset\mathbb{R}^2$。等距嵌入 $h:X\to Y$ 正是为弥合这种身份错位而设：它不要求 $X$ 是 $Y$ 的子集，只要求对一切 $x,y\in X$ 有 $d_Y(h(x),h(y))=d_X(x,y)$，于是 $X$ 与它的像 $h(X)\subset Y$ 等距，$h$ 把 $X$ 的距离结构原样复制进 $Y$。因此我们不说 $\mathbb{R}^2$ 包含 $\mathbb{R}$，而说它包含 $\mathbb{R}$ 的一个等距复制。第一性原理的洞察是：数学家把“子集”这个朴素直觉锤炼成“可嵌入”这个精确陈述——等距是度量空间之间的等价关系，它只保留距离结构，不保留点的具体身份；$x\mapsto(x,0)$ 就是最典型的嵌入。初学时容易觉得这种咬文嚼字多余，但若不区分，后续把 $\mathbb{R}$ 当 $\mathbb{R}^2$ 的子集来运算，会在维数、范数、内积上处处碰壁；一旦改写成嵌入，命题就干净了：嵌入的复合仍是嵌入，$X$ 嵌入 $Y$、$Y$ 嵌入 $Z$ 则 $X$ 嵌入 $Z$。还要注意嵌入与同胚的强度差异：同胚只保开集结构，等距嵌入连距离数值都保，因此自动保持 Cauchy 性、有界性等由距离定义的性质。这条思路在本章扮演地基角色：后文 §13.8 的完备化定理正是证明，任何不完备空间都能等距嵌入一个更大的完备空间，并成为其中稠密子空间，等于给抽象空间造一个“身份正确、性质更好”的副本。不妨把它理解成 CSAPP（《深入理解计算机系统》）里进程的地址空间：不同进程中同样的虚拟地址编号互不影响，各自在物理内存里有独立副本——编号相同、身份不同，正如 $\mathbb{R}$ 与 $x$ 轴上的 $(x,0)$；当然这个类比只取“同号不同身”这一点，虚拟地址到物理页的映射并不保持距离。嵌入是把跨空间的鸿沟翻译成同构复制的标准工具，后续许多存在性证明都靠它先把对象搬进好空间再操作。
@@ -1273,6 +1387,9 @@ h(x_1,x_2)=\left(\frac{x_1+x_2}{2},\frac{x_1-x_2}{2}\right),\qquad (x_1,x_2)\in\
 
 
 <!-- ===== W19 ===== -->
+
+<!-- page 589: 书页 573, §13.7 Separable Spaces（可分空间） -->
+> <span style="color:#7f8c8d;"> p 573 ｜ §13.7 Separable Spaces（可分空间）</span>
 
 <span style="color:#7f8c8d">书页 573　§13.7 可分空间（Separable Spaces）</span>
 
@@ -1336,6 +1453,9 @@ A=\bigcup_{n=1}^\infty A_n .
 
 > <span style="color:#7f8c8d;">TBB §13.7, p.573</span>
 
+<!-- page 590: 书页 574, §13.7 Separable Spaces（可分空间） -->
+> <span style="color:#7f8c8d;"> p 574 ｜ §13.7 Separable Spaces（可分空间）</span>
+
 <span style="color:#7f8c8d">书页 574　§13.7 可分空间（接上）</span>
 
 我们往往可以通过展示一个不可数的不相交开集族（uncountable disjoint family of open sets）来证明一个空间不可分。由于一个稠密集必须与每个非空开集相交，因此不可能存在可数稠密集。
@@ -1387,6 +1507,9 @@ A=\bigcup_{n=1}^\infty A_n .
 
 <!-- ===== W20 ===== -->
 
+<!-- page 591: 书页 575, §13.8 Complete Spaces（完备空间） -->
+> <span style="color:#7f8c8d;"> p 575 ｜ §13.8 Complete Spaces（完备空间）</span>
+
 > <span style="color:#7f8c8d">书页 575</span>
 
 > <span style="color:#7f8c8d">*（书页 575 上半部分为 §13.7 习题区 Exercises 13.7.4–13.7.11，涉及可分度量空间之相关内容，为练习内容，按约定跳过。）*</span>
@@ -1420,6 +1543,9 @@ A=\bigcup_{n=1}^\infty A_n .
 ```math
 \lim_{m,n \to \infty} d(x_m, x_n) = 0.
 ```
+
+<!-- page 592: 书页 576, §13.8 Complete Spaces（完备空间） -->
+> <span style="color:#7f8c8d;"> p 576 ｜ §13.8 Complete Spaces（完备空间）</span>
 
 > <span style="color:#7f8c8d">书页 576</span>
 
@@ -1500,6 +1626,9 @@ p_k(t) = 1 + t + \frac{t^2}{2} + \cdots + \frac{t^k}{k!}
 
 <!-- ===== W21 ===== -->
 
+<!-- page 593: 书页 577, §13.8 Complete Spaces（完备空间） -->
+> <span style="color:#7f8c8d;"> p 577 ｜ §13.8 Complete Spaces（完备空间）</span>
+
 > <span style="color:#7f8c8d">书页 577</span>
 
 <span style="color:#2471a3;">**[section]**</span> 了解到第（2）步是本质性的是很重要的。
@@ -1577,6 +1706,9 @@ f_0(t) = \lim_{k \to \infty} f_k(t)
 ```math
 d(f_n, f_N) \leq \frac{\varepsilon}{2},
 ```
+
+<!-- page 594: 书页 578, §13.8 Complete Spaces（完备空间） -->
+> <span style="color:#7f8c8d;"> p 578 ｜ §13.8 Complete Spaces（完备空间）</span>
 
 > <span style="color:#7f8c8d">书页 578</span>
 
@@ -1679,6 +1811,9 @@ d(f_n, f_N) \leq \frac{\varepsilon}{2},
 
 <!-- ===== W22 ===== -->
 
+<!-- page 595: 书页 579, §13.8 Complete Spaces（完备空间） -->
+> <span style="color:#7f8c8d;"> p 579 ｜ §13.8 Complete Spaces（完备空间）</span>
+
 <span style="color:#7f8c8d">书页 579 — §13.8 Complete Spaces（完备空间）（续）</span>
 
 <span style="color:#2471a3;">**[section]**</span>
@@ -1756,12 +1891,18 @@ d(f_n, f_N) \leq \frac{\varepsilon}{2},
 
 <span style="color:#7f8c8d">*（本页其余部分为 §13.8 节习题（Exercises）区，按约定跳过。）*</span>
 
+<!-- page 596: 书页 580, §13.8 Complete Spaces（完备空间）, Problems -->
+> <span style="color:#7f8c8d;"> p 580 ｜ §13.8 Complete Spaces（完备空间）, Problems</span>
+
 <span style="color:#7f8c8d">书页 580 — 全页为 §13.8 Exercises（习题 13.8.2–13.8.13）区</span>
 
 <span style="color:#7f8c8d">*（本页全部为 §13.8 节习题区，按约定跳过。涉及：13.8.2 证 Cauchy 序列有界、13.8.3 判定 $\lim_{n\to\infty} d(x_n, x_{n+1}) = 0$ 与 Cauchy 关系、13.8.4 两个 Cauchy 序列间距离收敛、13.8.5 构造满足特定性质的子序列、13.8.6 子序列收敛蕴含全列收敛、13.8.7 级数 $\sum d(x_k,x_{k+1})<\infty$ 与完备性、13.8.8 证明定理 13.65、13.8.9–13.8.11 各类空间的完备/不完备性、13.8.12 $\mathbb{R}^n$ 完备性、13.8.13 空间 K 的完备性。）*</span>
 
 
 <!-- ===== W23 ===== -->
+
+<!-- page 597: 书页 581, §13.9 Contraction Maps（压缩映射） -->
+> <span style="color:#7f8c8d;"> p 581 ｜ §13.9 Contraction Maps（压缩映射）</span>
 
 <span style="color:#7f8c8d">书页 581 …</span>
 
@@ -1800,6 +1941,9 @@ d(f_n, f_N) \leq \frac{\varepsilon}{2},
 <span style="color:#7d3c98">*（此例说明：把 $\mathbb{R}$ 映到自身的连续函数完全可能没有不动点，这正是把目光转向完备度量空间的动机。）*</span>
 
 <span style="color:#7f8c8d">*（本页之后为 §13.9 正文首段承上启下，接书页 582 继续讨论。）*</span>
+
+<!-- page 598: 书页 582, §13.9 Contraction Maps（压缩映射） -->
+> <span style="color:#7f8c8d;"> p 582 ｜ §13.9 Contraction Maps（压缩映射）</span>
 
 <span style="color:#7f8c8d">书页 582 …</span>
 
@@ -1907,6 +2051,9 @@ x_0,\; A(x_0),\; A\big(A(x_0)\big),\; A\Big(A\big(A(x_0)\big)\Big),\; \dots
 
 <!-- ===== W24 ===== -->
 
+<!-- page 599: 书页 583, §13.9 Contraction Maps（压缩映射） -->
+> <span style="color:#7f8c8d;"> p 583 ｜ §13.9 Contraction Maps（压缩映射）</span>
+
 <span style="color:#7f8c8d">书页 583 · §13.9 压缩映射（Contraction Maps）</span>
 
 # <span style="color:#2471a3;">**[section]**</span> §13.9 压缩映射（Contraction Maps）
@@ -1981,6 +2128,9 @@ x \ne x + 1/x.
 > <span style="color:#7f8c8d;">TBB §13.9, p.583</span>
 
 <hr style="border:none;border-top:1px dashed #7f8c8d;"/>
+
+<!-- page 600: 书页 584, §13.9 Contraction Maps（压缩映射） -->
+> <span style="color:#7f8c8d;"> p 584 ｜ §13.9 Contraction Maps（压缩映射）</span>
 
 <span style="color:#7f8c8d">书页 584 · §13.9 压缩映射（Contraction Maps）</span>
 
