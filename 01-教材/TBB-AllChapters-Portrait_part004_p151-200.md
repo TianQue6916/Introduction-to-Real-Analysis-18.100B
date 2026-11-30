@@ -6,6 +6,9 @@
 
 ## <span style="color:#2471a3;">**[section]**</span><span style="color:#c0392b">3.11 Infinite Products（无穷乘积）</span>
 
+<!-- page 151: 书页 135, §3.11 Infinite Products（无穷乘积） -->
+> <span style="color:#7f8c8d;"> p 135 ｜ §3.11 Infinite Products（无穷乘积）</span>
+
 > <span style="color:#7f8c8d;">TBB §3.10–3.11, p.135 —— 本页含 §3.10 收尾正文与习题区，以及 §3.11 的标题与引言</span>
 
 <span style="color:#2471a3;">**[paragraph]**</span> 我们研究普通级数（ordinary series）的经验表明：如果被求和的数全部非负，那么前面讨论的所有这些求和方法都应产生相同的和；但如果要求我们把正数、负数一并相加，就很可能浮现出微妙的差异。
@@ -24,6 +27,9 @@
 
 ---
 
+
+<!-- page 152: 书页 136, §3.11 Infinite Products（无穷乘积） -->
+> <span style="color:#7f8c8d;"> p 136 ｜ §3.11 Infinite Products（无穷乘积）</span>
 
 > <span style="color:#7f8c8d;">TBB §3.11, p.136</span>
 
@@ -97,6 +103,9 @@
 
 ---
 
+
+<!-- page 153: 书页 137, §3.11 Infinite Products（无穷乘积） -->
+> <span style="color:#7f8c8d;"> p 137 ｜ §3.11 Infinite Products（无穷乘积）</span>
 
 > <span style="color:#7f8c8d;">TBB §3.11, p.137</span>
 
@@ -181,6 +190,9 @@
 ---
 
 
+<!-- page 154: 书页 138, §3.11 Infinite Products（无穷乘积） -->
+> <span style="color:#7f8c8d;"> p 138 ｜ §3.11 Infinite Products（无穷乘积）</span>
+
 > <span style="color:#7f8c8d;">TBB §3.11, p.138</span>
 
 <span style="color:#2471a3;">**[proof]**</span> **Proof（证明，续）**（虚化显示）:
@@ -217,30 +229,51 @@
 
 ## <span style="color:#2471a3;">**[section]**</span><span style="color:#c0392b">3.12 Challenging Problems for Chapter 3（第 3 章挑战性问题）</span>
 
+<!-- page 155: 书页 139, §3.12 Challenging Problems for Chapter 3（第 3 章挑战性问题）, Problems -->
+> <span style="color:#7f8c8d;"> p 139 ｜ §3.12 Challenging Problems for Chapter 3（第 3 章挑战性问题）, Problems</span>
+
 > <span style="color:#7f8c8d;">本页为习题区（Challenging Problems 区，书页 p.139），按约定保留英文原文，不收录。</span>
 
 ---
 
 
+<!-- page 156: 书页 140, §3.12 Challenging Problems for Chapter 3（第 3 章挑战性问题）, Problems -->
+> <span style="color:#7f8c8d;"> p 140 ｜ §3.12 Challenging Problems for Chapter 3（第 3 章挑战性问题）, Problems</span>
+
 > <span style="color:#7f8c8d;">本页为习题区（Exercises 区，书页 p.140），按约定保留英文原文，不收录。</span>
 
 ---
+
+<!-- page 157: 书页 141, §3.12 Challenging Problems for Chapter 3（第 3 章挑战性问题）, Problems -->
+> <span style="color:#7f8c8d;"> p 141 ｜ §3.12 Challenging Problems for Chapter 3（第 3 章挑战性问题）, Problems</span>
 
 > <span style="color:#7f8c8d;">本页为习题区（Exercises 区，书页 p.141，§3.12 Challenging Problems for Chapter 3 习题 3.12.5(h)(i)(j)–3.12.9），按约定保留英文原文，不收录。</span>
 
 ---
 
+<!-- page 158: 书页 142, §3.12 Challenging Problems for Chapter 3, Notes（第 3 章注释） -->
+> <span style="color:#7f8c8d;"> p 142 ｜ §3.12 Challenging Problems for Chapter 3, Notes（第 3 章注释）</span>
+
 > <span style="color:#7f8c8d;">本页为答案区（NOTES 区，书页 p.142，习题 3.12.10–3.12.15 及 Notes 36），按约定保留英文原文，不收录。</span>
 
 ---
+
+<!-- page 159: 书页 143, §3.12 Challenging Problems for Chapter 3, Notes（第 3 章注释） -->
+> <span style="color:#7f8c8d;"> p 143 ｜ §3.12 Challenging Problems for Chapter 3, Notes（第 3 章注释）</span>
 
 > <span style="color:#7f8c8d;">本页为 NOTES（答案区，书页 p.143），按约定跳过，不收录。</span>
 
 ---
 
+<!-- page 160: 书页 144, §3.12 Challenging Problems for Chapter 3, Notes（第 3 章注释） -->
+> <span style="color:#7f8c8d;"> p 144 ｜ §3.12 Challenging Problems for Chapter 3, Notes（第 3 章注释）</span>
+
 > <span style="color:#7f8c8d;">本页为 NOTES（答案区，书页 p.144），按约定跳过，不收录。</span>
 
 ---
+
+<!-- page 161: 书页 145, §3.12 Challenging Problems for Chapter 3, Notes（第 3 章注释） -->
+> <span style="color:#7f8c8d;"> p 145 ｜ §3.12 Challenging Problems for Chapter 3, Notes（第 3 章注释）</span>
 
 > <span style="color:#7f8c8d;">本页为答案区（NOTES 区，书页 p.145），按约定保留英文原文，不收录。</span>
 
@@ -249,6 +282,9 @@
 ## <span style="color:#2471a3;">**[section]**</span><span style="color:#c0392b">Chapter 4 Sets of Real Numbers（实数集合）</span>
 
 ## <span style="color:#2471a3;">**[section]**</span><span style="color:#c0392b">4.1 Introduction（引言）</span>
+
+<!-- page 162: 书页 146, §4.1 Introduction（引言） -->
+> <span style="color:#7f8c8d;"> p 146 ｜ §4.1 Introduction（引言）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.1, p.146</span>
 
@@ -308,6 +344,9 @@
 
 ## <span style="color:#2471a3;">**[section]**</span><span style="color:#c0392b">4.2 Points（点）</span>
 
+<!-- page 163: 书页 147, §4.2 Points（点） -->
+> <span style="color:#7f8c8d;"> p 147 ｜ §4.2 Points（点）</span>
+
 > <span style="color:#7f8c8d;">TBB §4.2, p.147</span>
 
 ---
@@ -366,6 +405,9 @@ f(x) = 0
 ---
 
 
+<!-- page 164: 书页 148, §4.2 Points（点） -->
+> <span style="color:#7f8c8d;"> p 148 ｜ §4.2 Points（点）</span>
+
 > <span style="color:#7f8c8d;">TBB §4.2, p.148</span>
 
 ---
@@ -421,6 +463,9 @@ f(x) = 0
 <span style="color:#00838f">设 $E$ 是一个实数集合。若对某个区间 $(x - c, x + c)$，有 $(x - c, x + c) \cap E = \{x\}$，则称属于 $E$ 的任何点 $x$ 为 $E$ 的一个孤立点（isolated point）。</span>
 
 ---
+
+<!-- page 165: 书页 149, §4.2 Points（点） -->
+> <span style="color:#7f8c8d;"> p 149 ｜ §4.2 Points（点）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.2.2, p.149</span>
 
@@ -482,6 +527,9 @@ f(x) = 0
 再一次，只要画出图形，例子便一目了然。
 
 ---
+
+<!-- page 166: 书页 150, §4.2 Points（点） -->
+> <span style="color:#7f8c8d;"> p 150 ｜ §4.2 Points（点）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.2.3, p.150</span>
 
@@ -546,16 +594,25 @@ f(x) = 0
 
 ### <span style="color:#2471a3;">**[exercises]**</span><span style="color:#c0392b">4.2 Points（点）习题区</span>
 
+<!-- page 167: 书页 151, §4.2 Points（点）, Problems -->
+> <span style="color:#7f8c8d;"> p 151 ｜ §4.2 Points（点）, Problems</span>
+
 > <span style="color:#7f8c8d;">本页为习题区（Exercises 区，书页 p.151），按约定保留英文原文，不收录。</span>
 
 ---
 
+
+<!-- page 168: 书页 152, §4.2 Points（点）, Problems -->
+> <span style="color:#7f8c8d;"> p 152 ｜ §4.2 Points（点）, Problems</span>
 
 > <span style="color:#7f8c8d;">本页为习题区（Exercises 区，书页 p.152），按约定保留英文原文，不收录。</span>
 
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span><span style="color:#c0392b">4.3 Sets（集合）</span>
+
+<!-- page 169: 书页 153, §4.3 Sets（集合） -->
+> <span style="color:#7f8c8d;"> p 153 ｜ §4.3 Sets（集合）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.3, p.153</span>
 
@@ -600,6 +657,9 @@ f(x) = 0
 
 ---
 
+
+<!-- page 170: 书页 154, §4.3 Sets（集合） -->
+> <span style="color:#7f8c8d;"> p 154 ｜ §4.3 Sets（集合）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.3, p.154</span>
 
@@ -655,6 +715,9 @@ f(x) = 0
 4. 自然数集 $\mathbb{N}$ 没有内点，因此这个集合不是开的；它的所有点都不是内点。
 
 ---
+
+<!-- page 171: 书页 155, §4.3 Sets（集合） -->
+> <span style="color:#7f8c8d;"> p 155 ｜ §4.3 Sets（集合）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.3, p.155</span>
 
@@ -719,6 +782,9 @@ G = (a_1, b_1) \cup (a_2, b_2) \cup (a_3, b_3) \cup \cdots \cup (a_n, b_n) \cup 
 
 ---
 
+<!-- page 172: 书页 156, §4.3 Sets（集合） -->
+> <span style="color:#7f8c8d;"> p 156 ｜ §4.3 Sets（集合）</span>
+
 > <span style="color:#7f8c8d;">TBB §4.3, p.156</span>
 
 
@@ -759,6 +825,9 @@ G = (a_1, b_1) \cup (a_2, b_2) \cup (a_3, b_3) \cup \cdots \cup (a_n, b_n) \cup 
 ---
 
 
+<!-- page 173: 书页 157, §4.3 Sets（集合） -->
+> <span style="color:#7f8c8d;"> p 157 ｜ §4.3 Sets（集合）</span>
+
 > <span style="color:#7f8c8d;">TBB §4.3, p.157</span>
 
 <span style="color:#2471a3;">**[proof]**</span> Theorem 4.15 证明（收尾，续上页）：
@@ -789,6 +858,9 @@ G = (a_1, b_1) \cup (a_2, b_2) \cup (a_3, b_3) \cup \cdots \cup (a_n, b_n) \cup 
 ---
 
 
+<!-- page 174: 书页 158, §4.3 Sets（集合）, Problems -->
+> <span style="color:#7f8c8d;"> p 158 ｜ §4.3 Sets（集合）, Problems</span>
+
 > <span style="color:#7f8c8d;">TBB §4.3, p.158</span>
 
 > <span style="color:#7f8c8d;">本页为习题区（Exercises 区，书页 p.158，习题 4.3.7–4.3.22），按约定保留英文原文，不收录。</span>
@@ -796,6 +868,9 @@ G = (a_1, b_1) \cup (a_2, b_2) \cup (a_3, b_3) \cup \cdots \cup (a_n, b_n) \cup 
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span><span style="color:#c0392b">4.4 Elementary Topology（初等拓扑）</span>
+
+<!-- page 175: 书页 159, §4.4 Elementary Topology（初等拓扑） -->
+> <span style="color:#7f8c8d;"> p 159 ｜ §4.4 Elementary Topology（初等拓扑）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.4, p.159</span>
 
@@ -852,6 +927,9 @@ G = (a_1, b_1) \cup (a_2, b_2) \cup (a_3, b_3) \cup \cdots \cup (a_n, b_n) \cup 
 
 ---
 
+
+<!-- page 176: 书页 160, §4.4 Elementary Topology（初等拓扑） -->
+> <span style="color:#7f8c8d;"> p 160 ｜ §4.4 Elementary Topology（初等拓扑）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.4, p.160</span>
 
@@ -940,6 +1018,9 @@ G = (a_1, b_1) \cup (a_2, b_2) \cup (a_3, b_3) \cup \cdots \cup (a_n, b_n) \cup 
 >
 > 由于 $z$ 不属于闭集 $E_1$ 与 $E_2$ 中的任何一个，这个点 $z$ 不可能……
 
+<!-- page 177: 书页 161, §4.4 Elementary Topology（初等拓扑） -->
+> <span style="color:#7f8c8d;"> p 161 ｜ §4.4 Elementary Topology（初等拓扑）</span>
+
 > <span style="color:#7f8c8d;">本页页末截断（原文句末为 "cannot be an accumulation"），Theorem 4.18 的证明在书页 p.161 继续。</span>
 
 ---
@@ -968,6 +1049,9 @@ G = (a_1, b_1) \cup (a_2, b_2) \cup (a_3, b_3) \cup \cdots \cup (a_n, b_n) \cup 
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span><span style="color:#c0392b">4.5 Compactness Arguments（紧性论证）</span>
+
+<!-- page 178: 书页 162, §4.4 Elementary Topology（初等拓扑） -->
+> <span style="color:#7f8c8d;"> p 162 ｜ §4.4 Elementary Topology（初等拓扑）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.5, p.162</span>
 
@@ -1025,6 +1109,9 @@ x/2 = x - \delta_x < t < x + \delta_x .
 
 ---
 
+
+<!-- page 179: 书页 163, §4.5 Compactness Arguments（紧性论证） -->
+> <span style="color:#7f8c8d;"> p 163 ｜ §4.5 Compactness Arguments（紧性论证）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.5, p.163</span>
 
@@ -1087,6 +1174,9 @@ f(t)=t \leq x+1 = M_x .
 ---
 
 
+<!-- page 180: 书页 164, §4.5 Compactness Arguments（紧性论证） -->
+> <span style="color:#7f8c8d;"> p 164 ｜ §4.5 Compactness Arguments（紧性论证）</span>
+
 > <span style="color:#7f8c8d;">TBB §4.5, p.164</span>
 
 ---
@@ -1146,6 +1236,9 @@ E_1 \supset E_2 \supset E_3 \supset E_4 \supset \cdots
 
 ---
 
+
+<!-- page 181: 书页 165, §4.5 Compactness Arguments（紧性论证） -->
+> <span style="color:#7f8c8d;"> p 165 ｜ §4.5 Compactness Arguments（紧性论证）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.5, p.165</span>
 
@@ -1216,6 +1309,9 @@ E = \bigcap_{n=1}^{\infty} E_n
 ---
 
 
+<!-- page 182: 书页 166, §4.5 Compactness Arguments（紧性论证） -->
+> <span style="color:#7f8c8d;"> p 166 ｜ §4.5 Compactness Arguments（紧性论证）</span>
+
 > <span style="color:#7f8c8d;">TBB §4.5, p.166</span>
 
 现在我们利用 Cantor intersection property（康托尔交集性质）来组织论证，证明我们关于局部有界性的定理。
@@ -1279,6 +1375,9 @@ a = x_0 < x_1 < \cdots < x_n = b
 ---
 
 
+<!-- page 183: 书页 167, §4.5 Compactness Arguments（紧性论证） -->
+> <span style="color:#7f8c8d;"> p 167 ｜ §4.5 Compactness Arguments（紧性论证）</span>
+
 > <span style="color:#7f8c8d;">TBB §4.5, p.167</span>
 
 这个引理（lemma）精确化了下述论断：若一族闭区间（closed intervals）包含了 $[a,b]$ 的所有「充分小」者，则它含有 $[a,b]$ 的一个分割（partition）。我们将经常看到这种分割的用处。它是最基本的一类称为覆盖定理（covering theorems）的工具。粗略地说，一个集合的覆盖（cover）就是一族覆盖该集合的区间，其含义是集合中的每一点都被包含在其中一个或多个区间内。
@@ -1318,6 +1417,9 @@ a = x_0 < x_1 < \cdots < x_n = b
 ---
 
 ### <span style="color:#2471a3;">**[section]**</span><span style="color:#c0392b">4.5.4 Heine-Borel Property（海涅-博雷尔性质）</span>
+
+<!-- page 184: 书页 168, §4.5 Compactness Arguments（紧性论证） -->
+> <span style="color:#7f8c8d;"> p 168 ｜ §4.5 Compactness Arguments（紧性论证）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.5.4, p.168</span>
 
@@ -1374,6 +1476,9 @@ A\subset U_1\cup U_2\cup\cdots\cup U_n.
 ---
 
 
+<!-- page 185: 书页 169, §4.5 Compactness Arguments（紧性论证） -->
+> <span style="color:#7f8c8d;"> p 169 ｜ §4.5 Compactness Arguments（紧性论证）</span>
+
 > <span style="color:#7f8c8d;">TBB §4.5.4, p.169</span>
 
 ---
@@ -1429,6 +1534,9 @@ A\subset U_1\cup U_2\cup\cdots\cup U_n.
 ---
 
 
+<!-- page 186: 书页 170, §4.5 Compactness Arguments（紧性论证） -->
+> <span style="color:#7f8c8d;"> p 170 ｜ §4.5 Compactness Arguments（紧性论证）</span>
+
 > <span style="color:#7f8c8d;">TBB §4.5, p.170</span>
 
 ---
@@ -1473,6 +1581,9 @@ A\subset U_1\cup U_2\cup\cdots\cup U_n.
 
 ---
 
+
+<!-- page 187: 书页 171, §4.5 Compactness Arguments（紧性论证） -->
+> <span style="color:#7f8c8d;"> p 171 ｜ §4.5 Compactness Arguments（紧性论证）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.5, p.171</span>
 
@@ -1542,6 +1653,9 @@ A\subset U_1\cup U_2\cup\cdots\cup U_n.
 ---
 
 
+<!-- page 188: 书页 172, §4.5 Compactness Arguments（紧性论证）, Problems -->
+> <span style="color:#7f8c8d;"> p 172 ｜ §4.5 Compactness Arguments（紧性论证）, Problems</span>
+
 > <span style="color:#7f8c8d;">TBB §4.5, p.172</span>
 
 ---
@@ -1561,6 +1675,9 @@ A\subset U_1\cup U_2\cup\cdots\cup U_n.
 > 定理 4.35(3) 断言"任何区间都不是可数的"。其标准证明是 Cantor 对角线法（the Cantor diagonal argument），TBB 没有在正文中展开——可能因为它已经在 §2.3 讨论过。但这里值得回顾这个论证的核心结构，因为它是一种极其通用的"不可能性"证明模板。假设 $(0,1)$ 中的实数可以列成清单 $x_1, x_2, x_3, \ldots$，每个 $x_n$ 写成十进制小数展开 $0.d_{n1}d_{n2}d_{n3}\ldots$。现在沿对角线取 $d_{11}, d_{22}, d_{33}, \ldots$，然后构造一个新数 $y$，其第 $n$ 位小数与 $d_{nn}$ 不同。$y$ 不在清单中——因为对每个 $n$，$y$ 与 $x_n$ 在第 $n$ 位小数不同。这个论证的本质是**自指**（self-reference）：构造一个"故意与清单中每一项都不同"的对象。
 >
 > 在计算机科学中，这个论证的思想直接导向可计算性理论中的停机问题不可判定性证明（Turing 1936），也出现在 Gödel 不完备定理的证明（Gödel 1931）和集合论中的 Russell 悖论里。你如果学过 6.042J 中关于可数 / 不可数集合的讨论，应该对这个论证有印象——它不仅是实分析的基石，也是整个数学基础（foundations of mathematics）的基石。
+
+<!-- page 189: 书页 173, §4.6 Countable Sets（可数集） -->
+> <span style="color:#7f8c8d;"> p 173 ｜ §4.6 Countable Sets（可数集）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.6, p.173</span>
 
@@ -1586,6 +1703,9 @@ e_1, e_2, e_3, \ldots, e_n, \ldots,
 
 ---
 
+
+<!-- page 190: 书页 174, §4.6 Countable Sets（可数集） -->
+> <span style="color:#7f8c8d;"> p 174 ｜ §4.6 Countable Sets（可数集）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.6, p.174</span>
 
@@ -1617,6 +1737,9 @@ e_1, e_2, e_3, \ldots, e_n, \ldots,
 
 ## <span style="color:#2471a3;">**[section]**</span><span style="color:#c0392b">4.7 Challenging Problems for Chapter 4（第 4 章挑战性问题）</span>
 
+<!-- page 191: 书页 175, §4.7 Challenging Problems for Chapter 4（第 4 章挑战性问题）, Problems -->
+> <span style="color:#7f8c8d;"> p 175 ｜ §4.7 Challenging Problems for Chapter 4（第 4 章挑战性问题）, Problems</span>
+
 > <span style="color:#7f8c8d;">TBB §4.7, p.175</span>
 
 > <span style="color:#7f8c8d;">本页为习题区（Exercises 区，书页 p.175），按约定保留英文原文，不收录。</span>
@@ -1624,21 +1747,33 @@ e_1, e_2, e_3, \ldots, e_n, \ldots,
 ---
 
 
+<!-- page 192: 书页 176, §4.7 Challenging Problems for Chapter 4（第 4 章挑战性问题）, Problems -->
+> <span style="color:#7f8c8d;"> p 176 ｜ §4.7 Challenging Problems for Chapter 4（第 4 章挑战性问题）, Problems</span>
+
 > <span style="color:#7f8c8d;">TBB §4.7, p.176</span>
 
 > <span style="color:#7f8c8d;">本页为习题区（Exercises 区，书页 p.176），按约定保留英文原文，不收录。</span>
 
 ---
 
+<!-- page 193: 书页 177, §4.7 Challenging Problems for Chapter 4, Notes（第 4 章注释） -->
+> <span style="color:#7f8c8d;"> p 177 ｜ §4.7 Challenging Problems for Chapter 4, Notes（第 4 章注释）</span>
+
 > <span style="color:#7f8c8d;">TBB §4.7, p.177 —— 本页为第 4 章 NOTES（习题答案区，书页 p.177），按约定保留英文原文，不收录。</span>
 
 ---
+
+<!-- page 194: 书页 178, §4.7 Challenging Problems for Chapter 4, Notes（第 4 章注释） -->
+> <span style="color:#7f8c8d;"> p 178 ｜ §4.7 Challenging Problems for Chapter 4, Notes（第 4 章注释）</span>
 
 > <span style="color:#7f8c8d;">TBB §4.7, p.178 —— 本页为第 4 章 NOTES（习题答案区，书页 p.178），按约定保留英文原文，不收录。</span>
 
 ---
 
 ## <span style="color:#2471a3;">**[section]**</span><span style="color:#c0392b">Chapter 5 Continuous Functions（连续函数）</span>
+
+<!-- page 195: 书页 179, §5.1 Introduction to Limits（极限导论） -->
+> <span style="color:#7f8c8d;"> p 179 ｜ §5.1 Introduction to Limits（极限导论）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.1, p.179</span>
 
@@ -1678,6 +1813,9 @@ $f(x_0) = L$ 是有可能的（甚至很可能会如此），但这一等式成�
 
 ---
 
+
+<!-- page 196: 书页 180, §5.1 Introduction to Limits（极限导论） -->
+> <span style="color:#7f8c8d;"> p 180 ｜ §5.1 Introduction to Limits（极限导论）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.1, p.180</span>
 
@@ -1753,6 +1891,9 @@ $f(x_0) = L$ 是有可能的（甚至很可能会如此），但这一等式成�
 ---
 
 
+<!-- page 197: 书页 181, §5.1 Introduction to Limits（极限导论） -->
+> <span style="color:#7f8c8d;"> p 181 ｜ §5.1 Introduction to Limits（极限导论）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.1, p.181</span>
 
 ---
@@ -1810,6 +1951,9 @@ $f(x_0) = L$ 是有可能的（甚至很可能会如此），但这一等式成�
 ---
 
 
+<!-- page 198: 书页 182, §5.1 Introduction to Limits（极限导论） -->
+> <span style="color:#7f8c8d;"> p 182 ｜ §5.1 Introduction to Limits（极限导论）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.1, p.182</span>
 
 ---
@@ -1849,6 +1993,9 @@ $f(x_0) = L$ 是有可能的（甚至很可能会如此），但这一等式成�
 ---
 
 
+<!-- page 199: 书页 183, §5.1 Introduction to Limits（极限导论） -->
+> <span style="color:#7f8c8d;"> p 183 ｜ §5.1 Introduction to Limits（极限导论）</span>
+
 > <span style="color:#7f8c8d;">TBB §5.1, p.183</span>
 
 > <span style="color:#7f8c8d;">本页上半为习题区（Exercises 5.1.7–5.1.12，书页 p.183），按约定保留英文原文、不收录；下半为 §5.1.2 正文，翻译如下。</span>
@@ -1879,6 +2026,9 @@ $f(x_0) = L$ 是有可能的（甚至很可能会如此），但这一等式成�
 
 ---
 
+
+<!-- page 200: 书页 184, §5.1 Introduction to Limits（极限导论） -->
+> <span style="color:#7f8c8d;"> p 184 ｜ §5.1 Introduction to Limits（极限导论）</span>
 
 > <span style="color:#7f8c8d;">TBB §5.1, p.184</span>
 

@@ -1,3 +1,6 @@
+<!-- page 001: 封面（原书前置页，无正文） -->
+> <span style="color:#7f8c8d;"> — ｜ 封面（原书前置页，无正文）</span>
+
 # <span style="color:#c0392b;">Elementary Real Analysis（初等实分析）</span>
 
 > 逐句行内双语翻译 · Part001（第1–50页）
@@ -14,6 +17,9 @@
 <span style="color:#7f8c8d">**格式：行内双语 · 深红标题 · 蓝色标签 · 灰色元信息**</span>
 
 ---
+
+<!-- page 002: 版权与版本说明（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 版权与版本说明（原书前置页）</span>
 
 ## <span style="color:#c0392b;">版权与出版信息</span>
 
@@ -34,6 +40,9 @@ PDF compiled（编译日期）：March 28, 2008
 ---
 
 ## <span style="color:#c0392b;">Contents（目录）</span>
+
+<!-- page 003: 目录（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 目录（原书前置页）</span>
 
 ### Volume One（第一卷）
 
@@ -57,6 +66,9 @@ PDF compiled（编译日期）：March 28, 2008
 
 （§2.1–2.14 完整列表见前文样本）
 
+<!-- page 004: 目录（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 目录（原书前置页）</span>
+
 #### Chapter 3. <span style="color:#c0392b;">Infinite Sums（无穷和）</span>
 
 | Section | Title                         | Page |
@@ -75,15 +87,39 @@ PDF compiled（编译日期）：March 28, 2008
 | 3.11    | Infinite Products             | 135  |
 | 3.12    | Challenging Problems          | 139  |
 
+<!-- page 005: 目录（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 目录（原书前置页）</span>
+
+<!-- page 006: 目录（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 目录（原书前置页）</span>
+
+<!-- page 007: 目录（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 目录（原书前置页）</span>
+
 #### Chapter 4–8（目录: 从略，见原PDF）
+
+<!-- page 008: 目录（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 目录（原书前置页）</span>
+
+<!-- page 009: 目录（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 目录（原书前置页）</span>
 
 ### Volume Two（第二卷）
 
+<!-- page 010: 目录（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 目录（原书前置页）</span>
+
 #### Chapter 9–13（目录: 从略，见原PDF）
+
+<!-- page 011: 目录（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 目录（原书前置页）</span>
 
 ### Appendix（附录）: Background（背景知识）
 
 ---
+
+<!-- page 012: 前言（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 前言（原书前置页）</span>
 
 ## <span style="color:#c0392b;">Preface（前言）</span>
 
@@ -102,6 +138,9 @@ PDF compiled（编译日期）：March 28, 2008
 
 现在有许多 texts（教材）部分或全部地涵盖这些 objectives（目标）。这些 books（书）的范围从那些几乎只涉及 objective (1) 的，到那些试图涵盖全部四个 objectives（目标）的。前一种极端情况的 books（书）通常面向 minimal background（背景较浅）的学生的 one-term courses（一学期课程）。另一种极端的 books（书）通常包含 substantially more material（远超一学年课程所能覆盖的内容）。
 
+<!-- page 013: 前言（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 前言（原书前置页）</span>
+
 Rigor（严谨性）的程度在不同的 books（书）之间差异很大，presentation（呈现风格）也是如此。有些 books（书）尽力给出一种非常 efficient streamlined development（高效的流水线式展开）；其他的则试图更 user friendly（用户友好）。我们选择了 user-friendly（用户友好）的 approach（方法）。我们觉得这种 approach（方法）使得 concepts（概念）对学生来说更有意义。
 
 我们与不同 level（水平）的 students（学生）交流的经验表明，大多数学生在遇到对他们来说全新的 topics（主题）时会出现 difficulties（困难）。对于某些学生来说，这可能几乎立即发生——例如，当需要 rigorous proofs（严谨证明）时，那些需要 $\varepsilon$-$\delta$ arguments（$\varepsilon$-$\delta$ 论证）的。对于其他学生，difficulties（困难）始于 elementary point set theory（初等点集论）、compactness arguments（紧致性论证）等。
@@ -118,6 +157,9 @@ Rigor（严谨性）的程度在不同的 books（书）之间差异很大，pre
 **Advanced（高级）.**
 我们标记为"Advanced（高级）"的是更加 mathematically sophisticated（数学上高深）的材料，可以省略而不会影响 continuity（连续性）。这些 topics（主题）可能在更高级的 real analysis（实分析）courses（课程）中或在本书后面出现的某些 marked sections（标记章节）或 exercises（练习）中需要。例如，在第2章中，我们在 sequence limits（序列极限）的学习中添加了一节关于 lim sups and lim infs（上极限和下极限）的内容。对于 elementary first course（初等入门课程），这可以被视为 somewhat advanced（有些高级）而跳过。后来需要这些 concepts（概念）的问题和 text material（教材材料）都被仔细地标记了出来。因此，即使本书一直进行到相对 advanced undergraduate analysis（高级本科分析），也可以通过避开这些 advanced sections（高级章节）来呈现一门 first course（入门课程）。
 
+<!-- page 014: 前言（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 前言（原书前置页）</span>
+
 我们将这些 marking（标记）应用于某些整个 chapters（章节）以及一些章节内的 sections（节），甚至某些 exercises（练习）。我们不将这些 marking（标记）视为绝对的。它们可以简单地按以下方式被 interpreted（理解）。任何未标记的 material（材料）都不会实质性地依赖于之前标记过的 sections（节）。此外，如果一个 section（节）被标记了并且将在本书后面很远的 section（节）中被用到，我们会在需要的地方标明。
 
 标记为"Advanced（高级）"的材料符合 goals（目标）(2) 和 (3)。我们 resist（抵制）了涉及 objective (4) 的 temptation（诱惑）。有太多额外的 topics（主题）可能让人感觉每个学生都应该知道（例如，functions of bounded variation（有界变差函数）、Riemann-Stieltjes 和 Lebesgue integrals（勒贝格积分））。以我们处理其他 material（材料）的方式来 cover（覆盖）这些 topics（主题）将使本书更像 reference book（参考书）而不是一本可以在一年内合理覆盖的 textbook（教材）。完成本书的学生将处于良好的 position（位置）来在 rigorous levels（严谨水平）上学习这样的 topics（主题）。
@@ -130,6 +172,9 @@ Exercises（练习）构成了本书的一个 integral part（不可或缺的部
 一些 exercises（练习）已经用符号" 标记，表明它们需要来自标记过的 section（节）的 material（材料）。例如，一门 first course（入门课程）likely（很可能）会跳过关于序列的 lim sups and lim infs（上极限和下极限）的 section（节）。需要这些 concepts（概念）的 Exercises（练习）被标记出来，以便 instructor（教师）可以决定它们是否可以被使用。通常，exercise（练习）上的那个 symbol（符号）警告它可能不适合 routine assignments（常规作业）。
 
 某些章节末尾的 exercises（练习）可以被认为是 more challenging（更有挑战性）的。它们包括一些 Putnam problems（普特南问题）和来自 *American Mathematical Monthly*（美国数学月刊）期刊的问题。它们不需要比 text material（教材材料）中更多的 knowledge（知识），但通常需要 a bit more persistence（更多一点毅力）和一些 clever ideas（巧妙想法）。学生应该知道 Putnam problems（普特南问题）的 solutions（解答）可以在各种 websites（网站）上找到，而 Monthly problems（月刊问题）的 solutions（解答）被 published（出版）；即便如此，这类问题的 fun（乐趣）在于尝试本身，而不是看别人的 solution（解答）。
+
+<!-- page 015: 前言（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 前言（原书前置页）</span>
 
 **Designing a Course（课程设计）.**
 我们试图以足够 flexible（灵活）的方式编写本书，使得可能将本书用于各种 length（长度）和不同 mathematical sophistication（数学素养）level（水平）的 courses（课程）。
@@ -146,6 +191,9 @@ Exercises（练习）构成了本书的一个 integral part（不可或缺的部
 **Acknowledgments（致谢）.**
 许多朋友、colleagues（同事）和 students（学生）在本书编写过程中提供了 helpful comments（有益意见）和 suggestions（建议）。我们感谢本书的 reviewers（审稿人）：Eugene Allgower 教授（科罗拉多州立大学）、Stephen Breen 教授（加州州立大学北岭分校）、Robert E. Fennell 教授（克莱姆森大学）、Jan E. Kucera 教授（华盛顿州立大学）以及 Robert F. Lax 教授（路易斯安那州立大学）。作者特别感谢 Steve Agronsky 教授（加州州立理工大学）、Peter Borwein 教授（西蒙弗雷泽大学）、Paul Humke 教授（圣奥拉夫学院）、T. H. Steele 教授（韦伯州立大学）和 Clifford Weil 教授（密歇根州立大学）在他们的课堂上使用了本书的 preliminary versions（初稿）。
 
+<!-- page 016: 前言（原书前置页） -->
+> <span style="color:#7f8c8d;"> — ｜ 前言（原书前置页）</span>
+
 **Chapter Dependencies（章节依赖关系）.** 图0.1展示了未标记 sections（节）的章节依赖关系。
 
 ---
@@ -153,6 +201,9 @@ Exercises（练习）构成了本书的一个 integral part（不可或缺的部
 <span style="color:#7f8c8d">*阶段1完成（第1–16页）。包括：封面/版权/目录（全书13章结构）/第二版前言/原版前言（课程目标、严谨性、提高与高级标记、练习设计、课程设计建议、致谢）。*</span>
 
 ---
+
+<!-- page 017: 书页 1, §1.1 Introduction（引言） -->
+> <span style="color:#7f8c8d;"> p 1 ｜ §1.1 Introduction（引言）</span>
 
 <span style="color:#2471a3;">**[chapter]**</span> **Chapter 1. <span style="color:#c0392b;">Properties of the Real Numbers（实数的性质）</span>**
 
@@ -194,6 +245,9 @@ Calculus（微积分）courses（课程）传统上通过干脆不 prove（证�
 
 但是，当我们来 prove（证明）assertions（断言）关于 real numbers（实数）、real functions（实函数）或 real sets（实集合）时，我们必须使用这里给出的 tools（工具），而不能 rely on our intuition（依赖直觉）。
 
+<!-- page 018: 书页 2, §1.2 The Real Number System（实数系） -->
+> <span style="color:#7f8c8d;"> p 2 ｜ §1.2 The Real Number System（实数系）</span>
+
 <span style="color:#2471a3;">**[section]**</span> **1.2 The Real Number System（实数系统）**
 
 为了研究 real analysis（实分析），我们应该确切地知道 real numbers（实数）是什么。
@@ -233,6 +287,9 @@ Subtraction（减法）和 division（除法）也可以被定义，但并非对
 幸运的是，为更简单的 system（系统）$\mathbb{N}$ 所学到的 arithmetic（算术）和 order（序）的 rules（规则）对 $\mathbb{Z}$ 仍然成立，年轻学生或许毫不费力地扩展了他们的 abilities（能力）。
 
 Subtraction（减法）现在可以在更大的 number system（数系）中被定义了，但 division（除法）仍然可能无法被定义。例如，$-9/3$ 有定义，但 $3/(-9)$ 没有定义。
+
+<!-- page 019: 书页 3, §1.2 The Real Number System（实数系） -->
+> <span style="color:#7f8c8d;"> p 3 ｜ §1.2 The Real Number System（实数系）</span>
 
 **The Rational Numbers（有理数）.**
 在某个时候，division（除法）在集合 $\mathbb{N}$ 和 $\mathbb{Z}$ 中失效的问题变得 acute（尖锐），学生必须 progress（进展）到对 fractions（分数）的理解。
@@ -275,6 +332,9 @@ Associative rule（结合律）、distributive rule（分配律）等即使在�
 我们常将 real number system（实数系统）称为 real line（实数轴），并将其视为一个 geometrical object（几何对象），尽管我们的 definitions（定义）中乍看之下没有任何东西允许这样做。
 
 大多数 calculus（微积分）students（学生）将很难确切地说出这些 numbers（数）是什么。
+
+<!-- page 020: 书页 4, §1.2 The Real Number System（实数系） -->
+> <span style="color:#7f8c8d;"> p 4 ｜ §1.2 The Real Number System（实数系）</span>
 
 他们认识到 $\mathbb{R}$ 包含所有 $\mathbb{N}$、$\mathbb{Z}$ 和 $\mathbb{Q}$，以及许多新的 numbers（数），如 $\sqrt{2}$、$e$ 和 $\pi$。
 
@@ -332,6 +392,9 @@ Associative rule（结合律）、distributive rule（分配律）等即使在�
 
 可以将众多的 rules（规则）简化为一个小 rules（规则）集合，这个集合可以用来 prove（证明）所有其他的 rules（规则）。
 
+<!-- page 021: 书页 5, §1.3 Algebraic Structure（代数结构） -->
+> <span style="color:#7f8c8d;"> p 5 ｜ §1.3 Algebraic Structure（代数结构）</span>
+
 这些 rules（规则）可以用于其他类型的 algebra（代数），其中 objects（对象）不是 real numbers（实数）而是其他种类的 mathematical constructions（数学构造）。
 
 这种特定的 structure（结构）出现得如此频繁，在如此众多的不同 applications（应用）中，以至于它有自己的名称。
@@ -366,6 +429,9 @@ Operation（运算）$a\cdot b$（multiplication（乘法））通常不写点�
 
 <span style="color:#2471a3;">**[axiom]**</span> **AM1 (Distributive Law, 分配律).** 对任意 $a,b,c\in\mathbb{R}$，等式 $(a+b)c=ac+bc$ 成立。
 
+<!-- page 022: 书页 6, §1.3 Algebraic Structure（代数结构） -->
+> <span style="color:#7f8c8d;"> p 6 ｜ §1.3 Algebraic Structure（代数结构）</span>
+
 > **Note（注）.** 我们用了 letters（字母）来标记公理，指明哪些 operations（运算）受影响——A 代表 addition（加法），M 代表 multiplication（乘法）。Distributive rule（分配律）AM1 连接了 addition（加法）和 multiplication（乘法）。
 
 我们如何使用这些 axioms（公理）？答案可能是，在 analysis（分析学）course（课程）中，你不会用到它们。你可能会尝试一些 exercises（练习）来理解 field（域）是什么以及为什么 real numbers（实数）构成一个 field（域）。在 algebra（代数）course（课程）中，考虑许多其他 field（域）的 examples（例子）及其一些 applications（应用）将会非常有趣。对于 analysis（分析学）course（课程），要理解我们试图确切地规定我们所说的 real number system（实数系统）是什么意思，而这些 axioms（公理）只是那个 process（过程）的开始。那个 process（过程）的第一步是宣告 real numbers（实数）在 addition（加法）和 multiplication（乘法）这两种 operations（运算）下构成一个 field（域）。
@@ -385,6 +451,9 @@ Operation（运算）$a\cdot b$（multiplication（乘法））通常不写点�
 **1.3.4.** 令 $S$ 为一个由两个元素组成的集合，标记为 $A$ 和 $B$。定义 $A+A=A$，$B+B=A$，$A+B=B+A=B$，$A\cdot A=A$，$A\cdot B=B\cdot A=A$，且 $B\cdot B=B$。证明此 structure（结构）满足所有九条 field axioms（域公理）。
 
 **1.3.5.** 仅使用 field axioms（域公理），证明对所有 $x\in\mathbb{R}$ 有 $(x+1)^2=x^2+2x+1$。这个等式在任何 field（域）中都成立吗？
+
+<!-- page 023: 书页 7, §1.4 Order Structure（序结构） -->
+> <span style="color:#7f8c8d;"> p 7 ｜ §1.4 Order Structure（序结构）</span>
 
 **1.3.6.** 在 $Z_5=\{0,1,2,3,4\}$ 上定义 addition（加法）和 multiplication（乘法）的 operations（运算）如下...（运算表略）。证明 $Z_5$ 满足所有 field axioms（域公理）。
 
@@ -439,6 +508,9 @@ Order structure（序结构）与 field structure（域结构）密切相关。
 对任意 $a,b\in\mathbb{R}$，若 $a\lt b$ 为真，则对任意满足 $c>0$ 的 $c\in\mathbb{R}$ 有 $a\cdot c\lt b\cdot c$ 也为真。
 
 <span style="color:#2471a3;">**[exercise]**</span> **Exercises（练习题）**
+
+<!-- page 024: 书页 8, §1.4 Order Structure（序结构） -->
+> <span style="color:#7f8c8d;"> p 8 ｜ §1.4 Order Structure（序结构）</span>
 
 **1.4.1.** 仅用 axioms（公理），证明若 $a\lt b$ 且 $c\lt d$，则 $ad+bc\lt ac+bd$。
 
@@ -502,6 +574,9 @@ Order structure（序结构）与 field structure（域结构）密切相关。
 
 <span style="color:#2471a3;">**[example]**</span> **Example 1.5.**
 Interval（区间）$[0,1]=\{x:0\le x\le1\}$ 有 maximum（最大值）和 minimum（最小值）。
+<!-- page 025: 书页 9, §1.6 Sups and Infs（上确界与下确界） -->
+> <span style="color:#7f8c8d;"> p 9 ｜ §1.6 Sups and Infs（上确界与下确界）</span>
+
 Maximum（最大值）是 $1$，$1$ 也是集合的 upper bound（上界）。
 （若一个集合有 maximum（最大值），则该数必然是集合的 upper bound（上界）。）
 任何大于 $1$ 的数也是 upper bound（上界）。
@@ -557,6 +632,9 @@ $2$ 当然是 upper bound（上界），$1$ 也是。
 2. 若 $E$ 上无界，则 $\sup E=\infty$。
 3. 若 $E$ 下无界，则 $\inf E=-\infty$。
 
+<!-- page 026: 书页 10, §1.6 Sups and Infs（上确界与下确界） -->
+> <span style="color:#7f8c8d;"> p 10 ｜ §1.6 Sups and Infs（上确界与下确界）</span>
+
 <span style="color:#2471a3;">**[theorem]**</span> **Completeness Axiom（完备性公理）.**
 $\mathbb{R}$ 的每个 nonempty（非空）且有上界的子集在 $\mathbb{R}$ 中有 supremum（上确界）。
 
@@ -581,6 +659,12 @@ $(-1,3)$，$[0,\sqrt2]$，$\{x:x^2<2\}$，$\{x:x^2>0\}$，$\mathbb{N}$，$\bigca
 
 **1.6.6.** 举例说明：$\sup E\le\sup F$ 且 $E\subset F$ 并不蕴涵 $\inf E\ge\inf F$。
 
+<!-- page 027: 书页 11, §1.6 Sups and Infs（上确界与下确界） -->
+> <span style="color:#7f8c8d;"> p 11 ｜ §1.6 Sups and Infs（上确界与下确界）</span>
+
+<!-- page 028: 书页 12, §1.6 Sups and Infs（上确界与下确界） -->
+> <span style="color:#7f8c8d;"> p 12 ｜ §1.6 Sups and Infs（上确界与下确界）</span>
+
 ---
 
 <span style="color:#7f8c8d">*样本 v4 完成。覆盖 §1.4（序公理完整4条）、§1.5（Bounds定义+3个例子）、§1.6（Sup/Inf定义+完备性公理+6道习题）。每句独立翻译，无压缩。*</span>
@@ -590,6 +674,9 @@ $(-1,3)$，$[0,\sqrt2]$，$\{x:x^2<2\}$，$\{x:x^2>0\}$，$\mathbb{N}$，$\bigca
 <span style="color:#7f8c8d">**逐句行内双语 · 每句独立翻译**</span>
 
 ---
+
+<!-- page 029: 书页 13, §1.8 Inductive Property of $\mathbb{N}$（$\mathbb{N}$ 的归纳性质） -->
+> <span style="color:#7f8c8d;"> p 13 ｜ §1.8 Inductive Property of $\mathbb{N}$（$\mathbb{N}$ 的归纳性质）</span>
 
 <span style="color:#2471a3;">**[section]**</span> **1.7 The Archimedean Property（阿基米德性质）**
 
@@ -634,6 +721,9 @@ $(-1,3)$，$[0,\sqrt2]$，$\{x:x^2<2\}$，$\{x:x^2>0\}$，$\mathbb{N}$，$\bigca
 关于该方法的 elementary account（基础介绍）和一些练习，见附录 §A.8。
 
 我们首先证明一个与之等价的 statement（陈述）。
+
+<!-- page 030: 书页 14, §1.8 Inductive Property of $\mathbb{N}$（$\mathbb{N}$ 的归纳性质） -->
+> <span style="color:#7f8c8d;"> p 14 ｜ §1.8 Inductive Property of $\mathbb{N}$（$\mathbb{N}$ 的归纳性质）</span>
 
 <span style="color:#2471a3;">**[theorem]**</span> **Theorem 1.12 (Well-Ordering Property, 良序性质).**
 $\mathbb{N}$ 的每个非空子集都有最小元素。
@@ -685,6 +775,9 @@ Rational numbers（有理数）是 dense（稠密）的。
 
 我们实际上从不需要用任意实数进行计算，因为附近就有可用的 rational numbers（有理数）。
 
+<!-- page 031: 书页 15, §1.9 The Rational Numbers Are Dense（有理数的稠密性） -->
+> <span style="color:#7f8c8d;"> p 15 ｜ §1.9 The Rational Numbers Are Dense（有理数的稠密性）</span>
+
 因此，虽然 $\pi$ 是无理数，但在实际计算的视角下，任何附近的分数都可以使用。例如，历史上人们曾使用 $3$、$22/7$ 和 $3.14159$。
 
 从理论的角度来看，这个事实也非常重要。
@@ -726,6 +819,9 @@ Rational numbers（有理数）是 dense（稠密）的。
 
 **1.9.6.** 证明 dyadic rationals（二进有理数），即形如 $m/2^n$（$m\in\mathbb{Z}$，$n\in\mathbb{N}$）的有理数，是 dense（稠密）的。
 
+<!-- page 032: 书页 16, §1.9 The Rational Numbers Are Dense（有理数的稠密性） -->
+> <span style="color:#7f8c8d;"> p 16 ｜ §1.9 The Rational Numbers Are Dense（有理数的稠密性）</span>
+
 **1.9.7.** 形如 $\pm m/2^{100}$（$m\in\mathbb{N}$）的数是 dense（稠密）的吗？不包含此类数的最大 interval（区间）有多长？
 
 **1.9.8.** 证明形如 $\pm m\sqrt{2}/n$（$m,n\in\mathbb{N}$）的数是 dense（稠密）的。
@@ -759,6 +855,9 @@ Absolute value（绝对值）函数具有以下性质：
 3. 对任意 $x,y\in\mathbb{R}$，$|x+y|\le|x|+|y|$。（Triangle Inequality，三角不等式）
 4. 对任意 $x,y\in\mathbb{R}$，$|x|-|y|\le|x-y|$ 且 $|y|-|x|\le|x-y|$。
 
+<!-- page 033: 书页 17, §1.10 The Metric Structure of $\mathbb{R}$（$\mathbb{R}$ 的度量结构） -->
+> <span style="color:#7f8c8d;"> p 17 ｜ §1.10 The Metric Structure of $\mathbb{R}$（$\mathbb{R}$ 的度量结构）</span>
+
 <span style="color:#2471a3;">**[definition]**</span> **Definition 1.18 (Distance, 距离).**
 两个实数 $x$ 和 $y$ 之间的距离是 $d(x,y)=|x-y|$。
 
@@ -774,6 +873,9 @@ Absolute value（绝对值）函数具有以下性质：
 在第13章中，我们将研究称为 metric spaces（度量空间）的一般结构，其中恰好使用这种满足四条性质的 distance（距离）概念。目前，我们更倾向于将这些性质改写成 absolute value（绝对值）的语言，尽管这会损失一些直观性。但这是我们实际使用它们的形式。
 
 <span style="color:#2471a3;">**[exercise]**</span> **Exercises**
+
+<!-- page 034: 书页 18, §1.10 The Metric Structure of $\mathbb{R}$（$\mathbb{R}$ 的度量结构） -->
+> <span style="color:#7f8c8d;"> p 18 ｜ §1.10 The Metric Structure of $\mathbb{R}$（$\mathbb{R}$ 的度量结构）</span>
 
 **1.10.1.** 证明 $|x|=\max\{x,-x\}$。
 **1.10.2.** 证明 $\max\{x,y\}=|x-y|/2+(x+y)/2$。什么表达式给出 $\min\{x,y\}$？
@@ -811,6 +913,9 @@ Absolute value（绝对值）函数具有以下性质：
 
 **1.11.2.** 能否在 Exercise 1.11.1 的 field（域）$\mathbb{C}$ 上定义 order（序），使其成为 ordered field（有序域）？
 
+<!-- page 035: 书页 19, §1.11 Challenging Problems for Chapter 1（第 1 章挑战题） -->
+> <span style="color:#7f8c8d;"> p 19 ｜ §1.11 Challenging Problems for Chapter 1（第 1 章挑战题）</span>
+
 **1.11.3.** 每个 complete ordered field（完备有序域）"就是"实数系统，这意味着：假设 $F$ 是一个非空集合，配有加法"$+$"和乘法"$\cdot$"两种运算以及一个 order relation（序关系）"$<$"，满足 ordered field（有序域）的所有 axioms（公理）以及 completeness axiom（完备性公理）。那么存在一个双射 $f:\mathbb{R}\to F$ 具有以下性质：
 (a) $f(x+y)=f(x)+f(y)$
 (b) $f(x\cdot y)=f(x)\cdot f(y)$
@@ -834,6 +939,9 @@ Absolute value（绝对值）函数具有以下性质：
 
 **1.11.6.** 令 $G$ 是实数在加法下的 subgroup（子群）（即若 $x,y\in G$，则 $x+y\in G$ 且 $-x\in G$）。证明要么 $G$ 是 $\mathbb{R}$ 的 dense（稠密）子集，要么存在实数 $\alpha$ 使得 $G=\{n\alpha:n=0,\pm1,\pm2,\pm3,\dots\}$。
 
+<!-- page 036: 书页 20, NOTES（章末注记） -->
+> <span style="color:#7f8c8d;"> p 20 ｜ NOTES（章末注记）</span>
+
 > **Notes（提示）:**
 > *1.11.6.* 若 $G=\{0\}$，取 $\alpha=0$。否则，令 $\alpha=\inf G\cap(0,\infty)$。情况1：若 $\alpha=0$，证明 $G$ 是 dense（稠密）的。情况2：若 $\alpha>0$，证明 $G=\{n\alpha:n=0,\pm1,\pm2,\dots\}$。
 > 对于情况1，考虑 interval（区间）$(r,s)$ 且 $r\lt s$。我们希望在该 interval（区间）中找到 $G$ 的成员。为简化，先考虑 $0\lt r\lt s$ 的情形。选取 $g\in G$ 满足 $0\lt g\lt s-r$。集合 $M=\{n\in\mathbb{N}:ng\ge s\}$ 非空（为什么？），因此存在最小元素 $m\in M$（为什么？）。现在验证 $(m-1)g$ 在 $G$ 中且在 interval（区间）$(r,s)$ 内。
@@ -847,6 +955,9 @@ Absolute value（绝对值）函数具有以下性质：
 <span style="color:#7f8c8d">**逐句行内双语 · 第37–50页**</span>
 
 ---
+
+<!-- page 037: 书页 21, §2.1 Introduction（引言） -->
+> <span style="color:#7f8c8d;"> p 21 ｜ §2.1 Introduction（引言）</span>
 
 <span style="color:#2471a3;">**[section]**</span> **2.1 Introduction（引言）**
 
@@ -893,6 +1004,9 @@ x_7 &= 1.41421356237309504880168872420969807856967187537723400156101
 ```math
 \sqrt{2}=1.41421356237309504880168872420969807856967187537694807317668
 ```
+
+<!-- page 038: 书页 22, §2.1 Introduction（引言） -->
+> <span style="color:#7f8c8d;"> p 22 ｜ §2.1 Introduction（引言）</span>
 
 注意仅四步后，该 procedure（过程）给出的值与真实值的差异仅在第六位小数，且所有后续值都保持此精度。
 
@@ -956,6 +1070,9 @@ x_7 &= 1.41421356237309504880168872420969807856967187537723400156101
 
 在数学中，finite list（有限列表）不称为 sequence；sequence 必须无限延续。
 
+<!-- page 039: 书页 23, §2.2 Sequences（序列） -->
+> <span style="color:#7f8c8d;"> p 23 ｜ §2.2 Sequences（序列）</span>
+
 更形式的定义中，natural numbers（自然数）起关键作用：列表中的每一项可用其 position（位置）标记——第一项标"1"，第二项标"2"，等等。
 
 这样看来，sequence 就是从 $\mathbb{N}$ 到某个集合的函数。
@@ -996,6 +1113,9 @@ f_1,f_2,f_3,\dots,f_n,\dots\quad\text{或}\quad\{f_n\}
 
 通常 explicit formula（显式公式）最好。不过，将第 $n$ 项与前面某项关联起来的 formula（公式）也经常使用。这样的公式称为 **recursion formulas（递归公式）**，在使用计算机生成项时通常更高效。
 
+<!-- page 040: 书页 24, §2.2 Sequences（序列） -->
+> <span style="color:#7f8c8d;"> p 24 ｜ §2.2 Sequences（序列）</span>
+
 **Arithmetic Progressions（等差序列）** 是最简单的序列类型之一，其中每一项通过加上 fixed amount（固定量）从前一项得到。最一般的 arithmetic progression（等差序列）为：
 ```math
 c,c+d,c+2d,c+3d,c+4d,\dots,c+(n-1)d,\dots
@@ -1010,6 +1130,9 @@ c,cr,cr^2,cr^3,cr^4,\dots,cr^{n-1},\dots
 ```
 
 数 $r$ 称为 **common ratio（公比）**。每个等比序列可由公式 $x_n=cr^{n-1}$ 或递归 $x_1=c$，$x_n=rx_{n-1}$ 给出。若 $c>0$ 且 $r>1$，项不断增大；若 $0\lt r<1$，项不断减小。
+
+<!-- page 041: 书页 25, §2.2 Sequences（序列） -->
+> <span style="color:#7f8c8d;"> p 25 ｜ §2.2 Sequences（序列）</span>
 
 **Iteration（迭代）** 等差序列和等比序列是称为 iteration（迭代）的过程的特例。令 $f$ 为某个函数，从 $x_1=c$ 开始，然后反复将值代入函数：
 
@@ -1027,6 +1150,9 @@ s_1=x_1,\; s_2=x_1+x_2,\; s_3=x_1+x_2+x_3,\dots
 
 递归形式：$s_1=x_1$，$s_n=s_{n-1}+x_n$。这个新序列称为原序列的 **sequence of partial sums（部分和序列）**。下一章将深入研究此类序列。
 
+<!-- page 042: 书页 26, §2.2 Sequences（序列） -->
+> <span style="color:#7f8c8d;"> p 26 ｜ §2.2 Sequences（序列）</span>
+
 **Example 2.2.** 序列也可以是分片定义的。例如 $a_n=1$ 若 $n$ 被3整除，$a_n=n$ 若 $n$ 除以3余1，$a_n=-2n$ 若 $n$ 除以3余2。前几项为 $1,-4,1,4,-32,1,\dots$。接下来的三项是什么？
 
 <span style="color:#2471a3;">**[exercise]**</span> **Exercises 2.2.1–2.2.10.**
@@ -1042,6 +1168,9 @@ s_1=x_1,\; s_2=x_1+x_2,\; s_3=x_1+x_2+x_3,\dots
 2.2.10 Fibonacci 序列 $f_1=1,f_2=1,f_{n+2}=f_n+f_{n+1}$，尝试找通项公式。
 
 ---
+
+<!-- page 043: 书页 27, §2.3 Countable Sets（可数集） -->
+> <span style="color:#7f8c8d;"> p 27 ｜ §2.3 Countable Sets（可数集）</span>
 
 <span style="color:#2471a3;">**[section]**</span> **2.3 Countable Sets（可数集）**
 
@@ -1068,6 +1197,9 @@ s_1=x_1,\; s_2=x_1+x_2,\; s_3=x_1+x_2+x_3,\dots
 
 > **Proof（证明）.**
 > 只需对 interval（区间）$(0,1)$ 证明，因为其他区间可类似处理（见 Exercise 2.3.1）。
+<!-- page 044: 书页 28, §2.3 Countable Sets（可数集） -->
+> <span style="color:#7f8c8d;"> p 28 ｜ §2.3 Countable Sets（可数集）</span>
+
 > 用反证法。假设存在序列 $\{s_n\}$ 使得 $(0,1)$ 中每个数至少在序列中出现一次。
 > 将每个 $s_n$ 写成十进制小数：
 > 
@@ -1087,6 +1219,9 @@ s_1=x_1,\; s_2=x_1+x_2,\; s_3=x_1+x_2+x_3,\dots
 2.3.1 已知 $(0,1)$ 不可被列为序列的 range，证明任意区间 $[a,b],(a,b],(a,b),[a,b)$ 也具有相同性质。
 2.3.2 初学者常问："为什么不能把构造出的 $c$ 放到列表最前面？"你如何反驳？
 2.3.3–2.3.4 证明：可数集的子集可数；两个可数集的并集可数；可数多个可数集的并集可数。
+<!-- page 045: 书页 29, §2.4 Convergence（收敛） -->
+> <span style="color:#7f8c8d;"> p 29 ｜ §2.4 Convergence（收敛）</span>
+
 2.3.5 若非空集合包含于某序列的 range，则存在某序列的 range 恰好等于该集合。
 2.3.6 Cantor的证明依赖无限十进制展开的性质。需要证明关于无限十进制展开的什么性质？
 2.3.7–2.3.9 基数等价（cardinal equivalence）：$A\sim B$ 若存在双射 $f:A\to B$。这是等价关系。无限可数集与 $\mathbb{N}$ 基数等价。给出一个不与 $\mathbb{N}$ 基数等价的无限集例子。
@@ -1103,6 +1238,9 @@ s_1=x_1,\; s_2=x_1+x_2,\; s_3=x_1+x_2+x_3,\dots
 收敛序列的研究在18世纪就已展开，但当时没有任何精确定义。
 
 早期文献中最接近的定义可能是："序列 $\{s_n\}$ 收敛到 $L$ 若序列的项越来越接近 $L$。"
+
+<!-- page 046: 书页 30, §2.4 Convergence（收敛） -->
+> <span style="color:#7f8c8d;"> p 30 ｜ §2.4 Convergence（收敛）</span>
 
 这个描述过于模糊，且具误导性。
 
@@ -1135,6 +1273,9 @@ Augustin Cauchy（柯西）在1820年代给出了最佳定义，用 inequalities
 
 可取任意整数 $N$ 满足 $N>\frac{1}{2\sqrt{\varepsilon}}$。
 
+<!-- page 047: 书页 31, §2.4 Convergence（收敛） -->
+> <span style="color:#7f8c8d;"> p 31 ｜ §2.4 Convergence（收敛）</span>
+
 此例的真正教训是：我们希望永远不必用定义来检验极限计算。定义提供了发展极限理论的 rigorous（严谨）途径，但它是计算极限的 impractical method（不实用的方法）。
 
 **Uniqueness of Sequence Limits（序列极限的唯一性）.**
@@ -1143,6 +1284,9 @@ Augustin Cauchy（柯西）在1820年代给出了最佳定义，用 inequalities
 定义是否可能允许一个序列收敛到两个不同的极限？
 
 若我们已经证明 $s_n\to L$，是否可能 $s_n\to L_1$ 对另一个不同的数 $L_1$ 成立？
+
+<!-- page 048: 书页 32, §2.4 Convergence（收敛） -->
+> <span style="color:#7f8c8d;"> p 32 ｜ §2.4 Convergence（收敛）</span>
 
 <span style="color:#2471a3;">**[theorem]**</span> **Theorem 2.8 (Uniqueness of Limits, 极限的唯一性).**
 若 $\displaystyle\lim_{n\to\infty}s_n=L_1$ 且 $\displaystyle\lim_{n\to\infty}s_n=L_2$，则 $L_1=L_2$。
@@ -1165,6 +1309,9 @@ Augustin Cauchy（柯西）在1820年代给出了最佳定义，用 inequalities
 2.4.4 $\{s_n\}\to L$ 当且仅当 $\{-s_n\}\to-L$。
 2.4.5 Definition 2.6 等价于：对每个正整数 $m$，存在 $N$ 使得 $n\ge N$ 时 $|s_n-L|<1/m$。
 2.4.6 计算 $\displaystyle\lim_{n\to\infty}\frac{1+2+\cdots+n}{n^2}$ 并用定义验证。
+<!-- page 049: 书页 33, §2.5 Divergence（发散） -->
+> <span style="color:#7f8c8d;"> p 33 ｜ §2.5 Divergence（发散）</span>
+
 2.4.7 计算 $\displaystyle\lim_{n\to\infty}\frac{1^2+2^2+\cdots+n^2}{n^3}$。
 2.4.8 若 $\{s_n\}$ 收敛，证 $\lim_{n\to\infty}2s_n$ 存在。
 2.4.9–2.4.10 证 $\lim n$ 和 $\lim(-1)^n$ 不存在。
@@ -1187,6 +1334,9 @@ Augustin Cauchy（柯西）在1820年代给出了最佳定义，用 inequalities
 我们倾向于写 $n^2\to\infty$ 或 $\lim n^2=\infty$。
 
 但这与我们定义的 limit（极限）冲突，因此需要单独的定义——我们说它 **diverges to $\infty$（发散到 $\infty$）**。
+
+<!-- page 050: 书页 34, §2.5 Divergence（发散） -->
+> <span style="color:#7f8c8d;"> p 34 ｜ §2.5 Divergence（发散）</span>
 
 <span style="color:#2471a3;">**[definition]**</span> **Definition 2.9 (Divergence to $\infty$, 发散到 $\infty$).**
 设 $\{s_n\}$ 为实数序列。我们说 $\{s_n\}$ **diverges to $\infty$（发散到 $\infty$）**，记作 $\lim_{n\to\infty}s_n=\infty$ 或 $s_n\to\infty$ as $n\to\infty$，若对每个 $M$，存在整数 $N$，使得当 $n\ge N$ 时 $s_n\ge M$ 成立。

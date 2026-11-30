@@ -4,7 +4,13 @@
 
 ---
 
+<!-- page 111: 书页 95, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 95 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
+
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.6 Tests for Convergence（收敛判别法）</span>
+
+<!-- page 112: 书页 96, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 96 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.6.1 Infinite Sums（无穷和）</span>
 
@@ -50,6 +56,9 @@
 ```
 
 若较大的级数收敛，则较小的级数也收敛。
+
+<!-- page 113: 书页 97, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 97 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
 
 [proof] **Proof（证明）**（虚化显示）:
 
@@ -111,6 +120,9 @@
 ```math
 \sum_{k=1}^{\infty} \sqrt{\frac{k+5}{k^2 + k + 1}} .
 ```
+
+<!-- page 114: 书页 98, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 98 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
 
 同样，快速一瞥提示：其通项在 $k$ 很大时（粗略地）类似于 $1/\sqrt{k}$，而我们已知 $\sum_{k=1}^{\infty} 1/\sqrt{k}$ 发散。注意到
 
@@ -175,6 +187,10 @@
 > \frac{a_k}{c_k} > \varepsilon ,
 > ```
 >
+
+<!-- page 115: 书页 99, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 99 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
+
 > 即对所有 $k \ge N$ 有 $a_k \ge \varepsilon c_k$。于是由直接比较判别法，级数 $\sum_{k=N}^{\infty} a_k$ 通过与发散级数 $\sum_{k=N}^{\infty} \varepsilon c_k$ 比较而发散。$\square$
 
 > <span style="color:#1e8449;">**[note] Note（译者注）——"商极限"如何把不等式工作外包给极限：**</span>
@@ -235,6 +251,9 @@
 \frac{a_{k+1}}{a_k} \le \frac{b_{k+1}}{b_k}
 ```
 
+<!-- page 116: 书页 100, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 100 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
+
 对所有 $k$ 成立（或仅对充分大的 $k$ 成立），且具有较大比值的级数 $\sum_{k=1}^{\infty} b_k$ 收敛，则级数 $\sum_{k=1}^{\infty} a_k$ 也收敛。
 
 [proof] **Proof（证明）**（虚化显示）:
@@ -285,6 +304,9 @@
 \tag{4}
 ```
 
+<!-- page 117: 书页 101, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 101 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
+
 则级数 $\sum_{k=1}^{\infty} a_k$ 发散。但最好淡化这一方向，否则你可能以为它给出的结论与收敛方向的结论一样有用。由 (4) 可知必存在 $N$ 与 $\beta$，使得对所有 $k \ge N$ 有
 
 ```math
@@ -331,6 +353,9 @@
 > 比值极限 $1/4$ 意味着：对任意 $\varepsilon > 0$，最终都有 $a_{k+1}/a_k < 1/4 + \varepsilon$，于是从某个 $N$ 起 $a_k$ 被几何级数 $(1/4+\varepsilon)^k$ 控制。由于 $\varepsilon$ 可以任意小，这个级数的"有效公比"逼近 $1/4$——它收敛的速度由 $(1/4)^k$ 主导，比公比 $1/4+\varepsilon$ 的任何几何级数都快。这里的洞见是：**比值判别法给出的不只是"收敛/发散"的判断，还有一个关于收敛速度的定量信息（比值极限本身）**。阶乘与二项式系数型通项（如 $k!$、$(2k)!$）几乎总是比值判别法的主场，因为 $((k+1)!)/(k!) = k+1$ 这类比值能约分得干干净净——这正是教材说它 "particularly suited"（特别适合）的原因。用算法语言打比方：对阶乘型通项用 Root Test 等于用 $O$ 记号去分析递归树（可行但繁琐），而 Ratio Test 相当于直接对递推式做 telescoping（相消），天然便宜。
 
 ---
+
+<!-- page 118: 书页 102, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 102 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.6.6 Cauchy's Root Test（柯西根值判别法）</span>
 
@@ -380,6 +405,9 @@
 ```math
 \sum_{k=0}^{\infty} k x^k = x + 2x^2 + 3x^3 + 4x^4 + \cdots
 ```
+
+<!-- page 119: 书页 103, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 103 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
 
 对 $x > 0$ 可以用这两种判别法中的任何一种处理。你可以试试比值判别法，而我们用根值判别法：
 
@@ -443,6 +471,9 @@
 \sum_{k=1}^{\infty} \frac{1}{k^p} \qquad (p > 0) .
 ```
 
+<!-- page 120: 书页 104, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 104 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
+
 其通项递减到零，所以该级数的收敛性与级数
 
 ```math
@@ -499,6 +530,9 @@
 ```math
 \lim_{X \to \infty} \int_1^{X} f(x)\,dx < \infty
 ```
+
+<!-- page 121: 书页 105, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 105 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
 
 存在，则级数 $\sum_{k=1}^{\infty} f(k)$ 收敛。若
 
@@ -561,6 +595,9 @@
 
 比值判别法只需要对比值 $a_{k+1}/a_k$ 取极限，但它经常失效。我们知道：若这个比值趋于 $1$，比值判别法对级数 $\sum a_k$ 的敛散性就什么也说不出来。
 
+<!-- page 122: 书页 106, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 106 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
+
 Kummer 的判别法提供了一族比值型判别法，可以通过选取不同的序列 $\{D_k\}$ 来定制。下面的判别法中分别使用了 $D_k = 1$、$D_k = k$ 与 $D_k = k \ln k$ 这些选择。Ernst Eduard Kummer（库默尔，1810–1893）最为人熟知的是他对 Fermat's last theorem（费马大定理）研究的贡献；他的这些判别法产生于他对 hypergeometric series（超几何级数）的研究。
 
 ### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 3.37 (Kummer's Tests, 库默尔判别法)</span>
@@ -610,6 +647,10 @@ D_k \frac{a_k}{a_{k+1}} - D_{k+1} \le 0
 >
 > 由这个不等式我们可以断定级数 $\sum a_k$ 的部分和有界。由我们惯常的判据，这证明级数收敛。
 >
+
+<!-- page 123: 书页 107, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 107 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
+
 > 定理的第二部分要求建立发散性。假设对所有 $k \ge N$ 有 $D_k a_k/a_{k+1} - D_{k+1} \le 0$。则 $D_k a_k \le D_{k+1} a_{k+1}$。于是序列 $\{D_k a_k\}$ 在 $k = N$ 之后递增。特别地，对某个 $C$ 与所有 $k \ge N$ 有 $D_k a_k \ge C$，从而
 >
 > ```math
@@ -672,6 +713,9 @@ L = \limsup_{k \to \infty} \left[ D_k \frac{a_k}{a_{k+1}} - D_{k+1} \right]
 ```math
 L = \lim_{k \to \infty} k \left( \frac{a_k}{a_{k+1}} - 1 \right) .
 ```
+
+<!-- page 124: 书页 108, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 108 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
 
 则：
 
@@ -744,6 +788,9 @@ Gauss 判别法提供了看待 Raabe 判别法的另一种方式，并且还有�
 1. 若 $L > 1$，级数 $\sum a_k$ 收敛。
 2. 若 $L \le 1$，级数 $\sum a_k$ 发散。
 
+<!-- page 125: 书页 109, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 109 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
+
 [proof] **Proof（证明）**（虚化显示）:
 
 > 如前所述，对 $L > 1$ 与 $L < 1$，这正是 Raabe 判别法。只有 $L = 1$ 的情形是新的！设
@@ -786,6 +833,9 @@ Gauss 判别法提供了看待 Raabe 判别法的另一种方式，并且还有�
 
 > <span style="color:#1e8449;">**[note] Note（译者注）——Gauss 判别法：对 $L = 1$ 的"最后一问"：**</span>
 > Raabe 判别法把 p 级数 $\sum 1/k^p$ 的判据精确化到"$L$ 与 $1$ 比大小"，但 $L = 1$ 时仍然悬而未决——此时通项与调和级数同阶，收敛与否取决于**比 $1/k$ 更细的修正项**。Gauss 判别法把这层修正显式化：$a_k/a_{k+1} = 1 + 1/k + x_k/k^2$，其中 $x_k$ 的有界性告诉你 $1/k^2$ 阶的扰动不会改变结局——答案一律发散。证明的发动机是 Kummer 判别法配 $D_k = k \log k$：核心计算是验证 $k\log k \cdot a_k/a_{k+1} - (k+1)\log(k+1) \to -1$，两个微积分事实 $(\log k)/k \to 0$ 与 $(k+1)\log(1+1/k) \to 1$ 恰好把 $\log$ 项消成常数。注意发散方向需要 $\sum 1/(k \log k)$ 发散——这是凝聚判别法的又一次胜利（凝聚后变成 $\sum 1/(j \ln 2)$，显然发散），也预告了"比 $1/k$ 稍慢的发散级数"一族：$\sum 1/(k(\log k)^p)$ 在 $p \le 1$ 时发散、$p > 1$ 时收敛，与 p 级数的分界完全平行，只是把"刻度"从 $k$ 换成 $k \log k$——这正是你在对数复杂度分析里见过的"$\log$ 因子不改变幂次敛散性"直觉的精确版。
+
+<!-- page 126: 书页 110, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 110 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
 
 此外，在某些计算中，你可能更愿意像比值判别法那样把比值保持为 $a_{k+1}/a_k$ 的形式。此时 Gauss 判别法具有形式
 
@@ -838,6 +888,9 @@ a_{k+1} = \left| \frac{m(m-1)\cdots(m-k+1)}{k!} \right| ,
 \sum_{k=1}^{\infty} (-1)^{k-1} \frac{1}{k} = 1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \cdots
 ```
 
+<!-- page 127: 书页 111, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 111 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
+
 （称为 alternating harmonic series（交错调和级数））的：我们分别考察部分和 $s_2, s_4, s_6, \ldots$ 与 $s_1, s_3, s_5, \ldots$。$+$、$-$ 符号一个接一个交替出现的特殊模式，使我们能看到两个子序列 $\{s_{2n}\}$ 与 $\{s_{2n-1}\}$ 各自单调。这一论证的所有特征可以提炼成一个适用于一大类级数（与交错调和级数相似）的判别法。
 
 ### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 3.43 (Alternating Series Test, 交错级数判别法)</span>
@@ -878,6 +931,9 @@ a_{k+1} = \left| \frac{m(m-1)\cdots(m-k+1)}{k!} \right| ,
 ```
 
 （我们在 §3.2 讨论过）。可以看到：若关于这里的序列 $\{s_n\}$ 与 $\{b_n\}$ 有某些特殊信息可用，就能证明级数 $\sum_{k=1}^{n} a_k b_k$ 收敛。下面的判别法给出了这种可能性之一，下一节给出一个不同的变体。
+
+<!-- page 128: 书页 112, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 112 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
 
 该判别法以 Lejeune Dirichlet（狄利克雷，1805–1859）命名，他最著名的工作是 Fourier series（傅里叶级数），而这个判别法在其中扮演重要角色。
 
@@ -936,6 +992,9 @@ a_{k+1} = \left| \frac{m(m-1)\cdots(m-k+1)}{k!} \right| ,
 
 ---
 
+<!-- page 129: 书页 113, §3.6 Tests for Convergence（收敛判别法） -->
+> <span style="color:#7f8c8d;"> p 113 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
+
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.6.14 Abel's Test（阿贝尔判别法）</span>
 
 > <span style="color:#7f8c8d;">Advanced section（进阶部分）。可以略读。</span>
@@ -974,11 +1033,17 @@ a_{k+1} = \left| \frac{m(m-1)\cdots(m-k+1)}{k!} \right| ,
 
 ---
 
+<!-- page 133: 书页 117, §3.7 Rearrangements（重排） -->
+> <span style="color:#7f8c8d;"> p 117 ｜ §3.7 Rearrangements（重排）</span>
+
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.7 Rearrangements（重排）</span>
 
 > <span style="color:#7f8c8d;">Enrichment section（提高部分）。可以略读。TBB §3.7, p.133–134</span>
 
 任何有限和都可以重排，并可以按任何顺序求和——这是因为加法是交换的（commutative）。我们或许期望级数也有同样的情况。我们求级数 $\sum_{k=1}^{\infty} a_k$ 的和，是从第一项开始、按呈现给我们的顺序逐项相加。如果把这些项重排成不同的顺序，我们还会得到相同的结果吗？
+
+<!-- page 134: 书页 118, §3.7 Rearrangements（重排） -->
+> <span style="color:#7f8c8d;"> p 118 ｜ §3.7 Rearrangements（重排）</span>
 
 ### <span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b">Example 3.47（例 3.47）</span>
 
@@ -1029,6 +1094,9 @@ a_{k+1} = \left| \frac{m(m-1)\cdots(m-k+1)}{k!} \right| ,
 \text{unconditionally convergent（无条件收敛）} \iff \text{absolutely convergent（绝对收敛）}
 ```
 
+<!-- page 135: 书页 119, §3.7 Rearrangements（重排） -->
+> <span style="color:#7f8c8d;"> p 119 ｜ §3.7 Rearrangements（重排）</span>
+
 虽然我们必须等到下一节才能证明这一点。
 
 ### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 3.48 (Dirichlet, 狄利克雷)</span>
@@ -1067,6 +1135,9 @@ a_{k+1} = \left| \frac{m(m-1)\cdots(m-k+1)}{k!} \right| ,
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.7.2 Conditional Convergence（条件收敛）</span>
 
 收敛但非无条件收敛的级数称为 conditionally convergent（条件收敛）。这样的级数在给定排列下收敛，但要么存在某个发散的重排，要么存在某个具有不同和的重排。事实上，两种情形总是同时出现。
+
+<!-- page 136: 书页 120, §3.7 Rearrangements（重排） -->
+> <span style="color:#7f8c8d;"> p 120 ｜ §3.7 Rearrangements（重排）</span>
 
 我们已经看到（Example 3.47）交错调和级数如何被重排成不同的和。下面要证明：任何非绝对收敛级数都有这个性质。之前我们的重排利用了级数的特殊结构；这里的证明必须完全一般化，所以方法不同。
 
@@ -1115,6 +1186,9 @@ a_{k+1} = \left| \frac{m(m-1)\cdots(m-k+1)}{k!} \right| ,
 
 > <span style="color:#7f8c8d;">Advanced section（进阶部分）。可以略读。</span>
 
+<!-- page 137: 书页 121, §3.7 Rearrangements（重排） -->
+> <span style="color:#7f8c8d;"> p 121 ｜ §3.7 Rearrangements（重排）</span>
+
 一个实数序列的 unordered sum（无序和），写作 $\sum_{i\in\mathbb{N}} a_i$，与有序和 $\sum_{i=1}^{\infty} a_i$ 有明显的联系。当两者都收敛时我们理应期望它们相等，但有没有可能一个收敛而另一个不收敛呢？
 
 答案是：$\sum_{i\in\mathbb{N}} a_i$ 的收敛与 $\sum_{i=1}^{\infty} a_i$ 的绝对收敛等价。
@@ -1161,6 +1235,10 @@ $\sum_{i\in\mathbb{N}} a_i$ 收敛的充要条件是级数 $\sum_{i=1}^{\infty} 
 > \tag{7}
 > ```
 >
+
+<!-- page 138: 书页 122, §3.7 Rearrangements（重排） -->
+> <span style="color:#7f8c8d;"> p 122 ｜ §3.7 Rearrangements（重排）</span>
+
 > 由此可知：若 $\sum_{i\in\mathbb{N}} a_i$ 收敛，则由有界性判据 $\sum_{i=1}^{\infty} a_i$ 也收敛，且 $\sum_{i=1}^{\infty} a_i \le \sum_{i\in\mathbb{N}} a_i$。
 >
 > 这两个断言连同不等式 (6) 与 (7)，对非负级数（和）的情形证明了定理。$\square$

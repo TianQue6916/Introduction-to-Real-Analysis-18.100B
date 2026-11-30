@@ -13,6 +13,9 @@
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b;">2.6 Boundedness Properties of Limits（极限的有界性）</span>
 
+<!-- page 051: 书页 35, §2.6 Boundedness Properties of Limits（极限的有界性） -->
+> <span style="color:#7f8c8d;"> p 35 ｜ §2.6 Boundedness Properties of Limits（极限的有界性）</span>
+
 <span style="color:#2471a3;">**[exercise]**</span> **2.5.8** 设正数 sequence（序列）$\{s_n\}$ 满足对所有 $n$ 有 $s_{n+1} > \alpha s_n$，其中 $\alpha > 1$。证明 $s_n \to \infty$。
 
 <span style="color:#2471a3;">**[exercise]**</span> **2.5.9** 序列 $s_n = (-1)^n$ 并不 diverge to $\infty$（发散到无穷）。问：对于怎样的 $M$ 值，仍然存在整数 $N$ 使得当 $n \ge N$ 时 $s_n > M$？
@@ -66,6 +69,9 @@ diverge to $\infty$（发散到无穷），其中 $p$ 是正整数，$\alpha_1, 
 
 作为该定理的一个推论，我们可以得出结论：一个 unbounded sequence（无界序列）必定 diverge（发散）。因此，尽管这是一个相当粗糙的检验方法，但只要我们能以某种方式证明一个序列是 unbounded（无界）的，就可以证明它发散。下一个例子展示了这一技巧。
 
+<!-- page 052: 书页 36, §2.6 Boundedness Properties of Limits（极限的有界性） -->
+> <span style="color:#7f8c8d;"> p 36 ｜ §2.6 Boundedness Properties of Limits（极限的有界性）</span>
+
 <span style="color:#2471a3;">**[example]**</span> **例 2.12：** 我们将证明序列
 
 ```math
@@ -114,9 +120,15 @@ t_n = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \frac{1}{4^p} + \cdots + \frac{1}{n^p}
 - (e) 如果 $\{s_n\}$ 和 $\{t_n\}$ 都是 bounded（有界）的，那么 $\{s_n t_n\}$ 也是有界的。
 - (f) 如果 $\{s_n\}$ 和 $\{t_n\}$ 都是 unbounded（无界）的，那么 $\{s_n t_n\}$ 也是无界的。
 
+<!-- page 053: 书页 37, §2.7 Algebra of Limits（极限的代数运算）, Problems -->
+> <span style="color:#7f8c8d;"> p 37 ｜ §2.7 Algebra of Limits（极限的代数运算）, Problems</span>
+
 ---
 
 ---
+
+<!-- page 054: 书页 38, §2.7 Algebra of Limits（极限的代数运算） -->
+> <span style="color:#7f8c8d;"> p 38 ｜ §2.7 Algebra of Limits（极限的代数运算）</span>
 
 ### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b;">Theorem 2.14: Multiples of Limits（极限的数乘）</span>
 
@@ -150,6 +162,9 @@ t_n = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \frac{1}{4^p} + \cdots + \frac{1}{n^p}
 \lim_{n\to\infty} (s_n - t_n) = \lim_{n\to\infty} s_n - \lim_{n\to\infty} t_n.
 ```
 
+<!-- page 055: 书页 39, §2.7 Algebra of Limits（极限的代数运算） -->
+> <span style="color:#7f8c8d;"> p 39 ｜ §2.7 Algebra of Limits（极限的代数运算）</span>
+
 > <span style="color:#2471a3;">**[proof]**</span> *Proof（证明）.* 令 $S = \lim_{n\to\infty} s_n$，$T = \lim_{n\to\infty} t_n$。
 > 需证对任意 $\varepsilon > 0$ 存在 $N$ 使当 $n \ge N$ 时 $|(s_n + t_n) - (S + T)| < \varepsilon$。
 > 由 triangle inequality（三角不等式），$|(s_n + t_n) - (S + T)| \le |s_n - S| + |t_n - T|$。
@@ -163,6 +178,9 @@ t_n = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \frac{1}{4^p} + \cdots + \frac{1}{n^p}
 ```math
 \lim_{n\to\infty} (s_n t_n) = \left(\lim_{n\to\infty} s_n\right) \left(\lim_{n\to\infty} t_n\right).
 ```
+
+<!-- page 056: 书页 40, §2.7 Algebra of Limits（极限的代数运算） -->
+> <span style="color:#7f8c8d;"> p 40 ｜ §2.7 Algebra of Limits（极限的代数运算）</span>
 
 > <span style="color:#2471a3;">**[proof]**</span> *Proof（证明）.* 令 $S = \lim_{n\to\infty} s_n$，$T = \lim_{n\to\infty} t_n$。
 > 关键不等式：$|s_n t_n - S T| \le |s_n|\,|t_n - T| + |T|\,|s_n - S|$。
@@ -183,6 +201,9 @@ t_n = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \frac{1}{4^p} + \cdots + \frac{1}{n^p}
 ```math
 \lim_{n\to\infty} \frac{s_n}{t_n} = \frac{\displaystyle \lim_{n\to\infty} s_n}{\displaystyle \lim_{n\to\infty} t_n}.
 ```
+
+<!-- page 057: 书页 41, §2.7 Algebra of Limits（极限的代数运算） -->
+> <span style="color:#7f8c8d;"> p 41 ｜ §2.7 Algebra of Limits（极限的代数运算）</span>
 
 > <span style="color:#2471a3;">**[proof]**</span> *Proof（证明）.* 先证 $\lim (1/t_n) = 1/T$。需证 $\left|\frac{1}{t_n} - \frac{1}{T}\right| < \varepsilon$。
 > 
@@ -258,6 +279,9 @@ t_n = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \frac{1}{4^p} + \cdots + \frac{1}{n^p}
 
 <span style="color:#2471a3;">**[exercise]**</span> **2.7.6** 注意 quotient theorem（商的极限定理，定理 2.17）中有一些 product theorem（积的极限定理，定理 2.16）中没有的额外 hypothesis（假设）。解释为什么这两个假设都是必需的。
 
+<!-- page 058: 书页 42, §2.7 Algebra of Limits（极限的代数运算）, Problems -->
+> <span style="color:#7f8c8d;"> p 42 ｜ §2.7 Algebra of Limits（极限的代数运算）, Problems</span>
+
 <span style="color:#2471a3;">**[exercise]**</span> **2.7.7** 一个粗心的学生给出了如下对定理 2.16 的证明。找出其中的 flaw（错误）：
 
 > "假设 $\varepsilon > 0$。选择 $N_1$ 使得当 $n \ge N_1$ 时 $|s_n - S| < \dfrac{\varepsilon}{2|T| + 1}$，再选择 $N_2$ 使得当 $n \ge N_2$ 时 $|t_n - T| < \dfrac{\varepsilon}{2|s_n| + 1}$。如果 $n \ge N = \max\{N_1, N_2\}$，那么
@@ -288,6 +312,9 @@ t_n = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \frac{1}{4^p} + \cdots + \frac{1}{n^p}
 \lim_{n\to\infty} s_n \le \lim_{n\to\infty} t_n.
 ```
 
+<!-- page 059: 书页 43, §2.8 Order Properties of Limits（极限的序性质） -->
+> <span style="color:#7f8c8d;"> p 43 ｜ §2.8 Order Properties of Limits（极限的序性质）</span>
+
 > <span style="color:#2471a3;">**[proof]**</span> *Proof（证明）.* 令 $S = \lim s_n$，$T = \lim t_n$。给定 $\varepsilon > 0$，
 > 取 $N_1$ 使 $|s_n - S| < \varepsilon/2$，取 $N_2$ 使 $|t_n - T| < \varepsilon/2$。
 > 令 $N = \max\{N_1, N_2\}$，则当 $n \ge N$ 时 $0 \le t_n - s_n < T - S + \varepsilon$，
@@ -306,6 +333,9 @@ t_n = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \frac{1}{4^p} + \cdots + \frac{1}{n^p}
 
 > *Proof（证明）.* 将 $\alpha$ 和 $\beta$ 视为 constant sequences（常数列），应用 Theorem 2.18。∎
 
+<!-- page 060: 书页 44, §2.8 Order Properties of Limits（极限的序性质） -->
+> <span style="color:#7f8c8d;"> p 44 ｜ §2.8 Order Properties of Limits（极限的序性质）</span>
+
 ### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b;">Theorem 2.20: Squeeze Theorem（夹逼定理）</span>
 
 设 $\{s_n\}$ 和 $\{t_n\}$ 是 convergent sequences（收敛序列），$\lim s_n = \lim t_n = L$，
@@ -321,6 +351,9 @@ t_n = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \frac{1}{4^p} + \cdots + \frac{1}{n^p}
 故 $-\frac{1}{n} \le \frac{\sin n\theta}{n} \le \frac{1}{n}$。两侧序列均收敛到 $0$，由 Squeeze Theorem 知原序列收敛到 $0$。
 
 ---
+
+<!-- page 061: 书页 45, §2.8 Order Properties of Limits（极限的序性质） -->
+> <span style="color:#7f8c8d;"> p 45 ｜ §2.8 Order Properties of Limits（极限的序性质）</span>
 
 #### 绝对值（Absolute Values）
 
@@ -358,6 +391,9 @@ t_n = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \frac{1}{4^p} + \cdots + \frac{1}{n^p}
 
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span> 极限的序性质（Order Properties）包括 Theorem 2.18（不等式保序性）、Theorem 2.19（夹逼定理/Squeeze Theorem）以及 Theorem 2.20/2.21（与无穷极限有关的序结论）。其中夹逼定理是求极限最常用的工具之一，特别适用于处理含有振荡或复杂表达式的序列：只需将目标序列夹在两个极限已知且相等的序列之间即可。推论 2.23 给出了 $\max$ 和 $\min$ 的极限公式，可通过绝对值恒等式直接从定理 2.15 和 2.22 导出，体现了代数性质与序性质的结合。
 
+<!-- page 062: 书页 46, §2.8 Order Properties of Limits（极限的序性质）, Problems -->
+> <span style="color:#7f8c8d;"> p 46 ｜ §2.8 Order Properties of Limits（极限的序性质）, Problems</span>
+
 <span style="color:#2471a3;">**[exercise]**</span> **习题 2.8**
 
 **2.8.1** 证明条件 $s_n < t_n$ 并不意味着 $\displaystyle\lim_{n\to\infty} s_n < \lim_{n\to\infty} t_n$。（如果在试图证明这个错误命题时修改 Theorem 2.18（定理 2.18）的证明，修改会在哪里失败？）[参见注释 20]
@@ -382,6 +418,9 @@ t_n = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \frac{1}{4^p} + \cdots + \frac{1}{n^p}
 **2.8.10** 设 $\{s_n\}$ 是一个正数序列。证明条件 $\displaystyle\lim_{n\to\infty} \frac{s_{n+1}}{s_n} > 1$ 蕴含 $s_n \to \infty$。[参见注释 22]
 
 ---
+
+<!-- page 063: 书页 47, §2.9 Monotone Convergence Criterion（单调收敛准则） -->
+> <span style="color:#7f8c8d;"> p 47 ｜ §2.9 Monotone Convergence Criterion（单调收敛准则）</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b;">2.9 单调收敛准则（Monotone Convergence Criterion）</span>
 
@@ -426,6 +465,9 @@ s_1 \ge s_2 \ge s_3 \ge \cdots \ge s_n \ge s_{n+1} \ge \cdots
 1. 若 $\{s_n\}$ 是 nondecreasing（不减）的，则要么 $\{s_n\}$ 有界且收敛到 $\sup\{s_n\}$，要么 $\{s_n\}$ 无界且 $s_n \to \infty$。
 2. 若 $\{s_n\}$ 是 nonincreasing（不增）的，则要么 $\{s_n\}$ 有界且收敛到 $\inf\{s_n\}$，要么 $\{s_n\}$ 无界且 $s_n \to -\infty$。
 
+<!-- page 064: 书页 48, §2.9 Monotone Convergence Criterion（单调收敛准则） -->
+> <span style="color:#7f8c8d;"> p 48 ｜ §2.9 Monotone Convergence Criterion（单调收敛准则）</span>
+
 > <span style="color:#2471a3;">**[proof]**</span> **Proof（证明）.** 若序列无界，则它发散——这对任何序列都成立，不仅限于 monotonic sequences（单调序列）。
 > 
 > 因此，只需证明：对任意有界 monotonic sequence（单调序列）$\{s_n\}$，若序列是 nondecreasing（不减）的则极限为 $\sup\{s_n\}$，若序列是 nonincreasing（不增）的则极限为 $\inf\{s_n\}$。我们证明第一种情况。
@@ -445,6 +487,9 @@ s_1 \ge s_2 \ge s_3 \ge \cdots \ge s_n \ge s_{n+1} \ge \cdots
 考察序列 $s_n = 1 + 1/2 + 1/3 + \cdots + 1/n$。该序列明显是 increasing（递增）的。若能找到 upper bound（上界）则收敛，否则发散。我们在例 2.12 中已考察过该序列——它是无界的，因此发散到无穷。
 
 <span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b;">Example 2.31（例 2.31）</span>
+
+<!-- page 065: 书页 49, §2.9 Monotone Convergence Criterion（单调收敛准则） -->
+> <span style="color:#7f8c8d;"> p 49 ｜ §2.9 Monotone Convergence Criterion（单调收敛准则）</span>
 
 直接用极限定义处理这样一个序列似乎相当不可能。这个序列可以递归地（recursively）定义为
 
@@ -512,6 +557,9 @@ s_n = \frac{(s_{n-1})^2 + \beta}{2s_{n-1}}
 
 (d) 该序列收敛吗？收敛到什么？
 
+<!-- page 066: 书页 50, §2.9 Monotone Convergence Criterion（单调收敛准则）, Problems -->
+> <span style="color:#7f8c8d;"> p 50 ｜ §2.9 Monotone Convergence Criterion（单调收敛准则）, Problems</span>
+
 (e) 这个序列与第 2.1 节中介绍的 Newton's method（牛顿法）序列有何关系？
 
 **2.9.2** 通过令 $t_1 = 1$ 并定义 $t_n = \sqrt{t_{n-1} + 1}$ 来递归地定义一个序列 $\{t_n\}$。该序列收敛吗？收敛到什么？
@@ -558,6 +606,9 @@ s_n = \frac{(s_{n-1})^2 + \beta}{2s_{n-1}}
 
 若 $r > 1$，则不难证明 $r^n \to \infty$。
 
+<!-- page 067: 书页 51, §2.10 Examples of Limits（极限的例子） -->
+> <span style="color:#7f8c8d;"> p 51 ｜ §2.10 Examples of Limits（极限的例子）</span>
+
 若 $r \le -1$，该序列显然 diverge（发散）。
 
 若 $r = 1$，则这只是常数序列。
@@ -599,6 +650,9 @@ r = \frac{1}{1+x}
 证明：对 $n \ge 2$，由二项式展开，若 $x > 0$ 则 $(1+x)^n > n(n-1)x^2/2$。
 令 $\sqrt[n]{n} = 1 + x_n$（其中 $x_n > 0$），则 $n = (1+x_n)^n > n(n-1)x_n^2/2$，
 故 $0 < x_n^2 < \frac{2}{n-1} \to 0$。由 Squeeze Theorem 得 $x_n \to 0$，从而 $\sqrt[n]{n} \to 1$。
+
+<!-- page 068: 书页 52, §2.10 Examples of Limits（极限的例子） -->
+> <span style="color:#7f8c8d;"> p 52 ｜ §2.10 Examples of Limits（极限的例子）</span>
 
 特例：对任意正常数 $C$ 有 $\sqrt[n]{C} \to 1$（若 $C>1$ 则夹逼于 $1$ 与 $\sqrt[n]{n}$ 之间；
 若 $0\lt C<1$ 则考虑 $\sqrt[n]{C} = 1/\sqrt[n]{1/C} \to 1$）。$\blacksquare$
@@ -652,6 +706,9 @@ s_n = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \cdots + \frac{x^n}{n!},
 \qquad t_n = \left(1 + \frac{x}{n}\right)^n.
 ```
 
+<!-- page 069: 书页 53, §2.10 Examples of Limits（极限的例子） -->
+> <span style="color:#7f8c8d;"> p 53 ｜ §2.10 Examples of Limits（极限的例子）</span>
+
 在更高等的数学中，可以证明两个序列都收敛到 $e^x$。
 
 首先证明 $\{s_n\}$ 收敛。取整数 $N > 2x$，则对 $n \ge N$ 有
@@ -672,6 +729,9 @@ t_n &= \left(1 + \frac{x}{n}\right)^n \\
 &\le s_n.
 \end{aligned}
 ```
+
+<!-- page 070: 书页 54, §2.10 Examples of Limits（极限的例子） -->
+> <span style="color:#7f8c8d;"> p 54 ｜ §2.10 Examples of Limits（极限的例子）</span>
 
 由此 $\{t_n\}$ 递增且有上界 $s_n$，再次由单调收敛定理知 $\{t_n\}$ 收敛，且
 
@@ -756,6 +816,9 @@ e = \lim_{n\to\infty}\left(1 + \frac{1}{n}\right)^n.
 1,\,2,\,3,\,4,\,5,\ldots\quad\text{和}\quad-1,\,-2,\,-3,\,-4,\,-5,\ldots
 ```
 
+<!-- page 071: 书页 55, §2.11 Subsequences（子序列） -->
+> <span style="color:#7f8c8d;"> p 55 ｜ §2.11 Subsequences（子序列）</span>
+
 以及许多其他的序列。为了对此进行表述，我们引入 subsequence（子序列）这一术语。我们会说后两个序列是第一个序列的 subsequences（子序列）。通常，研究序列的最佳方式之一就是考察它的某些子序列。但这一术语的恰当定义是什么？我们需要一种正式的数学语言来表达"通过划掉原序列中的一些项得到子序列"这一模糊概念。
 
 <span style="color:#2471a3;">**[definition]**</span> **Definition 2.37: (Subsequences, 子序列).**
@@ -778,6 +841,9 @@ e = \lim_{n\to\infty}\left(1 + \frac{1}{n}\right)^n.
 
 <span style="color:#2471a3;">**[theorem]**</span> **Theorem 2.39b（单调子序列的存在性）.**
 每一个 sequence（序列）都包含一个 monotonic subsequence（单调子序列）。
+
+<!-- page 072: 书页 56, §2.11 Subsequences（子序列） -->
+> <span style="color:#7f8c8d;"> p 56 ｜ §2.11 Subsequences（子序列）</span>
 
 > <span style="color:#2471a3;">**[proof]**</span> *Proof（证明）.* 称下标 $n$ 为"peak（峰点）"，如果对所有 $m > n$ 都有 $s_n \ge s_m$。考虑两种情况：
 > 
@@ -910,6 +976,9 @@ n_2 > n_1 = 1, \qquad a_{n_1} \in [0, 1], \qquad a_{n_2} \in \left[0, \frac{1}{2
 
 **2.11.5** 描述只有有限多个不同子序列的序列。
 
+<!-- page 073: 书页 57, §2.11 Subsequences（子序列）, Problems -->
+> <span style="color:#7f8c8d;"> p 57 ｜ §2.11 Subsequences（子序列）, Problems</span>
+
 **2.11.6** 判断以下各陈述的真伪：
 (a) 若序列 $\{s_n\}$ 的所有子序列都收敛，则 $\{s_n\}$ 收敛。
 (b) 若序列 $\{s_n\}$ 的所有子序列都有界，则 $\{s_n\}$ 有界。
@@ -955,6 +1024,9 @@ n_2 > n_1 = 1, \qquad a_{n_1} \in [0, 1], \qquad a_{n_2} \in \left[0, \frac{1}{2
 
 **2.11.17** 设 $\alpha$ 和 $\beta$ 为正实数，定义序列 $s_1 = \alpha$，$s_2 = \beta$，且对 $n = 1, 2, 3, \ldots$ 有 $s_{n+2} = \frac12(s_n + s_{n+1})$。证明子序列 $\{s_{2n}\}$ 和 $\{s_{2n-1}\}$ 是单调且收敛的。序列 $\{s_n\}$ 是否收敛？收敛到什么值？
 
+<!-- page 074: 书页 58, §2.11 Subsequences（子序列）, Problems -->
+> <span style="color:#7f8c8d;"> p 58 ｜ §2.11 Subsequences（子序列）, Problems</span>
+
 **2.11.18** 不借助本节中的任何理论，证明每个 unbounded sequence（无界序列）都有一个 strictly monotonic（严格单调）的子序列（即递增或递减）。
 
 **2.11.19** 证明：若序列 $\{x_n\}$ 收敛到一个有限极限或发散到 $\pm\infty$，则每个子序列的行为完全相同。
@@ -996,6 +1068,9 @@ y = \inf\{x_n : n \in \mathbb{N}\}\quad\text{和}\quad x = \sup\{x_n : n \in \ma
 
 序列的什么性质刻画了 convergence（收敛）？作为一个"characterization（刻画）"，我们想要一个序列收敛的某种 necessary and sufficient condition（充要条件）。我们可以直接写下定义并将其视为一种刻画。因此，以下技术性陈述确实可以说是序列 $\{s_n\}$ 收敛的一种刻画：
 
+<!-- page 075: 书页 59, §2.12 Cauchy Convergence Criterion（柯西收敛准则） -->
+> <span style="color:#7f8c8d;"> p 59 ｜ §2.12 Cauchy Convergence Criterion（柯西收敛准则）</span>
+
 > 序列 $\{s_n\}$ 收敛当且仅当存在 $L$ 使得对任意 $\varepsilon > 0$ 存在 $N$，满足当 $n \ge N$ 时 $|s_n - L| < \varepsilon$。
 
 在数学中，当我们要求对某个性质进行刻画时，可以预期会有许多答案，有些比其他的更有用。这种特定刻画的局限性在于，它要求我们预先知道作为序列极限的数 $L$。将其与单调序列 $\{s_n\}$ 的收敛性刻画进行比较：
@@ -1023,6 +1098,9 @@ y = \inf\{x_n : n \in \mathbb{N}\}\quad\text{和}\quad x = \sup\{x_n : n \in \ma
 > 
 > 现在我们来证明相反（且更困难）的方向。
 > 
+<!-- page 076: 书页 60, §2.12 Cauchy Convergence Criterion（柯西收敛准则） -->
+> <span style="color:#7f8c8d;"> p 60 ｜ §2.12 Cauchy Convergence Criterion（柯西收敛准则）</span>
+
 > 第一步，我们证明每个 Cauchy sequence 都是有界的。由于此证明可以通过复制和修改 Theorem 2.11 的证明来得到，我们将其留作练习。（柯西序列有界这个事实其实并不那么有趣，因为当证明完成后，我们知道所有柯西序列都收敛，因而必然是有界的。）
 > 
 > 第二步，我们将 Bolzano–Weierstrass 定理应用于有界序列 $\{s_n\}$，得到一个收敛子序列 $\{s_{n_k}\}$。
@@ -1066,6 +1144,9 @@ x_n = \frac{x_{n-1} + x_{n-2}}{2}.
 
 **2.12.5** 下列准则比 Cauchy criterion（柯西准则）更弱。证明它不等价：
 
+<!-- page 077: 书页 61, §2.12 Cauchy Convergence Criterion（柯西收敛准则）, Problems -->
+> <span style="color:#7f8c8d;"> p 61 ｜ §2.12 Cauchy Convergence Criterion（柯西收敛准则）, Problems</span>
+
 > 对每个 $\varepsilon > 0$，存在 $N$ 使得当 $n \ge N$ 时 $|s_{n+1} - s_n| < \varepsilon$。
 > 
 > 考虑序列 $s_n = 1 + 1/2 + 1/3 + \cdots + 1/n$。
@@ -1102,6 +1183,9 @@ x_n = \frac{x_{n-1} + x_{n-2}}{2}.
 事实上，若 $\limsup x_n = 0$，则对任意 $\varepsilon > 0$，存在 $N$ 使得 $\sup\{x_k : k \ge N\} < \varepsilon$，
 从而对所有 $n \ge N$ 有 $0 < x_n < \varepsilon$，故 $x_n \to 0$。这里我们只需处理序列的"一半"——上极限——即可得出结论。$\blacksquare$
 
+<!-- page 078: 书页 62, §2.13 Upper and Lower Limits（上极限与下极限） -->
+> <span style="color:#7f8c8d;"> p 62 ｜ §2.13 Upper and Lower Limits（上极限与下极限）</span>
+
 > <span style="color:#1e8449;">**[note] Note（注）.**</span> 这个例子表明，极限的定义可以被"弱化"为仅需处理不等式的一侧。这对某些应用更为便捷。
 
 <span style="color:#2471a3;">**[definition]**</span> **Definition 2.44: (Upper Limit / Limit Superior, 上极限).**
@@ -1133,6 +1217,9 @@ x_n = \frac{x_{n-1} + x_{n-2}}{2}.
 \liminf_{n\to\infty} x_n \le \limsup_{n\to\infty} x_n.
 ```
 
+<!-- page 079: 书页 63, §2.13 Upper and Lower Limits（上极限与下极限） -->
+> <span style="color:#7f8c8d;"> p 63 ｜ §2.13 Upper and Lower Limits（上极限与下极限）</span>
+
 > <span style="color:#2471a3;">**[proof]**</span> *Proof（证明）.* 设 $\alpha < \liminf x_n$。则存在 $N$ 使得对所有 $n \ge N$ 有 $x_n > \alpha$。因此，对任意 $\beta < \alpha$，当 $n \ge N$ 时不可能有 $x_n < \beta$。这意味着 $\limsup x_n \ge \alpha$。由于这对所有 $\alpha < \liminf x_n$ 成立，取上确界即得 $\liminf x_n \le \limsup x_n$。$\blacksquare$
 
 <span style="color:#2471a3;">**[theorem]**</span> **Theorem 2.47（上极限的尾端 sup 刻画）.**
@@ -1141,6 +1228,9 @@ x_n = \frac{x_{n-1} + x_{n-2}}{2}.
 ```math
 \limsup_{n\to\infty} x_n = \lim_{n\to\infty} \sup\{x_k : k \ge n\}.
 ```
+
+<!-- page 080: 书页 64, §2.13 Upper and Lower Limits（上极限与下极限） -->
+> <span style="color:#7f8c8d;"> p 64 ｜ §2.13 Upper and Lower Limits（上极限与下极限）</span>
 
 > <span style="color:#2471a3;">**[proof]**</span> *Proof（证明）.* 设 $L = \limsup x_n$（依定义 2.44）。记 $u_n = \sup\{x_k : k \ge n\}$。则 $\{u_n\}$ 递减。令 $U = \lim_{n\to\infty} u_n$（作为广义实数）。
 > 
@@ -1162,6 +1252,9 @@ x_n = \frac{x_{n-1} + x_{n-2}}{2}.
 > <span style="color:#2471a3;">**[proof]**</span> *Proof（证明）.* 设 $L = \liminf x_n = \limsup x_n$。对任意 $\varepsilon > 0$，由定义 2.44 和 2.45 可得，存在 $N$ 使得对所有 $n \ge N$ 有 $L - \varepsilon < x_n < L + \varepsilon$，故 $|x_n - L| < \varepsilon$，即 $x_n \to L$。
 > 
 > 反之，若 $x_n \to L$，则对任意 $\varepsilon > 0$，存在 $N$ 使得当 $n \ge N$ 时有 $|x_n - L| < \varepsilon$。于是 $\limsup x_n \le L + \varepsilon$ 且 $\liminf x_n \ge L - \varepsilon$。由于 $\varepsilon$ 是任意的，$\liminf x_n = \limsup x_n = L$。$\blacksquare$
+
+<!-- page 081: 书页 65, §2.13 Upper and Lower Limits（上极限与下极限） -->
+> <span style="color:#7f8c8d;"> p 65 ｜ §2.13 Upper and Lower Limits（上极限与下极限）</span>
 
 在练习中，你将被要求计算一些 $\limsup$ 和 $\liminf$。这只是为了熟悉这些概念。计算本身并不那么重要。重要的是这些概念在理论发展中的使用。更关键的是这些极限运算如何与算术或序性质相关联。和的极限等于两个极限之和。这对 $\limsup$ 和 $\liminf$ 是否成立？（见习题 2.13.9。）不要跳过这些练习。
 <span style="color:#2471a3;">**[exercise]**</span> **Exercises（习题）**
@@ -1196,6 +1289,9 @@ x_n = \frac{x_{n-1} + x_{n-2}}{2}.
 ```
 
 **2.13.7** 证明：若 $\displaystyle\limsup_{n\to\infty} a_n = L$（$L$ 为有限实数）且 $\varepsilon > 0$，则 $a_n > L + \varepsilon$ 只对有限多个 $n$ 成立，而 $a_n > L - \varepsilon$ 对无限多个 $n$ 成立。
+
+<!-- page 082: 书页 66, §2.13 Upper and Lower Limits（上极限与下极限）, Problems -->
+> <span style="color:#7f8c8d;"> p 66 ｜ §2.13 Upper and Lower Limits（上极限与下极限）, Problems</span>
 
 **2.13.8** 证明：对任意 monotonic sequence（单调序列）$\{x_n\}$，
 
@@ -1253,6 +1349,9 @@ x_n = \frac{x_{n-1} + x_{n-2}}{2}.
 <span style="color:#7f8c8d">*§2.11–§2.13 行内双语翻译完成。*</span>
 
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b;">2.14 Challenging Problems for Chapter 2（第 2 章挑战题）</span>
+
+<!-- page 083: 书页 67, §2.14 Challenging Problems for Chapter 2（第 2 章挑战题）, Problems -->
+> <span style="color:#7f8c8d;"> p 67 ｜ §2.14 Challenging Problems for Chapter 2（第 2 章挑战题）, Problems</span>
 
 <span style="color:#2471a3;">**[section]**</span> **2.14.3**
 
@@ -1372,6 +1471,9 @@ x_1 = \theta, \quad x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}.
 
 ---
 
+<!-- page 084: 书页 68, §2.14 Challenging Problems for Chapter 2（第 2 章挑战题）, Problems -->
+> <span style="color:#7f8c8d;"> p 68 ｜ §2.14 Challenging Problems for Chapter 2（第 2 章挑战题）, Problems</span>
+
 <span style="color:#2471a3;">**[section]**</span> **2.14.13**
 
 一个 sequence $\{s_n\}$ 被称为 contractive（压缩的），如果存在一个正数 $0 < r < 1$ 使得
@@ -1472,6 +1574,9 @@ r_n = f_{n+1} / f_n
 
 ---
 
+<!-- page 085: 书页 69, §2.14 Challenging Problems for Chapter 2（第 2 章挑战题）, Problems -->
+> <span style="color:#7f8c8d;"> p 69 ｜ §2.14 Challenging Problems for Chapter 2（第 2 章挑战题）, Problems</span>
+
 <span style="color:#2471a3;">**[section]**</span> **2.14.19**
 
 设 $a_1$ 和 $a_2$ 为正数，假设 sequence $\{a_n\}$ 递归定义为
@@ -1524,6 +1629,9 @@ S_1 = \{x_{11}, x_{12}, x_{13}, \ldots\},\quad S_2 = \{x_{21}, x_{22}, x_{23}, \
 
 <span style="color:#2471a3;">**[note]**</span> **18** 习题 2.5.6。
 
+<!-- page 086: 书页 70, §— Notes（章末注释） -->
+> <span style="color:#7f8c8d;"> p 70 ｜ §— Notes（章末注释）</span>
+
 <span style="color:#2471a3;">**[note]**</span> **19** 习题 2.6.5。使用与 Theorem 2.11（定理 2.11）证明中相同的方法。
 
 <span style="color:#2471a3;">**[note]**</span> **20** 习题 2.8.1。给出一个 counterexample（反例）。也许找到两个 sequences（序列）使得对所有 $n$ 有 $s_n < 0 < t_n$，但 $\lim_{n\to\infty} s_n = \lim_{n\to\infty} t_n = 0$。
@@ -1552,6 +1660,9 @@ G = \{n + 2m\pi : n, m \in \mathbb{Z}\}.
 
 利用 Exercise 1.11.6（习题 1.11.6）或其他方法证明这是 dense（稠密的）。因此存在整数对 $n, m$ 使得 $|y - n + 2m\pi| < \varepsilon$。由此推出 $|\cos y - \cos(n + 2m\pi)| < \varepsilon$，从而 $|x - \cos n| < \varepsilon$。
 
+<!-- page 087: 书页 71, §— Notes（章末注释） -->
+> <span style="color:#7f8c8d;"> p 71 ｜ §— Notes（章末注释）</span>
+
 <span style="color:#2471a3;">**[note]**</span> **30** 习题 2.14.13。对于 (a)，证明对所有 $n = 2, 3, 4, \ldots$ 有 $|s_{n+1} - s_n| \le \frac{1}{17}|s_n - s_{n-1}|$。对于 (b)，你需要用到 geometric progression（等比级数）的和是有界的这一事实，实际上如果 $0 < r < 1$，则 $1 + r + r^2 + \cdots + r^n < (1 - r)^{-1}$。对于 $m > n$，将 $|s_m - s_n| \le |s_{n+1} - s_n| + |s_{n+2} - s_{n+1}| + \cdots + |s_m - s_{m-1}|$ 表示出来，然后使用 contractive（压缩）假设。注意 $|s_4 - s_3| \le r|s_3 - s_2| \le r^2|s_2 - s_1|$。对于 (d)，你可能需要等到学习 series（级数）时才能找到合适的 convergent but not contractive（收敛但不压缩）的序列的例子。
 
 <span style="color:#2471a3;">**[note]**</span> **31** 习题 2.14.15。本题出自 1947 年 Putnam 数学竞赛。
@@ -1565,6 +1676,9 @@ G = \{n + 2m\pi : n, m \in \mathbb{Z}\}.
 <span style="color:#2471a3;">**[note]**</span> **35** 习题 2.14.19。问题由 A. Emerson 在《Amer. Math. Monthly》, 85 (1978), p. 496 中提出。
 
 ---
+
+<!-- page 088: 书页 72, §3.1 Introduction（引言） -->
+> <span style="color:#7f8c8d;"> p 72 ｜ §3.1 Introduction（引言）</span>
 
 ## <span style="color:#c0392b;">Chapter 3. Infinite Sums（无穷和）</span>
 
@@ -1592,6 +1706,9 @@ Infinite sums（无穷和）的使用在时间上显然远早于 sequences（序
 1 + \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots = \lim_{n\to\infty} \left(1 + \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots + \frac{1}{2^n}\right)
 = \lim_{n\to\infty} \left[2\left(1 - \frac{1}{2^{n+1}}\right)\right] = 2.
 ```
+
+<!-- page 089: 书页 73, §3.1 Introduction（引言） -->
+> <span style="color:#7f8c8d;"> p 73 ｜ §3.1 Introduction（引言）</span>
 
 这将 infinite sum（无穷和）的计算归结为有限和加上 limit operation（极限运算）。事实上，这正是我们在计算 $1, 1\frac{1}{2}, 1\frac{3}{4}, 1\frac{7}{8}, 1\frac{15}{16}, \ldots$ 时所做的事情，并认为这是将总和视为 2 的令人信服的理由。
 
@@ -1625,6 +1742,9 @@ a_1 + a_2 + a_3 + \cdots + a_n
 \sum_{i=1}^{n} a_i \quad\text{或}\quad \sum_{1\le i\le n} a_i.
 ```
 
+<!-- page 090: 书页 74, §3.2 Finite Sums（有限和） -->
+> <span style="color:#7f8c8d;"> p 74 ｜ §3.2 Finite Sums（有限和）</span>
+
 这里希腊字母 $\Sigma$（对应大写字母 S）用于表示求和。正是 Leonhard Euler（莱昂哈德·欧拉，1707–1783）为我们引入了这一 sigma 记法（他于 1755 年首次使用）。函数符号 $f(x)$、$\sqrt{\phantom{x}}$、$e$、$\pi$、$\mathrm{i}$（表示 $\sqrt{-1}$）同样出自欧拉。仅此即可看出他的影响力之深远。他一生撰写了 886 篇论文和著作，被认为是有史以来最多产的数学家。
 
 初等算术的通常规则同样适用于有限和。交换律（commutative law）、结合律（associative law）和分配律（distributive law）在 Euler 的记法下呈现为：
@@ -1647,6 +1767,9 @@ a_1 + a_2 + a_3 + \cdots + a_n
 ```
 
 这些规则很简单，我们将在整章中使用它们。接下来的习题主要是为了让你熟悉这种记法。
+
+<!-- page 093: 书页 77, §3.2 Finite Sums（有限和）, Problems -->
+> <span style="color:#7f8c8d;"> p 77 ｜ §3.2 Finite Sums（有限和）, Problems</span>
 
 <span style="color:#2471a3;">**[section]**</span> **3.2.10**
  求以下式子的 formula（公式）：
@@ -1749,6 +1872,9 @@ P(1+r)^{-1} + P(1+r)^{-2} + \cdots + P(1+r)^{-n}
 
 ---
 
+<!-- page 094: 书页 78, §3.3 Infinite Unordered sums（无穷无序和） -->
+> <span style="color:#7f8c8d;"> p 78 ｜ §3.3 Infinite Unordered sums（无穷无序和）</span>
+
 ### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b;">3.3 Infinite Unordered Sums（无穷无序和）</span>
 
 > <span style="color:#2471a3;">**[advanced]**</span> 高级小节。可省略。
@@ -1795,6 +1921,9 @@ a_0,\; a_{-1} + a_0 + a_1,\; a_{-2} + a_{-1} + a_0 + a_1 + a_2,\; a_{-3} + a_{-2
 
 ---
 
+<!-- page 097: 书页 81, §3.3 Infinite Unordered sums（无穷无序和） -->
+> <span style="color:#7f8c8d;"> p 81 ｜ §3.3 Infinite Unordered sums（无穷无序和）</span>
+
 **定理继续——** 按照定义，有 $\sum_{i\in I} a_i = c$，定理得证。
 
 ```math
@@ -1818,6 +1947,9 @@ Unordered sums（无序和）的基本性质在 exercises（习题）中展开�
 <span style="color:#2471a3;">**[exercise]**</span> **3.3.1** 证明如果 $\sum_{i\in I} a_i$ 收敛，则该和是唯一的。
 
 <span style="color:#2471a3;">**[详见 NOTE 40]**</span>
+
+<!-- page 098: 书页 82, §3.3 Infinite Unordered sums（无穷无序和）, Problems -->
+> <span style="color:#7f8c8d;"> p 82 ｜ §3.3 Infinite Unordered sums（无穷无序和）, Problems</span>
 
 <span style="color:#2471a3;">**[exercise]**</span> **3.3.2** 证明如果 $\sum_{i\in I} a_i$ 收敛，则存在一个正数 $M$ 使得对任意有限集 $I_0 \subset I$ 有 $\left|\sum_{i\in I_0} a_i\right| \le M$。
 
@@ -1878,6 +2010,9 @@ Unordered sums（无序和）的基本性质在 exercises（习题）中展开�
 发散。是否存在无限子集 $J \subset \mathbb{N}$ 使得 $\sum_{i\in J} \frac{1}{i}$ 收敛？
 
 ---
+
+<!-- page 099: 书页 83, §3.4 Ordered Sums: Series（有序和：级数） -->
+> <span style="color:#7f8c8d;"> p 83 ｜ §3.4 Ordered Sums: Series（有序和：级数）</span>
 
 <span style="color:#2471a3;">**[exercise]**</span> **3.3.11** 证明 $\sum_{i\in I} a_i$ 收敛当且仅当 $\sum_{i\in I} [a_i]^+$ 和 $\sum_{i\in I} [a_i]^-$ 都收敛，并且
 
@@ -1960,6 +2095,9 @@ s_n = \sum_{k=1}^{n} a_k
 ```
 
 （称为该 series（级数）的 **partial sums（部分和）** sequence（序列））收敛到 $c$。如果该 series（级数）不收敛，则称其 **divergent（发散）**。
+
+<!-- page 100: 书页 84, §3.4 Ordered Sums: Series（有序和：级数） -->
+> <span style="color:#7f8c8d;"> p 84 ｜ §3.4 Ordered Sums: Series（有序和：级数）</span>
 
 该定义将 series（级数）的研究归结为 sequences（序列）的研究。
 
