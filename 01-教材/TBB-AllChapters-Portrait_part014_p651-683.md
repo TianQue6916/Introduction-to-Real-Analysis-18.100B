@@ -11,6 +11,9 @@
 
 <!-- ===== t00 ===== -->
 
+<!-- page 651: 书页 635, §— NOTES（第 13 章习题提示与解答） -->
+> <span style="color:#7f8c8d;"> p 635 ｜ §— NOTES（第 13 章习题提示与解答）</span>
+
 <span style="color:#7f8c8d">书页 635 · NOTES（第 13 章习题提示区，承接上一卷）</span>
 
 <span style="color:#2471a3;">**[section]**</span> **第 13 章 Notes——Exercise Hints（习题提示）·续**
@@ -49,6 +52,9 @@
 
 ---
 
+<!-- page 652: 书页 636, §— NOTES（第 13 章习题提示与解答） -->
+> <span style="color:#7f8c8d;"> p 636 ｜ §— NOTES（第 13 章习题提示与解答）</span>
+
 <span style="color:#7f8c8d">书页 636 · NOTES</span>
 
 <span style="color:#7f8c8d">*（本页为 §13.12–§13.13 Exercises 的 NOTES 提示区，按约定跳过逐句翻译。以下为提示编号 363–374（对应题 13.12.34 至 13.13.4）的逐条概要。）*</span>
@@ -79,6 +85,9 @@
 
 ---
 
+<!-- page 653: 书页 637, §— NOTES（第 13 章习题提示与解答） -->
+> <span style="color:#7f8c8d;"> p 637 ｜ §— NOTES（第 13 章习题提示与解答）</span>
+
 <span style="color:#7f8c8d">书页 637 · NOTES</span>
 
 <span style="color:#7f8c8d">*（本页为 §13.13–§13.15 Exercises 的 NOTES 提示区，按约定跳过逐句翻译。以下为提示编号 375–383（对应题 13.13.5 至 13.15.9）的逐条概要；其中提示 383 的文字延续到下一页。）*</span>
@@ -103,6 +112,9 @@
 
 ---
 
+<!-- page 654: 书页 638, §— NOTES（第 13 章习题提示与解答） -->
+> <span style="color:#7f8c8d;"> p 638 ｜ §— NOTES（第 13 章习题提示与解答）</span>
+
 <span style="color:#7f8c8d">书页 638 · NOTES</span>
 
 <span style="color:#7f8c8d">*（本页为 §13.15 Exercises 的 NOTES 提示区，按约定跳过逐句翻译。页面开头先承接上一页提示 383 的收尾：还需验证三件事——其一，$d$ 与 $\rho$ 等价；其二，$(X, \rho)$ 中的闭集列 $\{C_i\}$ 是直径趋于零的递降闭集列；其三，$\bigcap_{i=1}^{\infty} C_i = \emptyset$ 违反 Cantor 交性质（Cantor intersection property），故该空间不可能完备。以下为提示编号 384–386（对应题 13.15.11、13.15.12、13.15.14）的逐条概要。）*</span>
@@ -121,6 +133,9 @@
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">附录 A：背景（Appendix: Background）</span>
 > <span style="color:#7f8c8d;">TBB App A, p.A-1</span>
+
+<!-- page 655: 书页 A-1, §A.1 Should I Read This Chapter?（要不要读这一章？） -->
+> <span style="color:#7f8c8d;"> p A-1 ｜ §A.1 Should I Read This Chapter?（要不要读这一章？）</span>
 
 <span style="color:#7f8c8d">书页 A-1 · 附录开篇；A.1 要不要读这一章？；A.2 记号开篇与 A.2.1 集合记号前半（空集、自然数）</span>
 
@@ -215,6 +230,9 @@ set（集合）不过就是一些对象组成的汇集而已。
 **The Natural Numbers（自然数）**　用 $\mathbb{N}$ 来表示由the natural numbers——即positive integers（正整数）$1, 2, 3, 4$ 等等——组成的集合。
 
 ---
+
+<!-- page 656: 书页 A-2, §A.2 Notation（记号） -->
+> <span style="color:#7f8c8d;"> p A-2 ｜ §A.2 Notation（记号）</span>
 
 <span style="color:#7f8c8d">书页 A-2 · A.2.1 集合记号后半：整数、有理数、实数、闭/开/无限区间、列举法与描述法</span>
 
@@ -314,6 +332,9 @@ set（集合）不过就是一些对象组成的汇集而已。
 
 <!-- ===== t02 ===== -->
 
+<!-- page 657: 书页 A-3, §A.2 Notation（记号） -->
+> <span style="color:#7f8c8d;"> p A-3 ｜ §A.2 Notation（记号）</span>
+
 <span style="color:#7f8c8d">书页 A-3 · A.2.1 集合记号（Set Notation，续）：集合运算记号清单 · De Morgan 律 · 有序对与笛卡尔积</span>
 
 ---
@@ -393,6 +414,9 @@ A \times B
 
 ---
 
+<!-- page 658: 书页 A-4, §A.2 Notation（记号） -->
+> <span style="color:#7f8c8d;"> p A-4 ｜ §A.2 Notation（记号）</span>
+
 <span style="color:#7f8c8d">书页 A-4 · Relations（关系）· A.2.2 函数记号与定义 A.1</span>
 
 #### <span style="color:#2471a3;">**[section]**</span> Relations（关系）
@@ -461,6 +485,9 @@ f(A) = \{b \in B : f(a) = b \text{ for some } a \in A\}
 
 <!-- ===== t03 ===== -->
 
+<!-- page 659: 书页 A-5, §A.2 Notation（记号） -->
+> <span style="color:#7f8c8d;"> p A-5 ｜ §A.2 Notation（记号）</span>
+
 <span style="color:#7f8c8d">书页 A-5 · A.2.2 Function Notation（函数记号）续前页——函数作为有序对的集合、定义域与值域</span>
 
 > <span style="color:#7f8c8d;">TBB App A.2.2, p.A-5（小节标题与定义 A.1 见上页 A-4）</span>
@@ -514,6 +541,9 @@ f(A)=\{f(x):x\in A\}\subset B
 它由函数 $f$ 的实际输出值组成，而不是某个仅仅包含所有这些值的更大集合。
 
 ---
+
+<!-- page 660: 书页 A-6, §A.2 Notation（记号） -->
+> <span style="color:#7f8c8d;"> p A-6 ｜ §A.2 Notation（记号）</span>
 
 <span style="color:#7f8c8d">书页 A-6 · A.2.2 Function Notation续——单射、满射、双射、反函数、特征函数与函数的复合</span>
 
@@ -630,6 +660,9 @@ $f\circ g$ 的定义域是所有那些使 $g(x)$ 有意义、并且随后 $f(g(x
 
 <!-- ===== t04 ===== -->
 
+<!-- page 661: 书页 A-7, §A.2 Notation（记号）, Problems -->
+> <span style="color:#7f8c8d;"> p A-7 ｜ §A.2 Notation（记号）, Problems</span>
+
 <span style="color:#7f8c8d">书页 A-7 · Section A.2（Notation 记号）习题页——本页自上而下均为附录习题，无正文段落</span>
 
 > <span style="color:#7f8c8d;">TBB App A.2, p.A-7</span>
@@ -658,6 +691,9 @@ $f\circ g$ 的定义域是所有那些使 $g(x)$ 有意义、并且随后 $f(g(x
 <span style="color:#7f8c8d">*（此处为附录习题 A.2.5 之前半（Exercises，至第 (a) 小问为止），推广 mapping（映射）一词在函数研究中的用法：若 $f:X\to Y$ 且 $E\subset X$，则 $f(E)=\{y:\exists\,x\in E,\ f(x)=y\}\subset Y$ 称为 $E$ 在 $f$ 下的 image（像），并称 $f$ 把 $E$ 映到集合 $f(E)$；第 (a) 小问要求举出使 $f(A\cap B)\neq f(A)\cap f(B)$ 的集合 $A,B$ 的例子，按约定跳过不收录。）*</span>
 
 ---
+
+<!-- page 662: 书页 A-8, §A.2 Notation（记号）, Problems -->
+> <span style="color:#7f8c8d;"> p A-8 ｜ §A.2 Notation（记号）, Problems</span>
 
 <span style="color:#7f8c8d">书页 A-8 · Section A.2（Notation 记号）习题页（续）——本页自上而下仍均为附录习题，无正文段落</span>
 
@@ -695,6 +731,9 @@ $f\circ g$ 的定义域是所有那些使 $g(x)$ 有意义、并且随后 $f(g(x
 <span style="color:#7f8c8d">*（本页至此习题区未完：书页 A-9 续有习题 A.2.10 之 (d)、(e) 两小问，以及习题 A.2.11–A.2.13，涉及反函数、等价关系（equivalence relation）与借助描述法的自指集合（罗素悖论式）练习，由后续书页的翻译按同一约定处理。）*</span>
 
 <!-- ===== t05 ===== -->
+
+<!-- page 663: 书页 A-9, §A.3 What Is Analysis?（什么是分析学？） -->
+> <span style="color:#7f8c8d;"> p A-9 ｜ §A.3 What Is Analysis?（什么是分析学？）</span>
 
 <span style="color:#7f8c8d">书页 A-9 · A.2 习题收尾（A.2.10 后半至 A.2.13）与 A.3 什么是分析学（开头）</span>
 
@@ -737,6 +776,9 @@ $f\circ g$ 的定义域是所有那些使 $g(x)$ 有意义、并且随后 $f(g(x
 我们在这里研究的，正是这一切。
 
 ---
+
+<!-- page 664: 书页 A-10, §A.3 What Is Analysis?（什么是分析学？） -->
+> <span style="color:#7f8c8d;"> p A-10 ｜ §A.3 What Is Analysis?（什么是分析学？）</span>
 
 <span style="color:#7f8c8d">书页 A-10 · A.3 什么是分析学（续）与 A.4 为什么要证明（开头）</span>
 
@@ -844,6 +886,9 @@ $f\circ g$ 的定义域是所有那些使 $g(x)$ 有意义、并且随后 $f(g(x
 
 <!-- ===== t06 ===== -->
 
+<!-- page 665: 书页 A-11, §A.5 Indirect Proof（间接证明） -->
+> <span style="color:#7f8c8d;"> p A-11 ｜ §A.5 Indirect Proof（间接证明）</span>
+
 <span style="color:#7f8c8d">书页 A-11 · A.4 Why Proofs?（为什么要证明？）末尾的三个建议框（「什么是证明？」框之续、如何阅读证明、如何撰写证明），随后进入 A.5 Indirect Proof（间接证明）</span>
 
 > <span style="color:#7f8c8d;">TBB App A.4/A.5, p.A-11</span>
@@ -930,6 +975,9 @@ $f\circ g$ 的定义域是所有那些使 $g(x)$ 有意义、并且随后 $f(g(x
 一个间接证明将会这样进行。
 
 ---
+
+<!-- page 666: 书页 A-12, §A.5 Indirect Proof（间接证明） -->
+> <span style="color:#7f8c8d;"> p A-12 ｜ §A.5 Indirect Proof（间接证明）</span>
 
 <span style="color:#7f8c8d">书页 A-12 · A.5 Indirect Proof——正数倒数一例的反证、对间接证明的两点评论、A.5 习题（跳过）、A.6 Contraposition（逆否证法）开篇</span>
 
@@ -1044,6 +1092,9 @@ P\Rightarrow Q,
 
 <!-- ===== t07 ===== -->
 
+<!-- page 667: 书页 A-13, §A.7 Counterexamples（反例） -->
+> <span style="color:#7f8c8d;"> p A-13 ｜ §A.7 Counterexamples（反例）</span>
+
 <span style="color:#7f8c8d">书页 A-13 · A.6 Contraposition收尾——逆否命题与积分一例、A.6 习题（跳过）——及 A.7 Counterexamples（反例）开篇</span>
 
 > <span style="color:#7f8c8d;">TBB App A.6/A.7, p.A-13</span>
@@ -1137,6 +1188,9 @@ P\Rightarrow Q,
 
 
 ---
+
+<!-- page 668: 书页 A-14, §A.7 Counterexamples（反例） -->
+> <span style="color:#7f8c8d;"> p A-14 ｜ §A.7 Counterexamples（反例）</span>
 
 <span style="color:#7f8c8d">书页 A-14 · A.7 Counterexamples续——The Converse（逆命题）小节、A.7 习题（跳过）——及 A.8 Induction（归纳法）开篇</span>
 
@@ -1235,6 +1289,9 @@ S=n+(n-1)+(n-2)+\cdots+2+1
 
 <!-- ===== t08 ===== -->
 
+<!-- page 669: 书页 A-15, §A.8 Induction（归纳法） -->
+> <span style="color:#7f8c8d;"> p A-15 ｜ §A.8 Induction（归纳法）</span>
+
 <span style="color:#7f8c8d">书页 A-15 · A.8 归纳法（续）：求和公式直接证明的收尾、“检验数百万个值也不是证明”之辨与归纳法三步骤</span>
 
 ---
@@ -1320,6 +1377,9 @@ S=n+(n-1)+(n-2)+\cdots+2+1
 
 ---
 
+<!-- page 670: 书页 A-16, §A.8 Induction（归纳法） -->
+> <span style="color:#7f8c8d;"> p A-16 ｜ §A.8 Induction（归纳法）</span>
+
 <span style="color:#7f8c8d">书页 A-16 · A.8 归纳法（续完）：习题引入段与 A.8 Exercises（习题 A.8.1–A.8.9，跳过）</span>
 
 ---
@@ -1363,6 +1423,9 @@ S=n+(n-1)+(n-2)+\cdots+2+1
 <span style="color:#7f8c8d">*（书页 A-16 在此结束：习题 A.8.9 的题给“证明”在页末一句处中断，下接书页 A-17 续写至该题结束；随后原文进入 A.9 Quantifiers（量词）一节，由后续译文接续。）*</span>
 
 <!-- ===== t09 ===== -->
+
+<!-- page 671: 书页 A-17, §A.9 Quantifiers（量词） -->
+> <span style="color:#7f8c8d;"> p A-17 ｜ §A.9 Quantifiers（量词）</span>
 
 <span style="color:#7f8c8d">书页 A-17 · A.8.9 习题收尾（“鸟群同种”谬误）与 A.9 Quantifiers 开篇</span>
 
@@ -1434,6 +1497,9 @@ S=n+(n-1)+(n-2)+\cdots+2+1
 > 对所有鸟 $b$，$b$ 会飞
 
 它的否定应当是
+
+<!-- page 672: 书页 A-18, §A.9 Quantifiers（量词） -->
+> <span style="color:#7f8c8d;"> p A-18 ｜ §A.9 Quantifiers（量词）</span>
 
 <span style="color:#7f8c8d">书页 A-18 · 量词否定法则收尾与 A.9 习题</span>
 
@@ -1510,6 +1576,9 @@ S=n+(n-1)+(n-2)+\cdots+2+1
 > <span style="color:#7f8c8d">**A.9.4**（主题：定义域为空集的情形）在上一题中改设 $S=\emptyset$：此时两个断言还可能为真吗？还必定为真吗？（原书页边附有同样的追问。）</span>
 
 <!-- ===== t10 ===== -->
+
+<!-- page 673: 书页 A-19, §— NOTES（附录 A 习题提示与解答） -->
+> <span style="color:#7f8c8d;"> p A-19 ｜ §— NOTES（附录 A 习题提示与解答）</span>
 
 <span style="color:#7f8c8d">书页 A-19 · 附录 A Notes（注释）习题提示 387–393</span>
 
@@ -1591,6 +1660,9 @@ S=n+(n-1)+(n-2)+\cdots+2+1
 
 <!-- ===== t99 ===== -->
 
+<!-- page 674: 书页 A-20, §— SUBJECT INDEX（主题索引） -->
+> <span style="color:#7f8c8d;"> p A-20 ｜ §— SUBJECT INDEX（主题索引）</span>
+
 <span style="color:#7f8c8d">书页 A-20 · SUBJECT INDEX</span>
 
 ## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">Subject Index（主题索引）</span>
@@ -1598,6 +1670,9 @@ S=n+(n-1)+(n-2)+\cdots+2+1
 <span style="color:#7f8c8d">全书 Subject Index 起于书页 A-20，至书页 A-29 结束；本块收录其末尾三页（书页 A-27 至 A-29，即本卷 PDF 第 31–33 页），按英文字母序列出术语词条及其所在书页页码，如 Baire category theorem（Baire 纲定理），245, 617；Cantor set（Cantor 集），249, 250, 252, 625；Bolzano-Weierstrass，56, 163, 447 等。索引属检索工具页，无叙事内容，以下按原书页逐页给出双语词条表（词条——中文译名——页码），供检索对照。</span>
 
 <span style="color:#7f8c8d">*（提示：使用本双语版阅读全书时，若需检索某术语，可在各卷 .bilingual.md 文件内搜索该术语的中文译名或英文原词；索引中的页码均指原书书页，各卷卷首均标有「书页 = PDF 页 + N」换算式。）*</span>
+
+<!-- page 681: 书页 A-27, §— SUBJECT INDEX（主题索引） -->
+> <span style="color:#7f8c8d;"> p A-27 ｜ §— SUBJECT INDEX（主题索引）</span>
 
 <span style="color:#7f8c8d">书页 A-27 · Subject Index</span>
 
@@ -1739,6 +1814,9 @@ S=n+(n-1)+(n-2)+\cdots+2+1
 | 　nowhere dense in a metric space | 在度量空间中无处稠密 | 553 |
 | 　nowhere dense set in a metric space | 度量空间中的无处稠密集 | 558 |
 
+<!-- page 682: 书页 A-28, §— SUBJECT INDEX（主题索引） -->
+> <span style="color:#7f8c8d;"> p A-28 ｜ §— SUBJECT INDEX（主题索引）</span>
+
 <span style="color:#7f8c8d">书页 A-28 · Subject Index</span>
 
 | 词条 | 中文译名 | 页码 |
@@ -1876,6 +1954,9 @@ S=n+(n-1)+(n-2)+\cdots+2+1
 | 　of Cantor | Cantor 定理 | 27 |
 | 　of Dini | Dini 定理 | 385 |
 | 　of Dirichlet | Dirichlet 定理 | 119 |
+
+<!-- page 683: 书页 A-29, §— SUBJECT INDEX（主题索引） -->
+> <span style="color:#7f8c8d;"> p A-29 ｜ §— SUBJECT INDEX（主题索引）</span>
 
 <span style="color:#7f8c8d">书页 A-29 · Subject Index</span>
 

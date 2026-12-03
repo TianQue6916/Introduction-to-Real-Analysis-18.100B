@@ -13,6 +13,9 @@
 
 <!-- ===== W1 ===== -->
 
+<!-- page 601: 书页 585, §13.9 Contraction Maps（压缩映射） -->
+> <span style="color:#7f8c8d;"> p 585 ｜ §13.9 Contraction Maps（压缩映射）</span>
+
 <span style="color:#7f8c8d">书页 585 · 第 13 章 §13.9 Contraction Maps（压缩映射）收尾</span>
 
 图 **Figure 13.5**：方程 $\cos x = x$ 的近似求解。<span style="color:#7f8c8d">（注：图中绘制的）“螺旋”曲线不断趋近 $y=\cos x$ 与 $y=x$ 两者图像的交点。</span>
@@ -72,6 +75,9 @@
 
 ---
 
+<!-- page 602: 书页 586, §13.9 Contraction Maps（压缩映射） -->
+> <span style="color:#7f8c8d;"> p 586 ｜ §13.9 Contraction Maps（压缩映射）</span>
+
 <span style="color:#7f8c8d">书页 586 · §13.9 续 + 习题区开始</span>
 
 在 $X$ 上定义一个函数 $A$，它由 $(A(f))(x)=g(x)=\int_0^x f(t)\,dt$ 给出，这里 $0\le x\le 1/2$。由于 $g$ 在 $[0,1/2]$ 上连续，故 $g\in X$，从而 $A:X\to X$。
@@ -103,6 +109,9 @@ d(g_1,g_2)&=\max_{x\in[0,1/2]}\,|g_1(x)-g_2(x)|
 
 <!-- ===== W2 ===== -->
 
+<!-- page 603: 书页 587, §13.9 Contraction Maps（压缩映射）, Problems -->
+> <span style="color:#7f8c8d;"> p 587 ｜ §13.9 Contraction Maps（压缩映射）, Problems</span>
+
 > <span style="color:#7f8c8d">书页 587 · §13.9 压缩映射（Contraction Maps）· 习题区</span>
 
 <span style="color:#2471a3">**[section]**</span>
@@ -112,6 +121,9 @@ d(g_1,g_2)&=\max_{x\in[0,1/2]}\,|g_1(x)-g_2(x)|
 本页全部为 §13.9 一节的课后习题（Exercises 13.9.5–13.9.12），按约定跳过，不翻译、不收录。
 
 > <span style="color:#7f8c8d">*（本页第 13.9.5–13.9.12 为 §13.9 压缩映射一节的习题区，按约定跳过。习题内容覆盖：**13.9.5** 证明度量空间上的压缩映射是连续的；**13.9.6** 说明若不要求 Theorem 13.75 中 $X$ 完备则结论失效；**13.9.7** 以 $f_0=e^x$ 与 $\sin x$ 为初始逼近的连续逼近序列；**13.9.8** 算子 $A(f)(x)=\int_0^x f(t)\,dt$ 的压缩性质与不动点判别；**13.9.9** 估计两个压缩映射不动点之间的距离 $d(a,b)$；**13.9.10** 迭代序列收敛率的估计 $d(A^n(x_0),x)\le \frac{\alpha^n}{1-\alpha}d(x_0,A(x_0))$；**13.9.11** 一族压缩映射 $\{A_n\}$ 的不动点极限；**13.9.12** Hilbert 空间 $\ell_2$ 上映射族的反例。）*</span>
+
+<!-- page 604: 书页 588, §13.9 Contraction Maps（压缩映射） -->
+> <span style="color:#7f8c8d;"> p 588 ｜ §13.9 Contraction Maps（压缩映射）</span>
 
 > <span style="color:#7f8c8d">书页 588 · 第 13 章 度量空间（Metric Spaces）</span>
 
@@ -185,6 +197,9 @@ x_n &= c_{n1} x_1 + c_{n2} x_2 + \cdots + c_{nn} x_n + b_n
 <!-- ===== W3 ===== -->
 
 # 书页 589–590 翻译：§13.10 压缩映射的应用（一）
+
+<!-- page 605: 书页 589, §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I）） -->
+> <span style="color:#7f8c8d;"> p 589 ｜ §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I））</span>
 
 <span style="color:#7f8c8d">书页 589 …</span>
 
@@ -286,6 +301,9 @@ f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
 ```math
 \frac{dy}{dx} = f(x, y), \qquad y(x_0) = y_0 .
 ```
+
+<!-- page 606: 书页 590, §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I）） -->
+> <span style="color:#7f8c8d;"> p 590 ｜ §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I））</span>
 
 <span style="color:#7f8c8d">书页 590 …</span>
 
@@ -391,6 +409,9 @@ d(A(x), A(y)) = |A(x) − A(y)| = |(1 − a)(x − y)|
 
 <hr style="border:none;border-top:1px dashed #7f8c8d;"/>
 
+<!-- page 607: 书页 591, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
+> <span style="color:#7f8c8d;"> p 591 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
+
 <span style="color:#7f8c8d">书页 591 … 本节开头为 §13.11 引言，随后依次为例 13.83、§13.11.1 小节标题。注脚 3：关于"拼贴定理"（collage theorem）的材料见 Bruckner, Bruckner, and Thomson, op. cit., p. 432。</span>
 
 <span style="color:#1e8449">**[note]**</span> 注（脚注 3）：关于"拼贴定理"（collage theorem）的材料，见 Bruckner、Bruckner 及 Thomson 所著引书第 432 页。
@@ -398,6 +419,9 @@ d(A(x), A(y)) = |A(x) − A(y)| = |(1 − a)(x − y)|
 <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">**13.11.1 方程组（Systems of Equations）（重访例 13.79）**</span>
 
 <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
+
+<!-- page 608: 书页 592, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
+> <span style="color:#7f8c8d;"> p 592 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
 
 <span style="color:#7f8c8d">书页 592 …（Metric Spaces，第 13 章页眉）</span>
 
@@ -465,6 +489,9 @@ x_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i \qquad (i = 1, 2, 3, \ldots). \qquad\
 
 
 <!-- ===== W5 ===== -->
+
+<!-- page 609: 书页 593, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
+> <span style="color:#7f8c8d;"> p 593 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
 
 <span style="color:#7f8c8d">书页 593 — 第 13 章 §13.11 Applications of Contraction Maps (II)（压缩映射的应用 II 续）</span>
 
@@ -557,6 +584,9 @@ x_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i , \qquad i = 1, 2, 3, \dots
 
 <span style="color:#7f8c8d">（转下页续）</span>
 
+<!-- page 610: 书页 594, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
+> <span style="color:#7f8c8d;"> p 594 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
+
 <span style="color:#7f8c8d">书页 594 — Metric Spaces（度量空间）</span>
 
 满足以下两个条件：
@@ -625,6 +655,9 @@ d(g_1, g_2) = \max_{a \leq x \leq b} |g_1(x) - g_2(x)|
 
 <!-- ===== W6 ===== -->
 
+<!-- page 611: 书页 595, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
+> <span style="color:#7f8c8d;"> p 595 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
+
 <span style="color:#7f8c8d">书页 595 §13.11 Applications of Contraction Maps (II) 续</span>
 
 ## <span style="color:#2471a3;">**[section]**</span> §13.11.4 Picard 定理（Picard's Theorem）
@@ -689,6 +722,9 @@ N = [x_0 - \delta, \; x_0 + \delta] \times [y_0 - K\delta, \; y_0 + K\delta]
 ```
 
 它完全位于开集 $D$ 内部（Fig. 13.6）。
+
+<!-- page 612: 书页 596, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
+> <span style="color:#7f8c8d;"> p 596 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
 
 <span style="color:#7f8c8d">书页 596 继续证明及图 13.6</span>
 
@@ -793,6 +829,9 @@ d(\psi_1, \psi_2) \leq M\delta \, d(\varphi_1, \varphi_2).
 
 ---
 
+<!-- page 613: 书页 597, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 597 ｜ §13.12 Compactness（紧致性）</span>
+
 <span style="color:#7f8c8d">*（书页 597 — 页首为该节末尾的一个未编号定理，随后进入 §13.12。）*</span>
 
 > <span style="color:#1e8449;">**[note] Note（译者注）:**</span>
@@ -889,6 +928,9 @@ F(x, f(x)) = 0.
 则 $\{x_n\}$ 是有界的；事实上，整个空间 $X$ 的直径（diameter）仅为 1。
 
 ---
+
+<!-- page 614: 书页 598, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 598 ｜ §13.12 Compactness（紧致性）</span>
 
 <span style="color:#7f8c8d">*（书页 598 — 例 13.87 的收尾，继而给出紧致性的定义。）*</span>
 
@@ -991,6 +1033,9 @@ K \subset \bigcup_{i=1}^{p} B(x_i, \varepsilon).
 
 <!-- ===== W8 ===== -->
 
+<!-- page 615: 书页 599, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 599 ｜ §13.12 Compactness（紧致性）</span>
+
 <span style="color:#7f8c8d">书页 599 · §13.12</span>
 
 <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">§13.12　紧致性（Compactness）</span>
@@ -1082,6 +1127,9 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 ---
 
+<!-- page 616: 书页 600, §13.12 Compactness（紧致性）, Problems -->
+> <span style="color:#7f8c8d;"> p 600 ｜ §13.12 Compactness（紧致性）, Problems</span>
+
 <span style="color:#7f8c8d">书页 600</span>
 
 <span style="color:#7f8c8d">*（本页前半部分为 §13.12 习题区，按约定跳过。其中习题包括：13.12.5 证明收敛序列连同其极限构成的集合紧致；13.12.6 证明 $\mathbb{R}^n$ 中子集紧致当且仅当闭且有界；13.12.7 证明 Hilbert 立方体是 $\ell_2$ 的紧致子集；13.12.8 证明 $C[a,b]$ 中的单位球面非紧致；13.12.9 关于紧致集上最近点的存在性；13.12.10 关于两闭集的最近点存在性；13.12.11 证明装备乘积度量的两个紧致度量空间之积仍为紧致度量空间。）*</span>
@@ -1117,6 +1165,9 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 <!-- ===== W9 ===== -->
 
+<!-- page 617: 书页 601, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 601 ｜ §13.12 Compactness（紧致性）</span>
+
 <span style="color:#7f8c8d">书页 601（§13.12 紧致性 Compactness 续，接上页）。</span>
 
 # §13.12 紧致性 Compactness（续）
@@ -1136,6 +1187,9 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 关于上述定理的进一步推广——即连续、一一且映上的映射为同胚（homeomorphism）等结论，连同紧致空间自映射迭代等性质，均在本页习题中体现。
 
 <span style="color:#7f8c8d">*（本页其余部分为 §13.12 习题 13.12.12–13.12.20 区，涉及离散度量下的连续性、压缩映射的一致连续性、距离函数 $f(x)=\operatorname{dist}(x,A)$ 的一致连续性、一致连续函数保持 Cauchy 序列、紧致空间上连续函数的一致连续性、像集紧致性、紧致空间上连续双射为同胚、自映射迭代集 $X_1=f(X), X_{n}$ 的紧致不动性等，按约定跳过。）*</span>
+
+<!-- page 618: 书页 602, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 602 ｜ §13.12 Compactness（紧致性）</span>
 
 <span style="color:#7f8c8d">书页 602（§13.12 末 + §13.12.3 The Heine-Borel Property 前段）。</span>
 
@@ -1192,6 +1246,9 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 
 <!-- ===== W10 ===== -->
 
+<!-- page 619: 书页 603, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 603 ｜ §13.12 Compactness（紧致性）</span>
+
 <span style="color:#7f8c8d">书页 603 · §13.12 Compactness（紧致性）· 接上页的定理证明尾部</span>
 
 <span style="color:#c0392b">**§13.12　紧致性（Compactness）**</span>
@@ -1207,6 +1264,9 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 <span style="color:#7f8c8d">*（本页其余部分为 §13.12 的习题区，覆盖习题 13.12.23–13.12.30，按约定跳过。）*</span>
 
 ---
+
+<!-- page 620: 书页 604, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 604 ｜ §13.12 Compactness（紧致性）</span>
 
 <span style="color:#7f8c8d">书页 604 · §13.12 习题续 + §13.12.4 Total Boundedness（全有界性）</span>
 
@@ -1246,6 +1306,9 @@ S \subset B(x_1, \varepsilon) \cup B(x_2, \varepsilon) \cup \cdots \cup B(x_n, \
 
 <!-- ===== W11 ===== -->
 
+<!-- page 621: 书页 605, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 605 ｜ §13.12 Compactness（紧致性）</span>
+
 <span style="color:#7f8c8d">书页 605 —— §13.12 Compactness（紧致性），承接上一页证明的中段。</span>
 
 上一页正在证明的为定理 13.96（其精确表述见书页 604，此处是该证明的收尾部分）。
@@ -1278,6 +1341,9 @@ d(x_n, x_m) > \varepsilon ,
 
 反过来，设 $X$ 完备且全有界。若 $\{x_n\}$ 是 $X$ 中的任意一列点，则由定理 13.96 知 $\{x_n\}$ 有一个 Cauchy 子序列；又因 $X$ 完备，该子序列收敛。于是按定义 $X$ 即为紧致。 $\square$
 
+<!-- page 622: 书页 606, §13.12 Compactness（紧致性）, Problems -->
+> <span style="color:#7f8c8d;"> p 606 ｜ §13.12 Compactness（紧致性）, Problems</span>
+
 <span style="color:#7f8c8d">书页 606 —— Metric Spaces（第 13 章）习题区。</span>
 
 <span style="color:#7f8c8d">*（书页 606 全部为 §13.12 的 Exercises 习题区 13.12.35 — 13.12.47，按约定跳过，不译、不收录。）*</span>
@@ -1286,6 +1352,9 @@ d(x_n, x_m) > \varepsilon ,
 
 
 <!-- ===== W12 ===== -->
+
+<!-- page 623: 书页 607, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 607 ｜ §13.12 Compactness（紧致性）</span>
 
 <span style="color:#7f8c8d">书页 607 — 第 13 章 §13.12 Compactness（紧致性）</span>
 
@@ -1339,6 +1408,9 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 ```math
 \mathcal{F} = \{\, f : [a,b] \to \mathbb{R} : |f(x) - f(y)| \leq M|x - y| \ \ \text{对所有 } x, y \in [a,b] \,\} .
 ```
+
+<!-- page 624: 书页 608, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 608 ｜ §13.12 Compactness（紧致性）</span>
 
 <span style="color:#7f8c8d">书页 608 — 第 13 章 §13.12 Compactness（紧致性）续</span>
 
@@ -1415,6 +1487,9 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 
 <!-- ===== W13 ===== -->
 
+<!-- page 625: 书页 609, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 609 ｜ §13.12 Compactness（紧致性）</span>
+
 <span style="color:#7f8c8d">书页 609 · §13.12 Compactness（紧致性）续 · Theorem 13.102 证明收尾</span>
 
 <span style="color:#2471a3;">**[figure]**</span> **图 13.7** 在定理 13.102 的证明中，将区间 $[-M, M]$ 与 $[a,b]$ 加以划分（Partitioning the intervals $[-M, M]$ and $[a, b]$）的情形示意。
@@ -1470,12 +1545,18 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 
 <span style="color:#7f8c8d">*（本页自 §13.12 习题 13.12.48 起的其余部分为习题区，按约定跳过，不翻译不收录。）*</span>
 
+<!-- page 626: 书页 610, §13.12 Compactness（紧致性）, Problems -->
+> <span style="color:#7f8c8d;"> p 610 ｜ §13.12 Compactness（紧致性）, Problems</span>
+
 <span style="color:#7f8c8d">书页 610 · §13.12 习题区（Exercises, 13.12.50–13.12.56 前半）</span>
 
 <span style="color:#7f8c8d">*（书页 610 全部为 §13.12 习题区——包含 13.12.50（一致连续函数的平移族等度连续）、13.12.51（$x^n$ 在 $[0,1]$ 与 $[0,1/2]$ 的等度连续性）、13.12.52（积分算子对 $C[a,b]$ 有界子集的作用）、13.12.53（积分算子 $A$ 的象集等度连续）、13.12.54（连续模 modulus of continuity 与 $C(\sigma)$、$\sqrt{x}$ 相关紧致性）、13.12.55（$C[a,b]$ 子空间 $\mathrm{Lip}_1[a,b]$ 中点态收敛等价收敛性强弱）以及 13.12.56 的 (a) 小题——按约定整体跳过，不翻译不收录。）*</span>
 
 
 <!-- ===== W14 ===== -->
+
+<!-- page 627: 书页 611, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 611 ｜ §13.12 Compactness（紧致性）</span>
 
 <span style="color:#7f8c8d">书页 611 · §13.12 Compactness（承前，续 §13.12 末）</span>
 
@@ -1534,6 +1615,9 @@ y_n = y_{n-1} + f(x_{n-1},\,y_{n-1})(x_n-x_{n-1}).
 在实际操作中，这个方法能给出解的一个合理近似。
 
 若我们能证明序列 $\{k_n\}$ 一致收敛到一个函数 $k$、且这个函数 $k$ 确实解出了该初值问题，就可把它作为存在性证明的基础。
+
+<!-- page 628: 书页 612, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 612 ｜ §13.12 Compactness（紧致性）</span>
 
 <span style="color:#7f8c8d">书页 612 · Metric Spaces · Chapter 13</span>
 
@@ -1618,6 +1702,9 @@ W=\{(x,\,y)\in R : |y-y_0|\le M|x-x_0|\},
 
 <!-- ===== W15 ===== -->
 
+<!-- page 629: 书页 613, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 613 ｜ §13.12 Compactness（紧致性）</span>
+
 <span style="color:#7f8c8d">书页 613 · §13.12 Compactness（承前，续 Theorem 13.103 Peano 定理之证明收尾）</span>
 
 于是对每个 $\varepsilon>0$，都存在某个 $\delta\in(0,1)$，使得只要 $(x,y)\in W$ 与 $(x',y')\in W$ 且 $|x-x'|<\delta$、$|y-y'|<\delta$，就有
@@ -1698,6 +1785,9 @@ k_\varepsilon(x)=y_0+\int_{x_0}^{x} k_\varepsilon'(t)\,dt
 $k_\varepsilon'$ 在集合 $\{x_0,\,x_1,\ldots,x_n\}$ 上可能不存在，这一事实并不影响上述积分。
 
 由于序列 $\{k_{(1/n)}\}$ 含于 $K$ 且 $K$ 紧致，故该序列包含一个一致收敛到某个函数 $k\in K$ 的子序列 $\{k_{(1/n_i)}\}$。
+
+<!-- page 630: 书页 614, §13.12 Compactness（紧致性） -->
+> <span style="color:#7f8c8d;"> p 614 ｜ §13.12 Compactness（紧致性）</span>
 
 <span style="color:#7f8c8d">书页 614 · Metric Spaces · Chapter 13</span>
 
@@ -1789,6 +1879,9 @@ $\square$
 
 <!-- ===== W16 ===== -->
 
+<!-- page 631: 书页 615, §13.13 Baire Category Theorem（Baire 纲定理） -->
+> <span style="color:#7f8c8d;"> p 615 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
+
 <span style="color:#7f8c8d">书页 615 · §13.13　Baire 纲定理（Baire Category Theorem）· 本节开端</span>
 
 <span style="color:#c0392b">**§13.13　Baire 纲定理（Baire Category Theorem）**</span>
@@ -1844,6 +1937,9 @@ B(g,\delta) \cap A = \varnothing.
 
 ---
 
+<!-- page 632: 书页 616, §13.13 Baire Category Theorem（Baire 纲定理） -->
+> <span style="color:#7f8c8d;"> p 616 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
+
 <span style="color:#7f8c8d">书页 616 · 例 13.106 证明续 + 例 13.107　（第 13 章　度量空间 Metric Spaces）</span>
 
 为验证 (42)，设 $h \in B(g,\delta)$。我们通过证明
@@ -1898,6 +1994,9 @@ y_i = \begin{cases} x_i, & \text{若 } i < N, \\ L + \varepsilon/2, & \text{若 
 
 <!-- ===== W17 ===== -->
 
+<!-- page 633: 书页 617, §13.13 Baire Category Theorem（Baire 纲定理） -->
+> <span style="color:#7f8c8d;"> p 617 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
+
 <span style="color:#7f8c8d">书页 617 · §13.13　Baire 纲定理（Baire Category Theorem）· 例 13.107 收尾 + §13.13.2 开端</span>
 
 于是 $d_\infty(x,y) = \sup_i |x_i - y_i| < \varepsilon$，故 $y \in B(x,\varepsilon)$。但
@@ -1940,6 +2039,9 @@ y_i = \begin{cases} x_i, & \text{若 } i < N, \\ L + \varepsilon/2, & \text{若 
 > <span style="color:#7f8c8d;">TBB §13.13, p.617</span>
 
 <hr>
+
+<!-- page 634: 书页 618, §13.13 Baire Category Theorem（Baire 纲定理） -->
+> <span style="color:#7f8c8d;"> p 618 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
 
 <span style="color:#7f8c8d">书页 618 · 定理 13.108 证明 + 定义 13.109　（第 13 章　度量空间 Metric Spaces）</span>
 
@@ -1998,6 +2100,9 @@ x \in \bigcap_{n=1}^\infty B_n \subset B_0 \cap (X \setminus S),
 
 
 <!-- ===== W18 ===== -->
+
+<!-- page 635: 书页 619, §13.13 Baire Category Theorem（Baire 纲定理） -->
+> <span style="color:#7f8c8d;"> p 619 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
 
 <span style="color:#7f8c8d">书页 619 · §13.13：Baire 纲定理（续，接前一书页）</span>
 
@@ -2062,6 +2167,9 @@ $\mathbb{N}$ 中唯一的剩余集就是 $\mathbb{N}$ 本身，而只有空集 $
 
 <span style="color:#7f8c8d">*（本页其余部分为 §13.13 习题区 Exercises 13.13.11–13.13.17，按约定跳过。）*</span>
 
+<!-- page 636: 书页 620, §13.13 Baire Category Theorem（Baire 纲定理） -->
+> <span style="color:#7f8c8d;"> p 620 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
+
 <span style="color:#7f8c8d">书页 620 · §13.13 习题收尾 + §13.14 Baire 纲定理的应用</span>
 
 <span style="color:#7f8c8d">*（书页 620 开头为习题区 Exercises 13.13.18–13.13.19，内容涉及 $c_0$、$c_{\mathbb{Q}}$ 序列空间，按约定跳过。）*</span>
@@ -2116,6 +2224,9 @@ Baire 纲定理有大量应用。
 
 
 <!-- ===== W19 ===== -->
+
+<!-- page 637: 书页 621, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
+> <span style="color:#7f8c8d;"> p 621 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
 
 <span style="color:#7f8c8d">书页 621</span>
 
@@ -2193,6 +2304,9 @@ f_{-\gamma}(x) = f(x) - \gamma x.
 不难发现，斜率为 $\gamma$ 的直线在 $x_0$ 处穿过 $f$ 的图像当且仅当相应的水平线在 $x_0$ 处穿过 $f_{-\gamma}$ 的图像。
 
 ---
+
+<!-- page 638: 书页 622, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
+> <span style="color:#7f8c8d;"> p 622 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
 
 <span style="color:#7f8c8d">书页 622</span>
 
@@ -2275,6 +2389,9 @@ f_{-\gamma_0}(t) \geq f_{-\gamma_0}(x_0) \quad \text{当} \quad t \in [a, b] \ca
 
 <!-- ===== W20 ===== -->
 
+<!-- page 639: 书页 623, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
+> <span style="color:#7f8c8d;"> p 623 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
+
 <span style="color:#7f8c8d">书页 623 — Section 13.14 Applications of the Baire Category Theorem（接上一页）</span>
 
 <span style="color:#2471a3;">**[section]**</span> **§13.14 应用 Baire 纲定理（Baire Category Theorem）收尾**
@@ -2304,6 +2421,9 @@ $\square$
 事实上，要想象一个行为与此不同的连续函数是极其困难的。
 
 那么，是否可能证明存在如以下定义所表达的那种意义上的连续无处单调函数（nowhere monotonic functions）呢？
+
+<!-- page 640: 书页 624, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
+> <span style="color:#7f8c8d;"> p 624 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
 
 <span style="color:#7f8c8d">书页 624 — Metric Spaces，Chapter 13（续 §13.14.2）</span>
 
@@ -2367,6 +2487,9 @@ $\square$
 
 
 <!-- ===== W21 ===== -->
+
+<!-- page 641: 书页 625, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
+> <span style="color:#7f8c8d;"> p 625 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
 
 <span style="color:#7f8c8d">书页 625 — Section 13.14 Applications of the Baire Category Theorem（接上一页）</span>
 
@@ -2487,6 +2610,9 @@ B(S,\delta)\subset B(F,\varepsilon).
 
 于是球 $B(F,\varepsilon)$ 含有球 $B(S,\delta)$，而 $B(S,\delta)$ 中没有任何一点落在集合 $\{K\in K : K\supset I\}$ 之中。
 
+<!-- page 642: 书页 626, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
+> <span style="color:#7f8c8d;"> p 626 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
+
 <span style="color:#7f8c8d">书页 626 — Metric Spaces，Chapter 13（§13.14.4 续）</span>
 
 由此可知，对区间 $I$ 的任何选择，后一集合在 $K$ 中都是无处稠密的。
@@ -2580,6 +2706,9 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 
 <!-- ===== W22 ===== -->
 
+<!-- page 643: 书页 627, §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems -->
+> <span style="color:#7f8c8d;"> p 627 ｜ §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems</span>
+
 <span style="color:#7f8c8d">书页 627 — Section 13.15（第 13 章挑战性习题区）</span>
 
 <span style="color:#2471a3;">**[section]**</span> **§13.15 第 13 章挑战性习题（Challenging Problems for Chapter 13）**
@@ -2599,6 +2728,12 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 
 <!-- ===== W23 ===== -->
 
+<!-- page 644: 书页 628, §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems -->
+> <span style="color:#7f8c8d;"> p 628 ｜ §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems</span>
+
+<!-- page 645: 书页 629, §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems -->
+> <span style="color:#7f8c8d;"> p 629 ｜ §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems</span>
+
 <span style="color:#7f8c8d">书页 629 · §13.15 Challenging Problems for Chapter 13（第 13 章难题）</span>
 
 <span style="color:#7f8c8d">本节 §13.15 为第 13 章的整组选作难题（Challenging Problems），全部内容均属习题区 Exercises，按约定跳过、不逐句翻译，仅作灰色结构标注如下。</span>
@@ -2614,6 +2749,9 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 <span style="color:#7f8c8d">题 13.15.15：本题需要一些关于复数和超越数（transcendental numbers）的知识。要在 $\mathbb{R}^2$ 中构造两个集合 $R$ 与 $T$，使 $R$、$T$ 全等（congruent）且它们各自的并集 $S=R\cup T$ 也与之全等。对每个复数 $z$ 令 $t(z)=z+1$、$r(z)=e^{i}z$，于是 $t$ 是右移 1 单位、$r$ 是旋转 1 弧度。令 $S$ 为从原点出发经有限次应用 $t$、$r$ 所能到达的点，其每个成员可表为 $e^i$ 的多项式且系数为正整数（例如平移五次、旋转两次、再平移一次所得点可表为 $5e^{2i}+1$）。因 $e^i$ 是超越数，该表示唯一。令 $R$ 为表示中不含常数项的点，$T=S\setminus R$。要求证明 $t(S)=T$ 且 $r(S)=R$，从而 $R$、$T$ 与 $S=R\cup T$ 两两等距（isometric）。注意所涉等距是 $\mathbb{R}^2$ 到自身的等距映射，而非仅在 $R,S,T$ 之间。</span>
 
 <span style="color:#7f8c8d">题 13.15.16：设 $(X,d)$ 为度量空间，$M(X)$ 表示 $X$ 上一切有界实值函数配上上确界度量（sup metric）所成的集合。取定 $x_0\in X$，定义映射 $h:X\to M(X)$，令 $h(x)$ 为函数 $(h(x))(y)=d(x,y)-d(y,x_0)$（$y\in X$）。要求：(a) 证明每个 $h(x)$ 都是 $X$ 上的有界函数；(b) 证明 $h$ 是 $X$ 到 $M(X)$ 的某个子空间的一个等距（isometry）；(c) 证明每个度量空间都等距于某个完备函数空间（即定义在某个集上、配上上确界度量的实值函数所成的完备度量空间）的一个子空间。</span>
+
+<!-- page 646: 书页 630, Notes（注释） -->
+> <span style="color:#7f8c8d;"> p 630 ｜ Notes（注释）</span>
 
 <span style="color:#7f8c8d">书页 630 · Notes（第 13 章习题提示）</span>
 
@@ -2648,6 +2786,9 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 
 <!-- ===== W24 ===== -->
 
+<!-- page 647: 书页 631, Notes（注释） -->
+> <span style="color:#7f8c8d;"> p 631 ｜ Notes（注释）</span>
+
 <span style="color:#7f8c8d">书页 631 — NOTES（第 13 章习题提示区开始）</span>
 
 <span style="color:#2471a3;">**[section]**</span> **第 13 章 Notes——习题提示（Exercise Hints）**
@@ -2656,13 +2797,22 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 
 <span style="color:#7f8c8d">*（本页为 §13.4–§13.6 Exercises 的 NOTES 提示区，按约定跳过。摘自其内容的概要——提示编号 300–315：涉及由 $t/(1+t)$ 的不等式在度量 $d$ 与 $e_2$ 之间推导等价收敛性（Exercise 13.4.9）、复用度量构造（13.4.10）、等价度量下的收敛判据（13.4.12）、多项式序列均匀收敛（13.4.17）、$(0,1)$ 中子空间上的 Cauchy 序列（13.4.18）、反例 $e^x$ 与 $-e^x$（13.5.4）、离散空间（13.5.7）、借助第 9 章定理（13.5.12）、包含聚点 $(0,0,0,\dots)$ 的开球（13.5.15）、Heine-Borel 定理的沿 Bolzano-Weierstrass 式证明（13.5.20）、连续性与常值函数（13.6.1）、沿路径 $f(x,x^2)$ 取序列（13.6.7）、逐点连续的 $\varepsilon$-$\delta$ 表述及其一致版本（13.6.8）、距离函数比式 $dist(x,E)[dist(x,E)+dist(x,F)]^{-1}$（13.6.11）。）*</span>
 
+<!-- page 648: 书页 632, Notes（注释） -->
+> <span style="color:#7f8c8d;"> p 632 ｜ Notes（注释）</span>
+
 <span style="color:#7f8c8d">书页 632 — NOTES（习题提示，续）</span>
 
 <span style="color:#7f8c8d">*（本页为 §13.6 Exercises 的 NOTES 提示区，按约定跳过。摘自其内容的概要——提示编号 316–327：先由 (g) 推 (h)，并告诫 $E$、$F$ 不必相距正距离（13.6.11/h）；意大利数学家 Giuseppe Peano（1858–1932）于 1890 年给出填满单位正方形的连续曲线，Hausdorff 1914 年称之为"集合论最卓越结果之一"，并指出一条单射连续曲线不可能填满单位正方形（13.6.12）；可用 Bessel 不等式，F. W. Bessel（1784–1846）（13.6.15）；$R^2$ 中有界闭集与实数闭集有相同紧致性质，可仿 Section 4.5、习题 5.6.12/13 证一致连续（13.6.18）；借助 Example 13.36 的同胚证明 $R$ 与 $(0,1)$ 同胚、$R$ 与 $[0,1]$ 不同胚（13.6.26）；同胚 $h:[0,\infty)\to R$ 必单调（13.6.27）；子空间 $X=\{1,1/2,1/3,1/4,\dots\}$ 拓扑等价于离散空间但 $\inf\{|x-y|\}=0$（13.6.29）；连通集讨论参见 Section 11.10（13.6.37）；借助 13.6.11(d) 构造非平凡连续实值函数（13.6.38）；$R^2$ 子空间中逆命题失效，用集合 $\{(x,\sin(1/x))\mid 0\lt x<1\}\cup\{(0,x)\mid -1\le x\le 1\}$（13.6.40）；映到 $x$ 轴的集合（13.6.41）；函数 $h:K\times K\to K$（13.6.42）。）*</span>
 
+<!-- page 649: 书页 633, Notes（注释） -->
+> <span style="color:#7f8c8d;"> p 633 ｜ Notes（注释）</span>
+
 <span style="color:#7f8c8d">书页 633 — NOTES（习题提示，续）</span>
 
 <span style="color:#7f8c8d">*（本页为 §13.6–§13.8 Exercises 的 NOTES 提示区，按约定跳过。摘自其内容的概要——提示编号 328–339：对 $a,b\in K$ 的三进制表示交错置位定义 $h(a,b)=\text{.}\,a_1b_1a_2b_2\dots$（13.6.42）；$b_k=2a_k$（13.6.43）；左/右单侧聚点的对比（13.6.44）；集合 $A=\{2,3,4,\dots\}$ 与 $B=\{0\}\cup\{2,3,4,\dots\}$ 彼此各自等距同构于对方的子集却不等距同构（13.6.47）；$(0,1)\subset X$ 映至直径为 1 的集合（13.6.52）；$[0,1]$ 中有限有理集族构成 $K$ 的可数稠密子集（13.7.3）；多边形函数（polygonal function）逐点用一致连续性逼近并证其可数（13.7.4）；提示：已知的可数稠密子集未必是子空间的子集（13.7.5）；若干空间不可分可作反例（13.7.8）；借助 $C[0,1]$ 的可分性构造嵌入（13.7.11）；由三角不等式直接得（13.8.1）；仿定理 2.11 的证明（13.8.2）；Cauchy 序列蕴含 $\lim d(x_n,x_{n+1})=0$ 而逆命题不真，如 $x_n=\sqrt{n}$（13.8.3）；用三角不等式证 $\{d(x_n,y_n)\}$ 为实数 Cauchy 序列（13.8.4）。）*</span>
+
+<!-- page 650: 书页 634, Notes（注释） -->
+> <span style="color:#7f8c8d;"> p 634 ｜ Notes（注释）</span>
 
 <span style="color:#7f8c8d">书页 634 — NOTES（习题提示，续，本卷 PDF 末页/PDF 页 50）</span>
 
