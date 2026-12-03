@@ -1768,6 +1768,152 @@ a_1 + a_2 + a_3 + \cdots + a_n
 
 这些规则很简单，我们将在整章中使用它们。接下来的习题主要是为了让你熟悉这种记法。
 
+<!-- page 091: 书页 75, §3.2 Finite Sums（有限和） -->
+> <span style="color:#7f8c8d;"> p 75 ｜ §3.2 Finite Sums（有限和）</span>
+
+<span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b;">Example 3.1: Telescoping（例 3.1，裂项和）</span>
+
+作为「把一个和看作 telescoping（裂项）来处理」的一个具体例子，考虑求和
+
+```math
+\sum_{k=1}^{n} \frac{1}{k(k+1)} = \frac{1}{1\cdot 2} + \frac{1}{2\cdot 3} + \frac{1}{3\cdot 4} + \frac{1}{4\cdot 5} + \cdots + \frac{1}{(n-1)\cdot n}.
+```
+
+这里存在 closed form（闭式），因为利用 partial fractions（部分分式），每一项都可以写成
+
+```math
+\frac{1}{k(k+1)} = \frac{1}{k} - \frac{1}{k+1}.
+```
+
+于是
+
+```math
+\sum_{k=1}^{n} \frac{1}{k(k+1)} = \sum_{k=1}^{n}\left(\frac{1}{k} - \frac{1}{k+1}\right) = 1 - \frac{1}{n+1}.
+```
+
+习题中还有若干这一类型的其他例子。$\blacktriangleleft$
+
+#### 等比数列（Geometric Progressions）
+
+如果一个和中的各项构成 geometric progression（等比数列）（即每一项都是前一项的某个常数倍），那么任意这样的和都有可用的 closed form（闭式）：
+
+```math
+1 + r + r^2 + \cdots + r^{n-1} + r^n = \frac{1 - r^{n+1}}{1 - r}. \qquad (1)
+```
+
+这里假定 $r \neq 1$；若 $r = 1$，则容易看出该和就是 $n + 1$。公式 (1) 可以通过把该和转化成 telescoping sum（裂项和）来证明。改为考虑用 $1 - r$ 去乘前面那个和：
+
+```math
+(1-r)\left(1 + r + r^2 + \cdots + r^{n-1} + r^n\right) = (1-r) + \left(r - r^2\right) + \cdots + \left(r^n - r^{n+1}\right).
+```
+
+现在把它作为一个 telescoping sum（裂项和）加起来，就得到 (1) 中陈述的公式。
+
+任何 geometric progression（等比数列）都具有形式
+
+```math
+A + Ar + Ar^2 + \cdots + Ar^n = A\left(1 + r + r^2 + \cdots + r^n\right),
+```
+
+然后套用公式 (1)（这个公式应当背下来）。
+
+#### 分部求和（Summation By Parts）
+
+和经常以如下形式给出：
+
+```math
+\sum_{k=1}^{n} a_k b_k,
+```
+
+其中 $\{a_k\}$ 与 $\{b_k\}$ 是 sequences（序列）。如果恰好有关于
+
+```math
+s_n = a_1 + a_2 + \cdots + a_n
+```
+
+的公式可用，那么就有一种经常有用的改写这个和的方法（为方便起见取 $s_0 = 0$）：
+
+```math
+\sum_{k=1}^{n} a_k b_k = \sum_{k=1}^{n} \left(s_k - s_{k-1}\right) b_k = s_1(b_1 - b_2) + s_2(b_2 - b_3) + \cdots + s_{n-1}(b_{n-1} - b_n) + s_n b_n.
+```
+
+> <span style="color:#1e8449;">**[note] Note（译者注）——裂项和为什么总能算出闭式：**</span> telescoping sum（裂项和）之所以有效，是因为求和与「取相邻差」是互逆运算：若 $a_k = F(k) - F(k-1)$，则 $\sum_{k=1}^{n} a_k = F(n) - F(0)$，中间项成对抵消，只剩首尾。这正是离散微积分基本定理（fundamental theorem of discrete calculus），与连续版 $\int_a^b f'(x)\,dx = f(b) - f(a)$ 完全同构——把「微分 / 差分」换成「求导 / 取差」，「积分 / 求和」换成「累加」。这里 $\frac{1}{k} - \frac{1}{k+1}$ 就是取 $F(k) = -\frac{1}{k}$ 的相邻差。6.042J 里把这类和叫 telescoping series（裂项级数），套路一模一样：**先猜一个 $F$，再验证 $a_k = F(k) - F(k-1)$**。partial fractions（部分分式）的作用就是把一个分式拆成这种「相邻差」的候选形状，所以它在这类题里几乎总是第一步。
+
+<!-- page 092: 书页 76, §3.2 Finite Sums（有限和） -->
+> <span style="color:#7f8c8d;"> p 76 ｜ §3.2 Finite Sums（有限和）</span>
+
+接下来，关于 sequences（序列）$\{s_k\}$ 与 $\{b_k\}$ 的某些额外知识通常可以被善加利用。这一步计算是平凡的（它全部包含在前一个等式中，而那个等式很容易验证）。有时这个求和公式被称为 Abel's transformation（阿贝尔变换），以纪念挪威数学家 Niels Henrik Abel（尼尔斯·亨利克·阿贝尔，1802–1829）—— 他是 infinite sums（无穷和）严格理论的奠基人之一。它相当于微积分中 integration by parts（分部积分）公式在 finite sums（有限和）里的对应物。
+
+Abel 最重要的贡献在 analysis（分析）领域，但他在 group theory（群论）中（他对此只有很小的贡献）却因「commutative groups（交换群）被称为 Abelian（阿贝尔的）」这一事实而永垂不朽。
+
+> <span style="color:#1e8449;">**[note] Note（译者注）——分部求和是分部积分的离散版：**</span> 把 $b_k$ 写成相邻差 $b_k = \Delta B_k = B_k - B_{k-1}$，Abel's transformation（阿贝尔变换）就是 $\sum a_k \Delta B_k = a_n B_n - \sum B_k \Delta a_{k+1}$——这正是 $\int u\,dv = uv - \int v\,du$ 在差分算子下的同构像：**「换掉的项」被搬到边界上，剩下的项重新配成另一组求和**。它在算法侧的直接对应是 CLRS 里的「差分数组 / 前缀和」恒等式：$\sum_{k=1}^{n} a_k b_k$ 需要 $a_k$ 有前缀和公式才能改写成以 $s_k$ 为权的和，而一旦 $b_k$ 递减、$s_k$ 有界，立刻得到 §3.2.17 的 $\left|\sum a_k b_k\right| \le K b_1$——这就是级数收敛判别里 Dirichlet 判别法 / Abel 判别法的离散骨架，§3.4 会用到。命名模板值得记：一个恒等式若「把微分换成差分、把积分换成求和」后仍然成立，它一般就以最先看穿这种对应的人命名；本书末尾把交换群叫 Abelian，也是同一套命名机制的产物——贡献小不要紧，**名字被钉在定义里就不朽**。
+
+### Exercises（习题）
+
+<span style="color:#2471a3;">**[section]**</span> **3.2.1** 证明公式
+
+```math
+\sum_{k=1}^{n} k = \frac{n(n+1)}{2}.
+```
+
+---
+
+<span style="color:#2471a3;">**[section]**</span> **3.2.2** 对任意有限集 $I$ 与任意函数 $a: I \to \mathbb{R}$，给出 $\sum_{i\in I} a_i$ 的 formal definition（形式定义），其中要对 $I$ 的元素个数使用 induction（归纳法）。
+
+<span style="color:#2471a3;">**[详见 NOTE 36]**</span>
+
+你的定义应当能够处理 $I = \varnothing$ 的情形。
+
+---
+
+<span style="color:#2471a3;">**[section]**</span> **3.2.3** 检验本节给出的那些用于操作 finite sums（有限和）的公式是否成立。你还能提出并验证其他公式吗？
+
+---
+
+<span style="color:#2471a3;">**[section]**</span> **3.2.4** 公式
+
+```math
+\sum_{i\in I\cup J} a_i = \sum_{i\in I} a_i + \sum_{i\in J} a_i
+```
+
+是否成立？
+
+<span style="color:#2471a3;">**[详见 NOTE 37]**</span>
+
+---
+
+<span style="color:#2471a3;">**[section]**</span> **3.2.5** 设 $I = \{(i, j) : 1 \le i \le m,\ 1 \le j \le n\}$。证明
+
+```math
+\sum_{(i,j)\in I} a_{ij} = \sum_{i=1}^{m}\sum_{j=1}^{n} a_{ij}.
+```
+
+---
+
+<span style="color:#2471a3;">**[section]**</span> **3.2.6** 给出 arithmetic progression（等差数列）前 $n$ 项之和的公式。（arithmetic progression（等差数列）就是一列数，其中每个数都是把某个固定常数加到前一个数上得到的。）就 infinite sums（无穷和）（本章关心的问题）而言，这样的公式用处不大。解释原因。
+
+---
+
+<span style="color:#2471a3;">**[section]**</span> **3.2.7** 求出（或找到给出此类公式的出处）自然数的 $p$ 次幂之和
+
+```math
+\sum_{k=1}^{n} k^p = 1^p + 2^p + 3^p + \cdots + n^p
+```
+
+的公式，其中 $p = 1, 2, 3, 4, \ldots$。同样地，就 infinite sums（无穷和）而言，这样的公式用处不大。
+
+---
+
+<span style="color:#2471a3;">**[section]**</span> **3.2.8** 解释 integration by parts（分部积分）与 summation by parts（分部求和）之间（模糊的）联系。
+
+<span style="color:#2471a3;">**[详见 NOTE 38]**</span>
+
+---
+
+<span style="color:#2471a3;">**[section]**</span> **3.2.9** 求出 $\sum_{k=1}^{n} (-1)^k$ 的公式。
+
+---
+
 <!-- page 093: 书页 77, §3.2 Finite Sums（有限和）, Problems -->
 > <span style="color:#7f8c8d;"> p 77 ｜ §3.2 Finite Sums（有限和）, Problems</span>
 
@@ -1921,6 +2067,132 @@ a_0,\; a_{-1} + a_0 + a_1,\; a_{-2} + a_{-1} + a_0 + a_1 + a_2,\; a_{-3} + a_{-2
 
 ---
 
+<!-- page 095: 书页 79, §3.3 Infinite Unordered sums（无穷无序和） -->
+> <span style="color:#7f8c8d;"> p 79 ｜ §3.3 Infinite Unordered sums（无穷无序和）</span>
+
+一个不收敛的和称为 diverge（发散）。
+
+注意我们从不真正形成无限多项的和。这个定义算的永远是 finite sums（有限和）。
+
+<span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b;">Example 3.3（例 3.3）</span>：让我们直接从定义出发证明
+
+```math
+\sum_{i\in \mathbb{Z}} 2^{-|i|} = 3.
+```
+
+如果我们先把 $\sum_{-N\le i\le N} 2^{-|i|}$ 通过重排各项写成
+
+```math
+1 + 2\left(2^{-1} + 2^{-2} + \cdots + 2^{-N}\right)
+```
+
+之和，就能看出这个和为什么很可能是 $3$。设 $\varepsilon > 0$，取 $N$ 使得 $2^{-N} < \varepsilon/4$。由 finite geometric progression（有限等比数列）的求和公式，我们有
+
+```math
+\left|\sum_{-N\le i\le N} 2^{-|i|} - 3\right| = 2\left|\left(2^{-1} + 2^{-2} + \cdots + 2^{-N}\right) - 1\right| = 2\left(2^{-N}\right) < \varepsilon/2.
+```
+
+此外，若 $K \subset \mathbb{Z}$ 是有限集且对所有 $k \in K$ 都有 $|k| > N$，则同样由 finite geometric progression（有限等比数列）的求和公式有
+
+```math
+\sum_{k\in K} 2^{-|k|} < 2\left(2^{-N}\right) < \varepsilon/2.
+```
+
+令
+
+```math
+I_0 = \{i \in \mathbb{Z} : -N \le i \le N\}.
+```
+
+若 $I_0 \subset J \subset \mathbb{Z}$ 且 $J$ 有限，则
+
+```math
+\left|\sum_{i\in J} 2^{-|i|} - 3\right| = \left|\sum_{-N\le i\le N} 2^{-|i|} - 3\right| + \sum_{i\in J\setminus I_0} 2^{-|i|} < \varepsilon,
+```
+
+即为所需。$\blacktriangleleft$
+
+> <span style="color:#1e8449;">**[note] Note（译者注）——无序和的定义为什么必须这样写：**</span> 仔细看 Definition 3.2 的工程结构：它只允许对**有限集**求和，所有的无限性都被压进「存在一个有限的 $I_0$，此后任取有限块 $J$ 都小」这一句话里。因此 Example 3.3 的证明必须做三件事：① 证明核心块 $I_0 = \{-N,\ldots,N\}$ 上的和已经离 $3$ 不到 $\varepsilon/2$；② 证明落在 $I_0$ 之外的任意有限块 $K$ 贡献不到 $\varepsilon/2$；③ 证明任意有限 $J$ 都能拆成 $I_0 \cup (J\setminus I_0)$，两部分的误差相加仍 $< \varepsilon$。这是「**核心 + 尾部**」的分解，和 CLRS 里估算递归「主项 + 余项」、CSAPP 里「cache 命中块 + 未命中块」是同一个手法。而 $2^{-|i|}$ 之所以在 $\mathbb{Z}$ 上可和，是因为它在**两侧**都指数衰减：$\sum_{i\in\mathbb{Z}} 2^{-|i|} = 1 + 2\sum_{i\ge 1} 2^{-i} = 1 + 2 = 3$，左右两支各自是收敛的几何级数。若换成 $\sum_{i\in\mathbb{Z}} 1/|i|$（在 $i = 0$ 处另行定义），两侧都不衰减，两边都发散——这说明 unordered sum（无序和）对**衰减速率**敏感，对**符号**并不敏感。
+
+#### 3.3.1 Cauchy Criterion（柯西准则）
+
+> <span style="color:#2471a3;">**[advanced]**</span> 高级小节。可省略。
+
+在大多数 convergence（收敛）理论中，人们都会去问一个 convergence（收敛）的充要条件。我们在研究 sequences（序列）时已经看到，Cauchy criterion（柯西准则）为 sequence（序列）的 convergence（收敛）提供了这样一个条件。任何这类理论中通常都存在某种形式的 Cauchy criterion（柯西准则）。以下是 sums（和）的 Cauchy criterion（柯西准则）。
+
+<span style="color:#c0392b">**Theorem 3.4（定理 3.4，Cauchy Criterion，柯西准则）**</span>：和 $\sum_{i\in I} a_i$ 收敛的充要条件是：对每个 $\varepsilon > 0$，存在一个有限集 $I_0$，使得对每个不包含 $I_0$ 中任何元素的有限集 $J \subset I$（即对一切有限集 $J \subset I \setminus I_0$），都有
+
+```math
+\left|\sum_{i\in J} a_i\right| < \varepsilon.
+```
+
+<!-- page 096: 书页 80, §3.3 Infinite Unordered sums（无穷无序和） -->
+> <span style="color:#7f8c8d;"> p 80 ｜ §3.3 Infinite Unordered sums（无穷无序和）</span>
+
+> <span style="color:#2471a3;">**[proof]**</span> **Proof（证明）.** 正如 Cauchy criterion（柯西准则）的证明中通常那样，其中一个方向很容易证。假设 $\sum_{i\in I} a_i = C$ 收敛。那么对每个 $\varepsilon > 0$ 存在有限集 $I_0$，使得对每个满足 $I_0 \subset K \subset I$ 的有限集 $K$ 都有
+>
+> ```math
+> \left|\sum_{i\in K} a_i - C\right| < \varepsilon/2.
+> ```
+>
+> 设 $J$ 是 $I \setminus I_0$ 的一个有限子集，考虑对 $K = I_0 \cup J$ 求和。于是
+>
+> ```math
+> \left|\sum_{i\in I_0\cup J} a_i - C\right| < \varepsilon/2
+> ```
+>
+> 且
+>
+> ```math
+> \left|\sum_{i\in I_0} a_i - C\right| < \varepsilon/2.
+> ```
+>
+> 把这两个不等式相减，并记住
+>
+> ```math
+> \sum_{i\in I_0\cup J} a_i = \sum_{i\in J} a_i + \sum_{i\in I_0} a_i
+> ```
+>
+> （因为 $I_0$ 与 $J$ 不交），我们就得到
+>
+> ```math
+> \left|\sum_{i\in J} a_i\right| < \varepsilon.
+> ```
+>
+> 这恰好就是 Cauchy criterion（柯西准则）。
+>
+> 反过来，假设该和确实满足 Cauchy criterion（柯西准则）。那么，把该准则依次用于 $\varepsilon = 1, 1/2, 1/3, \ldots$，我们可以选取一列有限集 $\{I_n\}$，使得对每个有限集 $J \subset I \setminus I_n$ 都有
+>
+> ```math
+> \left|\sum_{i\in J} a_i\right| < 1/n.
+> ```
+>
+> 我们可以安排这些选取，使之满足
+>
+> ```math
+> I_1 \subset I_2 \subset I_3 \subset \cdots,
+> ```
+>
+> 从而这一列集合是递增的。
+>
+> 令
+>
+> ```math
+> c_n = \sum_{i\in I_n} a_i.
+> ```
+>
+> 那么对任意 $m > n$ 有
+>
+> ```math
+> |c_n - c_m| = \left|\sum_{i\in I_m\setminus I_n} a_i\right| < 1/n.
+> ```
+>
+> 由此可知 $\{c_n\}$ 是一个实数的 Cauchy sequence（柯西序列），因而收敛到某个实数 $c$。设 $\varepsilon > 0$，取整数 $N > 2/\varepsilon$，并使之满足 $|c_N - c| < \varepsilon/2$。那么，对任意 $n > N$ 以及任意满足 $I_N \subset J \subset I$ 的有限集 $J$，有
+>
+> ```math
+> \left|\sum_{i\in J} a_i - c\right| \le \left|\sum_{i\in I_N} a_i - c_N\right| + |c_N - c| + \left|\sum_{i\in J\setminus I_N} a_i\right| < 0 + \varepsilon/2 + 1/N < \varepsilon.
+> ```
+
 <!-- page 097: 书页 81, §3.3 Infinite Unordered sums（无穷无序和） -->
 > <span style="color:#7f8c8d;"> p 81 ｜ §3.3 Infinite Unordered sums（无穷无序和）</span>
 
@@ -1929,6 +2201,8 @@ a_0,\; a_{-1} + a_0 + a_1,\; a_{-2} + a_{-1} + a_0 + a_1 + a_2,\; a_{-3} + a_{-2
 ```math
 \blacksquare
 ```
+
+> <span style="color:#1e8449;">**[note] Note（译者注）——把「存在有限集」升级成一列递增集合：**</span> 这个证明最值得学的是**反向**那半段的手艺：Cauchy criterion（柯西准则）本身只是对每个 $\varepsilon$ 说「存在一个有限集 $I_0$」，这是个 $\forall\varepsilon\exists I_0$ 的静态陈述，无法直接拿来求极限。作者的转折点是把 $\varepsilon$ 离散化成一列 $1, 1/2, 1/3, \ldots$，得到一列 $I_n$，再**强行把它们调成递增** $I_1 \subset I_2 \subset \cdots$（取并集即可，不影响判据），于是 $c_n = \sum_{i\in I_n} a_i$ 成为一个普通实数列，$\varepsilon = 1/n$ 直接变成 Cauchy sequence（柯西序列）的条件 $|c_n - c_m| < 1/n$。这一步把「集合层面的判据」翻译成「数列层面的收敛」，然后就能调动第 2 章 Theorem 2.41（Cauchy Criterion，柯西准则）的全部机器。**命名模板：把 $\varepsilon$ 抽成序列（$\varepsilon_n = 1/n$）+ 把对象排成嵌套族**，是 6.042J 的对角线构造、实分析的紧性论证里反复出现的同一个套路。另外注意最后一行不等式里那一项 $\left|\sum_{i\in I_N} a_i - c_N\right| = 0$：因为 $c_N$ 的定义正是这个和，它不是估计出来的小量，而是**恒等于零**——这种「按定义构造出零误差项」的技巧，是让 $\varepsilon/2 + 1/N < \varepsilon$ 这种收尾变干净的关键。
 
 我们的下一个定理表明，需要相加的数"太多"会导致问题。如果集合 $I$ 是 uncountable（不可数的），那么如果要使和存在，大多数要相加的 $a_i$ 应为零。这也表明，sums（和）的理论本质上局限于对 countable sets（可数集）求和。
 

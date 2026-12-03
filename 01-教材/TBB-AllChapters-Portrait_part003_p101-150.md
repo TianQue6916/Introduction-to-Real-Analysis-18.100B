@@ -1537,6 +1537,15 @@ a_{k+1} = \left| \frac{m(m-1)\cdots(m-k+1)}{k!} \right| ,
 >
 > Abel 判别法的证明是"减掉极限"的技巧：$b_k$ 收敛到 $B$ 不趋于零，无法直接套 Dirichlet；但 $b_k - B \to 0$ 且单调，于是 $\sum a_k (b_k - B)$ 可以用 Dirichlet，剩下的 $B \sum a_k$ 是收敛级数的常数倍——**把一个"麻烦的极限值"拆出来单独结算**。这个"提取极限项"的手法值得命名记忆（**"去心减极限法"**）：当单调因子收敛到非零极限时，减去极限再做判别，最后把极限项加回来。Abel 判别法的应用场景同样遍布 Fourier analysis（傅里叶分析）与概率论：例如概率论中证明期望存在性时常见的"$b_n \uparrow B$ 且有界"配对。它也是 Abel summation 技巧（给发散级数加衰减因子 $r^n$ 再取 $r \to 1^-$）的收敛性基础。
 
+<!-- page 130: 书页 114, §3.6 Tests for Convergence（收敛判别法）, Problems -->
+> <span style="color:#7f8c8d;"> p 114 ｜ §3.6 Tests for Convergence（收敛判别法）, Problems</span>
+
+<!-- page 131: 书页 115, §3.6 Tests for Convergence（收敛判别法）, Problems -->
+> <span style="color:#7f8c8d;"> p 115 ｜ §3.6 Tests for Convergence（收敛判别法）, Problems</span>
+
+<!-- page 132: 书页 116, §3.6 Tests for Convergence（收敛判别法）, Problems -->
+> <span style="color:#7f8c8d;"> p 116 ｜ §3.6 Tests for Convergence（收敛判别法）, Problems</span>
+
 **习题区（Exercises 3.6.1–3.6.23 等，p129–133）：** 按约定保留英文原文，本翻译文件不收录。
 
 ---
@@ -1757,3 +1766,686 @@ $\sum_{i\in\mathbb{N}} a_i$ 收敛的充要条件是级数 $\sum_{i=1}^{\infty} 
 **习题区（Exercises 3.7.1–3.7.11 等，p138–140）：** 按约定保留英文原文，本翻译文件不收录。
 
 ---
+
+<!-- page 139: 书页 123, §3.8 Products of Series（级数之积） -->
+> <span style="color:#7f8c8d;"> p 123 ｜ §3.8 Products of Series（级数之积）</span>
+
+## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.8 Products of Series（级数之积）</span>
+
+> <span style="color:#7f8c8d;">Enrichment section（提高部分）。可以略读。TBB §3.8, p.123–128</span>
+
+关于两个收敛 series（级数）之和的规则（Theorem 3.8）
+
+```math
+\sum_{k=0}^{\infty}(a_k+b_k)=\sum_{k=0}^{\infty}a_k+\sum_{k=0}^{\infty}b_k
+```
+
+的证明完全是初等的（elementary），它直接来自 sequence（序列）之和的 limit（极限）规则。若 $A_n$ 与 $B_n$ 分别表示这两个 series（级数）前 $n+1$ 项的 partial sum（部分和），则
+
+```math
+\lim_{n\to\infty}\sum_{k=0}^{\infty}(a_k+b_k)=\lim_{n\to\infty}(A_n+B_n)=\lim_{n\to\infty}A_n+\lim_{n\to\infty}B_n=\sum_{k=0}^{\infty}a_k+\sum_{k=0}^{\infty}b_k .
+```
+
+初看之下，我们或许期待 series（级数）的 product（乘积）也有与此类似的规则，因为
+
+```math
+\lim_{n\to\infty}(A_n\times B_n)=\lim_{n\to\infty}A_n\times\lim_{n\to\infty}B_n=\sum_{k=0}^{\infty}a_k\times\sum_{k=0}^{\infty}b_k .
+```
+
+可是 $A_nB_n$ 究竟是什么？把这个 product（乘积）写开，我们得到
+
+```math
+A_nB_n=(a_0+a_1+a_2+\cdots+a_n)(b_0+b_1+b_2+\cdots+b_n).
+```
+
+> <span style="color:#7f8c8d;">脚注 2：在本节关于 series（级数）乘积的公式里，我们宁愿让 series（级数）从 $0$ 开始编号。这并不以任何方式改变这个 series（级数）。</span>
+
+<!-- page 140: 书页 124, §3.8 Products of Series（级数之积） -->
+> <span style="color:#7f8c8d;"> p 124 ｜ §3.8 Products of Series（级数之积）</span>
+
+把上面的展开式逐项摊开，就得到 Figure 3.3 那个矩形阵列：行标是 $\{b_j\}$，列标是 $\{a_i\}$，格子里填的是所有 pairwise product（两两乘积）$a_ib_j$。
+
+| $\times$ | $a_0$ | $a_1$ | $a_2$ | $a_3$ | $a_4$ | $\cdots$ |
+|---|---|---|---|---|---|---|
+| $b_0$ | $a_0b_0$ | $a_1b_0$ | $a_2b_0$ | $a_3b_0$ | $a_4b_0$ | $\cdots$ |
+| $b_1$ | $a_0b_1$ | $a_1b_1$ | $a_2b_1$ | $a_3b_1$ | $a_4b_1$ | $\cdots$ |
+| $b_2$ | $a_0b_2$ | $a_1b_2$ | $a_2b_2$ | $a_3b_2$ | $a_4b_2$ | $\cdots$ |
+| $b_3$ | $a_0b_3$ | $a_1b_3$ | $a_2b_3$ | $a_3b_3$ | $a_4b_3$ | $\cdots$ |
+| $b_4$ | $a_0b_4$ | $a_1b_4$ | $a_2b_4$ | $a_3b_4$ | $a_4b_4$ | $\cdots$ |
+| $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\vdots$ | $\ddots$ |
+
+> <span style="color:#7f8c8d;">Figure 3.3（图 3.3）两个 series（级数）$\sum_{0}^{\infty}a_k$ 与 $\sum_{0}^{\infty}b_k$ 的 product（乘积）。</span>
+
+于是
+
+```math
+A_nB_n=\sum_{i=0}^{n}\sum_{j=0}^{n}a_ib_j .
+```
+
+从这里我们能证明出来的，只是一个奇特的 observation（观察）：
+
+```math
+\lim_{n\to\infty}\sum_{i=0}^{n}\sum_{j=0}^{n}a_ib_j=\sum_{k=0}^{\infty}a_k\times\sum_{k=0}^{\infty}b_k .
+```
+
+我们更愿意看到的是与和规则类似的结果——"series + series = series（级数加级数还是级数）"。那么，这个结果能否被解释成"series × series = series（级数乘级数还是级数）"？为此我们需要一种系统的方式来加总 double sum（二重和）中的各项 $a_ib_j$，从而把它们拼成一个 series（级数）。这些项已在 Figure 3.3 里排成一个矩形阵列。
+
+如果把这里的 series（级数）换成 power series（幂级数），这种系统的方式就会清楚得多。应当如何加总
+
+```math
+\left(a_0+a_1x+a_2x^2+\cdots+a_nx^n\right)\left(b_0+b_1x+b_2x^2+\cdots+b_nx^n\right)
+```
+
+（取 $x=1$ 就恰好回到我们刚刚提出的同一个问题）？如今显而易见的答案是
+
+```math
+a_0b_0+(a_0b_1+a_1b_0)x+(a_0b_2+a_1b_1+a_2b_0)x^2+(a_0b_3+a_1b_2+a_2b_1+a_3b_0)x^3+\cdots .
+```
+
+注意这种分组方式，恰好对应着沿 Figure 3.3 中矩形的 diagonal（对角线）求和。
+
+这正是下面这个 definition（定义）的来源。
+
+### <span style="color:#2471a3;">**[definition]**</span> <span style="color:#c0392b">Definition 3.51 (Formal Product, 形式乘积)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.8, p.124</span>
+
+称 series（级数）$\sum_{k=0}^{\infty}c_k$ 为两个 series（级数）$\sum_{k=0}^{\infty}a_k$ 与 $\sum_{k=0}^{\infty}b_k$ 的 formal product（形式乘积），只要
+
+```math
+c_k=\sum_{i=0}^{k}a_ib_{k-i}.
+```
+
+> <span style="color:#1e8449;">**[note] Note（译者注）——diagonal grouping 就是 polynomial convolution：**</span>
+> 定义 3.51 的求和式 $c_k=\sum_{i=0}^{k}a_ib_{k-i}$ 有一个你在别处已经见过至少三次的名字：convolution（卷积）。把 $k$ 固定住，符合条件的下标对 $(i,j)$ 全部满足 $i+j=k$——它们在图 3.3 的矩形里正好排在**从右上到左下的一条对角线**上。所以"沿对角线求和"这句话，用指数语言说就是"按 $x$ 的幂次归并同类项"：$x^k$ 这一项的系数，只能由下标之和为 $k$ 的那些 $a_ib_j$ 贡献。这就是 polynomial（多项式）乘法的系数公式，也是你在 6.006 / CLRS 里做多项式乘法时写下的那一行 $c_k=\sum a_ib_{k-i}$。连接点很清楚：**两个 power series（幂级数）相乘，形式上就是两个多项式相乘再让次数趋于无穷**；formal product（形式乘积）之所以叫"formal"，是因为定义 3.51 只规定了系数怎么算，对 $\sum c_k$ 是否收敛一字未提——它是一个系数层面的语法操作，而不是一个关于数之和的断言。这也解释了本节后面为什么要把问题分成两块：先证明对 absolutely convergent（绝对收敛）情形这个"语法"与"语义"（真正的数值乘积）一致（Theorem 3.52），再给出非绝对收敛情形的反例（§3.8.2）。最后提醒一个计算机方向的读者会很在意的连接：FFT（fast Fourier transform）之所以能把多项式乘法从 $O(n^2)$ 降到 $O(n\log n)$，正是因为它把上面的 convolution 变成 pointwise product（逐点乘积）；这里的对角线与 figure 3.3 的矩形，就是那句"卷积在频域变成乘法"的几何原型。
+
+<!-- page 141: 书页 125, §3.8 Products of Series（级数之积） -->
+> <span style="color:#7f8c8d;"> p 125 ｜ §3.8 Products of Series（级数之积）</span>
+
+如今我们的主要目标，是判定这个"形式（formal）"乘积在何种意义上是一个真正的 product（乘积），也就是说，判定是否有
+
+```math
+\sum_{k=0}^{\infty}c_k=\sum_{k=0}^{\infty}a_k\times\sum_{k=0}^{\infty}b_k .
+```
+
+我们期待它成立的 Reason（理由）是：series（级数）$\sum_{k=0}^{\infty}c_k$ 确实包含了
+
+```math
+\left(a_0+a_1+a_2+a_3+\cdots\right)\left(b_0+b_1+b_2+b_3+\cdots\right)
+```
+
+展开式中的所有项。不过，我们也有一份很好的 Reason（理由）保持谨慎：$\sum_{k=0}^{\infty}c_k$ 只以某种特定的 arrangement（排布）包含这些项，而我们已经知道 series（级数）对 rearrangement（重排）是敏感的。
+
+### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.8.1 Products of Absolutely Convergent Series（绝对收敛级数之积）</span>
+
+在 series（级数）的研究中有一条通则：absolutely convergent series（绝对收敛级数）才允许最好的 theorem（定理）成立。正如我们在 §3.7.1 已经看到的，这样的 series（级数）可以被自由地重排。现在我们要证明：这样的 series（级数）也可以相乘。而对于 nonabsolutely convergent series（非绝对收敛级数），我们在构造乘积时必须谨慎得多。
+
+### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 3.52 (Cauchy, 柯西定理)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.8, p.125</span>
+
+设 $\sum_{k=0}^{\infty}c_k$ 是两个 absolutely convergent series（绝对收敛级数）$\sum_{k=0}^{\infty}a_k$ 与 $\sum_{k=0}^{\infty}b_k$ 的 formal product（形式乘积）。则 $\sum_{k=0}^{\infty}c_k$ 也绝对收敛，且
+
+```math
+\sum_{k=0}^{\infty}c_k=\sum_{k=0}^{\infty}a_k\times\sum_{k=0}^{\infty}b_k .
+```
+
+[proof] **Proof（证明）**（虚化显示）:
+
+> 我们记
+>
+> ```math
+> A=\sum_{k=0}^{\infty}a_k,\qquad A'=\sum_{k=0}^{\infty}|a_k|,\qquad A_n=\sum_{k=0}^{n}a_k,
+> ```
+>
+> ```math
+> B=\sum_{k=0}^{\infty}b_k,\qquad B'=\sum_{k=0}^{\infty}|b_k|,\qquad B_n=\sum_{k=0}^{n}b_k .
+> ```
+>
+> 按 definition（定义）$c_k=\sum_{i=0}^{k}a_ib_{k-i}$，于是
+>
+> ```math
+> \sum_{k=0}^{N}|c_k|\le\sum_{k=0}^{N}\sum_{i=0}^{k}|a_i|\cdot|b_{k-i}|\le\left(\sum_{i=0}^{N}|a_i|\right)\left(\sum_{i=0}^{N}|b_i|\right)\le A'B' .
+> ```
+
+<!-- page 142: 书页 126, §3.8 Products of Series（级数之积） -->
+> <span style="color:#7f8c8d;"> p 126 ｜ §3.8 Products of Series（级数之积）</span>
+
+> 由于后两个 series（级数）都收敛，这就为 partial sum（部分和）序列 $\sum_{k=0}^{N}|c_k|$ 提供了上界 $A'B'$，从而 series（级数）$\sum_{k=0}^{\infty}c_k$ 绝对收敛。
+>
+> 让我们回想：两个 series（级数）的 formal product（形式乘积）不过是把全部 $i\ge 0$、$j\ge 0$ 的项 $a_ib_j$ 按某种特定 re-arrangement（重排）排成的 series（级数）。现在考虑这些项的任何一种 arrangement（排布）。由与前文相同的论证，它必定构成一个 absolutely convergent series（绝对收敛级数），因为 $A'B'$ 同样是绝对值 $|a_ib_j|$ 的 partial sum（部分和）的上界。于是由 Theorem 3.48，所有 rearrangement（重排）都收敛到同一个值。
+>
+> 我们可以把全部项 $a_ib_j$（$i\ge 0$，$j\ge 0$）按下述方便的"按方块（by squares）"方式重排：总是安排得使前 $(m+1)^2$ 项（$m=0,1,2,\ldots$）之和恰为 $A_mB_m$。例如，一种这样的 arrangement（排布）以下述方式开始：
+>
+> ```math
+> a_0b_0+a_1b_0+a_0b_1+a_1b_1+a_2b_0+a_2b_1+a_0b_2+a_1b_2+a_2b_2+\cdots .
+> ```
+>
+> （画一张图对看清所需的模式大有帮助。）我们知道这种 arrangement（排布）收敛，并且知道它必须收敛到
+>
+> ```math
+> \lim_{m\to\infty}A_mB_m=AB .
+> ```
+>
+> 特别地，$\sum_{k=0}^{\infty}c_k$ 只是另一种 arrangement（排布），故它也收敛到同一个数 $AB$，这正是所需。$\square$
+
+这个 theorem（定理）还可以改进，允许两个 series（级数）中的**一个**（但不能两个同时）nonabsolutely convergent（非绝对收敛）。结论是：此时 product（乘积）仍然收敛（也许是 nonabsolutely convergent（非绝对收敛）地收敛），但需要不同的证明方法。一如既往，nonabsolutely convergent series（非绝对收敛级数）要脆弱得多，这个证明里那种自由随意搬动各项的做法是不被允许的。
+
+> <span style="color:#1e8449;">**[note] Note（译者注）——"按方块扫描"与 $A'B'$ 的双重作用：**</span>
+> 定理 3.52 的证明值得拆成两个独立的机制来看，因为它们各自回答了一个不同的问题。
+>
+> **机制一：$A'B'$ 是"绝对界的搬运工"。** 不等式链的第二、三步干的事情是**把一个三角形区域塞进一个正方形**：左边是对角线三角形 $\{(i,j):i+j\le N\}$ 上的和（这正是 formal product 前 $N+1$ 项的绝对值和），中间是对角线三角形的"行和 × 列和"分解，右边干脆放开到整个正方形 $\{0\le i\le N,\ 0\le j\le N\}$。放开只会让和变大，所以不等号方向对；而正方形上的和恰好因子化成 $\left(\sum_{i\le N}|a_i|\right)\left(\sum_{i\le N}|b_i|\right)$，再由 $A',B'$ 的收敛性统一压到 $A'B'$。注意这一步**只用到绝对收敛**——它从来不问 $\sum a_k$ 本身是否收敛。这就是为什么本节把 absolute convergence（绝对收敛）当作"允许最好的定理"的门槛：partial sum（部分和）有界 ⟹ 单调有界 ⟹ 收敛，一路不需要任何技巧。
+>
+> **机制二："按方块"把不同排布拼到同一个极限。** 定理 3.48（任意重排不改变绝对收敛级数之和）给的是"若收敛则值唯一"，它本身不告诉你哪个排布好算。$A_mB_m$ 这个量却是免费算出来的：它就是把前 $m+1$ 项乘以前 $m+1$ 项，由 sequence（序列）极限的乘积规则直接给出极限 $AB$。于是策略变成：**先造一个"值已知"的排布（方块扫描），再用"值唯一"把 formal product 这个排布也归到同一个值**。这个"造一个值已知的代表元，再用唯一性归约"的模板在数学里到处都是（商结构、universal property 的证明、甚至 CSAPP 里"canonical form 唯一 ⟹ 可以随便选代表"的论证）。图 3.3 的矩形此刻可以这样读：对角扫描给的是 $c_k$ 的次序，方块扫描给的是 $A_mB_m$ 的次序，两者是同一堆数的两种遍历顺序——绝对收敛保证了遍历顺序无关。而 §3.8.2 的 Cauchy 反例恰恰说明，一旦丢掉绝对收敛这个前提，"同一堆数、不同遍历"就能给出不同的答案甚至不收敛。
+
+### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.8.2 Products of Nonabsolutely Convergent Series（非绝对收敛级数之积）</span>
+
+让我们给出 Cauchy 的一个著名 example（例子）：一对收敛 series（级数），它们的 product（乘积）却发散。我们知道 alternating series（交错级数）
+
+```math
+\sum_{k=0}^{\infty}(-1)^k\frac{1}{\sqrt{k+1}}
+```
+
+是收敛的，但不是 absolutely convergent（绝对收敛）的，因为与之对应的 absolute series（绝对值级数）是 $p=\frac{1}{2}$ 的 p-harmonic series（p-调和级数）。
+
+设 $\sum_{k=0}^{\infty}c_k$ 是这个 series（级数）与它自身的 formal product（形式乘积）。按 definition（定义），项 $c_k$ 由下式给出
+
+```math
+(-1)^k\left[\frac{1}{\sqrt{1\cdot(k+1)}}+\frac{1}{\sqrt{2\cdot k}}+\frac{1}{\sqrt{3\cdot(k-1)}}+\cdots+\frac{1}{\sqrt{(k+1)\cdot 1}}\right].
+```
+
+$c_k$ 的这个和里一共有 $k+1$ 项，而每一项都大于 $1/(k+1)$，于是我们看到 $|c_k|\ge 1$。既然 product series（乘积级数）$\sum_{k=0}^{\infty}c_k$ 的项不趋于零，它就是一个 divergent series（发散级数）。
+
+> <span style="color:#1e8449;">**[note] Note（译者注）——反例为什么"恰好"卡在 $p=1/2$，以及那个 $1/(k+1)$ 是怎么来的：**</span>
+> 先把这个 example（例子）的估计做实一遍。$c_k$ 中第 $i$ 项的分母是 $\sqrt{i\,(k+2-i)}$（令 $j=k+1-i$ 就回到 $\sqrt{i\cdot j}$，$1\le i\le k+1$）。这个量的最小值出现在**端点** $i=1$ 或 $i=k+1$，此时分母为 $\sqrt{k+1}$，于是每一项 $\ge 1/\sqrt{k+1}$。因此
+>
+> ```math
+> |c_k|\ge (k+1)\cdot\frac{1}{\sqrt{k+1}}=\sqrt{k+1}\longrightarrow\infty .
+> ```
+>
+> 原书只写到 $|c_k|\ge 1$（用的是更松的界 $1/(k+1)$，因为它对端点也成立且形式更简单），这已经够用：通项不趋于零 ⟹ series（级数）发散。值得注意的是**这个下界随 $k$ 增长**，所以发散不是"勉强"的——乘积的项甚至无界。
+>
+> 为什么偏偏是 $p=\frac{1}{2}$？这可以看成两个条件的碰撞：$p$-harmonic series（p-调和级数）$\sum 1/k^{p}$ 要在 $p\le 1$ 时发散（交错版则在 $p>0$ 时收敛），而 convolution（卷积）$c_k=\sum a_ib_{k-i}$ 的量级是 $a_k$ 的量级乘以**项数**：约 $k^{1-p}\cdot k^{-p}=k^{1-2p}$。要 $c_k$ 不趋于零就需要 $1-2p\ge 0$，即 $p\le\frac{1}{2}$。所以 $p=\frac{1}{2}$ 是"交错收敛但乘积不萎缩"的分界点，Cauchy 挑它并非巧合。这条量级算术 (`exponent bookkeeping`) 值得记住：**乘积的衰减速率 = 单因子衰减速率 − 项数增长的速率**，和快速排序里"每层扫一遍、层数 $\log n$"这类复杂度的收支是同一个思路。
+>
+> 最后说本节的意义位置：这个 example（例子）证明了 formal product（形式乘积）**在非绝对收敛情形下可以完全不像乘积**，于是立刻产生一个问题——若 $\sum c_k$ 恰好收敛，它是否至少等于 $\sum a_k\times\sum b_k$？Theorem 3.53（Abel）回答"是"，但它的证明被推迟到 §3.9.2，因为所需的工具正是下一节的 summability method（可和性方法）。这就是本节的伏笔：**乘积的"正确值"要靠一个比普通收敛更宽的求和方法来钉住**。
+
+<!-- page 143: 书页 127, §3.8 Products of Series（级数之积） -->
+> <span style="color:#7f8c8d;"> p 127 ｜ §3.8 Products of Series（级数之积）</span>
+
+这个 example（例子）印证了我们的 observation（观察）：两个 nonabsolutely convergent series（非绝对收敛级数）的 formal product（形式乘积）未必收敛。特别地，对一对 nonabsolutely convergent series（非绝对收敛级数）而言，可能**根本不存在**任何收敛的 series（级数）来表示 product（乘积）
+
+```math
+\sum_{k=0}^{\infty}a_k\times\sum_{k=0}^{\infty}b_k .
+```
+
+而对 absolutely convergent series（绝对收敛级数），product（乘积）总是收敛的。
+
+对这个结果，我们不必过于惊讶。理论开始勾画出这样一幅图景：absolutely convergent series（绝对收敛级数）在大多数方面都可以被自由操作，而 nonabsolutely convergent series（非绝对收敛级数）一般而言几乎无法以任何严肃的方式被操作。有趣的是，可以证明下面这个 theorem（定理）：尽管 product（乘积）一般而言可能发散，**在它确实收敛的情形下，它收敛到"正确的"值**。
+
+### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 3.53 (Abel, 阿贝尔定理)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.8, p.127</span>
+
+设 $\sum_{k=0}^{\infty}c_k$ 是两个 nonabsolutely convergent series（非绝对收敛级数）$\sum_{k=0}^{\infty}a_k$ 与 $\sum_{k=0}^{\infty}b_k$ 的 formal product（形式乘积），并设已知这个 product（乘积）$\sum_{k=0}^{\infty}c_k$ 收敛。则
+
+```math
+\sum_{k=0}^{\infty}c_k=\sum_{k=0}^{\infty}a_k\times\sum_{k=0}^{\infty}b_k .
+```
+
+[proof] **Proof（证明）**（虚化显示）:
+
+> 这个证明需要更多的技术工具，将推迟到 §3.9.2 才给出。$\square$
+
+**习题区（Exercises 3.8.1–3.8.5 等，p143–144）：** 按约定保留英文原文，本翻译文件不收录。
+
+<!-- page 144: 书页 128, §3.9 Summability Methods（可和性方法） -->
+> <span style="color:#7f8c8d;"> p 128 ｜ §3.9 Summability Methods（可和性方法）</span>
+
+## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.9 Summability Methods（可和性方法）</span>
+
+> <span style="color:#7f8c8d;">Advanced section（进阶部分）。可以略读。TBB §3.9, p.128–134</span>
+
+一门关于 series method（级数方法）的初等课程，常常给人一种印象：它一门心思纠缠于 series（级数）的 convergence（收敛）或 divergence（发散）。§3.6 中那一大堆用来判定 series（级数）行为的判别法，大概会加深这种印象。于是你也许已经得出结论：convergent series（收敛级数）是分析中有用而正当的工具，而 divergent series（发散级数）则一无是处、毫无价值。
+
+事实上，在许多场合，divergent series（发散级数）与 convergent series（收敛级数）同等重要，甚至更加重要。十八世纪的许多数学家曾用 divergent series（发散级数）取得过辉煌的成果，却并不真正理解自己在做什么。十九世纪分析学的奠基者（Cauchy、Abel 等人）最初的立场是：有效的论证只能建立在 convergent series（收敛级数）之上，divergent series（发散级数）应当被回避。他们对下面这样的推理感到惊骇：series（级数）
+
+```math
+s=1-1+1-1+\cdots
+```
+
+可以通过注意到
+
+```math
+s=1-(1-1+1-\cdots)=1-s
+```
+
+来求和，于是 $2s=1$，即 $s=\frac{1}{2}$。然而尽管这个 series（级数）显然是发散的，$s=\frac{1}{2}$ 这个值却证明是该 series（级数）的"和"的一个有用取值。
+
+对 divergent series（发散级数）做严格工作有许多有用的途径。我们现在要研究的一种，就是 summability method（可和性方法）的建立。
+
+设 series（级数）$\sum_{k=0}^{\infty}a_k$ 发散，而我们仍希望用某种方法给它指派一个"和"。至此我们的标准方法是取 partial sum（部分和）序列的 limit（极限）。我们写
+
+```math
+s_n=\sum_{k=0}^{n}a_k
+```
+
+并称这个 series（级数）的和是 $\lim_{n\to\infty}s_n$。若该 series（级数）发散，这恰恰意味着这个 sequence（序列）没有 limit（极限）。那么我们究竟怎样才能利用这个 sequence（序列）、或者这个 series（级数），去给"和"指派另一种含义呢？
+
+> <span style="color:#1e8449;">**[note] Note（译者注）——summability 是"给发散序列找可逆变换"，Grandi 级数只是一个样本：**</span>
+> 上面那个 $1-1+1-1+\cdots$ 叫 Grandi series（格兰迪级数），它是整节最好的入口，因为它把"求和"这件事拆成了三个可以分别检查的部件。第一个部件是 **partial sum（部分和）序列**：这里是 $1,0,1,0,\ldots$，它显然不收敛。第二个部件是**一个变换**：把 $s_n$ 换成一列新的数，希望新序列收敛。Grandi 的"推理" $s=1-s$ 本质上是偷偷用了那个变换的极限，而没验证变换的合法性——把 $1-(1-1+1-\cdots)$ 展开只是一次 index shift（下标平移），对发散级数并不合法。第三个部件是**sha'一致性要求**：任何自称"和"的东西，至少应当满足两条——(a) 对本来就收敛的 series（级数）结果不变（regularity，正则性），(b) 线性：$\sum(\alpha a_k+\beta b_k)=\alpha\sum a_k+\beta\sum b_k$。§3.9 后面构造的每一种方法都在这三条上接受检验，这就是"methods"（复数）的由来：不同的变换给出不同的和，而它们首先要彼此一致、并且与普通收敛相容。
+>
+> 一个能让直觉落地的类比来自线性代数（Strang 18.06 的投影视角）：发散序列构成的空间里，"求和"是一个线性泛函；普通收敛只在这个空间的某个子空间上有定义且连续。summability method（可和性方法）做的事，是把这个泛函**延拓**到更大的子空间上——代价是丢掉连续性，换来的是在一个更宽的域上有值。再往远处看一步：物理学家在量子场论里的 regularization（正则化）就是同一个动作（给发散的量和指派有限值，并要求它在收敛情形还原原值）；概率论里 Borel–Cantelli 之后的"依 Abel 意义求期望"也是这套语言。而计算机科学里最贴近的类比是**数值求和的重排与补偿**：Kahan summation 也是"换一种累加协议，得到更可信的和"，只不过它换协议是为了对抗浮点误差，而这里换协议是为了给不存在的东西指派值。
+
+
+<!-- page 145: 书页 129, §3.9 Summability Methods（可和性方法） -->
+> <span style="color:#7f8c8d;"> p 129 ｜ §3.9 Summability Methods（可和性方法）</span>
+
+### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.9.1 Cesàro's Method（切萨罗方法）</span>
+
+> <span style="color:#7f8c8d;">Advanced section（进阶部分）。可以略读。</span>
+
+一个 infinite series（无穷级数）$\sum_{k=0}^{\infty}a_k$ 有和 $S$，是指其 partial sum（部分和）序列
+
+```math
+s_n=\sum_{k=0}^{n}a_k
+```
+
+收敛到 $S$。若这个 partial sum（部分和）序列发散，那么我们就必须用另一种方法给它指派一个和。我们仍然会说这个 series（级数）发散，但尽管如此，我们将能够找到一个可以被视为"和"的数。
+
+我们可以把也许是根本不存在的 $\lim_{n\to\infty}s_n$ 换成
+
+```math
+\lim_{n\to\infty}\frac{s_0+s_1+s_2+\cdots+s_n}{n+1}=C
+```
+
+（只要它存在），并用这个值作为该 series（级数）的和。这是一个完全自然的方法：它只做 averaging（取平均），在真正的 limit（极限）可能不存在的地方，退一步去计算某种"平均"极限。
+
+对 series（级数）$\sum_{k=0}^{\infty}a_k$ 而言，我们常常能用这个方法在 series（级数）发散时仍得到一个和。
+
+### <span style="color:#2471a3;">**[definition]**</span> <span style="color:#c0392b">Definition 3.54 (Cesàro Means, 切萨罗均值)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.9, p.129</span>
+
+若 $\{s_n\}$ 是 series（级数）$\sum_{k=0}^{\infty}a_k$ 的 partial sum（部分和）序列，且
+
+```math
+\lim_{n\to\infty}\frac{s_0+s_1+s_2+\cdots+s_n}{n+1}=C,
+```
+
+则新序列
+
+```math
+\sigma_n=\frac{s_0+s_1+s_2+\cdots+s_n}{n+1}
+```
+
+称为 averages（平均值）序列或 Cesàro means（切萨罗均值），并记
+
+```math
+\sum_{k=0}^{\infty}a_k=C\quad[\text{Cesàro}] .
+```
+
+因此符号 $[\text{Cesàro}]$ 表明这个值是由本方法得到的，而不是由通常的求和法（取 partial sum（部分和）的 limit（极限））得到的。这个方法以 Ernesto Cesàro（1859–1906）命名。
+
+研究一种 summability method（可和性方法）时，我们首先关心的是：它对一个本来已经收敛的 series（级数）是否指派"正确"的值？也就是说，是否有
+
+```math
+\sum_{k=0}^{\infty}a_k=A\ \Longrightarrow\ \sum_{k=0}^{\infty}a_k=A\quad[\text{Cesàro}]\ ?
+```
+
+凡是具备这一性质的求和法，都称为 regular（正则的），或称为 regular summability method（正则可和性方法）。
+
+### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 3.55 (Regularity of Cesàro's Method, 切萨罗方法的正则性)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.9, p.129</span>
+
+设 series（级数）$\sum_{k=0}^{\infty}a_k$ 收敛到值 $A$。则 $\sum_{k=0}^{\infty}a_k=A\ [\text{Cesàro}]$ 也成立。
+
+[proof] **Proof（证明）**（虚化显示）:
+
+> 这是 Exercise 2.13.17 的直接推论。对任何 sequence（序列）$\{s_n\}$，记
+>
+> ```math
+> \sigma_n=\frac{s_1+s_2+\cdots+s_n}{n} .
+> ```
+
+<!-- page 146: 书页 130, §3.9 Summability Methods（可和性方法） -->
+> <span style="color:#7f8c8d;"> p 130 ｜ §3.9 Summability Methods（可和性方法）</span>
+
+> 在那个 exercise（习题）中我们证明了
+>
+> ```math
+> \liminf_{n\to\infty}s_n\ \le\ \liminf_{n\to\infty}\sigma_n\ \le\ \limsup_{n\to\infty}\sigma_n\ \le\ \limsup_{n\to\infty}s_n .
+> ```
+>
+> 如果你跳过了那个 exercise（习题），这里给出它的证法。设
+>
+> ```math
+> \beta>\limsup_{n\to\infty}s_n .
+> ```
+>
+> （若不存在这样的 $\beta$，则 $\limsup_{n\to\infty}s_n=\infty$，也就无需证明。）那么存在 $N$，使得对一切 $n\ge N$ 有 $s_n<\beta$。于是对一切 $n\ge N$，
+>
+> ```math
+> \sigma_n\ \le\ \frac{1}{n}\left(s_1+s_2+\cdots+s_{N-1}\right)+\frac{(n-N+1)\beta}{n} .
+> ```
+>
+> 固定 $N$，令 $n\to\infty$，对两边取 limit superior（上极限），得到
+>
+> ```math
+> \limsup_{n\to\infty}\sigma_n\le\beta .
+> ```
+>
+> 由此推出
+>
+> ```math
+> \limsup_{n\to\infty}\sigma_n\le\limsup_{n\to\infty}s_n .
+> ```
+>
+> 另一个不等式类似可得。特别地，若 $\lim_{n\to\infty}s_n$ 存在，则 $\lim_{n\to\infty}\sigma_n$ 也存在，且二者相等，这就证明了本 theorem（定理）。$\square$
+
+### <span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b">Example 3.56（例 3.56）</span>
+
+> <span style="color:#7f8c8d;">TBB §3.9, p.130</span>
+
+作为 example（例子），让我们来求 series（级数）
+
+```math
+1-1+1-1+1-1+\cdots
+```
+
+的和。它的 partial sum（部分和）构成 sequence（序列）$1,0,1,0,\ldots$，这显然发散。事实上，这个 series（级数）仅凭最平凡的判别法就已发散：它的项不趋于零。那么我们能否用 Cesàro summability method（切萨罗可和性方法）来求这个 series（级数）的和？partial sum（部分和）序列的平均值显然趋于 $\frac{1}{2}$。于是尽管该 series（级数）发散，我们仍可写
+
+```math
+\sum_{k=0}^{\infty}(-1)^k=\frac{1}{2}\quad[\text{Cesàro}] .
+```
+
+> <span style="color:#1e8449;">**[note] Note（译者注）——Cesàro 均值是"用积分平均换掉点极限"，两个不等式各管一头：**</span>
+> 定理 3.55 的证明只有一步真东西，就是那个四重夹逼链 $\liminf s_n\le\liminf\sigma_n\le\limsup\sigma_n\le\limsup s_n$。它的意思是：Cesàro mean（切萨罗均值）的振荡幅度**不会超过**原序列的振荡幅度。左右两个不等式方向相反，来源也不同：
+>
+> - **右边**（$\limsup\sigma_n\le\limsup s_n$）：最终 $s_n<\beta$ 之后，$\sigma_n$ 是"前面有限项留下的残渣"加"后面全部 $\le\beta$ 的主体"的加权平均。残渣那一项带系数 $1/n\to 0$，主体那一项留在 $\beta$ 以下。所以**均值不能创造新的高点**。这就是证明里"固定 $N$，令 $n\to\infty$"那一步的全部内容——先把前面 $N-1$ 项冻结成常数，再让 $n$ 变大把它稀释掉。这个"冻结前段、稀释残渣"的手法值得单独记住（**"有限项稀释法"**），它是 inﬁnite series（无穷级数）里几乎所有 $\varepsilon$-$N$ 论证的同一副骨架。
+> - **左边**（$\liminf s_n\le\liminf\sigma_n$）：对 $-s_n$ 重复右边即得。
+>
+> 两头一并，若 $\lim s_n$ 存在（上下极限相等），则 $\lim\sigma_n$ 被夹在同一个值上，正则性成立。反过来不成立：Example 3.56 的 $1,0,1,0,\ldots$ 上极限为 $1$、下极限为 $0$，均值却收敛到 $\frac{1}{2}$——**平均把振荡"平滑"掉了**，这正是方法的价值所在。
+>
+> 跨学科连接有三处很结实。其一是概率论：$\sigma_n$ 就是 $\frac{1}{n+1}\sum s_k$ 的 empirical average（经验平均），而"若 $s_n\to S$ 则均值也 $\to S$"恰恰是 law of large numbers（大数定律）里那条"样本均值追总体均值"的退化情形（对确定性序列而言）；两者共用"截断 + 稀释"的证明骨架。其二是数值与信号处理：moving average（滑动平均）是同一个算子，它把高频振荡压下去，代价是滞后与相位模糊——和这里"$\frac{1}{2}$ 不是任何一个 partial sum 的值"是同一件事的两种说法。其三是线性代数视角（Strang 18.06 的投影）：把序列空间里的"求和泛函"延拓到更大子空间上时，Cesàro 平均是取的是**对平移不变的线性泛函**中"最自然"的那一个；Banach limit（巴拿赫极限）就是把这个想法推到极致的存在性定理（本书不讲，只需知道它不是孤立技巧）。
+
+### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.9.2 Abel's Method（阿贝尔方法）</span>
+
+> <span style="color:#7f8c8d;">Advanced section（进阶部分）。可以略读。</span>
+
+本节要求你回忆一些 calculus（微积分）中的 limit（极限）。我们将需要计算定义在 $(0,1)$ 上的函数 $F$ 的 limit（极限）
+
+```math
+\lim_{x\to 1^{-}}F(x),
+```
+
+其中记号 $x\to 1^{-}$ 表示 left-hand limit（左极限）。第 5 章会对这类 limit（极限）作完整交代；这里我们只需记住它是什么意思、以及它如何计算。
+
+设 series（级数）$\sum_{k=0}^{\infty}a_k$ 发散，而我们仍希望用某种别的方法给它指派一个"和"。若这个 series（级数）的项增长得不太大，那么 series（级数）
+
+```math
+F(x)=\sum_{k=0}^{\infty}a_kx^k
+```
+
+（由 ratio test（比值判别法））对一切 $0\le x<1$ 都收敛。我们想要的 series（级数）之和似乎是 $F(1)$，但是把一个发散 series（级数）的 $x$ 代成 $1$，什么也得不到。于是我们改而计算
+
+```math
+\lim_{x\to 1^{-}}F(x)=\lim_{x\to 1^{-}}\sum_{k=0}^{\infty}a_kx^k=A,
+```
+
+并用这个值作为该 series（级数）的和。
+
+<!-- page 147: 书页 131, §3.9 Summability Methods（可和性方法） -->
+> <span style="color:#7f8c8d;"> p 131 ｜ §3.9 Summability Methods（可和性方法）</span>
+
+### <span style="color:#2471a3;">**[definition]**</span> <span style="color:#c0392b">Definition 3.57 (Abel Sum, 阿贝尔和)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.9, p.131</span>
+
+若
+
+```math
+\lim_{x\to 1^{-}}\sum_{k=0}^{\infty}a_kx^k=A,
+```
+
+则记
+
+```math
+\sum_{k=0}^{\infty}a_k=A\quad[\text{Abel}] .
+```
+
+这里符号 $[\text{Abel}]$ 表明这个值是由本方法得到的，而不是由通常的求和法（取 partial sum（部分和）的 limit（极限））得到的。
+
+和前面一样，研究一种 summability method（可和性方法）时我们首先关心的是：它对一个本来已收敛的 series（级数）是否指派"正确"的值？也就是说，是否有
+
+```math
+\sum_{k=0}^{\infty}a_k=A\ \Longrightarrow\ \sum_{k=0}^{\infty}a_k=A\quad[\text{Abel}]\ ?
+```
+
+用更准确的话说，我们问的是：series（级数）的 Abel's method of summability（阿贝尔可和性方法）是否 regular（正则）。
+
+### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 3.58 (Abel, 阿贝尔定理)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.9, p.131</span>
+
+设 series（级数）$\sum_{k=0}^{\infty}a_k$ 收敛到值 $A$。则
+
+```math
+\lim_{x\to 1^{-}}\sum_{k=0}^{\infty}a_kx^k=A .
+```
+
+[proof] **Proof（证明）**（虚化显示）:
+
+> 第一步，注意 series（级数）$\sum_{k=0}^{\infty}a_k$ 的收敛性要求 $a_k\to 0$。特别地，这些项有界，于是由 root test（根值判别法）可证 series（级数）$\sum_{k=0}^{\infty}a_kx^k$ 至少对所有 $|x|<1$ 绝对收敛。因此我们可以在 $0\le x<1$ 上定义
+>
+> ```math
+> F(x)=\sum_{k=0}^{\infty}a_kx^k .
+> ```
+>
+> 现在把 $F(x)$ 的 series（级数）与 geometric series（几何级数）
+>
+> ```math
+> \frac{1}{1-x}=1+x+x^2+x^3+\cdots
+> ```
+>
+> 相乘（参见 Exercise 3.8.1）。由于对任何 $0\le x<1$ 这两个 series（级数）都绝对收敛，我们得到
+>
+> ```math
+> \frac{F(x)}{1-x}=\sum_{k=0}^{\infty}\left(a_0+a_1+a_2+\cdots+a_k\right)x^k .
+> ```
+>
+> 记
+>
+> ```math
+> s_k=\left(a_0+a_1+a_2+\cdots+a_k\right),
+> ```
+
+<!-- page 148: 书页 132, §3.9 Summability Methods（可和性方法） -->
+> <span style="color:#7f8c8d;"> p 132 ｜ §3.9 Summability Methods（可和性方法）</span>
+
+> 并利用
+>
+> ```math
+> s_k\to A=\sum_{k=0}^{\infty}a_k,
+> ```
+>
+> 我们得到
+>
+> ```math
+> F(x)=(1-x)\sum_{k=0}^{\infty}s_kx^k=A-(1-x)\sum_{k=0}^{\infty}\left(s_k-A\right)x^k .
+> ```
+>
+> 取 $\varepsilon>0$，并取 $N$ 足够大，使得
+>
+> ```math
+> \left|s_k-A\right|<\varepsilon/2
+> ```
+>
+> 对 $k>N$ 成立。于是不等式
+>
+> ```math
+> \left|F(x)-A\right|\le(1-x)\sum_{k=0}^{N}\left|s_k-A\right|x^k+\varepsilon/2
+> ```
+>
+> 对一切 $0\le x<1$ 成立。这里的和只是一个有限和，而在有限和中取 limit（极限）是例行公事：
+>
+> ```math
+> \lim_{x\to 1^{-}}(1-x)\sum_{k=0}^{N}\left(s_k-A\right)x^k=0 .
+> ```
+>
+> 因此对 $x<1$ 但充分接近 $1$ 的情形，我们可以使这一项小于 $\varepsilon/2$，从而断言
+>
+> ```math
+> \left|F(x)-A\right|<\varepsilon .
+> ```
+>
+> 我们已证明
+>
+> ```math
+> \lim_{x\to 1^{-}}F(x)=A,
+> ```
+>
+> 本 theorem（定理）得证。$\square$
+
+### <span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b">Example 3.59（例 3.59）</span>
+
+> <span style="color:#7f8c8d;">TBB §3.9, p.132</span>
+
+让我们用 Abel's method（阿贝尔方法）来求 series（级数）
+
+```math
+\sum_{k=0}^{\infty}(-1)^k=1-1+1-1+1-1+\cdots
+```
+
+的和。我们构造
+
+```math
+F(x)=\sum_{k=0}^{\infty}(-1)^kx^k=\frac{1}{1+x},
+```
+
+这个公式是靠认出它是 geometric series（几何级数）得到的。由于
+
+```math
+\lim_{x\to 1^{-}}F(x)=\frac{1}{2},
+```
+
+我们便证明了
+
+```math
+\sum_{k=0}^{\infty}(-1)^k=\frac{1}{2}\quad[\text{Abel}] .
+```
+
+回想一下，我们已在 Example 3.56 得到
+
+```math
+\sum_{k=0}^{\infty}(-1)^k=\frac{1}{2}\quad[\text{Cesàro}] .
+```
+
+<!-- page 149: 书页 133, §3.9 Summability Methods（可和性方法） -->
+> <span style="color:#7f8c8d;"> p 133 ｜ §3.9 Summability Methods（可和性方法）</span>
+
+于是这两种不同的 method（方法）给这个 divergent series（发散级数）指派了同一个和。你也许愿意去探究：对所有 series（级数）是否都会发生同样的事。
+
+作为一个有趣的 application（应用），我们现在有条件证明关于 series（级数）乘积的 Theorem 3.53 了。
+
+### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 3.60 (Abel, 阿贝尔定理)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.9, p.133</span>
+
+设 $\sum_{k=0}^{\infty}c_k$ 是两个 convergent series（收敛级数）$\sum_{k=0}^{\infty}a_k$ 与 $\sum_{k=0}^{\infty}b_k$ 的 formal product（形式乘积），并设已知 $\sum_{k=0}^{\infty}c_k$ 收敛。则
+
+```math
+\sum_{k=0}^{\infty}c_k=\sum_{k=0}^{\infty}a_k\times\sum_{k=0}^{\infty}b_k .
+```
+
+[proof] **Proof（证明）**（虚化显示）:
+
+> 证明只是在恒等式
+>
+> ```math
+> \sum_{k=0}^{\infty}c_kx^k=\sum_{k=0}^{\infty}a_kx^k\times\sum_{k=0}^{\infty}b_kx^k
+> ```
+>
+> 中令 $x\to 1^{-}$ 取 limit（极限）。Abel's theorem（阿贝尔定理，即 Theorem 3.58）允许我们这样做。可是，我们凭什么知道这个恒等式对一切 $0\le x<1$ 成立？因为这三个 series（级数）在 $|x|<1$ 上都绝对收敛，而由 Theorem 3.52，absolutely convergent series（绝对收敛级数）可以按这种方式相乘。$\square$
+
+> <span style="color:#1e8449;">**[note] Note（译者注）——Abel 方法为什么能证明一个"关于收敛级数"的定理：**</span>
+> 定理 3.60 的证明只有一行，但这行里藏着本节最重要的一个思路转换，值得拆开看清楚。要证的等式 $\sum c_k=\left(\sum a_k\right)\left(\sum b_k\right)$ 涉及三个**可能不绝对收敛**的 series（级数），任何直接的重排论证都会在 §3.7 的陷阱上翻车（这正是 §3.8.2 反例的教训）。Abel 的做法是**先把问题搬到一个绝对收敛的世界里**：在 $|x|<1$ 时，三个 power series（幂级数）全部绝对收敛，于是 Theorem 3.52 可以合法使用，恒等式成立且无任何排列顺序的顾虑。**再搬回来**：既然右边三个 series（级数）都被假定收敛，Theorem 3.58（正则可和性）就保证 $x\to 1^{-}$ 的 limit（极限）等于普通和。两步合起来，把一个在"脆弱世界"里不敢碰的等式，换成在"安全世界"里成立、再靠极限搬回原世界的等式。
+>
+> 这个模板值得命名：**"正则化—取极限"（regularize then de-regularize）**。同一副骨架出现在很多地方：证明 $e^{x+y}=e^xe^y$ 时先对幂级数做 Cauchy product 再取极限（Exercise 3.8.4）；生成函数（generating function）方法里先算形式幂级数的乘积再讨论收敛半径；物理学里对发散积分先加 $e^{-\epsilon x}$ 因子算有限值再令 $\epsilon\to 0$（regularization），以及概率论中先算 moment generating function 再取 $t\to 0$ 得到 moment。它们的共同点是：**那个"权因子" $x^k$ 不是为了求值，而是为了让每一个交换次序的动作都合法**。
+>
+> 顺带交代本节末尾两个 exercise（习题）为什么重要：Cesàro 可和与 Abel 可和**不是**同一件事，但 Abel 可和严格强于 Cesàro 可和（Abel 定理的方向），而反方向的补充条件就是所谓的 Tauberian theorem（陶伯型定理）——"若一个 series（级数）Abel 可和、并且项满足某个额外正则条件（如 $a_k=O(1/k)$），则它也普通收敛"。这一族定理在现代分析（以及算法里的解析组合学 analytic combinatorics）中是标准工具，本书只要求知道它的名字与形状。
+
+**习题区（Exercises 3.9.1–3.9.6 等，p149）：** 按约定保留英文原文，本翻译文件不收录。
+
+<!-- page 150: 书页 134, §3.10 More on Infinite Sums（再论无穷和） -->
+> <span style="color:#7f8c8d;"> p 134 ｜ §3.10 More on Infinite Sums（再论无穷和）</span>
+
+## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.10 More on Infinite Sums（再论无穷和）</span>
+
+> <span style="color:#7f8c8d;">Advanced section（进阶部分）。可以略读。TBB §3.10, p.134</span>
+
+我们应当如何构造 double sequence（二重序列）$\{a_{jk}\}$ 的和，其中 $j$ 与 $k$ 都可以取遍全体 natural number（自然数）？在分析的许多应用里，这样的和都是需要的。可以想到的办法有很多种：
+
+**1.** 我们可以干脆构成 unordered sum（无序和）
+
+```math
+\sum_{(j,k)\in\mathbb{N}\times\mathbb{N}}a_{jk} .
+```
+
+**2.** 我们可以按某种系统的方式构造"partial sum（部分和）"，然后像对普通 series（级数）那样取 limit（极限）：
+
+```math
+\lim_{N\to\infty}\sum_{j=1}^{N}\sum_{k=1}^{N}a_{jk} .
+```
+
+这种和称为 square sum（方形和），相当流行。如果你把点集
+
+```math
+\{(j,k):1\le j\le N,\ 1\le k\le N\}
+```
+
+在平面上画出来，那个正方形是显而易见的。
+
+**3.** 我们也可以用 rectangular sum（矩形和）来构造 partial sum（部分和）：
+
+```math
+\lim_{M,N\to\infty}\sum_{j=1}^{M}\sum_{k=1}^{N}a_{jk} .
+```
+
+这里的 limit（极限）是 double limit（二重极限），要求 $M$ 与 $N$ 同时变大。如果你把点集
+
+```math
+\{(j,k):1\le j\le M,\ 1\le k\le N\}
+```
+
+在平面上画出来，你会看到那个矩形。
+
+**4.** 我们也可以用 circular sum（圆形和）来构造 partial sum（部分和）：
+
+```math
+\lim_{R\to\infty}\sum_{j^{2}+k^{2}\le R^{2}}a_{jk} .
+```
+
+同样地，画一张草图就能看到那些圆。
+
+**5.** 我们还可以对求和作"迭代（iterate）"，即先对 $j$ 求和、再对 $k$ 求和：
+
+```math
+\sum_{j=1}^{\infty}\sum_{k=1}^{\infty}a_{jk},
+```
+
+或者反过来先对 $k$、再对 $j$：
+
+```math
+\sum_{k=1}^{\infty}\sum_{j=1}^{\infty}a_{jk} .
+```
+
+> <span style="color:#1e8449;">**[note] Note（译者注）——五种求和次序其实是一个交换次序的谱：**</span>
+> 上面五种办法的差别，全部集中在**"用哪一族有限集去逼近整个 $\mathbb{N}\times\mathbb{N}$"**。用 §3.7 的语言说：每一种办法都是先选一族 index set（下标集）$\Lambda_r\uparrow\mathbb{N}\times\mathbb{N}$，再取 $\lim_r\sum_{(j,k)\in\Lambda_r}a_{jk}$。方形和取 $\Lambda_N=[1,N]^2$，矩形和取 $[1,M]\times[1,N]$，圆形和取 $\{j^2+k^2\le R^2\}$，迭代和取的则是"先固定 $j$ 扫完一整行、再进入下一行"这种**不可交换的**扫描顺序——它的逼近集是 $[1,J]\times[1,\infty)$ 再取 $J\to\infty$，本质上是一个 iterated limit（累次极限）。而无序和（第 1 种）连 $\Lambda_r$ 都不选，直接对所有 finite set（有限集）取上确界，是唯一"从定义上与顺序无关"的那一个。
+>
+> 这就把 §3.7 的定理 3.50 与 §3.8 的 Theorem 3.52 连成了一条线：若 $\sum_{j,k}|a_{jk}|$（按任一种次序）有限，则所有这些次序给出同一个值（这是二重级数的"绝对收敛 ⟹ 任意次序同值"，下一节会正式证明）；若绝对收敛不成立，五种次序可以给出五个不同的答案，甚至四种有限而迭代法发散。最经典的教材反例来自"交错"的二重阵列：方形和收敛到某个值，而两个 iterated sum（累次和）各自收敛到**不同**的值——这正是 Fubini theorem（富比尼定理）在积分版里要求绝对可积的原因，也是 §3.8.2 Cauchy 反例在二维的翻版。
+>
+> 跨课程连接：**矩形和 vs 方形和**的差别，在算法复杂度里就是"枚举顺序"的差别——同一个 $O(MN)$ 的网格，按行扫（迭代）、按方块扫（分块 / tiling）、按半径扩张扫（BFS 层序），算出的东西相同与否，取决于被求和量的"条件收敛性"；数值上则对应求和误差的累积顺序（Kahan summation 想控制的正是这一项）。**圆形和**在调和分析里对应 Abel–Poisson 核的径向截断，而**方形和**在信号处理里对应二维矩形窗——窗形状决定收敛行为，这件事在本节与 Fourier 分析里是同一个现象。
+>
+> <span style="color:#7f8c8d;">（本分片到书页 134 结束，§3.10 的后续内容见下一分片 part004。）</span>
+
