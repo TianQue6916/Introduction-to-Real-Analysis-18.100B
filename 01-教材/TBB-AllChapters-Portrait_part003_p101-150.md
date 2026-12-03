@@ -4,6 +4,514 @@
 
 ---
 
+<!-- page 101: 书页 85, §3.4 Ordered Sums: Series（有序和：级数） -->
+> <span style="color:#7f8c8d;"> p 85 ｜ §3.4 Ordered Sums: Series（有序和：级数）</span>
+
+[note] **原文注意（Note）**：如果我们把 $\sum_{i=p}^{\infty} a_i$ 称为 series（级数）$\sum_{i=1}^{\infty} a_i$ 的一个“tail（尾部）”，那么可以说，上一个定理断言的正是：决定一个 series（级数）收敛抑或发散的，是它的 tail（尾部）的行为。因此在讨论 convergence（收敛性）的问题时，我们可以随意忽略 series（级数）的前面一段——不论忽略多少项都行。自然，series（级数）的实际和仍然依赖于把全部项都算进去。
+
+### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.4.2 Special Series（特殊级数）</span>
+
+**Telescoping Series（裂项级数）**
+
+凡是能对 partial sums（部分和）找到 closed form（闭式）的 series（级数），我们大概都能用 sequence methods（数列方法）处理。而其中最容易应付的就是 telescoping series（裂项级数）。
+
+如果一个 series（级数）的 partial sums（部分和）所成的 sequence（序列）能以某种 closed form（闭式）$\{s_n\}$ 算出来，那么这个 series（级数）就可以改写成 telescoping form（裂项形式）
+
+```math
+(s_1) + (s_2 - s_1) + (s_3 - s_2) + (s_4 - s_3) + \cdots + (s_n - s_{n-1}) + \ldots
+```
+
+并且可以借助 sequence（序列）$\{s_n\}$ 来研究这个 series（级数）。
+
+### <span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b">Example 3.12（例 3.12）</span>
+
+> <span style="color:#7f8c8d;">TBB §3.4.2, p.85</span>
+
+考察 series（级数）
+
+```math
+\sum_{k=1}^{\infty} \frac{1}{k(k+1)} = \sum_{k=1}^{\infty}\left(\frac{1}{k} - \frac{1}{k+1}\right) = \lim_{n\to\infty}\left(1 - \frac{1}{n+1}\right) = 1 ,
+```
+
+它的 partial sums（部分和）构成一个容易计算的 sequence（序列）。$\blacksquare$
+
+不要因为上面这个例子所展示的方法表面上轻松就过于振奋。在实际操作中，除了对 partial sums（部分和）的大小作一个粗略的估计之外，我们几乎什么也做不了。像这里这样能拿到精确表达式的情形是很少见的。即使如此，用这样的方法去处理相当一批 series（级数）仍然是既有趣又有教益的（我们正是这样做的那些习题）。
+
+**Geometric Series（几何级数）**
+
+几何级数（geometric series）构成另一类能用 sequence methods（数列方法）直接处理的便利 series（级数）。由初等公式
+
+```math
+1 + r + r^2 + \cdots + r^{n-1} + r^n = \frac{1 - r^{n+1}}{1 - r} \qquad (r \ne 1)
+```
+
+我们立刻看出，对这类 series（级数）的研究归结为计算极限
+
+```math
+\lim_{n\to\infty} \frac{1 - r^{n+1}}{1 - r} = \frac{1}{1 - r},
+```
+
+这个极限在 $-1 < r < 1$（通常写作 $|r| < 1$）时成立，而对 $r$ 的其他一切取值都不成立。于是，当 $|r| < 1$ 时，series（级数）
+
+```math
+\sum_{k=1}^{\infty} r^{k-1} = 1 + r + r^2 + \cdots = \frac{1}{1 - r} \qquad (2)
+```
+
+收敛；而当 $|r| \ge 1$ 时该 series（级数）发散。把这个事实以及关于 series（级数）之和的公式 (2) 背下来是非常值得的。
+
+<!-- page 102: 书页 86, §3.4 Ordered Sums: Series（有序和：级数） -->
+> <span style="color:#7f8c8d;"> p 86 ｜ §3.4 Ordered Sums: Series（有序和：级数）</span>
+
+**Harmonic Series（调和级数）**
+
+作为对一个看起来很初等、却对我们的方法构成新挑战的 series（级数）的第一次体验，考察 series（级数）
+
+```math
+\sum_{k=1}^{\infty} \frac{1}{k} = 1 + \frac{1}{2} + \frac{1}{3} + \cdots,
+```
+
+它被称为 harmonic series（调和级数）。我们来证明这个 series（级数）发散。
+
+这个 series（级数）的 partial sums（部分和）所成的 sequence（序列）$\{s_n\}$ 没有 closed form（闭式），所以想靠直接计算 $\lim_{n\to\infty} s_n$ 来判定 harmonic series（调和级数）的敛散性，看起来是毫无指望的。但即使不能直接算出 $s_n$，我们仍然可以对它的大小作估计。partial sums（部分和）所成的 sequence（序列）每一步都在增大；如果我们只在第 $1, 2, 4, 8, \ldots$ 步上去观察，并对 $s_1, s_2, s_4, s_8, \ldots$ 作一个粗略的下界估计，就会看到对所有 $n$ 都有 $s_{2^n} \ge 1 + n/2$（见习题 3.2.14）。由此我们看到 $\lim_{n\to\infty} s_n = \infty$，于是该 series（级数）发散。
+
+**Alternating Harmonic Series（交错调和级数）**
+
+调和级数（harmonic series）的一个变体立刻带来新的挑战。考察 series（级数）
+
+```math
+\sum_{k=1}^{\infty} (-1)^{k-1}\frac{1}{k} = 1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \cdots,
+```
+
+它被称为 alternating harmonic series（交错调和级数）。
+
+它之所以构成另一种挑战，原因在于 partial sums（部分和）所成的 sequence（序列）不再递增。于是，关于这个 sequence（序列）能涨到多大的那些估计可能完全不顶用。我们能看出这个 sequence（序列）有界，但对一个非单调的 sequence（序列）来说，有界并不能推出收敛。再说一遍，我们对 partial sums（部分和）没有 closed form（闭式），因此那套例行计算 sequence（序列）极限的办法在这里用不上。
+
+把 partial sums（部分和）$s_2, s_4, s_6, \ldots$ 算出来，我们看到 subsequence（子序列）$\{s_{2n}\}$ 递增；把 $s_1, s_3, s_5, \ldots$ 算出来，我们看到 subsequence（子序列）$\{s_{2n-1}\}$ 递减。再多看几步就得到
+
+```math
+1/2 = s_2 < s_4 < s_6 < \cdots < s_5 < s_3 < s_1 = 1. \qquad (3)
+```
+
+我们手头的 sequence（序列）理论现在允许我们断言：两个极限 $\lim_{n\to\infty} s_{2n}$ 与 $\lim_{n\to\infty} s_{2n-1}$ 都存在。最后，由于
+
+```math
+s_{2n} - s_{2n-1} = -\frac{1}{2n} \to 0,
+```
+
+我们可以断定 $\lim_{n\to\infty} s_n$ 存在。[由不等式 (3) 可知它落在 $1/2$ 与 $1$ 之间的某处；但要说出它究竟等于什么，还需要深入得多的分析。] 于是我们证明了 alternating harmonic series（交错调和级数）收敛（这与 harmonic series（调和级数）的发散恰成对照）。
+
+**p-Harmonic Series（$p$-调和级数）**
+
+series（级数）
+
+```math
+\sum_{k=1}^{\infty} \frac{1}{k^p} = 1 + \frac{1}{2^p} + \frac{1}{3^p} + \cdots
+```
+
+<!-- page 103: 书页 87, §3.4 Ordered Sums: Series（有序和：级数） -->
+> <span style="color:#7f8c8d;"> p 87 ｜ §3.4 Ordered Sums: Series（有序和：级数）</span>
+
+对任意参数 $0 < p < \infty$，它都被称为 p-harmonic series（$p$-调和级数）。我们在研究 harmonic series（调和级数）时用过的方法，可以很容易地改编来处理这个 series（级数）。作为第一个观察，注意当 $0 < p < 1$ 时
+
+```math
+\frac{1}{k^p} > \frac{1}{k}.
+```
+
+于是，$0 < p < 1$ 时的 p-harmonic series（$p$-调和级数）比 harmonic series（调和级数）本身还大。既然后者的 partial sums（部分和）无界，就容易论证我们的 series（级数）的 partial sums（部分和）同样无界，从而它对一切 $0 < p \le 1$ 都发散。
+
+那 $p > 1$ 又如何呢？现在各项比 harmonic series（调和级数）的项更小，小到该 series（级数）其实收敛。为说明这一点，我们可以沿用前面处理 harmonic series（调和级数）时的同一套方式对各项分组，得到
+
+```math
+1 + \left(\frac{1}{2^p} + \frac{1}{3^p}\right) + \left(\frac{1}{4^p} + \frac{1}{5^p} + \frac{1}{6^p} + \frac{1}{7^p}\right) + \left(\frac{1}{8^p} + \cdots + \frac{1}{15^p}\right) + \cdots
+```
+
+```math
+\le 1 + \frac{2}{2^p} + \frac{4}{4^p} + \frac{8}{8^p} + \cdots \le \frac{1}{1 - 2^{1-p}},
+```
+
+因为我们认出后面那个 series（级数）是比值为 $2^{1-p}$ 的收敛 geometric series（几何级数）。这样，我们就对所有 $p > 1$ 得到了 series（级数）
+
+```math
+\sum_{k=1}^{\infty} \frac{1}{k^p}
+```
+
+的 partial sums（部分和）的一个 upper bound（上界）。既然 partial sums（部分和）递增又有上界，该 series（级数）必然收敛。
+
+**Size of the Terms（通项的大小）**
+
+从我们已经见过的这些例子应当可以明显看出：一个收敛的 series（级数）其通项最终必须很小。如果 $\sum_{k=1}^{\infty} a_k$ 收敛，那么看起来当 $k$ 变大时 $a_k$ 就必须趋于 $0$。对 geometric series（几何级数）来说，这个想法精确地描述了当时的局面：
+
+```math
+\sum_{k=1}^{\infty} r^{k-1}
+```
+
+当 $|r| < 1$ 时收敛——而这恰是通项趋于零的时候；当 $|r| \ge 1$ 时发散——而这恰是通项不趋于零的时候。
+
+一个合理的猜想也许是：情况总是如此——series（级数）$\sum_{k=1}^{\infty} a_k$ 收敛当且仅当 $k \to \infty$ 时 $a_k \to 0$。但我们已经看到，harmonic series（调和级数）尽管通项确实变小了，却仍然发散；它只是变小得不够快。因此正确的观察既简单又有局限：
+
+如果 $\sum_{k=1}^{\infty} a_k$ 收敛，那么 $k \to \infty$ 时 $a_k \to 0$。
+
+要验证这一点很容易。如果 $\{s_n\}$ 是收敛 series（级数）$\sum_{k=1}^{\infty} a_k = C$ 的 partial sums（部分和）所成的 sequence（序列），那么
+
+```math
+\lim_{n\to\infty} a_n = \lim_{n\to\infty}(s_n - s_{n-1}) = \lim_{n\to\infty} s_n - \lim_{n\to\infty} s_{n-1} = C - C = 0.
+```
+
+正如我们刚刚指出的，逆命题不成立。要得到一个 series（级数）的 convergence（收敛性），仅仅知道通项趋于零是不够的。不过我们将会看到，后面许多判别法讨论的正是通项趋于零的速率。
+
+<!-- page 104: 书页 88, §3.4 Ordered Sums: Series（有序和：级数） -->
+> <span style="color:#7f8c8d;"> p 88 ｜ §3.4 Ordered Sums: Series（有序和：级数）</span>
+
+### <span style="color:#2471a3;">**[exercise]**</span> <span style="color:#c0392b">Exercises 3.4（习题 3.4，原文保留）</span>
+
+**3.4.1** Let $\{s_n\}$ be any sequence of real numbers. Show that this sequence converges to a number $S$ if and only if the series
+
+```math
+s_1 + \sum_{k=2}^{\infty} (s_k - s_{k-1})
+```
+
+converges and has sum $S$.
+
+**3.4.2** State which theorems from Chapter 2 would be used to prove Theorems 3.7–3.11.
+
+**3.4.3** If $\sum_{k=1}^{\infty}(a_k + b_k)$ converges, what can you say about the series $\sum_{k=1}^{\infty} a_k$ and $\sum_{k=1}^{\infty} b_k$?
+
+**3.4.4** If $\sum_{k=1}^{\infty}(a_k + b_k)$ diverges, what can you say about the series $\sum_{k=1}^{\infty} a_k$ and $\sum_{k=1}^{\infty} b_k$?
+
+**3.4.5** If the series $\sum_{k=1}^{\infty}(a_{2k} + a_{2k-1})$ converges, what can you say about the series $\sum_{k=1}^{\infty} a_k$?
+
+**3.4.6** If the series $\sum_{k=1}^{\infty} a_k$ converges, what can you say about the series $\sum_{k=1}^{\infty} (a_{2k} + a_{2k-1})$?
+
+**3.4.7** If both series $\sum_{k=1}^{\infty} a_k$ and $\sum_{k=1}^{\infty} b_k$ converge, what can you say about the series $\sum_{k=1}^{\infty} a_kb_k$?
+
+**3.4.8** How should we interpret $\sum_{k=0}^{\infty} a_{k+1}$, $\sum_{k=-5}^{\infty} a_{k+6}$ and $\sum_{k=5}^{\infty} a_{k-4}$?
+
+**3.4.9** If $s_n$ is a strictly increasing sequence of positive numbers, show that it is the sequence of partial sums of some series with positive terms.
+
+**3.4.10** If $\{a_{n_k}\}$ is a subsequence of $\{a_n\}$, is there anything you can say about the relation between the convergence behavior of the series $\sum_{k=1}^{\infty} a_k$ and its “subseries” $\sum_{k=1}^{\infty} a_{n_k}$? SEE NOTE 46
+
+**3.4.11** Express the infinite repeating decimal $.123451234512345123451234512345\ldots$ as the sum of a convergent geometric series and compute its sum (as a rational number) in this way.
+
+**3.4.12** Using your result from Exercise 3.2.18, obtain a formula for a perpetuity of $P$ dollars a year paid every year, starting next year and for ever after. You most likely used a geometric series; can you find an argument that avoids this?
+
+**3.4.13** Suppose that a bird flying 100 miles per hour (mph) travels back and forth between a train and the railway station, where the train and the bird start off together 1 mile away and the train is approaching the station at a fixed rate of 60 mph. How far has the bird traveled when the train arrives? You most likely did not use a geometric series; can you find an argument that does?
+
+**3.4.14** What proportion of the area of the square in Figure 3.2 is black?
+
+<!-- page 105: 书页 89, §3.4 Ordered Sums: Series（有序和：级数） -->
+> <span style="color:#7f8c8d;"> p 89 ｜ §3.4 Ordered Sums: Series（有序和：级数）</span>
+
+> **Figure 3.2.** What is the area of the black region?（黑色区域的面积是多少？）
+
+**3.4.15** Does the series
+
+```math
+\sum_{k=1}^{\infty} \log\left(\frac{k+1}{k}\right)
+```
+
+converge or diverge? SEE NOTE 47
+
+**3.4.16** Show that
+
+```math
+\frac{1}{r-1} = \frac{1}{r+1} + \frac{2}{r^2+1} + \frac{4}{r^4+1} + \frac{8}{r^8+1} + \cdots
+```
+
+for all $r > 1$. SEE NOTE 48
+
+**3.4.17** Obtain a formula for the sum
+
+```math
+2 + \frac{2}{\sqrt{2}} + 1 + \frac{1}{\sqrt{2}} + \frac{1}{2} + \frac{1}{2\sqrt{2}} + \cdots .
+```
+
+**3.4.18** Obtain a formula for the sum
+
+```math
+\sum_{k=1}^{\infty} \frac{1}{k(k+2)(k+4)} .
+```
+
+**3.4.19** Obtain a formula for the sum
+
+```math
+\sum_{k=1}^{\infty} \frac{\alpha k + \beta}{k(k+1)(k+2)} .
+```
+
+**3.4.20** Find all values of $x$ for which the following series converges and determine the sum:
+
+```math
+x + \frac{x}{1+x} + \frac{x}{(1+x)^2} + \frac{x}{(1+x)^3} + \frac{x}{(1+x)^4} + \cdots .
+```
+
+**3.4.21** Determine whether the series
+
+```math
+\sum_{k=1}^{\infty} \frac{1}{a+kb}
+```
+
+converges or diverges where $a$ and $b$ are positive real numbers.
+
+**3.4.22** We have proved that the harmonic series diverges. A computer experiment seems to show otherwise. Let $s_n$ be the sequence of partial sums and, using a computer and the recursion formula
+
+```math
+s_{n+1} = s_n + \frac{1}{n+1},
+```
+
+compute $s_1, s_2, s_3, \ldots$ and stop when it appears that the sequence is no longer changing. This does happen! Explain why this is not a contradiction.
+
+<!-- page 106: 书页 90, §3.4 Ordered Sums: Series（有序和：级数） -->
+> <span style="color:#7f8c8d;"> p 90 ｜ §3.4 Ordered Sums: Series（有序和：级数）</span>
+
+**3.4.23** Let $M$ be any integer. In Theorem 3.11 we saw that the series $\sum_{k=1}^{\infty} a_k$ converges if and only if the series $\sum_{k=1}^{\infty} a_{M+k}$ converges. What is the exact relation between the sums of the two series?
+
+**3.4.24** Write up a formal proof that the p-harmonic series
+
+```math
+\sum_{k=1}^{\infty} \frac{1}{k^p}
+```
+
+converges for $p > 1$ using the method sketched in the text. SEE NOTE 49
+
+**3.4.25** With a short argument using what you know about the harmonic series, show that the p-harmonic series for $0 < p \le 1$ is divergent.
+
+**3.4.26** Obtain the divergence of the improper calculus integral
+
+```math
+\int_0^{\infty} \frac{|\sin x|}{x}\,dx
+```
+
+by comparing with the harmonic series. SEE NOTE 50
+
+**3.4.27** We have seen that the condition $a_n \to 0$ is a necessary, but not sufficient, condition for convergence of the series $\sum_{k=1}^{\infty} a_k$. Is the condition $n a_n \to 0$ either necessary or sufficient for the convergence? This says terms are going to zero faster than $1/k$.
+
+**3.4.28** Let $p$ be an integer greater or equal to $2$ and let $x$ be a real number in the interval $[0,1)$. Construct a sequence of integers $\{k_n\}$ as follows: Divide the interval $[0,1)$ into $p$ intervals of equal length
+
+```math
+[0,1/p),\ [1/p,2/p),\ \ldots,\ [(p-1)/p,1)
+```
+
+and label them from left to right as $0, 1, \ldots, p-1$. Then $k_1$ is chosen so that $x$ belongs to the $k_1$th interval. Repeat the process applying it now to the interval $[(k_1-1)/p, k_1/p)$ in which $x$ lies, dividing it into $p$ intervals of equal length and choose $k_2$ so that $x$ belongs to the $k_2$th interval of the new subintervals. Continue this process inductively to define the sequence $\{k_n\}$. Show that
+
+```math
+x = \sum_{i=1}^{\infty} \frac{k_i}{p^i} .
+```
+
+[This is called the p-adic representation of the number $x$.] SEE NOTE 51
+
+## <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.5 Criteria for Convergence（收敛判据）</span>
+
+我们怎样判定一个 series（级数）是收敛还是发散？convergence（收敛）与 divergence（发散）的含义，是直接用 partial sums（部分和）所成的 sequence（序列）给出的。但通常要说出关于那个 sequence（序列）的什么有用的话，是非常困难的。当然，我们几乎从未拿到过 partial sums（部分和）的 closed form（闭式）。
+
+要建立一个成功的 series（级数）理论，我们需要一些 criteria（判据），使我们能够断言一个 series（级数）收敛或发散，而不必费心去深入了解它的 partial sums（部分和）所成的 sequence（序列）。接下来的材料正是在开始建立这些 criteria（判据）。
+
+<!-- page 107: 书页 91, §3.5 Criteria for Convergence（收敛判据） -->
+> <span style="color:#7f8c8d;"> p 91 ｜ §3.5 Criteria for Convergence（收敛判据）</span>
+
+### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.5.1 Boundedness Criterion（有界性判据）</span>
+
+如果一个 series（级数）$\sum_{k=1}^{\infty} a_k$ 完全由非负项组成，那么很清楚，它的 partial sums（部分和）构成一个 monotonic sequence（单调数列）。如果所有项都为正，它还是严格递增的。
+
+对一切 monotonic sequence（单调数列）的研究，我们有一个早已牢固确立的基本原则：
+
+单调数列（monotonic sequence）收敛当且仅当它有界。
+
+把这个原则用到 series（级数）的研究上，它说的是：一个完全由非负项组成的 series（级数）$\sum_{k=1}^{\infty} a_k$，如果其 partial sums（部分和）的 sequence（序列）有界，它就收敛；如果其 partial sums（部分和）的 sequence（序列）无界，它就发散。
+
+这就把这类 series（级数）收敛/发散行为的研究，归结成了 inequality problems（不等式问题）：
+
+是否存在一个数 $M$，使得对所有整数 $n$ 都有
+
+```math
+s_n = \sum_{k=1}^{n} a_k \le M
+```
+
+这既是好消息，也是坏消息。从理论上说，它意味着这一类特殊 series（级数）的 convergence（收敛）问题归结为另一个问题：一个属于有界性的问题。这是好消息，因为它把一个表面上困难的问题化归为一个我们已经理解的问题。坏消息则是：inequality problems（不等式问题）本身仍然可能很难。
+
+[note] **原文注意（Note）**：一句提醒。对于一个各项可正可负的 series（级数）来说，partial sums（部分和）的有界性并不那么值得关心。对这样的 series（级数），partial sums（部分和）有界并不能保证 convergence（收敛）。
+
+### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.5.2 Cauchy Criterion（柯西准则）</span>
+
+在研究 convergent sequences（收敛数列）时，我们的主要理论工具之一是 Cauchy criterion（柯西准则），它刻画（尽管带点技术性）了一个 sequence（序列）收敛的 necessary and sufficient condition（充要条件）。
+
+如果我们把这条准则翻译成 series（级数）的语言，就会得到 series（级数）收敛的一个 necessary and sufficient condition（充要条件）。它同样相当技术化，并且主要用于发展理论，而不是用于检验具体的 series（级数）。这个翻译几乎是现成的。
+
+### <span style="color:#2471a3;">**[definition]**</span> <span style="color:#c0392b">Definition 3.13 (Cauchy Criterion, 柯西准则)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.5.2, p.91</span>
+
+称 series（级数）
+
+```math
+\sum_{k=1}^{\infty} a_k
+```
+
+满足 convergence（收敛）的 Cauchy criterion（柯西准则），只要对每个 $\varepsilon > 0$ 都存在整数 $N$，使得所有 finite sums（有限和）
+
+```math
+\left|\sum_{k=n}^{m} a_k\right| < \varepsilon
+```
+
+<!-- page 108: 书页 92, §3.5 Criteria for Convergence（收敛判据） -->
+> <span style="color:#7f8c8d;"> p 92 ｜ §3.5 Criteria for Convergence（收敛判据）</span>
+
+对任意 $N \le n < m < \infty$ 都成立。
+
+现在我们有了一个可以在许多理论场合应用的原则：
+
+级数（series）$\sum_{k=1}^{\infty} a_k$ 收敛当且仅当它满足 convergence（收敛）的 Cauchy criterion（柯西准则）。
+
+[note] **原文注意（Note）**：从概念上把握它也许是有用的。这条准则断言：convergence（收敛）等价于这样一个事实——从 series（级数）很靠后的位置取出并由若干项加成的块
+
+```math
+\sum_{k=N}^{M} a_k
+```
+
+必须很小。宽松地说，我们可以这样描述：收敛的 series（级数）有一条“small tail（小尾巴）”。
+
+还要注意，如果该 series（级数）收敛，那么这条准则推出：对每个 $\varepsilon > 0$ 都存在整数 $N$，使得
+
+```math
+\left|\sum_{k=n}^{\infty} a_k\right| < \varepsilon
+```
+
+对所有 $n \ge N$ 都成立。
+
+### <span style="color:#2471a3;">**[section]**</span> <span style="color:#c0392b">3.5.3 Absolute Convergence（绝对收敛）</span>
+
+如果一个 series（级数）只由非负项组成，那么我们可以通过估计 partial sums（部分和）的大小来得到 convergence（收敛）或 divergence（发散）。若 partial sums（部分和）保持有界，则 series（级数）收敛；若不然，则 series（级数）发散。
+
+对于由正数与负数组成的 series（级数）$\sum_{k=1}^{\infty} a_k$，就得不出这样的结论。partial sums（部分和）有界并不能让我们对收敛或发散断言任何东西，因为 partial sums（部分和）所成的 sequence（序列）不再单调。
+
+我们能做的是问：两个 series（级数）
+
+```math
+\sum_{k=1}^{\infty} a_k \qquad\text{与}\qquad \sum_{k=1}^{\infty} |a_k|
+```
+
+之间是否存在什么关系？后一个 series（级数）是把负号剥掉之后得到的。我们将看到，absolute values（绝对值）所成的 series（级数）收敛，保证了原来的 series（级数）收敛。然而，absolute values（绝对值）的 series（级数）发散并不提供任何信息。
+
+这就给了我们一个有用的判别法：它通过转而研究剥掉负号的相关 series（级数）$\sum_{k=1}^{\infty} |a_k|$，来证明 series（级数）$\sum_{k=1}^{\infty} a_k$ 的 convergence（收敛）。
+
+### <span style="color:#2471a3;">**[theorem]**</span> <span style="color:#c0392b">Theorem 3.14 (Absolute Convergence Implies Convergence, 绝对收敛蕴含收敛)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.5.3, p.92</span>
+
+若 series（级数）$\sum_{k=1}^{\infty} |a_k|$ 收敛，则 series（级数）$\sum_{k=1}^{\infty} a_k$ 也收敛。
+
+[proof] **Proof（证明）**（虚化显示）:
+
+> 这个证明要用两次 Cauchy criterion（柯西准则）。若 $\sum_{k=1}^{\infty} |a_k|$ 收敛，则对每个 $\varepsilon > 0$ 都存在整数 $N$，使得所有 finite sums（有限和）
+>
+> ```math
+> \sum_{k=n}^{m} |a_k| < \varepsilon
+> ```
+
+<!-- page 109: 书页 93, §3.5 Criteria for Convergence（收敛判据） -->
+> <span style="color:#7f8c8d;"> p 93 ｜ §3.5 Criteria for Convergence（收敛判据）</span>
+
+> 对任意 $N \le n < m < \infty$ 都满足。但于是
+>
+> ```math
+> \left|\sum_{k=n}^{m} a_k\right| \le \sum_{k=n}^{m} |a_k| < \varepsilon .
+> ```
+>
+> 把 Cauchy criterion（柯西准则）应用于 series（级数）$\sum_{k=1}^{\infty} a_k$，就推出这个 series（级数）收敛。$\square$
+
+[note] **原文注意（Note）**：注意这个定理的陈述并没有声称两个 series（级数）具有相同的和，只声称其中一个收敛推出另一个收敛。
+
+出于理论上的理由，知道 absolute values（绝对值）的 series（级数）$\sum_{k=1}^{\infty} |a_k|$ 何时收敛是很重要的。这样的 series（级数）比收敛“更多”。它们收敛的那种方式，允许比一般情况下多得多的操作。可以把它们看成更 robust（稳健）的；一个收敛、但其 absolute series（绝对级数）不收敛的 series（级数），在某些方面则是 fragile（脆弱）的。这就引出下面的定义。
+
+### <span style="color:#2471a3;">**[definition]**</span> <span style="color:#c0392b">Definition 3.15 (Absolutely Convergent, 绝对收敛)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.5.3, p.93</span>
+
+称 series（级数）$\sum_{k=1}^{\infty} a_k$ 为 absolutely convergent（绝对收敛）的，如果相关的 series（级数）$\sum_{k=1}^{\infty} |a_k|$ 收敛。
+
+### <span style="color:#2471a3;">**[definition]**</span> <span style="color:#c0392b">Definition 3.16 (Nonabsolutely Convergent, 非绝对收敛)</span>
+
+> <span style="color:#7f8c8d;">TBB §3.5.3, p.93</span>
+
+称 series（级数）$\sum_{k=1}^{\infty} a_k$ 为 nonabsolutely convergent（非绝对收敛）的，如果 series（级数）$\sum_{k=1}^{\infty} a_k$ 收敛而 series（级数）$\sum_{k=1}^{\infty} |a_k|$ 发散。
+
+[note] **原文注意（Note）**：注意每个 absolutely convergent series（绝对收敛级数）同时也是收敛的。我们把它想成“比收敛更多”。幸运的是，这套术语把含义保住了，尽管 “absolutely” 指的是 absolute value（绝对值），而不是任何别的隐含意义。这种词语上的双关并不是每种语言都玩得起来的。
+
+### <span style="color:#2471a3;">**[example]**</span> <span style="color:#c0392b">Example 3.17（例 3.17）</span>
+
+> <span style="color:#7f8c8d;">TBB §3.5.3, p.93</span>
+
+用这套术语来看我们已经研究过的 series（级数），现在可以断言下面两条：
+
+任何 geometric series（几何级数）$1 + r + r^2 + r^3 + \cdots$ 当 $|r| < 1$ 时 absolutely convergent（绝对收敛），当 $|r| \ge 1$ 时发散。
+
+以及
+
+交错调和级数（alternating harmonic series）$1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \cdots$ 是 nonabsolutely convergent（非绝对收敛）的。$\blacksquare$
+
+### <span style="color:#2471a3;">**[exercise]**</span> <span style="color:#c0392b">Exercises 3.5（习题 3.5，原文保留）</span>
+
+**3.5.1** Suppose that $\sum_{k=1}^{\infty} a_k$ is a convergent series of positive terms. Show that $\sum_{k=1}^{\infty} a_k^2$ is convergent. Does the converse hold?
+
+**3.5.2** Suppose that $\sum_{k=1}^{\infty} a_k$ is a convergent series of positive terms. Show that $\sum_{k=1}^{\infty} \sqrt{a_k a_{k+1}}$ is convergent. Does the converse hold?
+
+<!-- page 110: 书页 94, §3.5 Criteria for Convergence（收敛判据） -->
+> <span style="color:#7f8c8d;"> p 94 ｜ §3.5 Criteria for Convergence（收敛判据）</span>
+
+**3.5.3** Suppose that both series
+
+```math
+\sum_{k=1}^{\infty} a_k \qquad\text{and}\qquad \sum_{k=1}^{\infty} b_k
+```
+
+are absolutely convergent. Show that then so too is the series $\sum_{k=1}^{\infty} a_k b_k$. Does the converse hold?
+
+**3.5.4** Suppose that both series
+
+```math
+\sum_{k=1}^{\infty} a_k \qquad\text{and}\qquad \sum_{k=1}^{\infty} b_k
+```
+
+are nonabsolutely convergent. Show that it does not follow that the series $\sum_{k=1}^{\infty} a_k b_k$ is convergent.
+
+**3.5.5** Alter the harmonic series $\sum_{k=1}^{\infty} 1/k$ by deleting all terms in which the denominator contains a specified digit (say 3). Show that the new series converges. SEE NOTE 52
+
+**3.5.6** Show that the geometric series $\sum_{n=1}^{\infty} r^n$ is convergent for $|r| < 1$ by using directly the Cauchy convergence criterion.
+
+**3.5.7** Show that the harmonic series is divergent by using directly the Cauchy convergence criterion.
+
+**3.5.8** Obtain a proof that every series $\sum_{k=1}^{\infty} a_k$ for which $\sum_{k=1}^{\infty} |a_k|$ converges must itself be convergent without using the Cauchy criterion. SEE NOTE 53
+
+**3.5.9** Show that a series $\sum_{k=1}^{\infty} a_k$ is absolutely convergent if and only if two at least of the series
+
+```math
+\sum_{k=1}^{\infty} a_k , \qquad \sum_{k=1}^{\infty} [a_k]^+ \qquad\text{and}\qquad \sum_{k=1}^{\infty} [a_k]^-
+```
+
+converge. (If two converge, then all three converge.)
+
+**3.5.10** The sum rule for convergent series
+
+```math
+\sum_{k=1}^{\infty} (a_k + b_k) = \sum_{k=1}^{\infty} a_k + \sum_{k=1}^{\infty} b_k
+```
+
+can be expressed by saying that if any two of these series converges so too does the third. What kind of statements can you make for absolute convergence and for nonabsolute convergence?
+
+**3.5.11** Show that a series $\sum_{k=1}^{\infty} a_k$ is absolutely convergent if and only if every subseries $\sum_{k=1}^{\infty} a_{n_k}$ converges.
+
+**3.5.12** A sequence $\{x_n\}$ of real numbers is said to be of bounded variation if the series
+
+```math
+\sum_{k=2}^{\infty} |x_k - x_{k-1}|
+```
+
+converges.
+
+(a) Show that every sequence of bounded variation is convergent.
+
+(b) Show that not every convergent sequence is of bounded variation.
+
+(c) Show that all monotonic convergent sequences are of bounded variation.
+
 <!-- page 111: 书页 95, §3.6 Tests for Convergence（收敛判别法） -->
 > <span style="color:#7f8c8d;"> p 95 ｜ §3.6 Tests for Convergence（收敛判别法）</span>
 
