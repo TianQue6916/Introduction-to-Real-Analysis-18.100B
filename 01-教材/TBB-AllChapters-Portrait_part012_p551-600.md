@@ -586,39 +586,39 @@ d(f, g) = \sup_{a \le t \le b} |f(t) - g(t)|.
 ```math
 B(x_0, r) = \{x \in X : d(x_0, x) < r\}
 ```
-称为以 $x_0$ 为中心、以 $r$ 为半径的**开球**（open ball）。（§13.5 核心定义句）
+称为以 $x_0$ 为中心、以 $r$ 为半径的 **open ball**（开球）。（§13.5 核心定义句）
 
 2. 集合
 ```math
 B[x_0, r] = \{x \in X : d(x_0, x) \le r\}
 ```
-称为以 $x_0$ 为中心、以 $r$ 为半径的**闭球**（closed ball）。<span style="color:#7f8c8d">（核心定义句）</span>
+称为以 $x_0$ 为中心、以 $r$ 为半径的 **closed ball**（闭球）。<span style="color:#7f8c8d">（核心定义句）</span>
 
-3. 若对每个 $x_0 \in G$ 均存在 $r > 0$ 使得 $B(x_0, r) \subset G$，则称集合 $G \subset X$ 为**开集**（open set）。<span style="color:#7f8c8d">（核心定义句——开集由开球刻画）</span>
+3. 若对每个 $x_0 \in G$ 均存在 $r > 0$ 使得 $B(x_0, r) \subset G$，则称集合 $G \subset X$ 为 **open set**（开集）。<span style="color:#7f8c8d">（核心定义句——开集由开球刻画）</span>
 
-4. 若集合 $F \subset X$ 的 complement（补集）$X \setminus F$ 是开集，则称 $F$ 为**闭集**（closed set）。<span style="color:#7f8c8d">（核心定义句——闭集为补集开者）</span>
+4. 若集合 $F \subset X$ 的 complement（补集）$X \setminus F$ 是开集，则称 $F$ 为 **closed set**（闭集）。<span style="color:#7f8c8d">（核心定义句——闭集为补集开者）</span>
 
-5. 对于非空集合 $E$，$E$ 的**直径**（diameter）是数
+5. 对于非空集合 $E$，$E$ 的 **diameter**（直径）是数
 ```math
 \sup\{d(x, y) : x, y \in E\},
 ```
 该量可能为无穷大。<span style="color:#7f8c8d">（核心定义句）</span>
 
-6. 若非空集合 $E$ 满足 $\sup\{d(x, y) : x, y \in E\}$ 有限（即集合 $E$ 具有有限的直径），则称 $E$ 为**有界**（bounded）。<span style="color:#7f8c8d">（核心定义句——有界即直径有限）</span>
+6. 若非空集合 $E$ 满足 $\sup\{d(x, y) : x, y \in E\}$ 有限（即集合 $E$ 具有有限的直径），则称 $E$ 为 **bounded**（有界）。<span style="color:#7f8c8d">（核心定义句——有界即直径有限）</span>
 
-7. $x_0$ 的一个**邻域**（neighborhood）是任何包含 $x_0$ 的开集 $G$。<span style="color:#7f8c8d">（核心定义句）</span>
+7. $x_0$ 的一个 **neighborhood**（邻域）是任何包含 $x_0$ 的开集 $G$。<span style="color:#7f8c8d">（核心定义句）</span>
 
 8. 若 $G = B(x_0, \varepsilon)$，我们称 $G$ 为 $x_0$ 的 **$\varepsilon$-邻域**（$\varepsilon$-neighborhood）。<span style="color:#7f8c8d">（核心定义句）</span>
 
-9. 若 $x_0$ 具有一个被 contained（包含）在 $A$ 中的邻域，则称点 $x_0$ 为集合 $A$ 的一个**内点**（interior point）。<span style="color:#7f8c8d">（核心定义句）</span>
+9. 若 $x_0$ 具有一个被 contained（包含）在 $A$ 中的邻域，则称点 $x_0$ 为集合 $A$ 的一个 **interior point**（内点）。<span style="color:#7f8c8d">（核心定义句）</span>
 
-10. 集合 $A$ 的**内部**（interior）由 $A$ 的所有内点组成，记作 $A^\circ$，有时也记作 $\mathrm{int}(A)$。<span style="color:#7f8c8d">（核心定义句）</span>
+10. 集合 $A$ 的 **interior**（内部）由 $A$ 的所有内点组成，记作 $A^\circ$，有时也记作 $\mathrm{int}(A)$。<span style="color:#7f8c8d">（核心定义句）</span>
 
 11. 若 $x_0$ 的 neighborhood（每个邻域）中都含有 $A$ 的无穷多个点，则称点 $x_0 \in X$ 为 $A$ 的一个 **point of accumulation（聚点）**。<span style="color:#7f8c8d">（核心定义句）</span>
 
-12. 集合 $A$ 的一个**孤立点**（isolated point）是这样一个点 $x_0$：它有一个邻域 $G$，使得 $G \cap A = \{x_0\}$。<span style="color:#7f8c8d">（核心定义句）</span>
+12. 集合 $A$ 的一个 **isolated point**（孤立点）是这样一个点 $x_0$：它有一个邻域 $G$，使得 $G \cap A = \{x_0\}$。<span style="color:#7f8c8d">（核心定义句）</span>
 
-13. 集合 $A$ 的**闭包**（closure）$\overline{A}$ 由所有属于 $A$ 或为 $A$ 的聚点的点组成。<span style="color:#7f8c8d">（核心定义句）</span>
+13. 集合 $A$ 的 **closure**（闭包）$\overline{A}$ 由所有属于 $A$ 或为 $A$ 的聚点的点组成。<span style="color:#7f8c8d">（核心定义句）</span>
 
 这些定义把第 5 章与第 11 章中关于开集、闭集、邻域、内部、聚点、孤立点与闭包的概念统一到任意度量空间 $X$ 之中，为后续建立收敛刻画提供框架基础。
 
@@ -641,11 +641,11 @@ B[x_0, r] = \{x \in X : d(x_0, x) \le r\}
 
 14. **边界点**（boundary point）：$A$ 的一个边界点是这样的点 $x_0$：$x_0$ 的 neighborhood（每一个邻域）中既至少含有 $A$ 的一个点，又至少含有 complement（补集）$X \setminus A$ 的一个点。<span style="color:#7f8c8d">（核心定义句——边界点处处同时接触集合与其外部）</span>
 
-15. 设 $A$ 与 $B$ 是 $X$ 的子集。若 $A \supset B$，或者等价的、以 $B$ 中任一点为中心的每一个 open ball（开球）都含有 $A$ 的一个点，则称 $A$ 在 $B$ 中**稠密**（dense）。（注意：这并不要求 $A$ 是 $B$ 的子集。）若 $A = X$，我们干脆称 $A$ 是稠密的。<span style="color:#7f8c8d">（核心定义句——稠密以开球交叠刻画）</span>
+15. 设 $A$ 与 $B$ 是 $X$ 的子集。若 $A \supset B$，或者等价的、以 $B$ 中任一点为中心的每一个 open ball（开球）都含有 $A$ 的一个点，则称 $A$ 在 $B$ 中 **dense**（稠密）。（注意：这并不要求 $A$ 是 $B$ 的子集。）若 $A = X$，我们干脆称 $A$ 是稠密的。<span style="color:#7f8c8d">（核心定义句——稠密以开球交叠刻画）</span>
 
-16. 度量空间 $X$ 中的集合 $A$ 称为（在 $X$ 中）**无处稠密**（nowhere dense），若每一个开球 $B(x, \varepsilon)$ 都含有另一个开球 $B(y, \delta)$，使得 $B(y, \delta) \cap A = \emptyset$。<span style="color:#7f8c8d">（核心定义句——任一开球内部都含有一个避开了 $A$ 的开球）</span>
+16. 度量空间 $X$ 中的集合 $A$ 称为（在 $X$ 中）**nowhere dense**（无处稠密），若每一个开球 $B(x, \varepsilon)$ 都含有另一个开球 $B(y, \delta)$，使得 $B(y, \delta) \cap A = \emptyset$。<span style="color:#7f8c8d">（核心定义句——任一开球内部都含有一个避开了 $A$ 的开球）</span>
 
-17. 点 $x \in X$ 与**非空**集合 $A \subset X$ 之间的**距离**（distance）定义为
+17. 点 $x \in X$ 与**非空**集合 $A \subset X$ 之间的 **distance**（距离）定义为
 ```math
 \mathrm{dist}(x, A) = \inf\{d(x, y) : y \in A\}
 ```
@@ -676,10 +676,10 @@ B[x_0, r] = \{x \in X : d(x_0, x) \le r\}
 **例 13.18（离散空间）**：设 $X$ 是任意非空集合，令 $(X, d)$ 为离散空间（discrete space，见例 13.3）。设 $x_0 \in X$ 是空间中任一点。你应当自行验证下面每一句话都是真的。
 
 1. $B(x_0, 1) = \{x_0\}$；
-2. $X$ 中每一点都是**孤立点**（isolated point）；
+2. $X$ 中每一点都是 **isolated point**（孤立点）；
 3. $B[x_0, 1] = X$；
 4. 每一个集合既开又闭（both open and closed）；
-5. $X$ 是**有界**（bounded）的；
+5. $X$ 是 **bounded**（有界）的；
 6. 每个包含 $x_0 \in X$ 的集合，都是 $x_0$ 的一个邻域；
 7. $x_0$ 的每一个 $\varepsilon$-邻域，要么是 $\{x_0\}$，要么是 $X$；
 8. 对每一个集合 $A \subset X$，内部 $A^\circ = A = \overline{A}$，且 $A$ 没有 boundary points（边界点）；
@@ -704,14 +704,14 @@ $\square$
 
 <span style="color:#2471a3;font-weight:bold;">[example]</span>
 > <span style="color:#7f8c8d;">TBB §13.5, p.554</span>
-**例 13.19（Cantor 集子空间）**：设 $K$ 是把 **Cantor 集**（Cantor set）看作 $[0, 1]$ 的一个 subspace（子空间）所得的集合。设 $\{(a_k, b_k)\}$ 是 $K$ 的 complementary intervals（补区间）构成的序列，并令 $S$ 由这些区间的**中点**（midpoints）组成。（构造空间背景）
+**例 13.19（Cantor 集子空间）**：设 $K$ 是把 **Cantor 集**（Cantor set）看作 $[0, 1]$ 的一个 subspace（子空间）所得的集合。设 $\{(a_k, b_k)\}$ 是 $K$ 的 complementary intervals（补区间）构成的序列，并令 $S$ 由这些区间的 **midpoints**（中点）组成。（构造空间背景）
 
 对我们的度量空间而言，取 $X = K \cup S$，并配备通常的 usual real metric（实度量）。
 
 1. $S$ 中每一点都是 isolated（孤立）的，而 $K$ 中没有任何点是孤立的；
 2. $K$ 是 closed（闭集）；
 3. $S$ 是 open（开集）；
-4. $\overline{S} = X$，故 $S$ 是**稠密**（dense）的；
+4. $\overline{S} = X$，故 $S$ 是 **dense**（稠密）的；
 5. $S$ 的每个子集都是开集。
 
 同样，请务必逐一核对这些论断。
@@ -731,15 +731,15 @@ $\square$
 
 <span style="color:#2471a3;font-weight:bold;">[example]</span>
 > <span style="color:#7f8c8d;">TBB §13.5, p.554</span>
-**例 13.20（$C[a, b]$ 上确界度量开球）**：考虑空间 $C[a, b]$，配备**上确界度量**（supremum metric，见例 13.10）。设 $f \in C[a, b]$，并设 $\varepsilon > 0$。
+**例 13.20（$C[a, b]$ 上确界度量开球）**：考虑空间 $C[a, b]$，配备**supremum metric**（上确界度量，见例 13.10）。设 $f \in C[a, b]$，并设 $\varepsilon > 0$。
 
 1. 开球 $B(f, \varepsilon)$ 由所有满足如下条件的连续函数 $g$ 组成：
 ```math
 |f(t) - g(t)| < \varepsilon \quad (\forall\, t \in [a, b])
 ```
-2. $g$ 是 $B(f, \varepsilon)$ 的一个**边界点**（boundary point），当且仅当对所有 $t \in [a, b]$ 都有 $|f(t) - g(t)| \le \varepsilon$，并且存在 $t_0$ 使得 $|f(t_0) - g(t_0)| = \varepsilon$。（边界点界区间闭、且至少一点取到界）
+2. $g$ 是 $B(f, \varepsilon)$ 的一个 **boundary point**（边界点），当且仅当对所有 $t \in [a, b]$ 都有 $|f(t) - g(t)| \le \varepsilon$，并且存在 $t_0$ 使得 $|f(t_0) - g(t_0)| = \varepsilon$。（边界点界区间闭、且至少一点取到界）
 
-3. 从几何上看，$g \in B(f, \varepsilon)$ 当且仅当 $g$ 的**图象**（graph）严格地位于 $f - \varepsilon$ 与 $f + \varepsilon$ 的图象之间。（开球几何化——图象严格夹于两条界曲线之间）
+3. 从几何上看，$g \in B(f, \varepsilon)$ 当且仅当 $g$ 的 **graph**（图象）严格地位于 $f - \varepsilon$ 与 $f + \varepsilon$ 的图象之间。（开球几何化——图象严格夹于两条界曲线之间）
 
 4. 类似地，$g$ 是 $B(f, \varepsilon)$ 的一个边界点，当且仅当 $g$ 的图象位于 $f - \varepsilon$ 与 $f + \varepsilon$ 的图象之间，并且存在 $t_0$ 使得 $g(t_0) = f(t_0) + \varepsilon$ 或 $g(t_0) = f(t_0) - \varepsilon$。（边界点在闭带内、且至少一处切到上界或下界）
 
