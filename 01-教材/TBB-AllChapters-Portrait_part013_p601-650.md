@@ -18,11 +18,11 @@
 
 图 **Figure 13.5**：方程 $\cos x = x$ 的近似求解。<span style="color:#7f8c8d">（注：图中绘制的）“螺旋”曲线不断趋近 $y=\cos x$ 与 $y=x$ 两者图像的交点。</span>
 
-并且我们已经确立了该序列是 Cauchy 序列（Cauchy sequence）。既然 $X$ 是完备的，于是存在 $x\in X$ 使得 $x_n\to x$。由引理 13.73（Lemma 13.73）可知，这个点 $x$ 正是映射 $A$ 的一个不动点（fixed point）。而其唯一性（uniqueness）已在引理 13.72 中给出。$\square$
+并且我们已经确立了该序列是 Cauchy sequence（Cauchy 序列）。既然 $X$ 是完备的，于是存在 $x\in X$ 使得 $x_n\to x$。由引理 13.73（Lemma 13.73）可知，这个点 $x$ 正是映射 $A$ 的一个 fixed point（不动点）。而其唯一性（uniqueness）已在引理 13.72 中给出。$\square$
 
-观察可知，定理 13.75（Theorem 13.75）的证明同时还提供了近似求解形如 $A(x)=x$ 的方程的一种实用方法。这一方法通常被称作逐次逼近法（method of successive approximations）。
+观察可知，定理 13.75（Theorem 13.75）的证明同时还提供了近似求解形如 $A(x)=x$ 的方程的一种实用方法。这一方法通常被称作 method of successive approximations（逐次逼近法）。
 
-我们可以选取 $x_0$ 为 $X$ 中的任意一点。于是序列 $\{A^n(x_0)\}$ 将收敛到方程 $A(x)=x$ 的唯一解。事实上，不等式 (10) 表明这种收敛的速度与某个几何级数（geometric progression）$\{C\alpha^n\}$ 一样快。
+我们可以选取 $x_0$ 为 $X$ 中的任意一点。于是序列 $\{A^n(x_0)\}$ 将收敛到方程 $A(x)=x$ 的唯一解。事实上，不等式 (10) 表明这种收敛的速度与某个 geometric progression（几何级数）$\{C\alpha^n\}$ 一样快。
 
 > <span style="color:#7f8c8d;">TBB §13.9, p.585</span>
 
@@ -31,7 +31,7 @@
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 课文说迭代相当迅速地逼近 $0.73908513$，但“迅速”究竟是几步？在没有给数量级之前，这只是一个心理安慰。用第一性原理把它拆开：把误差的演化写成递推，而不是盯着 $x_n$ 本身。设 $x_*$ 是不动点，即 $x_*=\cos x_*$，定义误差 $e_n=x_n-x_*$。由中值定理（mean value theorem），存在 $\xi_n$ 夹在 $x_n$ 与 $x_*$ 之间，使得 $e_{n+1}=\cos x_n-\cos x_*=\cos'(\xi_n)\,e_n=-\sin(\xi_n)\,e_n.$ 这里的关键不是 $\xi_n$ 具体是谁，而是它永远落在 $x_n$ 与 $x_*$ 之间，所以当 $x_n$ 已接近 $x_*$ 时，$\cos'(\xi_n)\approx\cos'(x_*)=-\sin(x_*)\approx-0.674$。于是每走一步，误差的绝对值大约被乘上 $0.674$。这正是压缩映射误差按几何级数衰减的直观版本：下一代的误差是上一代误差的一个固定比例，而不是“碰运气地变小”。它对应定理 13.75 证明中的不等式 (10)： $d(A^n(x_0),x)\le\frac{\alpha^n}{1-\alpha}\,d(x_0,A(x_0)),$ 其中 $\alpha$ 是压缩因子。注意这个公式里的 $\alpha^n$ 才是主角，前面的 $1/(1-\alpha)$ 只是把初始距离 $d(x_0,A(x_0))$ 放大成一个一次性常数，不影响衰减速度的数量级。
 >
-> 这种“每步误差乘一个小于 $1$ 的常数”的收敛，数值分析里叫线性收敛（linear convergence），那个常数 $\alpha$ 叫收敛比（convergence ratio）。命名模板要记住：这里的“线性”不是指误差是 $n$ 的线性函数，而是指误差的指数（对数）随步数线性下降——把 $e_n\approx\alpha^n e_0$ 两边取对数得 $\ln|e_n|\approx n\ln\alpha+\ln|e_0|$，对数误差是步数 $n$ 的一次函数。$\alpha$ 越接近 $0$，$\ln\alpha$ 越负，直线越陡，收敛越快；$\alpha$ 越接近 $1$，$\ln\alpha$ 越接近 $0$，直线越平，收敛越慢；$\alpha=1$ 时直线水平，误差不再下降，就完全不收敛了。这个“对数误差—步数”的图像，比任何公式都更直观，日后见到“线性收敛”四个字，脑中应浮现这条斜率为负的直线。
+> 这种“每步误差乘一个小于 $1$ 的常数”的收敛，数值分析里叫 linear convergence（线性收敛），那个常数 $\alpha$ 叫 convergence ratio（收敛比）。命名模板要记住：这里的“线性”不是指误差是 $n$ 的线性函数，而是指误差的指数（对数）随步数线性下降——把 $e_n\approx\alpha^n e_0$ 两边取对数得 $\ln|e_n|\approx n\ln\alpha+\ln|e_0|$，对数误差是步数 $n$ 的一次函数。$\alpha$ 越接近 $0$，$\ln\alpha$ 越负，直线越陡，收敛越快；$\alpha$ 越接近 $1$，$\ln\alpha$ 越接近 $0$，直线越平，收敛越慢；$\alpha=1$ 时直线水平，误差不再下降，就完全不收敛了。这个“对数误差—步数”的图像，比任何公式都更直观，日后见到“线性收敛”四个字，脑中应浮现这条斜率为负的直线。
 >
 > 再把停机判据也算出来。若初始误差为 $e_0$、目标精度为 $\varepsilon$，令 $e_0\,\alpha^n\approx\varepsilon$，取对数解得 $n\approx\frac{\ln(\varepsilon/e_0)}{\ln\alpha}.$ 注意 $\ln\alpha<0$（因为 $0<\alpha<1$），而 $\varepsilon\lt e_0$ 时 $\ln(\varepsilon/e_0)$ 也为负，所以分子分母同号，$n$ 为正。这个“负负得正”不是细节，它提醒你：精度要求越苛刻，$\varepsilon/e_0$ 越小，分子绝对值越大，步数越多；收敛比越接近 $1$，分母绝对值越小，步数爆炸。代入具体数：从 $x_0=1$ 出发，$e_0\approx 1-0.73908513\approx0.26$，$\alpha=0.674$，$\varepsilon=10^{-7}$，则 $n\approx\frac{\ln(3.85\times10^{-7})}{\ln0.674}\approx\frac{-14.77}{-0.394}\approx37.5.$ 于是“相当迅速”的精确含义是：三十来次按键后落定到六七位有效数字。若目标精度放宽到 $10^{-3}$，$n$ 立刻降到大约 $15$ 步；若要求双精度的 $10^{-16}$，也就一百步上下——这就是几何级数收缩的力量，步数只随精度要求的对数值增长，而不是随精度本身增长。
 
@@ -40,7 +40,7 @@
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 例 13.76 揭示的是解方程与找不动点这两副面孔其实是同一件事。方程 $\cos x=x$ 没有封闭的代数解，任何三角恒等式也不能直接开出解来；第一性原理给出的出路是：与其正面硬解，不如把方程改写成可以反复执行的操作——输入 $x_0$，重复 $x_{n+1}=\cos x_n$，让误差按固定比例挤到真解。改写之所以可行，是因为 $\cos x=x$ 这个方程本身就在说“$x$ 是余弦函数的不动点”；硬解是静态地求一个数，迭代是动态地让一个过程收敛到这个数，两者目标相同，只是工作方式不同。$|(\cos x)'|=|\sin x|<1$ 正是压缩性的来源：在区间 $[1/2,1]$ 上，$\sin x$ 的最大值为 $\sin1\approx0.84<1$，于是任意两点的距离被缩短至少 $0.84$ 倍。更精细地，若只关心不动点 $x_*\approx0.739$ 附近，导数约为 $-\sin x_*\approx-0.674$，实际收敛更快；但 $\alpha=0.84$ 是覆盖整个区间的保守估计，它保证无论起点怎么取，迭代都收敛且不重不散。这里要区分清楚：$0.84$ 是“在整段区间上绝对安全的压缩因子”，$0.674$ 是“在不动点附近的局部收缩率”，前者保证全局收敛，后者给出实际速度。
 >
-> 把这个不动点迭代放进你已有的算法工具箱里对比，会看得更清楚。二分法（bisection）只要求 $f$ 连续且在端点变号：设 $f(x)=\cos x-x$，在 $[0,1]$ 上 $f(0)=1>0$、$f(1)=\cos1-1\approx-0.460<0$，于是中点 $0.5$ 处 $f(0.5)\approx0.378>0$，根必在 $[0.5,1]$，每次砍半。它也是线性收敛，收敛比 $\alpha=\tfrac12$，而且不需要导数信息；但它每步要算一次 $f$ 并判断符号，且只能处理函数穿过零点的方程。不动点迭代要求压缩性（更强的条件），但每步只算一次 $\cos x$，且对方程形式几乎没有要求——把 $x=\cos x$ 两边随便怎么挪都能迭代，只要挪完后的函数是压缩的。至于牛顿法（Newton's method）：解 $\cos x=x$，即 $f(x)=\cos x-x=0$，迭代格式为 $x_{n+1}=x_n-\tfrac{\cos x_n-x_n}{-\sin x_n-1}$。它在好初值下是二次收敛（quadratic convergence），误差按平方级缩小——若第 $n$ 步有 $k$ 位正确数字，下一步大约有 $2k$ 位；但代价是每步要算 $f(x)$ 和 $f'(x)$ 并做一次除法，还要选好初值，否则可能发散或震荡。三种方法的比较正好构成一张“收敛速度 vs 每步成本 vs 适用条件”的权衡表，工程上的经典取舍就是：迭代简单但次数多，与每步昂贵但收敛快。
+> 把这个不动点迭代放进你已有的算法工具箱里对比，会看得更清楚。二分法（bisection）只要求 $f$ 连续且在端点变号：设 $f(x)=\cos x-x$，在 $[0,1]$ 上 $f(0)=1>0$、$f(1)=\cos1-1\approx-0.460<0$，于是中点 $0.5$ 处 $f(0.5)\approx0.378>0$，根必在 $[0.5,1]$，每次砍半。它也是线性收敛，收敛比 $\alpha=\tfrac12$，而且不需要导数信息；但它每步要算一次 $f$ 并判断符号，且只能处理函数穿过零点的方程。不动点迭代要求压缩性（更强的条件），但每步只算一次 $\cos x$，且对方程形式几乎没有要求——把 $x=\cos x$ 两边随便怎么挪都能迭代，只要挪完后的函数是压缩的。至于牛顿法（Newton's method）：解 $\cos x=x$，即 $f(x)=\cos x-x=0$，迭代格式为 $x_{n+1}=x_n-\tfrac{\cos x_n-x_n}{-\sin x_n-1}$。它在好初值下是 quadratic convergence（二次收敛），误差按平方级缩小——若第 $n$ 步有 $k$ 位正确数字，下一步大约有 $2k$ 位；但代价是每步要算 $f(x)$ 和 $f'(x)$ 并做一次除法，还要选好初值，否则可能发散或震荡。三种方法的比较正好构成一张“收敛速度 vs 每步成本 vs 适用条件”的权衡表，工程上的经典取舍就是：迭代简单但次数多，与每步昂贵但收敛快。
 
 ---
 
@@ -52,10 +52,10 @@
 
 > <span style="color:#7f8c8d;">TBB §13.9, p.585</span>
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.77**：设 $X=\mathscr{C}[0,1/2]$，一如既往地配备上确界度量（sup metric）$d(f_1,f_2)=\max_{x\in[0,1/2]}|f_1(x)-f_2(x)|$。
+<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.77**：设 $X=\mathscr{C}[0,1/2]$，一如既往地配备 sup metric（上确界度量）$d(f_1,f_2)=\max_{x\in[0,1/2]}|f_1(x)-f_2(x)|$。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 例 13.77 把本章前半的收敛工具全部串了起来：$X=\mathscr{C}[0,1/2]$ 配上确界度量（sup metric）后是完备空间，因为一致收敛的极限函数仍连续——这正是你在第 9 章学一致收敛时埋下的伏笔：逐点收敛不保证连续性，但按 $\|f-g\|_\infty=\sup_{x\in[0,1/2]}|f(x)-g(x)|$ 收敛则保证极限连续，所以 $\mathscr{C}[0,1/2]$ 在这个度量下没有“收敛到外面去”的洞。$A$ 是压缩映射（压缩因子 $\tfrac12$），于是定理 13.75 一次性给出唯一不动点。这里的关键在于压缩因子 $\tfrac12$ 从哪来：$A(f)(x)=\int_0^x f(t)\,dt$，两点 $f,g$ 的距离按确界度量计算，积分上下限区间长 $1/2$，于是 $\|Af-Ag\|_\infty=\sup_x\left|\int_0^x(f-g)\right|\le\sup_x\int_0^x|f-g|\le\|f-g\|_\infty\cdot\frac12,$ 长度 $1/2$ 自动成为压缩因子。
+> 例 13.77 把本章前半的收敛工具全部串了起来：$X=\mathscr{C}[0,1/2]$ 配上 sup metric（上确界度量）后是完备空间，因为一致收敛的极限函数仍连续——这正是你在第 9 章学一致收敛时埋下的伏笔：逐点收敛不保证连续性，但按 $\|f-g\|_\infty=\sup_{x\in[0,1/2]}|f(x)-g(x)|$ 收敛则保证极限连续，所以 $\mathscr{C}[0,1/2]$ 在这个度量下没有“收敛到外面去”的洞。$A$ 是压缩映射（压缩因子 $\tfrac12$），于是定理 13.75 一次性给出唯一不动点。这里的关键在于压缩因子 $\tfrac12$ 从哪来：$A(f)(x)=\int_0^x f(t)\,dt$，两点 $f,g$ 的距离按确界度量计算，积分上下限区间长 $1/2$，于是 $\|Af-Ag\|_\infty=\sup_x\left|\int_0^x(f-g)\right|\le\sup_x\int_0^x|f-g|\le\|f-g\|_\infty\cdot\frac12,$ 长度 $1/2$ 自动成为压缩因子。
 >
 > 这里的可复用招式值得命名：积分算子求压缩模板。要估计 $\left|\int_{x_0}^{x}g\right|$，就用基本不等式链 $|\int_{x_0}^{x}g|\le\int_{x_0}^{x}|g|\le\sup|g|\cdot(x-x_0),$ 三步各有一句直觉：绝对值移进积分（三角不等式保证每一步都只可能放大不会缩小）、被积函数换成它在区间上的最大值、积分长度变成区间长度。于是积分号自动贡献一个区间长度作为压缩因子：积分是把函数磨平的运算，每积一次，函数的高频起伏就被长度因子压下去一截。这正是可用脚手架里“$\|g\|_\infty$ 乘以长度界”那句直觉的形式化，也是 CSAPP 数值分析、Strang 数值线代里反复出现的范数控制误差思想的雏形：CSAPP 里浮点舍入误差的界就是“相对误差单位 $\epsilon$ 乘以操作次数”，Strang 里 Jacobi 迭代的误差界就是“谱半径的 $n$ 次方乘以初始误差的范数”——三者都是同一个母题：用一个范数（或相对误差单位）把局部误差抓出来，再乘以一个几何因子，得到全局误差上界。区别在于：CSAPP 的舍入误差是机器强加的，$\epsilon$ 是硬件字长决定的常数；Strang 的谱半径是矩阵迭代的收敛比；而这里的压缩因子来自积分区间长度，是问题本身的几何尺寸。
 
@@ -76,7 +76,7 @@ d(g_1,g_2)&=\max_{x\in[0,1/2]}\,|g_1(x)-g_2(x)|
 &\le \tfrac12\,d(f_1,f_2).
 \end{aligned}
 ```
-因此 $A$ 是一个压缩映射（contraction map）。
+因此 $A$ 是一个 contraction map（压缩映射）。
 
 由定理 13.75 我们可得出：存在唯一的函数 $f\in\mathscr{C}[0,1/2]$ 满足 $A(f)=f$，亦即满足对所有 $x\in[0,1/2]$ 都有 $f(x)=\int_0^x f(t)\,dt$。
 
@@ -91,7 +91,7 @@ d(g_1,g_2)&=\max_{x\in[0,1/2]}\,|g_1(x)-g_2(x)|
 <!-- page 603: 书页 587, §13.9 Contraction Maps（压缩映射）, Problems -->
 > <span style="color:#7f8c8d;"> p 587 ｜ §13.9 Contraction Maps（压缩映射）, Problems</span>
 
-> <span style="color:#7f8c8d">书页 587 · §13.9 压缩映射（Contraction Maps）· 习题区</span>
+> <span style="color:#7f8c8d">书页 587 · §13.9 Contraction Maps（压缩映射）· 习题区</span>
 
 ### p587 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.9 习题区（Exercises 13.9.5–13.9.12）</span>
 
@@ -100,7 +100,7 @@ d(g_1,g_2)&=\max_{x\in[0,1/2]}\,|g_1(x)-g_2(x)|
 <!-- page 604: 书页 588, §13.9 Contraction Maps（压缩映射） -->
 > <span style="color:#7f8c8d;"> p 588 ｜ §13.9 Contraction Maps（压缩映射）</span>
 
-> <span style="color:#7f8c8d">书页 588 · 第 13 章 度量空间（Metric Spaces）</span>
+> <span style="color:#7f8c8d">书页 588 · 第 13 章 Metric Spaces（度量空间）</span>
 
 本页起始的第 13.9.13 为 §13.9 习题区之尾，按约定跳过。
 
@@ -113,25 +113,25 @@ d(g_1,g_2)&=\max_{x\in[0,1/2]}\,|g_1(x)-g_2(x)|
 
 > <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
 
-分析中的大量问题（a variety of problems in analysis）都涉及对某种方程（equations）的求解。这些方程可以是关于数的，也可以是关于数的 $n$ 元组（$n$-tuples）的，或是关于序列（sequences）、函数（functions）以及各种其他数学对象（mathematical objects）的。通常，这类问题都可以表述成如下形式：我们观察到，某个算子（operator）在求解这一问题的过程中自然而然地出现，并且该问题的一个解恰好可以表示为这个算子的一个不动点（fixed point）。
+分析中的大量问题（a variety of problems in analysis）都涉及对某种方程的求解。这些方程可以是关于数的，也可以是关于数的 $n$ 元组（$n$-tuples）的，或是关于序列、函数以及各种其他数学对象的。通常，这类问题都可以表述成如下形式：我们观察到，某个 operator（算子）在求解这一问题的过程中自然而然地出现，并且该问题的一个解恰好可以表示为这个算子的一个 fixed point（不动点）。
 
-让我们来看几个例子。在下一节之前，我们暂且不处理它们的解；现在，我们只是把每个问题重新解释为一个不动点问题（fixed point problem）。我们从一个平凡的例子（trivial example）开始，仅以之说明这一方法（approach）。
+让我们来看几个例子。在下一节之前，我们暂且不处理它们的解；现在，我们只是把每个问题重新解释为一个 fixed point problem（不动点问题）。我们从一个平凡的例子（trivial example）开始，仅以之说明这一方法。
 
 > <span style="color:#7f8c8d;">TBB §13.10, p.588</span>
 
 <span style="color:#2471a3;font-weight:bold;">[example]</span>
 
-**例 13.78：（一个简单的线性方程 A Simple Linear Equation）** 考虑简单线性方程（simple linear equation）
+**例 13.78：（一个简单的线性方程 A Simple Linear Equation）** 考虑 simple linear equation（简单线性方程）
 ```math
 ax = b, \quad (a \neq 0). \tag{12}
 ```
-我们可以把该方程改写为 $x = (1 - a)x + b$。现在考虑算子 $A(x) = (1 - a)x + b$。于是，(12) 的一个解（solution to (12)）恰好就是算子 $A$ 的一个不动点（fixed point）。
+我们可以把该方程改写为 $x = (1 - a)x + b$。现在考虑算子 $A(x) = (1 - a)x + b$。于是，(12) 的一个解（solution to (12)）恰好就是算子 $A$ 的一个 fixed point（不动点）。
 
 > <span style="color:#7f8c8d;">TBB §13.10, p.588</span>
 
 <span style="color:#2471a3;font-weight:bold;">[example]</span>
 
-**例 13.79：（线性方程组 Systems of Linear Equations）** 考虑如下线性方程组（system of linear equations）
+**例 13.79：（线性方程组 Systems of Linear Equations）** 考虑如下 system of linear equations（线性方程组）
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 例 13.79 里把 $Ax=b$ 改写成 $x=(I-A)x+b$ 并令 $A:\mathbb{R}^n\to\mathbb{R}^n$，这个变形你在线代 Strang 里应该一见如故——它就是解线性方程组的 iterative method（迭代法）的出发点。机制是：把"一次解出"改成"反复修正"。设不动点为 $x^*$，则 $x^*=(I-A)x^*+b$ 展开后正是 $Ax^*=b$，所以不动点与解一一对应。教科书只在 $\mathbb{R}^n$ 上做重写，但数值线代（你 CSAPP 和 Strang 都沾过边）会当场把它变成可执行的算法：选初值 $x^{(0)}$，反复迭代 $x^{(k+1)}=(I-A)x^{(k)}+b$。这一格式最朴素的形式可视为 Jacobi iteration（Jacobi 迭代）型方法；严格说，若先把系数矩阵按对角元归一，$I-A$ 对应的正是 Jacobi 的迭代矩阵，而其变体 Gauss–Seidel iteration（Gauss–Seidel 迭代）则把刚算出的新分量立即投入使用，而不是等一整轮结束，通常省存储且常加速收敛。一个具体数值例子：取方程组 $x_1-0.2x_2=2$，$-0.1x_1+x_2=3$，即迭代 $x_1^{(k+1)}=2+0.2x_2^{(k)}$，$x_2^{(k+1)}=3+0.1x_1^{(k)}$。从 $(0,0)$ 出发得到 $(2,3)$、$(2.6,3.2)$、$(2.64,3.26)$，逐步逼近真解 $(132/49,\,160/49)\approx(2.653,\,3.265)$，误差肉眼可见地收缩。
@@ -156,16 +156,16 @@ x_2 &= c_{21} x_1 + c_{22} x_2 + \cdots + c_{2n} x_n + b_2 \\
 x_n &= c_{n1} x_1 + c_{n2} x_2 + \cdots + c_{nn} x_n + b_n
 \end{aligned} \tag{14}
 ```
-其中（where），当 $j \neq i$ 时 $c_{ij} = -a_{ij}$，且 $c_{ii} = 1 - a_{ii}$。于是，我们可以通过求解等价的方程组 (14)，来得到方程组 (13) 的解（solutions）。
+其中（where），当 $j \neq i$ 时 $c_{ij} = -a_{ij}$，且 $c_{ii} = 1 - a_{ii}$。于是，我们可以通过求解等价的方程组 (14)，来得到方程组 (13) 的解。
 
 <!-- page 605: 书页 589, §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I）） -->
-> <span style="color:#7f8c8d;"> p 589 ｜ §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I））</span>
+> <span style="color:#7f8c8d;"> p 589 ｜ §13.10 Applications of Contraction Maps (I)（压缩映射的应用）</span>
 
 ## p589 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.10 压缩映射的应用（I）（Applications of Contraction Maps (I)）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> 本节标题为 Contraction Maps 的应用（一），即 Applications of Contraction Maps (I)，开启第 13 章后半关于压缩映射不动点的若干经典应用。
 
-<span style="color:#2471a3;font-weight:bold;">[note]</span> 开篇承接上一节例 13.79（有限线性方程组）的收尾叙述。此时我们已经可以很方便地借助算子的不动点（fixed point）来审视该问题：对于 $x = (x_1, \ldots, x_n) \in \mathbb{R}^n$，令 $y = A(x)$，其中 $y = (y_1, \ldots, y_n)$ 且
+<span style="color:#2471a3;font-weight:bold;">[note]</span> 开篇承接上一节例 13.79（有限线性方程组）的收尾叙述。此时我们已经可以很方便地借助算子的 fixed point（不动点）来审视该问题：对于 $x = (x_1, \ldots, x_n) \in \mathbb{R}^n$，令 $y = A(x)$，其中 $y = (y_1, \ldots, y_n)$ 且
 
 ```math
 y_i = \sum_{j=1}^{n} c_{ij} x_j + b_i .
@@ -177,7 +177,7 @@ y_i = \sum_{j=1}^{n} c_{ij} x_j + b_i .
 
 > <span style="color:#7f8c8d;">TBB §13.10, p.589</span>
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.80（无穷线性方程组, Infinite Systems of Linear Equations）**：上述这些想法可以进一步应用于无穷（infinite）线性方程组。
+<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.80（无穷线性方程组, Infinite Systems of Linear Equations）**：上述这些想法可以进一步应用于无穷线性方程组。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 例 13.80 的关键教训是选择正确的完备空间。从 $\mathbb{R}^n$ 跳到无穷序列后，所有 $x_i$ 之和收敛之类要求让算子的定义域与值域不再自动封闭，于是教科书列出一串候选国王：$\ell^1,\ \ell^2,\ \ell^\infty$（参见例 13.7–13.9）。机制在于：有限维线性空间里线性算子是自动连续的，闭性几乎免费；但到了无穷维序列空间，逐坐标给出的公式完全可能把有界序列映成无界序列，或把平方可和序列映成非平方可和序列，所以"映进自身"必须先验证。三个候选空间分别装备范数 $\|x\|_1=\sum_i|x_i|$、$\|x\|_2=\bigl(\sum_i|x_i|^2\bigr)^{1/2}$、$\|x\|_\infty=\sup_i|x_i|$，它们都完备：Cauchy 列收敛且极限仍留在同一空间。$A$ 是否为压缩、以及解落在哪个空间，完全取决于你的选择——这正是 §13.11.2 里"抉择是决定性的"一句的含义：定理 13.84 承诺的解在 $\ell^\infty$ 里，它不保证解也落在 $\ell^1$ 或 $\ell^2$ 里；换个空间，同一个算子可能连自映都做不到。
@@ -188,7 +188,7 @@ y_i = \sum_{j=1}^{n} c_{ij} x_j + b_i .
 
 ---
 
-> <span style="color:#7f8c8d;font-weight:bold;">[footnote]</span> 在十九世纪末期，多位作者曾考虑过这类方程组，它们出现在例如代数方程与天体力学（celestial mechanics）的研究之中。
+> <span style="color:#7f8c8d;font-weight:bold;">[footnote]</span> 在十九世纪末期，多位作者曾考虑过这类方程组，它们出现在例如代数方程与 celestial mechanics（天体力学）的研究之中。
 
 > <span style="color:#7f8c8d;font-weight:bold;">[footnote]</span> 有趣的是，第一个遇到无穷线性方程组的人是 Joseph Fourier（傅里叶，1768–1830），见其 1822 年的经典研究。他的方法简单却缺乏严格论证；此后这个主题沉寂了整整半个世纪。
 
@@ -201,7 +201,7 @@ x_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i \qquad (i = 1, 2, 3, \ldots).
 
 我们寻求满足 (15) 的一个序列 $x = \{x_i\}$。类似例 13.79，我们可以考虑由 $y = A(x)$ 定义的算子 $A$，其中 $x = \{x_i\}$、$y = \{y_i\}$ 且 $y_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i$。与前面一样，(15) 的一个解可看作算子 $A$ 的不动点，但此处我们必须更加小心。
 
-在例 13.79 中，算子的定义域与值域显然都是 $\mathbb{R}^n$；而这里我们有若干可能考虑的序列空间（sequence spaces），例如 $\ell^1$、$\ell^2$、$\ell^\infty$（这些空间在例 13.7–13.9 中已有描述）。我们在下一节继续讨论这个例子。
+在例 13.79 中，算子的定义域与值域显然都是 $\mathbb{R}^n$；而这里我们有若干可能考虑的 sequence spaces（序列空间），例如 $\ell^1$、$\ell^2$、$\ell^\infty$（这些空间在例 13.7–13.9 中已有描述）。我们在下一节继续讨论这个例子。
 
 > <span style="color:#7f8c8d;">TBB §13.10, p.589</span>
 
@@ -216,7 +216,7 @@ x_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i \qquad (i = 1, 2, 3, \ldots).
 
 ---
 
-我们的下一个例子涉及一个积分方程（integral equation），它与它的若干近亲在处理这类问题时扮演重要角色。考虑方程
+我们的下一个例子涉及一个 integral equation（积分方程），它与它的若干近亲在处理这类问题时扮演重要角色。考虑方程
 
 ```math
 f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
@@ -242,18 +242,18 @@ f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
 >
 > 为什么非绕到积分形式不可？第一性原理的回答是：积分是平滑运算，微分是破坏运算。微分定义为差商的极限，先把两个相近点的函数值相减、再除以趋于零的 $h$，等于把函数的微小粗糙放大；连续函数可以处处不可导，说明求导对正则性要求极高。积分则相反，它本质上是 Riemann sum（黎曼和）取极限，是对函数值做平均：只要 $|f(t)|\le M$，就有 $|\int f|\le M\cdot(\text{区间长度})$，剧烈震荡在平均之后被抹平，积分把 $f$ 变成至少同样光滑、通常更光滑的对象。对 $f(x,y)=x^2\sin(xy)+ye^{xy}$ 这种右端，你没法用初等技巧把 $y$ 从导数里解出来，但“对两边积分”这步恒等式永远合法——这把难题从“求导反演”挪到了“压缩不动点”。
 >
-> 积分形式的另一个隐蔽好处是：它把初值 $y_0$ 直接焊进公式。候选解 $\varphi(x)=y_0+\int_{x_0}^{x}\cdots$ 无论怎么迭代，代入 $x=x_0$ 时积分都为零，所以候选解必然穿过点 $(x_0,y_0)$，初值条件从“额外约束”变成“自动满足”。用最简单的例子看全貌：$y'=y,\ y(0)=1$ 改写为 $\varphi(x)=1+\int_0^x\varphi(t)\,dt$。从 $\varphi_0=1$ 出发做逐次逼近（Picard iteration，皮卡迭代）：$\varphi_1=1+x$，$\varphi_2=1+x+x^2/2$，$\varphi_3=1+x+x^2/2+x^3/6$，每一步都过 $(0,1)$，序列的极限是 $e^x$。你看到的不只是逼近生效，而是每步多出的 $x^n/n!$ 正是把初值焊住后自然长出来的泰勒系数。这里也有 6.042J 归纳法的影子：$\varphi_{n+1}=A\varphi_n$ 是一条递归定义（recursive definition），归纳只保证每一步迭代结果都有定义且连续，而“极限存在且满足方程”要靠压缩映射的解析论证补上，这正是离散归纳与连续极限的分工。
+> 积分形式的另一个隐蔽好处是：它把初值 $y_0$ 直接焊进公式。候选解 $\varphi(x)=y_0+\int_{x_0}^{x}\cdots$ 无论怎么迭代，代入 $x=x_0$ 时积分都为零，所以候选解必然穿过点 $(x_0,y_0)$，初值条件从“额外约束”变成“自动满足”。用最简单的例子看全貌：$y'=y,\ y(0)=1$ 改写为 $\varphi(x)=1+\int_0^x\varphi(t)\,dt$。从 $\varphi_0=1$ 出发做逐次逼近（Picard iteration，皮卡迭代）：$\varphi_1=1+x$，$\varphi_2=1+x+x^2/2$，$\varphi_3=1+x+x^2/2+x^3/6$，每一步都过 $(0,1)$，序列的极限是 $e^x$。你看到的不只是逼近生效，而是每步多出的 $x^n/n!$ 正是把初值焊住后自然长出来的泰勒系数。这里也有 6.042J 归纳法的影子：$\varphi_{n+1}=A\varphi_n$ 是一条 recursive definition（递归定义），归纳只保证每一步迭代结果都有定义且连续，而“极限存在且满足方程”要靠压缩映射的解析论证补上，这正是离散归纳与连续极限的分工。
 
 ---
 
-我们希望求出微分方程的一个局部解（local solution）：
+我们希望求出微分方程的一个 local solution（局部解）：
 
 ```math
 \frac{dy}{dx} = f(x, y), \qquad y(x_0) = y_0 .
 ```
 
 <!-- page 606: 书页 590, §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I）） -->
-> <span style="color:#7f8c8d;"> p 590 ｜ §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I））</span>
+> <span style="color:#7f8c8d;"> p 590 ｜ §13.10 Applications of Contraction Maps (I)（压缩映射的应用）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.82（续）**：作为一个具体且熟悉的例子，我们可以要求出如下方程的解
 
@@ -263,7 +263,7 @@ f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
 
 它"穿过"点 $(0, 0)$。
 
-我们能确定这样的解一定存在吗？自然需要对 $f$ 施加某些条件。眼下我们仅看看如何把问题转化为算子（operator）的语言。
+我们能确定这样的解一定存在吗？自然需要对 $f$ 施加某些条件。眼下我们仅看看如何把问题转化为 operator（算子）的语言。
 
 我们首先把问题改写成积分方程的形式。我们在某个包含 $x_0$ 的开区间上寻求一个函数 $\varphi$，使得
 
@@ -297,15 +297,15 @@ f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
 
 > <span style="color:#7f8c8d">*（本节为拓展小节，可省略。）*</span>
 
-在本节中我们回看 §13.10 中的每一个例子，求出使相应算子成为压缩映射（contraction maps）的条件。
+在本节中我们回看 §13.10 中的每一个例子，求出使相应算子成为 contraction maps（压缩映射）的条件。
 
-在 §13.10 中我们看到，各种方程或方程组（systems of equations）的解都对应于与该方程相关联的算子的不动点（fixed points）。
+在 §13.10 中我们看到，各种方程或方程组的解都对应于与该方程相关联的算子的 fixed points（不动点）。
 
-§13.9 的不动点定理（fixed point theorem）有时可以用来保证解的存在性，事实上是唯一解（unique one）。
+§13.9 的 fixed point theorem（不动点定理）有时可以用来保证解的存在性，事实上是唯一解。
 
 当这些条件成立时，解将是唯一的。
 
-并且我们可以用逐次逼近法（method of successive approximations）求得这些解。
+并且我们可以用 method of successive approximations（逐次逼近法）求得这些解。
 
 注意在每一种情形下，我们都必须得到一个完整的度量空间，使得算子在该空间上是压缩映射。
 
@@ -338,31 +338,31 @@ d(A(x), A(y)) = |A(x) − A(y)| = |(1 − a)(x − y)|
 
 这里的要点在于：压缩映射原理（contraction mapping principle）的应用，仅在受限条件 $|1 − a| < 1$ 下才是可行的。$\square$
 
-我们给出这个例子，部分地是作为一个热身（warm-up），部分地是为了强调：Theorem 13.75 给出的是唯一不动点的充分条件（sufficient condition），而非必要条件（necessary condition）。
+我们给出这个例子，部分地是作为一个热身，部分地是为了强调：Theorem 13.75 给出的是唯一不动点的 sufficient condition（充分条件），而非 necessary condition（必要条件）。
 
-下面我们继续讨论几个在历史上很重要、可以应用 Banach 不动点定理（Banach fixed-point theorem）的例子。
+下面我们继续讨论几个在历史上很重要、可以应用 Banach fixed-point theorem（Banach 不动点定理）的例子。
 
 还有众多其他有趣的应用。
 
-你可以找到一个涉及平面紧致子集空间 $K$（配上 Hausdorff 度量（Hausdorff metric））的应用$^3$。
+你可以找到一个涉及平面紧致子集空间 $K$（配上 Hausdorff metric（Hausdorff 度量））的应用$^3$。
 
 它与"分形图像压缩"（fractal image compression）技术有关，该技术可用于在计算机中编码和存储图形图像。
 
-另一个应用，见习题 13.11.3，它给出隐函数定理（implicit function theorem）的一个证明。
+另一个应用，见习题 13.11.3，它给出 implicit function theorem（隐函数定理）的一个证明。
 
 <hr style="border:none;border-top:1px dashed #7f8c8d;"/>
 
 <!-- page 607: 书页 591, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
-> <span style="color:#7f8c8d;"> p 591 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
+> <span style="color:#7f8c8d;"> p 591 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用）</span>
 
 <span style="color:#1e8449;font-weight:bold;">[note]</span> 注（脚注 3）：关于"拼贴定理"（collage theorem）的材料，见 Bruckner、Bruckner 及 Thomson 所著引书第 432 页。
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.11.1 方程组（Systems of Equations）（重访例 13.79）**</span>
+<span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.11.1 Systems of Equations（方程组）（重访例 13.79）**</span>
 
 > <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
 
 <!-- page 608: 书页 592, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
-> <span style="color:#7f8c8d;"> p 592 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
+> <span style="color:#7f8c8d;"> p 592 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用）</span>
 
 在例 13.79 中我们看到，方程组
 ```math
@@ -415,9 +415,9 @@ d(A(x), A(x^{*})) = d(y, y^{*}) = \max_{i} |y_i − y^{*}_i|
 
 注意，只要存在这样的 $\alpha$，使得对一切 $i = 1, \ldots, n$ 都有 $\sum_{j} |c_{ij}| \leq \alpha < 1$，Theorem 13.75 就保证度量空间 $(\mathbb{R}^n, d_\infty)$ 中有一个唯一解。
 
-习题 13.11.1 提供了一个不同的条件，其中用到的是列和（column sums）而非行和（row sums）。
+习题 13.11.1 提供了一个不同的条件，其中用到的是 column sums（列和）而非 row sums（行和）。
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.11.2 无限方程组（Infinite Systems）（重访例 13.80）**</span>
+<span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.11.2 Infinite Systems（无限方程组）（重访例 13.80）**</span>
 
 > <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
 
@@ -427,7 +427,7 @@ x_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i \qquad (i = 1, 2, 3, \ldots). \qquad\
 ```
 
 <!-- page 609: 书页 593, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
-> <span style="color:#7f8c8d;"> p 593 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
+> <span style="color:#7f8c8d;"> p 593 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> 本节系统（18）引出算子 $y = A(x)$，其中 $x = \{x_i\}$、$y = \{y_i\}$，且
 
@@ -436,9 +436,9 @@ y_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i .
 \tag{19}
 ```
 
-<span style="color:#2471a3;font-weight:bold;">[note]</span> 若我们希望找出 $A$ 成为压缩映射（contraction map）的条件，与前文一样，必须指明我们考虑的是哪一个度量空间（metric space），而这里的抉择是决定性的。
+<span style="color:#2471a3;font-weight:bold;">[note]</span> 若我们希望找出 $A$ 成为 contraction map（压缩映射）的条件，与前文一样，必须指明我们考虑的是哪一个 metric space（度量空间），而这里的抉择是决定性的。
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> 例如，假设我们选择有界序列空间（space of bounded sequences），即 $m$ 或 $\ell^\infty$，并配上度量
+<span style="color:#2471a3;font-weight:bold;">[example]</span> 例如，假设我们选择 space of bounded sequences（有界序列空间），即 $m$ 或 $\ell^\infty$，并配上度量
 
 ```math
 d_\infty(x, y) = \sup_i (|x_i - y_i|) .
@@ -517,7 +517,7 @@ x_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i , \qquad i = 1, 2, 3, \dots
 > <span style="color:#7f8c8d">（转下页续）</span>
 
 <!-- page 610: 书页 594, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
-> <span style="color:#7f8c8d;"> p 594 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
+> <span style="color:#7f8c8d;"> p 594 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用）</span>
 
 满足以下两个条件：
 
@@ -529,7 +529,7 @@ x_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i , \qquad i = 1, 2, 3, \dots
 2. \; \sum_{j=1}^{\infty} |c_{ij}| \leq \alpha < 1 \quad (i = 1, 2, \dots),
 ```
 
-则该系统在 $\ell^\infty$ 中有唯一解（unique solution）。
+则该系统在 $\ell^\infty$ 中有 unique solution（唯一解）。
 
 <span style="color:#1e8449;font-weight:bold;">[note]</span> 定理 13.84 的结论保证该系统在空间 $\ell^\infty$ 中具有唯一解。例如考虑系统
 
@@ -539,11 +539,11 @@ x_1 = \tfrac{1}{2} x_2, \quad x_2 = \tfrac{1}{2} x_3, \quad x_3 = \tfrac{1}{2} x
 
 对任意 $c \in \mathbb{R}$，序列 $\{c, 2c, 4c, \dots\}$ 都是该系统的解。但这并不与定理 13.84 相矛盾，因为这样一个序列落在 $\ell^\infty$ 中当且仅当 $c = 0$。
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> 13.11.3 积分方程（Integral Equations）（重访 Example 13.81）
+<span style="color:#2471a3;font-weight:bold;">[section]</span> 13.11.3 Integral Equations（积分方程）（重访 Example 13.81）
 
 > <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
 
-这里我们寻求下述积分方程（integral equation）的解
+这里我们寻求下述 integral equation（积分方程）的解
 
 ```math
 f(x) = \lambda \int_a^b K(x, y) f(y)\, dy + \varphi(x)
@@ -580,10 +580,10 @@ d(g_1, g_2) = \max_{a \leq x \leq b} |g_1(x) - g_2(x)|
 
 由此推出，只要 $|\lambda| < \dfrac{1}{M(b-a)}$，$A$ 就是压缩映射。
 
-<span style="color:#2471a3;font-weight:bold;">[note]</span> 因此，只要 $|\lambda|$ 不过大，就可以用逐次逼近法（method of successive approximations）获得（23）的唯一解。$\square$
+<span style="color:#2471a3;font-weight:bold;">[note]</span> 因此，只要 $|\lambda|$ 不过大，就可以用 method of successive approximations（逐次逼近法）获得（23）的唯一解。$\square$
 
 <!-- page 611: 书页 595, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
-> <span style="color:#7f8c8d;"> p 595 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
+> <span style="color:#7f8c8d;"> p 595 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用）</span>
 
 ## p595 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.11.4 Picard 定理（Picard's Theorem）</span>
 
@@ -591,12 +591,12 @@ d(g_1, g_2) = \max_{a \leq x \leq b} |g_1(x) - g_2(x)|
 
 > <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> 我们的目标在于证明经典的 Picard 定理（Picard's Theorem）——它正是把压缩映射（contraction mapping）应用于微分方程（differential equation）问题的一个实例。为此我们首先需要一个定义。
+<span style="color:#2471a3;font-weight:bold;">[section]</span> 我们的目标在于证明经典的 Picard's Theorem（Picard 定理）——它正是把 contraction mapping（压缩映射）应用于 differential equation（微分方程）问题的一个实例。为此我们首先需要一个定义。
 
-你会记得函数 $f : \mathbb{R} \to \mathbb{R}$ 满足某种 Lipschitz 条件（Lipschitz condition）是什么意思。我们现在把这个含义加以推广，让它适用于两个变量的实值函数。
+你会记得函数 $f : \mathbb{R} \to \mathbb{R}$ 满足某种 Lipschitz condition（Lipschitz 条件）是什么意思。我们现在把这个含义加以推广，让它适用于两个变量的实值函数。
 
 > <span style="color:#7f8c8d;">TBB §13.11, p.595</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义 13.85**：设 $D$ 是 $\mathbb{R}^2$ 中的开集（open set），并设 $f : D \to \mathbb{R}$。我们称 $f$ 在 $D$ 上关于 $y$ 满足 Lipschitz 条件、具有 Lipschitz 常数（Lipschitz constant）$M$，是指每当 $(x, y_1)$ 与 $(x, y_2)$ 都在 $D$ 中时，有
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义 13.85**：设 $D$ 是 $\mathbb{R}^2$ 中的 open set（开集），并设 $f : D \to \mathbb{R}$。我们称 $f$ 在 $D$ 上关于 $y$ 满足 Lipschitz 条件、具有 Lipschitz constant（Lipschitz 常数）$M$，是指每当 $(x, y_1)$ 与 $(x, y_2)$ 都在 $D$ 中时，有
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 定义 13.85 把第 12 章你已熟悉的一元 Lipschitz condition（Lipschitz 条件）沿第二变量搬进二元函数：对每个固定的 $x$，把 $f(x,\cdot)$ 看成只关于 $y$ 的一元函数，要求存在与 $x$ 无关的常数 $M$，使对一切 $y_1,y_2$ 都有 $|f(x,y_2)-f(x,y_1)|\le M|y_2-y_1|$。第一性原理：它只追问一件事——输出增量能否被输入增量线性控制，即沿 $y$ 方向所有割线斜率被同一个 $M$ 压住。具体例子：$f(x,y)=y\cos(x^2)$。固定 $x$ 时 $|f(x,y_2)-f(x,y_1)|=|\cos(x^2)|\,|y_2-y_1|\le|y_2-y_1|$，取 $M=1$ 即可；与此同时 $\partial f/\partial x=-2xy\sin(x^2)$ 随 $|x|$ 增长而无界。这个函数在 $x$ 方向抖得再凶，也不影响它满足定义 13.85——这就是“单方向条件”的直觉。
@@ -622,13 +622,13 @@ d(g_1, g_2) = \max_{a \leq x \leq b} |g_1(x) - g_2(x)|
 
 在区间 $[x_0 - \delta, \; x_0 + \delta]$ 上有唯一的解 $y = \varphi(x)$，且满足 $\varphi(x_0) = y_0$。
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> **证明**：如同在 Example 13.82 中指出的那样，我们把问题用积分方程（integral equation）的形式来表述：
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> **证明**：如同在 Example 13.82 中指出的那样，我们把问题用 integral equation（积分方程）的形式来表述：
 
 ```math
 \varphi(x) = y_0 + \int_{x_0}^{x} f(t, \varphi(t))\, dt , \qquad (26)
 ```
 
-该方程应当在区间 $[x_0 - \delta, \; x_0 + \delta]$ 上成立。由于 $D$ 是开集，故存在一个以 $(x_0, y_0)$ 为中心的闭球（closed sphere）$S$，它完全含于开集 $D$ 内部。由于 $f$ 在 $D$ 上连续，可令 $K$ 为 $| f(x, y) |$ 在球 $S$ 中诸点 $(x, y)$ 上取到的最大值。
+该方程应当在区间 $[x_0 - \delta, \; x_0 + \delta]$ 上成立。由于 $D$ 是开集，故存在一个以 $(x_0, y_0)$ 为中心的 closed sphere（闭球）$S$，它完全含于开集 $D$ 内部。由于 $f$ 在 $D$ 上连续，可令 $K$ 为 $| f(x, y) |$ 在球 $S$ 中诸点 $(x, y)$ 上取到的最大值。
 
 现在利用 Lipschitz 常数 $M$〔定义如不等式 (24)〕。选取 $\delta > 0$，使得 $\delta < 1/M$，并使满足
 
@@ -642,10 +642,10 @@ d(g_1, g_2) = \max_{a \leq x \leq b} |g_1(x) - g_2(x)|
 N = [x_0 - \delta, \; x_0 + \delta] \times [y_0 - K\delta, \; y_0 + K\delta]
 ```
 
-它完全位于开集 $D$ 内部（Fig. 13.6）。
+它完全位于开集 $D$ 内部（图 13.6）。
 
 <!-- page 612: 书页 596, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
-> <span style="color:#7f8c8d;"> p 596 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
+> <span style="color:#7f8c8d;"> p 596 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[figure]</span> **图 13.6**：Picard 定理证明中 $\delta$ 的选取。图中矩形 $N \subset D$，且在 $N$ 上有 $| f | \leq K$，横轴自 $x_0 - \delta$ 经 $x_0$ 至 $x_0 + \delta$，纵轴自 $y_0 - K\delta$ 经 $y_0$ 至 $y_0 + K\delta$。
 
@@ -667,7 +667,7 @@ N = [x_0 - \delta, \; x_0 + \delta] \times [y_0 - K\delta, \; y_0 + K\delta]
 
 的那些成员构成。
 
-那么 $C_1$ 是空间 $C[x_0 - \delta, x_0 + \delta]$ 的一个闭子空间（closed subspace），因而由定理 13.64 知它是完备的（complete）。我们要证明前面定义的算子 $A$ 把 $C_1$ 映入自身。设 $x \in [x_0 - \delta, x_0 + \delta]$，并设 $\varphi \in C_1$。于是
+那么 $C_1$ 是空间 $C[x_0 - \delta, x_0 + \delta]$ 的一个 closed subspace（闭子空间），因而由定理 13.64 知它是 complete（完备的）。我们要证明前面定义的算子 $A$ 把 $C_1$ 映入自身。设 $x \in [x_0 - \delta, x_0 + \delta]$，并设 $\varphi \in C_1$。于是
 
 ```math
 | \psi(x) - y_0 |
@@ -692,7 +692,7 @@ N = [x_0 - \delta, \; x_0 + \delta] \times [y_0 - K\delta, \; y_0 + K\delta]
 d(\psi_1, \psi_2) \leq M\delta \, d(\varphi_1, \varphi_2).
 ```
 
-因 $M\delta < 1$，故 $A$ 是压缩映射，于是方程 $\varphi = A(\varphi)$ 在 $C_1$ 中有唯一解。换言之，方程 (26) 及其等价的方程 (25) 都具有唯一的局部解（local solution）。$\square$
+因 $M\delta < 1$，故 $A$ 是压缩映射，于是方程 $\varphi = A(\varphi)$ 在 $C_1$ 中有唯一解。换言之，方程 (26) 及其等价的方程 (25) 都具有唯一的 local solution（局部解）。$\square$
 
 ---
 
@@ -723,7 +723,7 @@ d(\psi_1, \psi_2) \leq M\delta \, d(\varphi_1, \varphi_2).
 >
 > 举一个具体数值例子把三个数对上：$y'=y,\ y(0)=1$，取 $D=\mathbb{R}^2$。若选 $\delta=1/2$，要保证 $C_1$ 里函数值落在 $[0,2]$（因为 $\|\varphi-1\|_\infty\le K\delta=1$），取 $K=2$ 时在该矩形上 $|f|=|y|\le 2$；Lipschitz 常数 $M=1$，于是 $M\delta=1/2<1$，压缩系数就是 $1/2$。注意 $1/2$ 只是最坏情形的误差收缩因子，真实迭代 $\varphi_n$ 的误差衰减得快得多，因为 $e^x$ 的泰勒余项是阶乘级小量。
 >
-> 最值得反复咀嚼的是那个小包围（small enclosure）——$C_1$ 的选取。$f$ 只在开集 $D$ 上有定义，$|f|\le K$ 与 Lipschitz 常数 $M$ 都只在闭矩形内成立，因此你只能证明局部唯一解；必须用 $\delta$ 把邻域压进 $D$，并让 $C_1$ 成为 $A$ 的 invariant set（不变集，即 $A(C_1)\subseteq C_1$，任何在圈内的对象被映射后仍在圈内），迭代才永远不越界。这正是 $y'=f(x,y)$ 一般只有局部解、而 $\cos x=x$ 全局唯一的对比来源：$\cos$ 把整个 $\mathbb{R}$ 压进 $[-1,1]$，且在 $[-1,1]$ 上 $|(\cos)'|=|\sin|\le\sin 1<1$，全局压缩所以全局唯一；微分方程的 $f$ 则未必在一个全局矩形上有界且 Lipschitz。
+> 最值得反复咀嚼的是那个小包围——$C_1$ 的选取。$f$ 只在开集 $D$ 上有定义，$|f|\le K$ 与 Lipschitz 常数 $M$ 都只在闭矩形内成立，因此你只能证明局部唯一解；必须用 $\delta$ 把邻域压进 $D$，并让 $C_1$ 成为 $A$ 的 invariant set（不变集，即 $A(C_1)\subseteq C_1$，任何在圈内的对象被映射后仍在圈内），迭代才永远不越界。这正是 $y'=f(x,y)$ 一般只有局部解、而 $\cos x=x$ 全局唯一的对比来源：$\cos$ 把整个 $\mathbb{R}$ 压进 $[-1,1]$，且在 $[-1,1]$ 上 $|(\cos)'|=|\sin|\le\sin 1<1$，全局压缩所以全局唯一；微分方程的 $f$ 则未必在一个全局矩形上有界且 Lipschitz。
 >
 > 这套三步模板与 CLRS 的 loop invariant（循环不变量）证明法同构：初始化是 $\varphi_0\in C_1$；保持是 $A(C_1)\subseteq C_1$，保证每轮迭代仍留在包围圈内；终止由压缩映射定理给出。区别在于，CLRS 的不变量通常是离散状态上的布尔性质，而这里的不变量是度量空间里的一个闭球。模板可命名为"δ-包围压缩"：先等价改写、再圈出不变闭球、最后验压缩系数。
 
@@ -739,7 +739,7 @@ d(\psi_1, \psi_2) \leq M\delta \, d(\varphi_1, \varphi_2).
 > <span style="color:#7f8c8d">*（书页 597 — 页首为该节末尾的一个未编号定理，随后进入 §13.12。）*</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> §13.12 的引言值得当成一次定义哲学（definition philosophy）的示范来读，它与 §13 前半段定义完备性用的是同一种动作——把实直线 $\mathbb R$ 上某个工具的必要条件升格为他处定义。回顾你已掌握的：在 $\mathbb R$ 上 Cauchy 判别法是序列收敛的充要条件，"收敛必 Cauchy"在任何度量空间都成立，是必要条件；教材把这个必要条件单独拎出来，在一般度量空间里规定"凡 Cauchy 列必有极限"，于是必要与充分在定义中合二为一，这就是完备空间的来历。现在紧致性走同一条路，只是要先做一次抉择：把实直线上闭且有界集的哪个性质当种子？是 Bolzano-Weierstrass（任意点列有收敛子列，即列紧），还是 Heine-Borel（任意开覆盖有有限子覆盖）？教材在 §13.12.1 先用 Bolzano-Weierstrass 性质定义紧致，到 §13.12.3 再证明它与 Heine-Borel 等价，可以任选其一作为出发点。
+> §13.12 的引言值得当成一次定义哲学的示范来读，它与 §13 前半段定义完备性用的是同一种动作——把实直线 $\mathbb R$ 上某个工具的必要条件升格为他处定义。回顾你已掌握的：在 $\mathbb R$ 上 Cauchy 判别法是序列收敛的充要条件，"收敛必 Cauchy"在任何度量空间都成立，是必要条件；教材把这个必要条件单独拎出来，在一般度量空间里规定"凡 Cauchy 列必有极限"，于是必要与充分在定义中合二为一，这就是完备空间的来历。现在紧致性走同一条路，只是要先做一次抉择：把实直线上闭且有界集的哪个性质当种子？是 Bolzano-Weierstrass（任意点列有收敛子列，即列紧），还是 Heine-Borel（任意开覆盖有有限子覆盖）？教材在 §13.12.1 先用 Bolzano-Weierstrass 性质定义紧致，到 §13.12.3 再证明它与 Heine-Borel 等价，可以任选其一作为出发点。
 >
 > 第一性原理上，这种升格能成立的条件只有一个：被选中的性质必须只用度量语言就能写出来——距离、球、序列、极限——而不借用 $\mathbb R$ 特有的序结构、四则运算或确界存在性。Cauchy 条件只用距离；列紧只用序列与极限，两者都是纯度量概念，所以能原封不动搬到任何度量空间。而"闭且有界"虽然也是度量语言，却只是列紧的一个推论而非等价物：你在第 12 章学到的"闭且有界 $\iff$ 紧致"，在一般度量空间里会断成两截——紧致 $\Rightarrow$ 闭且有界仍然成立（即后面的定理 13.90），但闭且有界 $\Rightarrow$ 紧致不再成立，两者从此分家。
 >
@@ -748,9 +748,9 @@ d(\psi_1, \psi_2) \leq M\delta \, d(\varphi_1, \varphi_2).
 ---
 
 > <span style="color:#7f8c8d;">TBB §13.11, p.597</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理（未编号，接前页）：**</span>设 $D = [a, b] \times \mathbb{R}$，并设 $F : D \to \mathbb{R}$。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理（未编号，接前页）**：</span>设 $D = [a, b] \times \mathbb{R}$，并设 $F : D \to \mathbb{R}$。
 
-假设 $F$ 在 $D$ 上连续，且偏导数（partial derivative）$\partial F/\partial y$ 在 $D$ 上存在。
+假设 $F$ 在 $D$ 上连续，且 partial derivative（偏导数）$\partial F/\partial y$ 在 $D$ 上存在。
 
 若存在正实数（positive real numbers）$\alpha$ 与 $\beta$，使得在 $D$ 上恒有
 ```math
@@ -771,19 +771,19 @@ F(x, f(x)) = 0.
 
 像度量空间研究这样的抽象学科，其目标之一就是把我们先前的思想与方法提升到这一抽象框架之中。
 
-我们已经见到 Cauchy 判别法（Cauchy criterion）是如何进入度量空间的一般理论的。
+我们已经见到 Cauchy criterion（Cauchy 判别法）是如何进入度量空间的一般理论的。
 
-在实直线上，Cauchy 判别法是序列收敛的充分必要条件（necessary and sufficient condition）。
+在实直线上，Cauchy 判别法是序列收敛的 necessary and sufficient condition（充分必要条件）。
 
-在我们的新理论中，当且仅当某个空间具有这一同一性质时，我们才把它定义为完备的（complete）。
+在我们的新理论中，当且仅当某个空间具有这一同一性质时，我们才把它定义为 complete（完备的）。
 
 因此，我们可以把方法从实直线提升到度量空间理论：我们验证所研究的某个空间是完备的，于是 Cauchy 序列理论就可供我们使用。
 
-以类似的方式，我们现在希望把 §4.5 中的紧致性论证（compactness arguments）提升到度量空间理论。
+以类似的方式，我们现在希望把 §4.5 中的 compactness arguments（紧致性论证）提升到度量空间理论。
 
 你会记得，Bolzano-Weierstrass 定理与 Heine-Borel 定理在连续函数性质的研究中提供了强有力的工具。
 
-在实直线上，这些工具可用于任何闭且有界（closed and bounded）的集合。
+在实直线上，这些工具可用于任何 closed and bounded（闭且有界）的集合。
 
 然而，它们并非在每个度量空间中都可使用，因为闭且有界集未必具有这些性质。
 
@@ -803,15 +803,15 @@ F(x, f(x)) = 0.
 
 #### p597 <span id="sec-13-12-1" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.12.1 Bolzano-Weierstrass 性质（The Bolzano-Weierstrass Property）</span>
 
-实数的每个有界序列（bounded sequence）都有收敛子序列（convergent subsequence）。
+实数的每个有界序列（bounded sequence）都有 convergent subsequence（收敛子序列）。
 
 这一命题在一般度量空间中是错误的。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.597</span>
-<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#c0392b">**例 13.87：**</span>设 $X$ 是赋予离散度量（discrete metric）的无限集。
+<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#c0392b">**例 13.87：**</span>设 $X$ 是赋予 discrete metric（离散度量）的无限集。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 例 13.87 是一个短小却致命的 counterexample（反例）：把任意无限集 $X$ 配上离散度量（discrete metric）——任意两个不同点的距离定义为 $1$，同点距离为 $0$——整个空间 $X$ 的 diameter（直径），即全体点对距离的上确界，只有 $1$。于是 $X$ 的一切子集都有界，甚至全空间都被一个半径大于 $1$ 的球整个套住（例如 $B(x_0,2)$ 就等于 $X$；而半径小于 $1$ 的球只含球心一个点）。但"有界"在这里彻底失灵：从互异点列 $\{x_n\}$ 里抓不出任何收敛子序列，因为任意两点的距离恒为 $1$，根本压不紧。
+> 例 13.87 是一个短小却致命的 counterexample（反例）：把任意无限集 $X$ 配上 discrete metric（离散度量）——任意两个不同点的距离定义为 $1$，同点距离为 $0$——整个空间 $X$ 的 diameter（直径），即全体点对距离的上确界，只有 $1$。于是 $X$ 的一切子集都有界，甚至全空间都被一个半径大于 $1$ 的球整个套住（例如 $B(x_0,2)$ 就等于 $X$；而半径小于 $1$ 的球只含球心一个点）。但"有界"在这里彻底失灵：从互异点列 $\{x_n\}$ 里抓不出任何收敛子序列，因为任意两点的距离恒为 $1$，根本压不紧。
 >
 > 机制的第一性解释在于离散度量下"收敛"的判据苛刻到几乎不可能：一个序列收敛到 $x$，当且仅当它 eventually constant（最终常值）——存在指标 $N$，使所有 $n\ge N$ 的项都等于 $x$。理由只需一步：一旦 $x_n\neq x$，就有 $d(x_n,x)=1$，它永远落不进以 $x$ 为心、半径为 $1/2$ 的小球。因此任何由互异点组成的序列及其任何子序列都保持互异，每项离任何候选极限至少 $1$，收敛子序列无从谈起。具体取 $X=\mathbb N$，$x_n=n$ 即可：序列 $1,2,3,\dots$ 有界（直径 $1$）却无收敛子列，是有界不紧的最小标本。
 >
@@ -821,7 +821,7 @@ F(x, f(x)) = 0.
 
 设 $\{x_n\}$ 是 $X$ 中任意一个由互异元素组成的序列。
 
-则 $\{x_n\}$ 是有界的；事实上，整个空间 $X$ 的直径（diameter）仅为 1。
+则 $\{x_n\}$ 是有界的；事实上，整个空间 $X$ 的 diameter（直径）仅为 1。
 
 ---
 
@@ -836,14 +836,14 @@ F(x, f(x)) = 0.
 
 由此可知，$\mathbb{R}$ 的闭有界子集的一个特殊性质——即 Bolzano-Weierstrass 性质——在一般度量空间中失效。
 
-该性质断言：若 $K \subset \mathbb{R}$ 是闭且有界（closed and bounded）的，则 $K$ 中每个点列的某个子序列收敛到 $K$ 中的某点。
+该性质断言：若 $K \subset \mathbb{R}$ 是 closed and bounded（闭且有界）的，则 $K$ 中每个点列的某个子序列收敛到 $K$ 中的某点。
 
 我们把 $\mathbb{R}$ 的闭有界子集称为紧致的，但过去实际需要的主要正是这类集合的这一性质。
 
 在一般度量空间中，自然的做法是认识到「闭且有界」不再扮演重要角色，而是把 Bolzano-Weierstrass 性质本身转变成「紧致」之含义的定义。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.598</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.88：**</span>度量空间中的集合 $K$ 称为紧致的（compact），当且仅当该集合具有 Bolzano-Weierstrass 性质。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.88：**</span>度量空间中的集合 $K$ 称为 compact（紧致的），当且仅当该集合具有 Bolzano-Weierstrass 性质。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 定义 13.88 把 compact set（紧致集）直接定义为具有 Bolzano-Weierstrass 性质：$K$ 中每个点列都有收敛到 $K$ 中某点的子序列。请把这句话拆成两个隐含要求来读：其一，任意点列都必须能抽出一个收敛子列，这是"压得紧"的部分；其二，子列的极限必须落回 $K$ 本身，这是"闭得严"的部分。两条要求被打包进同一条定义里，这正是它比"闭且有界"这个外形描述高明的地方。
@@ -856,7 +856,7 @@ F(x, f(x)) = 0.
 
 所谓 Bolzano-Weierstrass 性质，即 $K$ 中每个点列都有收敛到 $K$ 中某点的子序列。
 
-若 $(X, d)$ 是度量空间，且集合 $X$ 本身是紧致的（即 $X$ 具有 Bolzano-Weierstrass 性质），则我们称该度量空间是紧致的（compact）。
+若 $(X, d)$ 是度量空间，且集合 $X$ 本身是紧致的（即 $X$ 具有 Bolzano-Weierstrass 性质），则我们称该度量空间是 compact（紧致的）。
 
 让我们首先指出每个紧致集都必定具备的一些性质。
 
@@ -870,13 +870,13 @@ F(x, f(x)) = 0.
 
 则 $K$ 满足以下四条：
 
-1. $K$ 是闭的（closed）。
+1. $K$ 是 closed（闭的）。
 
-2. $K$ 是有界的（bounded）。
+2. $K$ 是 bounded（有界的）。
 
-3. $K$ 是完备的（complete）。
+3. $K$ 是 complete（完备的）。
 
-4. $K$ 是可分的（separable）。
+4. $K$ 是 separable（可分的）。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 定理 13.90 一次性给出紧致集的四条性质——闭、有界、完备、可分，证明里藏着四把可复用的剑。先回顾前提：这里的紧致是列紧（每列都有收敛子列），四条性质全部由列紧推出，所以四把剑本质上是把“子列”这个工具分别劈向极限、距离、Cauchy 列和覆盖四种目标。逐把拆开看机制，每把剑都配一个可命名的模板。
@@ -945,11 +945,11 @@ x_n \notin \bigcup_{i=1}^{n-1} B(x_i, \varepsilon).
 
 由于这与 Bolzano-Weierstrass 性质相矛盾，
 
-故集合 $K$ 必是可分的（separable）。$\square$
+故集合 $K$ 必是 separable（可分的）。$\square$
 
 ---
 
-<span style="color:#2471a3;font-weight:bold;">[note]</span> <span style="color:#1e8449">**注（Note）**</span>　在我们的证明中遇到一个具有独立价值的技术思想。
+<span style="color:#2471a3;font-weight:bold;">[note]</span> <span style="color:#1e8449">**Note（注）**</span>　在我们的证明中遇到一个具有独立价值的技术思想。
 
 若 $K$ 紧致，则已证得它具有一种强意义上的有界性。
 
@@ -965,7 +965,7 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 它具有这样的性质：若 $x \in K$，则存在某个 $i$ 使得 $d(x_i, x) < \varepsilon$。
 
-显然，这比有界性（boundedness）更强。
+显然，这比 boundedness（有界性）更强。
 
 不仅 $K$ 包含在某个大球中（即有界），
 
@@ -986,7 +986,7 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 >
 > 现在看它如何剔除有界这个伪候选人。若用闭且有界当紧致的定义，问题出在有界性依赖具体度量，而拓扑性质只依赖开集族。标准例子：在通常度量 $d(x,y)=|x-y|$ 上定义等价度量 $d'(x,y)=\frac{d(x,y)}{1+d(x,y)}$。它产生完全相同的开集（$d'\le d$，且 $d$ 小时 $d'$ 与 $d$ 同阶），因此收敛序列、开集、闭集全部不变；但 $d'$ 把整条实数轴压缩到直径 $1$ 以内，例如 $d'(0,10^6)=\frac{10^6}{1+10^6}\approx 0.999999$。于是 $\mathbb{R}$ 在 $d'$ 下有界，任何集合都有界，有界彻底失效。这就是习题 13.2.1 那类等价度量变体的杀伤力：同样的拓扑、不同的尺子，有界性整体蒸发。另一个更直观的例子：$(0,1)$ 与 $\mathbb{R}$ 同胚（$f(x)=\tan(\pi(x-1/2))$ 连续双射且反函数 $\arctan$ 连续），前者有界后者无界，可见有界连同胚都扛不住。
 
-尽管紧致性是一个拓扑性质（topological property），有界性却不是。
+尽管紧致性是一个 topological property（拓扑性质），有界性却不是。
 
 一个简单的例子也能说明问题。
 
@@ -1023,7 +1023,7 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 若 $f : [a,b] \to \mathbb{R}$ 连续，则：
 
-1. $f$ 在 $[a,b]$ 上一致连续（uniformly continuous）。
+1. $f$ 在 $[a,b]$ 上 uniformly continuous（一致连续）。
 
 2. $f$ 有界。
 
@@ -1040,7 +1040,7 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 <!-- page 617: 书页 601, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 601 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> 本节延续 §13.12 关于紧致性及其在连续函数上应用的内容，重点处理一致连续（uniformly continuous）与像集紧致性。
+<span style="color:#2471a3;font-weight:bold;">[section]</span> 本节延续 §13.12 关于紧致性及其在连续函数上应用的内容，重点处理 uniformly continuous（一致连续）与像集紧致性。
 
 我们首先处理一致连续。正如对定义在 $\mathbb{R}$ 的紧致子集上的连续函数所证明的那样，我们要证明定义在紧致空间上的连续函数必定一致连续。由于这些证明并不需要新的方法，它们被留作习题 13.12.17 与 13.12.18。
 
@@ -1052,7 +1052,7 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 > <span style="color:#7f8c8d;">TBB §13.12, p.601</span>
 <span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.93**：若 $f : X \to Y$ 连续且 $X$ 紧致，则集合 $f(X)$ 在 $Y$ 中紧致。
 
-关于**定理 13.93（连续映射下像集紧致）**的进一步推广——即连续、一一且映上的映射为同胚（homeomorphism）等结论，连同紧致空间自映射迭代等性质，均在本页习题中体现。
+关于**定理 13.93**（连续映射下像集紧致）的进一步推广——即连续、一一且映上的映射为 homeomorphism（同胚）等结论，连同紧致空间自映射迭代等性质，均在本页习题中体现。
 
 > <span style="color:#7f8c8d">*（本页其余部分为 §13.12 习题区，覆盖习题 13.12.12–13.12.20，按约定跳过。）*</span>
 
@@ -1110,11 +1110,11 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 
 <span style="color:#2471a3;font-weight:bold;">[proof]</span> **（上页定理的证明结尾）**
 
-设 $x_0 \in \bigcap_{N=1}^{\infty} A_N$。由集合族 $A_N$ 的定义直接可知，$x_0$ 是序列 $\{x_n\}$ 的某个子序列（subsequence）的极限。这就完成了 (2) ⇒ (1) 的证明。
+设 $x_0 \in \bigcap_{N=1}^{\infty} A_N$。由集合族 $A_N$ 的定义直接可知，$x_0$ 是序列 $\{x_n\}$ 的某个 subsequence（子序列）的极限。这就完成了 (2) ⇒ (1) 的证明。
 
-现在假设 $K$ 满足条件 (1)。我们需要从定理 13.90 回忆起 $K$ 是可分的（separable），因为要证明 $K$ 具有 Heine-Borel 性质需要用到这一点。现在设 $\mathcal{U}$ 是 $X$ 的一个开覆盖（open cover）。由 Lindelöf 定理（Lindelöf's theorem，见习题 13.12.30）可知，$\mathcal{U}$ 可被缩减为一个可数子覆盖（countable subcover）$\{U_1, U_2, U_3, \ldots\}$。
+现在假设 $K$ 满足条件 (1)。我们需要从定理 13.90 回忆起 $K$ 是 separable（可分的），因为要证明 $K$ 具有 Heine-Borel 性质需要用到这一点。现在设 $\mathcal{U}$ 是 $X$ 的一个 open cover（开覆盖）。由 Lindelöf 定理（Lindelöf's theorem，见习题 13.12.30）可知，$\mathcal{U}$ 可被缩减为一个 countable subcover（可数子覆盖）$\{U_1, U_2, U_3, \ldots\}$。
 
-我们现在证明这个子覆盖还可进一步被缩减为一个有限子覆盖（finite subcover）。若不然，则对每个 $N \in \mathbb{N}$ 都存在 $x_N \in X \setminus \bigcup_{i=1}^{N} U_i$，因为否则集族 $\{U_1, U_2, \ldots, U_N\}$ 就会覆盖 $X$。由于 $X$ 具有 Bolzano-Weierstrass 性质（Bolzano-Weierstrass property），集合 $\{x_1, x_2, \ldots\}$ 有一个聚点 $x_0$。但 $X = \bigcup_{i=1}^{\infty} U_i$，所以存在 $j \in \mathbb{N}$ 使得 $x_0 \in U_j$。这意味着对无穷多个 $i \in \mathbb{N}$ 都有 $x_i \in U_j$。这是不可能的，因为我们对点 $x_N$ 的选取方式决定了当 $N \geq j$ 时 $x_N \in X \setminus U_j$。这一矛盾说明集族 $U_1, U_2, \ldots$ 可被缩减为有限子覆盖，从而完成了 (1) ⇒ (2) 的证明。$\square$
+我们现在证明这个子覆盖还可进一步被缩减为一个 finite subcover（有限子覆盖）。若不然，则对每个 $N \in \mathbb{N}$ 都存在 $x_N \in X \setminus \bigcup_{i=1}^{N} U_i$，因为否则集族 $\{U_1, U_2, \ldots, U_N\}$ 就会覆盖 $X$。由于 $X$ 具有 Bolzano-Weierstrass property（Bolzano-Weierstrass 性质），集合 $\{x_1, x_2, \ldots\}$ 有一个聚点 $x_0$。但 $X = \bigcup_{i=1}^{\infty} U_i$，所以存在 $j \in \mathbb{N}$ 使得 $x_0 \in U_j$。这意味着对无穷多个 $i \in \mathbb{N}$ 都有 $x_i \in U_j$。这是不可能的，因为我们对点 $x_N$ 的选取方式决定了当 $N \geq j$ 时 $x_N \in X \setminus U_j$。这一矛盾说明集族 $U_1, U_2, \ldots$ 可被缩减为有限子覆盖，从而完成了 (1) ⇒ (2) 的证明。$\square$
 
 > <span style="color:#7f8c8d">*（本页其余部分为 §13.12 的习题区，覆盖习题 13.12.23–13.12.30，按约定跳过。）*</span>
 
@@ -1127,14 +1127,14 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 
 #### p604 <span id="sec-13-12-4" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.12.4 全有界性（Total Boundedness）</span>
 
-<span style="color:#7f8c8d;font-weight:bold;">[note]</span> 本节为拓展小节，可省略（may be omitted）。
+<span style="color:#7f8c8d;font-weight:bold;">[note]</span> 本节为拓展小节，可省略。
 
-在 $\mathbb{R}^n$ 中，一个集合是紧致的（compact）当且仅当它既闭又有界。我们已看到，这一说法在一般的度量空间中是不成立的。与其完全抛弃这个想法，我们仍可追求这样一种思路：对集合而言，若它在某种更强的意义下是闭的且"有界的"，或许就足以保证它是紧致的。
+在 $\mathbb{R}^n$ 中，一个集合是 compact（紧致的）当且仅当它既闭又有界。我们已看到，这一说法在一般的度量空间中是不成立的。与其完全抛弃这个想法，我们仍可追求这样一种思路：对集合而言，若它在某种更强的意义下是闭的且"有界的"，或许就足以保证它是紧致的。
 
-关键的想法已经出现在定理 13.90 的证明之中。在那里我们证明了：若 $X$ 是紧致的，那么对每个 $\varepsilon > 0$ 都存在一个 $\varepsilon$-网（$\varepsilon$-net），即存在一个有限集 $\{x_1, x_2, \ldots, x_n\} \subset X$，使得球的有限集族 $\{B(x_i, \varepsilon)\}$ 覆盖 $X$。当一个空间 $X$ 对每个 $\varepsilon > 0$ 都拥有 $\varepsilon$-网时，我们就说 $X$ 是全有界的（totally bounded）。我们将其正式表述如下。
+关键的想法已经出现在定理 13.90 的证明之中。在那里我们证明了：若 $X$ 是紧致的，那么对每个 $\varepsilon > 0$ 都存在一个 $\varepsilon$-网（$\varepsilon$-net），即存在一个有限集 $\{x_1, x_2, \ldots, x_n\} \subset X$，使得球的有限集族 $\{B(x_i, \varepsilon)\}$ 覆盖 $X$。当一个空间 $X$ 对每个 $\varepsilon > 0$ 都拥有 $\varepsilon$-网时，我们就说 $X$ 是 totally bounded（全有界的）。我们将其正式表述如下。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.604</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义 13.95（Definition 13.95）：**设 $X$ 是度量空间。我们说集合 $S \subset X$ 是全有界的，若对每个 $\varepsilon > 0$ 都存在一个有限集 $\{x_1, x_2, \ldots, x_n\} \subset X$，使得
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义 13.95（Definition 13.95）**：设 $X$ 是度量空间。我们说集合 $S \subset X$ 是全有界的，若对每个 $\varepsilon > 0$ 都存在一个有限集 $\{x_1, x_2, \ldots, x_n\} \subset X$，使得
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > total boundedness（全有界）给出的是一副"逐尺度有限化"的骨架：对每个 $\varepsilon>0$，都存在有限个 $\varepsilon$-球盖住整个集合，这组球心就构成一个 $\varepsilon$-net（$\varepsilon$-网）。先看最朴素的机制：闭区间 $[0,1]$ 在通常度量下是全有界的，对任意 $\varepsilon$，取球心 $0,\varepsilon,2\varepsilon,\dots,k\varepsilon$（直到覆盖住 $1$），球数不超过 $\lceil 1/\varepsilon\rceil+1$，永远有限。反过来，无限维空间里的单位闭球会打破这个直觉：在平方可和序列空间 $\ell^2$（所有满足 $\sum x_i^2<\infty$ 的实数列）里，标准单位向量 $e_1,e_2,\dots$ 两两距离为 $\sqrt{2}$，当 $\varepsilon<\sqrt{2}/2$ 时一个 $\varepsilon$-球至多装下一个 $e_i$（否则两个 $e_i$ 同球，距离不超过 $2\varepsilon<\sqrt{2}$，矛盾），于是有限个球只能盖住有限个 $e_i$，单位闭球有界却全无界。这就是"有界"与"全有界"的分水岭：有界只保证存在一个大球包住全体，全有界则要求在任意小的尺度上都能用有限个球逼近，是"可被有限采样"的均匀逼近性质。
@@ -1152,14 +1152,14 @@ S \subset B(x_1, \varepsilon) \cup B(x_2, \varepsilon) \cup \cdots \cup B(x_n, \
 我们还可以用 Cauchy 序列来刻画全有界性。注意，下述定理的表述语言与 Bolzano-Weierstrass 性质的表述语言十分接近。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.604</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.96（Theorem 13.96）：**度量空间 $X$ 是全有界的，当且仅当它的每个序列都拥有一个 Cauchy 子序列。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.96（Theorem 13.96）**：度量空间 $X$ 是全有界的，当且仅当它的每个序列都拥有一个 Cauchy 子序列。
 
 <!-- page 621: 书页 605, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 605 ｜ §13.12 Compactness（紧致性）</span>
 
 上一页正在证明的为定理 13.96（其精确表述见书页 604，此处是该证明的收尾部分）。
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> **证明（续，定理 13.96）。** 若假设 $X$ 不是全有界（totally bounded），则存在某 $\varepsilon > 0$，使得找不到有限点集 $x_1, x_2, x_3, \ldots, x_p$ 满足
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> **证明（续，定理 13.96）。** 若假设 $X$ 不是 totally bounded（全有界），则存在某 $\varepsilon > 0$，使得找不到有限点集 $x_1, x_2, x_3, \ldots, x_p$ 满足
 ```math
 K \subset \bigcup_{i=1}^{p} B(x_i, \varepsilon).
 ```
@@ -1167,7 +1167,7 @@ K \subset \bigcup_{i=1}^{p} B(x_i, \varepsilon).
 ```math
 x_n \notin \bigcup_{i=1}^{n-1} B(x_i, \varepsilon).
 ```
-这样的序列不可能含有 Cauchy 子序列（Cauchy subsequence），因为对一切满足 $m > n$ 的项都有
+这样的序列不可能含有 Cauchy subsequence（Cauchy 子序列），因为对一切满足 $m > n$ 的项都有
 ```math
 d(x_n, x_m) > \varepsilon ,
 ```
@@ -1175,11 +1175,11 @@ d(x_n, x_m) > \varepsilon ,
 
 反过来，若 $X$ 是全有界的，且 $\{x_n\}$ 是任意一列点，则可如下构造一个 Cauchy 子序列：$X$ 可表示为有限个半径为 $1$ 的开球之并，于是 $\{x_n\}$ 必有一个子序列完全落在其中某个球里。这个球又可用有限个半径为 $1/2$ 的球再作细分；在该子序列中再抽取合适的子序列，便可得到一个直径不超过 $1/2$ 的球内的子序列。不断重复这一过程，并逐步取出套叠的子序列，最终得到一个逐步收敛的子序列。我们将在习题 13.12.43 中请你对这一过程给出精确描述，并验证所构造出的序列确实是 $\{x_n\}$ 的一个 Cauchy 子序列。 $\square$
 
-现在我们可以重新解释已有的标准结论：$\mathbb{R}^n$ 中的紧致等价于闭且有界。$\mathbb{R}^n$ 的闭子集是完备的（complete）；$\mathbb{R}^n$ 的有界子集是全有界的。于是我们同样可以说：$\mathbb{R}^n$ 的紧致子集正是那些既完备又全有界的子集。改述成这样之后，我们就得到了一条在任意度量空间中都成立的定理。
+现在我们可以重新解释已有的标准结论：$\mathbb{R}^n$ 中的紧致等价于闭且有界。$\mathbb{R}^n$ 的闭子集是 complete（完备的）；$\mathbb{R}^n$ 的有界子集是全有界的。于是我们同样可以说：$\mathbb{R}^n$ 的紧致子集正是那些既完备又全有界的子集。改述成这样之后，我们就得到了一条在任意度量空间中都成立的定理。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.605</span>
 
-<span style="color:#c0392b">**定理 13.97：**</span> 一个度量空间是紧致的，当且仅当它既完备又全有界（compact if and only if it is complete and totally bounded）。
+<span style="color:#c0392b">**定理 13.97：**</span> 一个度量空间是紧致的，当且仅当它既完备又全有界。
 
 <span style="color:#2471a3;font-weight:bold;">[proof]</span> **证明。** 设 $X$ 是紧致的，取 $X$ 中任一 Cauchy 序列 $\{x_n\}$。由 Bolzano-Weierstrass 性质，$\{x_n\}$ 含有收敛子序列；而带有一个收敛子序列的 Cauchy 序列本身必收敛（见习题 13.8.6）。故 $X$ 是完备的。
 
@@ -1199,7 +1199,7 @@ d(x_n, x_m) > \varepsilon ,
 
 > <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
 
-在任何一个对我们重要的度量空间（metric space）中，确定哪些集合是紧致的（compact）同样至关重要。分析学中的许多存在性与唯一性定理都能从紧致性论证（compactness argument）中得出最佳结论。因此，我们需要知道在所处的空间中哪些集合容许这种论证。
+在任何一个对我们重要的 metric space（度量空间）中，确定哪些集合是 compact（紧致的）同样至关重要。分析学中的许多存在性与唯一性定理都能从 compactness argument（紧致性论证）中得出最佳结论。因此，我们需要知道在所处的空间中哪些集合容许这种论证。
 
 配置上确界度量（supremum metric）
 
@@ -1207,12 +1207,12 @@ d(x_n, x_m) > \varepsilon ,
 d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 ```
 
-的区间 $[a,b]$ 上连续函数空间 $C[a,b]$，是一个完备可分度量空间（complete separable metric space）。它的哪些子集是紧致的呢？
+的区间 $[a,b]$ 上连续函数空间 $C[a,b]$，是一个 complete separable metric space（完备可分度量空间）。它的哪些子集是紧致的呢？
 
 尽管所有紧致集都必然是有界闭集，但在这一空间中，并非所有有界闭集都是紧致的。我们这里的目的，是获得 $C[a,b]$ 的紧致子集的一个有用刻画。这一刻画涉及 $[a,b]$ 上一族函数可能具备也可能不具备的两个性质。就第一个性质来说，我们不妨追问：是什么刻画了 $C[a,b]$ 中的有界子集？因为每个紧致集也必然是有界的。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.98：**</span>区间 $[a,b]$ 上的一族函数 $\mathcal{F}$ 称为在 $[a,b]$ 上一致有界（uniformly bounded），如果存在 $M > 0$，使得对所有 $x \in [a,b]$ 与所有 $f \in \mathcal{F}$ 都有 $|f(x)| \leq M$。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.98：**</span>区间 $[a,b]$ 上的一族函数 $\mathcal{F}$ 称为在 $[a,b]$ 上 uniformly bounded（一致有界），如果存在 $M > 0$，使得对所有 $x \in [a,b]$ 与所有 $f \in \mathcal{F}$ 都有 $|f(x)| \leq M$。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > equicontinuous（等度连续）的核心是让一致性从单个函数扩展到整族函数：全体成员共享同一个 $\delta$。理解它为何不平凡，最好搭一条"依赖性梯子"。连续函数在一点的 $\delta$ 依赖三元组 $(x_0,\varepsilon,f)$：对每个点、每个精度、每个函数都要单独配一个 $\delta$。uniform continuity（一致连续）因为 $[a,b]$ 紧致（定理 5.48：紧区间上的连续函数必一致连续）去掉对 $x_0$ 的依赖：同一个 $\delta$ 对整个区间处处有效，但仍随函数而变。等度连续更进一步去掉对 $f$ 的依赖，让 $\delta$ 只由 $\varepsilon$ 决定、对族内所有 $f$ 同时成立。用 6.042J 的一阶逻辑量词顺序看，这条梯子就是"谁能先选 $\delta$"的问题：逐点连续是 $\forall f\,\forall x_0\,\forall\varepsilon\,\exists\delta$（$\delta$ 最后选，依赖前面全部变量）；一致连续把 $x_0$ 挪到 $\delta$ 后面，变成 $\forall f\,\forall\varepsilon\,\exists\delta\,\forall x_0$；等度连续再进一步变成 $\forall\varepsilon\,\exists\delta\,\forall f\,\forall x_0$。6.042J 教过，$\forall x\,\exists y$ 一般推不出 $\exists y\,\forall x$，量词交换不免费；紧致性就是买下第一次交换的货币，而"全族共享 $\delta$"正是第二次交换的定义本身。
@@ -1226,12 +1226,12 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
 <span style="color:#2471a3;font-weight:bold;">[lemma]</span> <span style="color:#c0392b;">**引理 13.99：**</span>设 $\mathcal{F}$ 是 $[a,b]$ 上一族连续函数。则 $\mathcal{F}$ 在 $[a,b]$ 上一致有界，当且仅当 $\mathcal{F}$ 是度量空间 $C[a,b]$ 的有界子集。
 
-另一个相关的概念，涉及 $C[a,b]$ 中紧致子集内连续函数之连续性行为的一致性问题。设 $f \in C[a,b]$、$x_0 \in X$、$\varepsilon > 0$。则存在 $\delta > 0$，使得当 $|x - x_0| < \delta$ 时有 $|f(x) - f(x_0)| < \varepsilon$。数 $\delta$ 依赖于 $x_0$、$\varepsilon$ 与 $f$，或许应当写作 $\delta = \delta(x_0, \varepsilon, f)$。由于 $[a,b]$ 上任何连续函数也都是一致连续的（uniformly continuous，定理 5.48），我们知道对于给定的 $\varepsilon$ 与 $f$，$\delta$ 可选取得与 $x_0$ 无关。若 $\mathcal{F} \subset C[a,b]$，且我们能把 $\delta$ 选取得同时与 $f \in \mathcal{F}$ 无关，则称 $\mathcal{F}$ 为等度连续族（equicontinuous family）。这一概念归功于 Giulio Ascoli（1843–1896）。
+另一个相关的概念，涉及 $C[a,b]$ 中紧致子集内连续函数之连续性行为的一致性问题。设 $f \in C[a,b]$、$x_0 \in X$、$\varepsilon > 0$。则存在 $\delta > 0$，使得当 $|x - x_0| < \delta$ 时有 $|f(x) - f(x_0)| < \varepsilon$。数 $\delta$ 依赖于 $x_0$、$\varepsilon$ 与 $f$，或许应当写作 $\delta = \delta(x_0, \varepsilon, f)$。由于 $[a,b]$ 上任何连续函数也都是一致连续的（uniformly continuous，定理 5.48），我们知道对于给定的 $\varepsilon$ 与 $f$，$\delta$ 可选取得与 $x_0$ 无关。若 $\mathcal{F} \subset C[a,b]$，且我们能把 $\delta$ 选取得同时与 $f \in \mathcal{F}$ 无关，则称 $\mathcal{F}$ 为 equicontinuous family（等度连续族）。这一概念归功于 Giulio Ascoli（1843–1896）。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.100：**</span>度量空间 $(X, d)$ 上一族函数 $\mathcal{F}$ 是等度连续的（equicontinuous），如果对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $x, y \in X$ 且 $d(x, y) < \delta$，就有对所有 $f \in \mathcal{F}$ 成立 $|f(x) - f(y)| < \varepsilon$。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.100：**</span>度量空间 $(X, d)$ 上一族函数 $\mathcal{F}$ 是 equicontinuous（等度连续的），如果对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $x, y \in X$ 且 $d(x, y) < \delta$，就有对所有 $f \in \mathcal{F}$ 成立 $|f(x) - f(y)| < \varepsilon$。
 
-举个简单的例子：注意，凡满足一致 Lipschitz 条件（uniform Lipschitz condition）的函数收集都是等度连续的。
+举个简单的例子：注意，凡满足 uniform Lipschitz condition（一致 Lipschitz 条件）的函数收集都是等度连续的。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
 <span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#c0392b;">**例 13.101：**</span>设 $M > 0$，且
@@ -1247,10 +1247,10 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 
 则 $\mathcal{F}$ 是 $[a,b]$ 上一族等度连续函数。只需取 $\delta = \varepsilon / M$ 即可。$\square$
 
-我们接下来的主要定理通常同时归功于 Ascoli 与 Cesare Arzelà（1847–1912）。该定理如今运用一致有界与等度连续这两个概念，获得了空间 $C[a,b]$ 中紧致性（compactness）的一个刻画。
+我们接下来的主要定理通常同时归功于 Ascoli 与 Cesare Arzelà（1847–1912）。该定理如今运用一致有界与等度连续这两个概念，获得了空间 $C[a,b]$ 中 compactness（紧致性）的一个刻画。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.608</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b;">**定理 13.102（Arzelà-Ascoli 定理）：**</span>设 $K$ 是度量空间 $C[a,b]$ 的一个闭子集。则 $K$ 是紧致的，当且仅当 $K$ 一致有界且等度连续。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b;">**定理 13.102（Arzelà-Ascoli 定理）**：</span>设 $K$ 是度量空间 $C[a,b]$ 的一个闭子集。则 $K$ 是紧致的，当且仅当 $K$ 一致有界且等度连续。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 这条定理回答在无穷维空间 $C[a,b]$ 里哪些集合是紧致的这一大问题，它最反直觉的一句是：在 $C[a,b]$ 中有界闭并不保证紧致（习题 13.12.44 想让你亲自撞一下这面墙），必须再加上等度连续。撞墙的现成例子是 $C[0,1]$ 里的闭单位球 $\{f:\|f\|_\infty\le 1\}$：它显然有界且闭，但其中的序列 $f_n(x)=x^n$ 没有一致收敛子列——它的逐点极限是 $x<1$ 处为 $0$、$x=1$ 处为 $1$ 的不连续函数，任何一致收敛子列都必须以这个不连续函数为极限，而 $C[0,1]$ 里的元素都是连续函数，矛盾。这说明有限维的 Heine–Borel 经验（有界闭必紧致）在函数空间里失效了。
@@ -1261,7 +1261,7 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 
 ---
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b;">**证明：**</span>首先注意到，由于 $K$ 被假定为我们已知之所处的完备空间的一个闭子集，$K$ 本身是完备的。由定理 13.97，$K$ 是紧致的当且仅当 $K$ 是全有界的（totally bounded）。因此，我们只需证明：$K$ 一致有界且等度连续，当且仅当 $K$ 全有界。
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b;">**证明：**</span>首先注意到，由于 $K$ 被假定为我们已知之所处的完备空间的一个闭子集，$K$ 本身是完备的。由定理 13.97，$K$ 是紧致的当且仅当 $K$ 是 totally bounded（全有界的）。因此，我们只需证明：$K$ 一致有界且等度连续，当且仅当 $K$ 全有界。
 
 先假设 $K$ 在 $C[a,b]$ 中全有界。则 $K$ 在 $C[a,b]$ 中有界，因而是函数的一族一致有界族。我们来证明 $K$ 是等度连续的。设 $\varepsilon > 0$，并令 $f_1, f_2, \ldots, f_n$ 为 $K$ 中的一个 $(\varepsilon/3)$-网（$(\varepsilon/3)$-net）。设 $f \in K$。存在 $j \leq n$，使得
 
@@ -1297,13 +1297,13 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 
 利用此数 $\delta$，我们用足够靠近的点 $x_1, x_2, \ldots, x_n$ 来细分 $[a,b]$，使得 $[a,b]$ 中每个点都落在这些点某一点的 $\delta$ 邻域之内。（注意，这将构成紧致度量空间 $[a,b]$ 的一个 $\delta$-网。）
 
-选取 $m \in \mathbb{N}$ 使 $1/m < \varepsilon/4$，并把区间 $[-M, M]$ 剖分为 $2Mm$ 个全等的小区间（congruent intervals）：
+选取 $m \in \mathbb{N}$ 使 $1/m < \varepsilon/4$，并把区间 $[-M, M]$ 剖分为 $2Mm$ 个 congruent intervals（全等的小区间）：
 
 ```math
 -M = y_0 < y_1 < \cdots < y_{2Mm} = M .
 ```
 
-现在考察矩形 $[a,b] \times [-M, M]$ 中的所有格点（grid of points），其第一坐标取自点 $x_1, x_2, \ldots, x_n$，第二坐标取自纵轴 $y$ 序列中的点。
+现在考察矩形 $[a,b] \times [-M, M]$ 中的所有 grid of points（格点），其第一坐标取自点 $x_1, x_2, \ldots, x_n$，第二坐标取自纵轴 $y$ 序列中的点。
 
 ```math
 \text{（证明的下一部分接下一页书页，构建所需的 } \varepsilon \text{-网并完成论证。）}
@@ -1318,11 +1318,11 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 
 <span style="color:#2471a3;font-weight:bold;">[proof]</span>（承接前页）具分割节点 $y_0, y_1, \ldots, y_{2Mm}$，即上述坐标点。
 
-图 13.7 正是对这一情形的刻画（illustrates the situation）。
+图 13.7 正是对这一情形的刻画。
 
-设 $F$ 表示 $[a,b]$ 上所有连续、分段线性（piecewise linear），且其图象上的拐点（corner point）恰好落在网格节点处的函数所组成的集合。
+设 $F$ 表示 $[a,b]$ 上所有连续、piecewise linear（分段线性），且其图象上的 corner point（拐点）恰好落在网格节点处的函数所组成的集合。
 
-显然，这样的函数只有有限多个（finitely many）。
+显然，这样的函数只有有限多个。
 
 任取 $g \in K$。由于网格（grid）的构造特性，至少存在一个函数 $f \in F$，使得
 
@@ -1345,7 +1345,7 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 |f(x_j) - f(x_{j+1})| < \varepsilon/2.
 ```
 
-由于 $f$ 在区间 $[x_j, x_{j+1}]$ 上是线性的（linear），对所有 $x \in [x_j, x_{j+1}]$，我们同样得到不等式
+由于 $f$ 在区间 $[x_j, x_{j+1}]$ 上是 linear（线性的），对所有 $x \in [x_j, x_{j+1}]$，我们同样得到不等式
 
 ```math
 |f(x_j) - f(x)| < \varepsilon/2.
@@ -1363,7 +1363,7 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 \max_{x \in [a,b]} |f(x) - g(x)| < \varepsilon.
 ```
 
-至此我们证明了 $F$ 是一个 $\varepsilon$-网（ε-net），于是 $K$ 是全有界（totally bounded）的，定理得证。$\square$
+至此我们证明了 $F$ 是一个 $\varepsilon$-网（ε-net），于是 $K$ 是 totally bounded（全有界）的，定理得证。$\square$
 
 > <span style="color:#7f8c8d">*（本页自 §13.12 习题 13.12.48 起的其余部分为习题区，按约定跳过，不翻译不收录。）*</span>
 
@@ -1383,15 +1383,15 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 
 > <span style="color:#7f8c8d">*（本节为拓展小节，可省略。）*</span>
 
-在 §13.11.4 中我们见到压缩映射原理（contraction mapping principle）如何被用来证明微分方程（differential equation）$y'=f(x,\,y)$ 解的存在性与唯一性定理（existence and uniqueness theorem）。
+在 §13.11.4 中我们见到 contraction mapping principle（压缩映射原理）如何被用来证明 differential equation（微分方程）$y'=f(x,\,y)$ 解的 existence and uniqueness theorem（存在性与唯一性定理）。
 
-当时为应用压缩映射原理所需的假设，是函数 $f$ 必须满足一个 Lipschitz 条件（Lipschitz condition）。
+当时为应用压缩映射原理所需的假设，是函数 $f$ 必须满足一个 Lipschitz condition（Lipschitz 条件）。
 
 要在更弱的假设下（这一次不再有唯一性）获得一个存在性定理，我们需要换一种途径。
 
 为此我们要回到 Euler 在 1768 年提出的一个简单想法。
 
-为在一个区间 $[x_0,\,b]$ 上数值求解如下的初值问题（initial value problem）
+为在一个区间 $[x_0,\,b]$ 上数值求解如下的 initial value problem（初值问题）
 
 ```math
 y' = f(x,\,y),\qquad y(x_0)=y_0,
@@ -1423,7 +1423,7 @@ y_n = y_{n-1} + f(x_{n-1},\,y_{n-1})(x_n-x_{n-1}).
 
 可以令 $k_n(x)$ 表示 $[x_0,\,b]$ 上这样定义的函数：它连续，穿过点 $(x_0,y_0),(x_1,y_1),\ldots,(x_n,y_n)$，在相邻两点之间是线性的。
 
-注意若 $x$ 落在第 $i$ 个区间 $(x_i,\,x_{i+1})$ 内，则 $k_n'(x)=f(x_i,\,k_n(x_i))$，而在那些折点（corner point）处没有导数。
+注意若 $x$ 落在第 $i$ 个区间 $(x_i,\,x_{i+1})$ 内，则 $k_n'(x)=f(x_i,\,k_n(x_i))$，而在那些 corner point（折点）处没有导数。
 
 在实际操作中，这个方法能给出解的一个合理近似。
 
@@ -1453,7 +1453,7 @@ y_n = y_{n-1} + f(x_{n-1},\,y_{n-1})(x_n-x_{n-1}).
 
 遗憾的是，我们想采用的假设——函数 $f$ 的连续性——实在太弱，不足以证明序列 $\{k_n\}$ 一致收敛。
 
-但我们可以用紧致性论证（compactness argument）来获得一个一致收敛的子序列（subsequence）。
+但我们可以用 compactness argument（紧致性论证）来获得一个一致收敛的 subsequence（子序列）。
 
 关键在于利用 $f$ 的连续性来设计一个区间 $[x_0,\,b]$，使得这样的函数序列 $\{k_n\}$ 在其中既有界又等度连续。
 
@@ -1488,15 +1488,15 @@ k(x_0)=y_0,\qquad k'(x)=f(x,\,k(x))\ \text{ 对所有 } x\in[a,\,b].
 \tag{33}
 ```
 
-我们的策略实质上是：在 $[a,\,b]$ 上构造一簇穿过 $(x_0,\,y_0)$ 的近似解（approximate solution），称此簇为 $K$。
+我们的策略实质上是：在 $[a,\,b]$ 上构造一簇穿过 $(x_0,\,y_0)$ 的 approximate solution（近似解），称此簇为 $K$。
 
 然后我们证明该集合 $K$ 在 $C([a,\,b])$ 中是紧致的，并利用紧致性来证明作为 $K$ 中一点的函数 $k$ 的存在性。
 
 我们首先选取区间 $[a,\,b]$。
 
-设 $R$ 是包含在 $D$ 内的一个闭矩形（closed rectangle），其各边平行于坐标轴，且以 $(x_0,\,y_0)$ 为中心。
+设 $R$ 是包含在 $D$ 内的一个 closed rectangle（闭矩形），其各边平行于坐标轴，且以 $(x_0,\,y_0)$ 为中心。
 
-设 $M\ge 1$ 为 $|f|$ 在 $R$ 上的一个上界（upper bound）。
+设 $M\ge 1$ 为 $|f|$ 在 $R$ 上的一个 upper bound（上界）。
 
 令
 
@@ -1504,11 +1504,11 @@ k(x_0)=y_0,\qquad k'(x)=f(x,\,k(x))\ \text{ 对所有 } x\in[a,\,b].
 W=\{(x,\,y)\in R : |y-y_0|\le M|x-x_0|\},
 ```
 
-并令 $[a,\,b]$ 为 $W$ 到 $x$ 轴的投影（projection），正如图 13.8 所示。
+并令 $[a,\,b]$ 为 $W$ 到 $x$ 轴的 projection（投影），正如图 13.8 所示。
 
 接下来我们得到一众定义在 $[x_0,\,b]$ 上的函数 $K$，它们可被视为 (33) 的近似解。
 
-由于 $W$ 在 $\mathbb{R}^2$ 中紧致，故 $f$ 在 $W$ 上一致连续（uniformly continuous）。
+由于 $W$ 在 $\mathbb{R}^2$ 中紧致，故 $f$ 在 $W$ 上 uniformly continuous（一致连续）。
 
 <!-- page 629: 书页 613, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 613 ｜ §13.12 Compactness（紧致性）</span>
@@ -1532,7 +1532,7 @@ x_0<x_1<x_2<\cdots<x_n=b,\qquad |x_i-x_{i-1}|<\delta/M\ \text{ 对所有 } i=1,\
 按这种方式继续下去，我们把 $k_\varepsilon$ 的定义延拓到整个区间 $[x_0,\,b]$。
 
 <blockquote>
-我们由此得到定义在 $[x_0,\,b]$ 上的一个函数 $k_\varepsilon$，其图像是一条经过点 $(x_0,\,y_0)$ 且包含在 $W$ 内的折线弧（polygonal arc）。
+我们由此得到定义在 $[x_0,\,b]$ 上的一个函数 $k_\varepsilon$，其图像是一条经过点 $(x_0,\,y_0)$ 且包含在 $W$ 内的 polygonal arc（折线弧）。
 </blockquote>
 
 由于构成 $k_\varepsilon$ 之图像的各个线段的斜率，都由函数 $f$ 在 $W$ 内的取值所决定，我们看到对所有 $x,\,x'\in[x_0,\,b]$ 都有
@@ -1569,13 +1569,13 @@ k_\varepsilon'(x)=f(x_{j-1},\,k_\varepsilon(x_{j-1})) ,
 
 不等式 (35) 对所有 $x\in[x_0,\,b]$ 都成立，除非 $x$ 落在有限集 $\{x_0,\ldots,x_n\}$ 中——在这些点处 $k_\varepsilon$ 未必可微。
 
-由 (35) 我们看到，这些函数 $k_\varepsilon$ 都是 (33) 的近似解（approximate solution）。
+由 (35) 我们看到，这些函数 $k_\varepsilon$ 都是 (33) 的 approximate solution（近似解）。
 
 我们构造了一个函数族 $K$，其中每一个 $\varepsilon>0$ 都对应一个函数，且该族中每个函数都以 $k_\varepsilon$ 的形式出现。
 
-函数族 $K$ 在 $[x_0,\,b]$ 上一致有界（uniformly bounded），因为每个函数 $k_\varepsilon$ 的图像都包含在 $W$ 内。
+函数族 $K$ 在 $[x_0,\,b]$ 上 uniformly bounded（一致有界），因为每个函数 $k_\varepsilon$ 的图像都包含在 $W$ 内。
 
-由 (34) 可知 $K$ 是一个等度连续（equicontinuous）的函数族。
+由 (34) 可知 $K$ 是一个 equicontinuous（等度连续）的函数族。
 
 于是 Arzelà-Ascoli 定理推出 $K$ 在 $C([x_0,\,b])$ 中紧致。
 
@@ -1631,9 +1631,9 @@ $\square$
 
 ### p614 <span id="sec-13-13" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.13 Baire 纲定理（Baire Category Theorem）</span>
 
-在 §6.4 中，我们证明了关于度量空间 $\mathbb{R}$ 的 Baire 纲定理（Baire category theorem）。
+在 §6.4 中，我们证明了关于度量空间 $\mathbb{R}$ 的 Baire category theorem（Baire 纲定理）。
 
-现在我们完全有能力对任意完备度量空间（complete metric space）建立同样这一定理。
+现在我们完全有能力对任意 complete metric space（完备度量空间）建立同样这一定理。
 
 我们介绍该定理所依托的若干基本思想，并在此节中证明这个定理。
 
@@ -1641,7 +1641,7 @@ $\square$
 
 在你继续进行同一套思想在抽象度量空间中的展开之前，也许应当复习一下 §6.3 与 §6.4，看看这些思想在实直线这一特殊背景下是如何表现的。
 
-我们首先回顾度量空间中无处稠密集（nowhere dense set）的定义（该定义见于 §13.5，且已在习题 13.5.21 与 13.6.21 中使用过）。
+我们首先回顾度量空间中 nowhere dense set（无处稠密集）的定义（该定义见于 §13.5，且已在习题 13.5.21 与 13.6.21 中使用过）。
 
 在给出一些无处稠密集的例子之后，我们转而给出 Baire 纲定理的证明——它断言：一个完备空间不能是任一序列的无处稠密集的并。
 
@@ -1651,13 +1651,13 @@ $\square$
 
 这意味着，给定任意一个区间 $(a,\,b)$，总存在一个子区间 $(c,\,d)\subset(a,\,b)$ 它不含 $A$ 的任何点。
 
-在度量空间中，开区间的角色由开球（open ball）来扮演。
+在度量空间中，开区间的角色由 open ball（开球）来扮演。
 
 下面是其正式定义。
 
 <span style="color:#2471a3;font-weight:bold;">[definition]</span>
 
-<span style="color:#00838f">**Definition 13.104.** 设 $(X,\,d)$ 是一个度量空间。集合 $A\subset X$ 称为无处稠密的（nowhere dense），如果给定 $X$ 中的任意开球 $B(x,\,\varepsilon)$，总存在一个开球 $B(y,\,\delta)\subset B(x,\,\varepsilon)$ 使得 $A\cap B(y,\,\delta)=\varnothing$。</span>
+<span style="color:#00838f">**Definition 13.104.** 设 $(X,\,d)$ 是一个度量空间。集合 $A\subset X$ 称为 nowhere dense（无处稠密的），如果给定 $X$ 中的任意开球 $B(x,\,\varepsilon)$，总存在一个开球 $B(y,\,\delta)\subset B(x,\,\varepsilon)$ 使得 $A\cap B(y,\,\delta)=\varnothing$。</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > nowhere dense（无处稠密）是一把度量稀疏的尺子：集合 $E$ 无处稠密，指它在每个开球里都留下一个不含它的子球，等价于闭包内部为空 $\operatorname{int}(\overline E)=\varnothing$。第一性原理地拆开：稠密刻画“处处有它的点”，无处稠密刻画“处处有避开它的洞”——连闭包都装不下任何开球。一个具体例子：$\{1/n:n\in\mathbb N\}$ 在 $\mathbb R$ 中无处稠密，因为其闭包 $\{0\}\cup\{1/n:n\in\mathbb N\}$ 内部为空；而 $\mathbb Q$ 在 $\mathbb R$ 中稠密却并不无处稠密，因为 $\overline{\mathbb Q}=\mathbb R$ 内部非空。可见“稠密”与“无处稠密”不是简单反义词：$\mathbb Q$ 是处处有点的厚集，$\{1/n\}$ 是处处有洞的薄集，二者度量的是不同维度。
@@ -1673,15 +1673,15 @@ $\square$
 <!-- page 631: 书页 615, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 615 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
 
-承接上一页刚确立的无处稠密（nowhere dense）定义，我们直接由此定义看到：若集合 $A$ 在任何开球（open ball）中都称不上稠密（dense），则 $A$ 就是无处稠密的。容易验证（见习题 13.13.6）：$A$ 是无处稠密的，当且仅当 $A$ 具有空内部（empty interior）。因此，一个闭集（closed set）是无处稠密的，当且仅当它的补集（complement）是稠密的。
+承接上一页刚确立的 nowhere dense（无处稠密）定义，我们直接由此定义看到：若集合 $A$ 在任何 open ball（开球）中都称不上 dense（稠密），则 $A$ 就是无处稠密的。容易验证（见习题 13.13.6）：$A$ 是无处稠密的，当且仅当 $A$ 具有 empty interior（空内部）。因此，一个 closed set（闭集）是无处稠密的，当且仅当它的 complement（补集）是稠密的。
 
 让我们来看一些例子。
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.105（Example 13.105）：**设 $K$ 是区间 $[0,1]$ 中的 Cantor 集（Cantor set）。把它看作 $[0,1]$ 的子集时，它显然是无处稠密的。〔此地要小心：若改取度量空间（metric space）$(K,d)$，其中 $d$ 是通常度量，则 $K$ 就不再是无处稠密集了，恰恰相反，它是稠密的。〕 $\square$
+<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.105（Example 13.105）**：设 $K$ 是区间 $[0,1]$ 中的 Cantor set（Cantor 集）。把它看作 $[0,1]$ 的子集时，它显然是无处稠密的。〔此地要小心：若改取度量空间（metric space）$(K,d)$，其中 $d$ 是通常度量，则 $K$ 就不再是无处稠密集了，恰恰相反，它是稠密的。〕 $\square$
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.615</span>
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.106（Example 13.106）：**我们要证明：所有连续函数（continuous function）构成的集合 $A = C[a,b]$，作为有界函数空间 $M[a,b]$ 的子集时，是无处稠密的。（再次强调，我们是在空间 $M[a,b]$ 中考察这一点，而非在 $C[a,b]$ 中。）设 $B(f,\varepsilon)$ 是 $M[a,b]$ 中的任意一个开球。我们将找出另一个开球 $B(g,\delta)$，它包含在 $B(f,\varepsilon)$ 之内，却不含 $A$ 的任何成员，也就是说，这个球 $B(g,\delta)$ 必须不含任何连续函数。
+<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.106（Example 13.106）**：我们要证明：所有连续函数（continuous function）构成的集合 $A = C[a,b]$，作为有界函数空间 $M[a,b]$ 的子集时，是无处稠密的。（再次强调，我们是在空间 $M[a,b]$ 中考察这一点，而非在 $C[a,b]$ 中。）设 $B(f,\varepsilon)$ 是 $M[a,b]$ 中的任意一个开球。我们将找出另一个开球 $B(g,\delta)$，它包含在 $B(f,\varepsilon)$ 之内，却不含 $A$ 的任何成员，也就是说，这个球 $B(g,\delta)$ 必须不含任何连续函数。
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.615</span>
 
@@ -1751,7 +1751,7 @@ B(g,\delta) \cap A = \varnothing.
 
 我们注意到，本来可以给出一个略为简单的证明：只需表明 $A$ 在 $M[a,b]$ 中是闭的，且集合 $A$ 的补集在 $M[a,b]$ 中稠密即可。我们把这一做法留作习题 13.13.8。我们在下一个例子中将提供这样的论证。
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.107（Example 13.107）：**回忆有界序列空间 $\ell_\infty$，其元素为有界序列 $\{x_i\}$，度量为
+<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.107（Example 13.107）**：回忆有界序列空间 $\ell_\infty$，其元素为有界序列 $\{x_i\}$，度量为
 ```math
 d_\infty(x,y) = \sup_i |x_i - y_i|
 ```
@@ -1783,9 +1783,9 @@ y_i = \begin{cases} x_i, & \text{若 } i < N, \\ L + \varepsilon/2, & \text{若 
 ```math
 \limsup_i y_i = L + \varepsilon/2 > L - \varepsilon/2 = \liminf_i y_i,
 ```
-于是 $y \notin c$。显然 $y \in \ell_\infty$，因此 $\ell_\infty \setminus c$ 在 $\ell_\infty$ 中是稠密（dense）的。
+于是 $y \notin c$。显然 $y \in \ell_\infty$，因此 $\ell_\infty \setminus c$ 在 $\ell_\infty$ 中是 dense（稠密）的。
 
-我们已经证明 $c$ 是闭的，并且 $\ell_\infty \setminus c$ 是稠密的，由此即知 $c$ 在 $\ell_\infty$ 中是无处稠密（nowhere dense）的。 $\square$
+我们已经证明 $c$ 是闭的，并且 $\ell_\infty \setminus c$ 是稠密的，由此即知 $c$ 在 $\ell_\infty$ 中是 nowhere dense（无处稠密）的。 $\square$
 
 <hr>
 
@@ -1793,9 +1793,9 @@ y_i = \begin{cases} x_i, & \text{若 } i < N, \\ L + \varepsilon/2, & \text{若 
 
 <hr>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.13.2　Baire 纲定理（The Baire Category Theorem）**</span>
+<span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.13.2　The Baire Category Theorem（Baire 纲定理）**</span>
 
-在实直线（real line）上，Baire 纲定理断言：任意可数个无处稠密集（nowhere dense set）的并集都是"小"的，小到其补集（complement）在实直线上是稠密的。我们或可预期这一结论能推广到一般的度量空间（metric space）。
+在实直线（real line）上，Baire 纲定理断言：任意可数个无处稠密集（nowhere dense set）的并集都是"小"的，小到其 complement（补集）在实直线上是稠密的。我们或可预期这一结论能推广到一般的 metric space（度量空间）。
 
 事实上只需要补充一个假设：该空间是完备的（complete）。
 
@@ -1821,7 +1821,7 @@ y_i = \begin{cases} x_i, & \text{若 } i < N, \\ L + \varepsilon/2, & \text{若 
 <!-- page 634: 书页 618, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 618 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b">**证明：**</span>设 $S = \bigcup_{n=1}^\infty S_n$，其中每个集合 $S_n$ 都是无处稠密的，并设 $B_0$ 是 $X$ 中的一个非空开球（open ball）。为证明 $X \setminus S$ 在 $X$ 中稠密，我们必须证明
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b">**证明：**</span>设 $S = \bigcup_{n=1}^\infty S_n$，其中每个集合 $S_n$ 都是无处稠密的，并设 $B_0$ 是 $X$ 中的一个非空 open ball（开球）。为证明 $X \setminus S$ 在 $X$ 中稠密，我们必须证明
 ```math
 (X \setminus S) \cap B_0 \neq \varnothing.
 ```
@@ -1837,7 +1837,7 @@ B_{n+1} \subset B_n \setminus \overline{S_{n+1}}.
 
 由于 $\overline{S_{n+1}}$ 是闭的，故 $\mathrm{dist}(x_{n+1}, \overline{S_{n+1}}) > 0$，因此我们能按所需选取 $B_{n+1}$。
 
-序列 $\{x_n\}$ 是 Cauchy 序列（Cauchy sequence），因为当 $n, m \geq N$ 时，
+序列 $\{x_n\}$ 是 Cauchy sequence（Cauchy 序列），因为当 $n, m \geq N$ 时，
 ```math
 d(x_n, x_m) \leq d(x_n, x_N) + d(x_N, x_m) < 2/N.
 ```
@@ -1853,18 +1853,18 @@ x \in \bigcap_{n=1}^\infty B_n \subset B_0 \cap (X \setminus S),
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.618</span>
 
-1. 若集合 $A \subset X$ 是可数个无处稠密集的并集，则称 $A$ 为第一纲集（first category set）。
-2. 不属于第一纲的集合称为第二纲集（second category set）。
-3. 第一纲集的补集称为剩余集（residual set）。
+1. 若集合 $A \subset X$ 是可数个无处稠密集的并集，则称 $A$ 为 first category set（第一纲集）。
+2. 不属于第一纲的集合称为 second category set（第二纲集）。
+3. 第一纲集的补集称为 residual set（剩余集）。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> category（纲）这套词汇真正的野心，是造一把不靠概率的大小标尺。先看零件：一个集合 $A$ 在空间 $X$ 中无处稠密（nowhere dense），指它的闭包 $\overline{A}$ 没有内点，等价地说，任何开球里都能再找到一个更小的开球与 $A$ 不相交；直觉上它是薄片，任何局部都盖不满一丁点体积。第一纲（first category）等于可数个无处稠密集之并，形象地说就是把至多可数层薄片叠起来；第二纲就是非第一纲；剩余集（residual set）等于第一纲集的补集。这条标尺有一项厚集不动的性质：剩余集的超集仍是剩余集，且剩余集的可数交仍是剩余集——正因为如此它才当得起尺子，否则补集一放大就失效。
+> category（纲）这套词汇真正的野心，是造一把不靠概率的大小标尺。先看零件：一个集合 $A$ 在空间 $X$ 中 nowhere dense（无处稠密），指它的闭包 $\overline{A}$ 没有内点，等价地说，任何开球里都能再找到一个更小的开球与 $A$ 不相交；直觉上它是薄片，任何局部都盖不满一丁点体积。第一纲（first category）等于可数个无处稠密集之并，形象地说就是把至多可数层薄片叠起来；第二纲就是非第一纲；剩余集（residual set）等于第一纲集的补集。这条标尺有一项厚集不动的性质：剩余集的超集仍是剩余集，且剩余集的可数交仍是剩余集——正因为如此它才当得起尺子，否则补集一放大就失效。
 >
 > 这里最关键的认识是：剩余集并非体积意义上的大半，而是稠密加可数交之下仍大的两栖性大，这正是定理 13.108 直接赋予的结果。其第一性原理在于：在完备度量空间里，可数个稠密开集的交仍然稠密。构造上，你从任意开球出发，逐层在每个稠密开集 $G_n$ 里选一个半径越来越小的闭球，球心序列成为 Cauchy 列；完备性保证它收敛，极限点落在所有 $G_n$ 里，也落在出发球里。换句话说，稠密性负责处处都有，完备性负责可数次也不丢，二者合起来才保证剩余集在可数交下仍大。这是一种拓扑势序上的 genericity（一般性），没有概率分布、没有随机抽样；数学里普遍成立可以出自完全不同的理由——这与你熟悉的那种靠测度或计数的多数是两把尺子。
 >
 > 看一个具体例子：平面 $\mathbb{R}^2$ 中至少有一个坐标是有理数的点集 $(\mathbb{Q}\times\mathbb{R})\cup(\mathbb{R}\times\mathbb{Q})$，它是可数条竖直线与可数条水平线的并，每条线都是闭而无内的薄片，所以它是第一纲；于是它的补集——两个坐标都为无理数的点——是剩余集。注意这个断言不依赖面积，只依赖开球结构，这正是纲的尺度和体积尺度的分野。
 
-对于完备度量空间而言，按纲（category）的意义，第一纲集是"小"集，而剩余集是"大"集。第二纲集仅仅是"不小"。
+对于完备度量空间而言，按 category（纲）的意义，第一纲集是"小"集，而剩余集是"大"集。第二纲集仅仅是"不小"。
 
 剩余集之所以"大"，是因为它们是稠密的，且一列剩余集的交集仍是稠密的。第一纲集之所以"小"，是因为（尽管它们可能稠密）它们的补集总是稠密的，并且一列第一纲集的并集的补集仍然稠密。
 
@@ -1873,13 +1873,13 @@ x \in \bigcap_{n=1}^\infty B_n \subset B_0 \cap (X \setminus S),
 <!-- page 635: 书页 619, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 619 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
 
-（承上页）某个集合可能作为某个空间的子集是第一纲（first category）的，但作为另一个空间的子集却不是如此。
+（承上页）某个集合可能作为某个空间的子集是 first category（第一纲）的，但作为另一个空间的子集却不是如此。
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#cd6155;">**例 13.110**</span>：有理数集 $\mathbb{Q}$ 作为 $\mathbb{R}$ 的子集是稠密的（dense）。
+<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#cd6155;">**例 13.110**</span>：有理数集 $\mathbb{Q}$ 作为 $\mathbb{R}$ 的子集是 dense（稠密的）。
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.619</span>
 
-它同时也是第一纲的，因为对每个 $q\in\mathbb{Q}$，单点集 $\{q\}$ 都是 $\mathbb{R}$ 的无处稠密（nowhere dense）子集，并且
+它同时也是第一纲的，因为对每个 $q\in\mathbb{Q}$，单点集 $\{q\}$ 都是 $\mathbb{R}$ 的 nowhere dense（无处稠密）子集，并且
 
 ```math
 \mathbb{Q}=\bigcup_{q\in\mathbb{Q}}\{q\}
@@ -1887,7 +1887,7 @@ x \in \bigcap_{n=1}^\infty B_n \subset B_0 \cap (X \setminus S),
 
 式 (45) 把 $\mathbb{Q}$ 表示为可数个无处稠密集的并。
 
-注意这一点也意味着无理数集是剩余集（residual）。$\square$
+注意这一点也意味着无理数集是 residual（剩余集）。$\square$
 
 <span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#cd6155;">**例 13.111**</span>：整个不完备度量空间 $\mathbb{Q}$（赋以通常实度量）属于第一纲。
 
@@ -1945,13 +1945,13 @@ $\mathbb{N}$ 中唯一的剩余集就是 $\mathbb{N}$ 本身，而只有空集 $
 
 Baire 纲定理有大量应用。
 
-纲论证（category arguments）与紧致性论证（compactness arguments）相结合，是数学分析中最有力、最常用的工具之一。
+纲论证（category arguments）与 compactness arguments（紧致性论证）相结合，是数学分析中最有力、最常用的工具之一。
 
 我们已经在前面遇到过 Baire 纲定理的一些简单应用（定理 6.13、习题 6.4.7 与 13.13.17）。
 
 前两个是展示某些"逐点"（pointwise）条件实际上在某个开集上"一致"（uniformly）成立的定理。
 
-第三个表明，没有一个孤立点（isolated points）的完备度量空间不可能是可数的。
+第三个表明，没有一个 isolated points（孤立点）的完备度量空间不可能是可数的。
 
 在本节中，我们强调运用 Baire 纲定理来证明一些难以想象或难以构造的对象的存在性。
 
@@ -1967,7 +1967,7 @@ Baire 纲定理有大量应用。
 
 此处我们本质上把同样的推理运用于完备度量空间：我们力图证明其存在的那些对象，正是该空间中移除一个第一纲集合后余下的对象。
 
-由 Baire 纲定理，它们必然大量存在，在该空间中构成一个既稠密又剩余（residual）的集合。
+由 Baire 纲定理，它们必然大量存在，在该空间中构成一个既稠密又 residual（剩余）的集合。
 
 ### p620 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.14.1 图形"不穿过任何直线"的函数（Functions Whose Graphs "Cross No Lines"）</span>
 
@@ -1994,7 +1994,7 @@ Baire 纲定理有大量应用。
 
 ![图 13.9](data:image/png;base64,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)
 
-我们说直线 $y = f(x_0) + \gamma(x - x_0)$ 在点 $x_0$ 处**穿过（crosses）**函数 $f$ 的图像，
+我们说直线 $y = f(x_0) + \gamma(x - x_0)$ 在点 $x_0$ 处**穿过**函数 $f$ 的图像，
 
 如果对某个 $\delta > 0$，以下两种情形之一成立：
 
@@ -2072,7 +2072,7 @@ f_{-\gamma}(x) = f(x) - \gamma x.
 Z = \{f \in C[a, b] : f \text{ 不被任何直线穿过}\}
 ```
 
-是 $C[a, b]$ 中的一个剩余集（residual subset）。
+是 $C[a, b]$ 中的一个 residual subset（剩余集）。
 
 <span style="color:#2471a3;font-weight:bold;">[proof]</span> 我们希望将 $X \setminus Z$ 表示为可数个无处稠密集的并。注意到如果 $f \in X \setminus Z$，
 
@@ -2098,7 +2098,7 @@ f_{-\gamma}(t) \geq f_{-\gamma}(x) \quad \text{当} \quad t \in [a, b] \cap (x, 
 
 令 $A = \bigcup_{n=1}^\infty A_n$。我们将证明对每个 $n \in \mathbb{N}$，$A_n$ 是闭集且 $A_n$ 的补集是稠密的。
 
-由此可得每个 $A_n$ 都是无处稠密的，因此 $A$ 是 $C[a, b]$ 中的第一纲（first category）子集。
+由此可得每个 $A_n$ 都是无处稠密的，因此 $A$ 是 $C[a, b]$ 中的 first category（第一纲）子集。
 
 为了验证 $A_n$ 是闭集，设 $\{f_k\}$ 是 $A_n$ 中满足 $f_k \to f$（在空间 $C[a, b]$ 中）的函数序列。我们必须证明 $f \in A_n$。
 
@@ -2143,7 +2143,7 @@ f_{-\gamma_0}(t) \geq f_{-\gamma_0}(x_0) \quad \text{当} \quad t \in [a, b] \ca
 <!-- page 639: 书页 623, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 623 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14 应用 Baire 纲定理（Baire Category Theorem）收尾**
+<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14 应用 Baire Category Theorem（Baire 纲定理）收尾**
 
 图中标注的 $g+\varepsilon$、$g$、$f$、$g-\varepsilon$ 四条水平线，刻画了锯齿函数与带状邻域 $B(g,\varepsilon)$ 的几何关系。
 
@@ -2153,25 +2153,25 @@ f_{-\gamma_0}(t) \geq f_{-\gamma_0}(x_0) \quad \text{当} \quad t \in [a, b] \ca
 
 直觉上说，构成 $f$ 图像的那些线段斜率如此陡峭，且线段又多到如此程度，以致任何斜率介于 $-n$ 与 $n$ 之间的直线，都无法像要求 $f\in A_n$ 那样去穿过该图像。[参见图 13.10：图中所示区间长度为 $1/n$。这些"牙齿"的斜率极大，使得斜率介于 $+n$ 与 $-n$ 之间的任何直线都无法在此区间内恰好穿过 $f$ 一次。这说明 $f\in B(g,\varepsilon)\setminus A_n$。]
 
-因此 $A_n$ 无处稠密（nowhere dense），于是 $A$ 为第一纲（first category）集合。
+因此 $A_n$ nowhere dense（无处稠密），于是 $A$ 为 first category（第一纲）集合。
 
 完全相同的论证可表明集合 $B=\{\,f\in C[a,b] \,:\, -f\in A\,\}$ 也是第一纲的。
 
-从而 $A\cup B$ 是第一纲的，由此可知 $Z=C[a,b]\setminus(A\cup B)$ 是剩余集（residual）。
+从而 $A\cup B$ 是第一纲的，由此可知 $Z=C[a,b]\setminus(A\cup B)$ 是 residual（剩余集）。
 
-可以验证，$Z$ 中每一成员都穿过不了任何直线（crosses no lines）。
+可以验证，$Z$ 中每一成员都穿过不了任何直线。
 
 $\square$
 
 > <span style="color:#7f8c8d">*（书页 623 其余部分为 §13.14 Exercises 习题区（13.14.1、13.14.2），按约定跳过。）*</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14.2 无处单调函数（Nowhere Monotonic Functions）**
+<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14.2 Nowhere Monotonic Functions（无处单调函数）**
 
-在微积分课程中我们遇到的一切连续函数，要么是单调的，要么就是分段单调的（piecewise monotonic）：它们在某些区间上不递减，而在其余的区间上不递增。
+在微积分课程中我们遇到的一切连续函数，要么是单调的，要么就是 piecewise monotonic（分段单调的）：它们在某些区间上不递减，而在其余的区间上不递增。
 
 事实上，要想象一个行为与此不同的连续函数是极其困难的。
 
-那么，是否可能证明存在如以下定义所表达的那种意义上的连续无处单调函数（nowhere monotonic functions）呢？
+那么，是否可能证明存在如以下定义所表达的那种意义上的连续 nowhere monotonic functions（无处单调函数）呢？
 
 <!-- page 640: 书页 624, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 624 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
@@ -2180,7 +2180,7 @@ $\square$
 
 > <span style="color:#7f8c8d;">TBB §13.14, p.624</span>
 
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.118（Theorem 13.118）**：连续且无处单调的函数类构成 $C[a,b]$ 的一个剩余子集（residual subset）。</span>
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.118（Theorem 13.118）**：连续且无处单调的函数类构成 $C[a,b]$ 的一个 residual subset（剩余子集）。</span>
 
 > <span style="color:#7f8c8d;">TBB §13.14, p.624</span>
 
@@ -2194,9 +2194,9 @@ $\square$
 
 $\square$
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14.3 连续无处可微函数（Continuous Nowhere Differentiable Functions）**
+<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14.3 Continuous Nowhere Differentiable Functions（连续无处可微函数）**
 
-至此，我们已借助直线穿过论证（line crossing arguments）连同 Baire 纲论证，证明了一类难以形象化的、具有几何性质的连续函数的存在性。
+至此，我们已借助 line crossing arguments（直线穿过论证）连同 Baire 纲论证，证明了一类难以形象化的、具有几何性质的连续函数的存在性。
 
 下面让我们转向一个同样难以形象化的分析性质。
 
@@ -2214,13 +2214,13 @@ $\square$
 
 到十九世纪中叶，许多数学家已意识到存在处处没有可微点的连续函数。
 
-这类函数的构造涉及对无穷级数求和，其相继各项越来越多地贡献于其和的不可微性（nondifferentiability）。
+这类函数的构造涉及对无穷级数求和，其相继各项越来越多地贡献于其和的 nondifferentiability（不可微性）。
 
 此类构造中最著名的之一，由 Weierstrass 约在 1875 年给出。
 
 而运用 Baire 纲定理来证明此类函数的存在，则须等到 1931 年，当时两位波兰数学家 Stefan Banach（1892–1945）与 Stefan Mazurkiewicz（1888–1945），在《Studia Mathematica》期刊上各自独立的论文中，给出了这样的证明。
 
-我们称一个函数为无处可微（nowhere differentiable）的，如果它在任何点处都没有有限导数。
+我们称一个函数为 nowhere differentiable（无处可微）的，如果它在任何点处都没有有限导数。
 
 <span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.119（Theorem 13.119）**：连续且无处可微的函数类构成 $C[a,b]$ 的一个剩余子集。</span>
 
@@ -2237,7 +2237,7 @@ $\square$
 <!-- page 641: 书页 625, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 625 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14 应用 Baire 纲定理（Baire Category Theorem）续**
+<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14 应用 Baire Category Theorem（Baire 纲定理）续**
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > Baire category（纲）说"大多数"时，用的是一把和"个数"完全不同的尺子：一个集合若能被表成可数个 nowhere dense（无处稠密）集的并，就称为 first category（第一纲），在纲的天平上视为"瘦"。Cantor 三分集无处稠密，所以它瘦到可以忽略，可它偏偏不可数。这个反直觉与 CSAPP 第 2.4 节的 floating point（浮点）世界惊人地同构。
@@ -2248,17 +2248,17 @@ $\square$
 
 ---
 
-<span style="color:#2471a3;font-weight:bold;">[note]</span> <span style="color:#1e8449">**注**：事实上，更细致的分析表明，对每个 $f\in Z$，$+\infty$ 与 $-\infty$ 都是 $f$ 在每个点处的导出数（derived numbers）。</span>
+<span style="color:#2471a3;font-weight:bold;">[note]</span> <span style="color:#1e8449">**注**：事实上，更细致的分析表明，对每个 $f\in Z$，$+\infty$ 与 $-\infty$ 都是 $f$ 在每个点处的 derived numbers（导出数）。</span>
 
-关于 Dini 导数（Dini derivatives）与导出数的讨论参见第 7.8 节。
+关于 Dini derivatives（Dini 导数）与导出数的讨论参见第 7.8 节。
 
 我们把这一分析留作习题 13.14.2。
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14.4 Cantor 集（Cantor Sets）**
+<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14.4 Cantor Sets（Cantor 集）**
 
 现在我们转向一个研究对象是闭集的例子。
 
-回忆关于实数的 Cantor 三进位（ternary）集合，即"三分集"（middle-third set），它是最早的非空、无处稠密（nowhere dense）且无孤立点的实数集例子。
+回忆关于实数的 Cantor ternary（三进位）集合，即"三分集"（middle-third set），它是最早的非空、nowhere dense（无处稠密）且无孤立点的实数集例子。
 
 对十九世纪的数学家而言，这样的集合极难形象化，在 Cantor 的构造为人所知之前，人们犯过许多错误。
 
@@ -2273,7 +2273,7 @@ $\square$
 >
 > 需要诚实标注的是：H. J. S. Smith 早在 1875 年就已印出过类似的挖孔构造——一个不可数却任意小 outer content（外包容量，测度的前身）的集合的先例，只是因无人重视而被长期埋没。同年（1883 年）11 月 Cantor 又在信中定义了 Cantor function（Cantor 函数）——在挖掉区间上取常值的连续增函数：在 $(\frac13,\frac23)$ 上取 $\frac12$，在 $(\frac19,\frac29)$ 上取 $\frac14$，在 $(\frac79,\frac89)$ 上取 $\frac34$，逐层如此。它后来成为 almost everywhere（几乎处处）可导却与原函数无关一类反例的源头：$F$ 连续递增，在挖掉区间的并（测度为 $1$）上导数为零，于是 $F'=0$ 几乎处处，但 $F(1)-F(0)=1\ne\int_0^1 F'=0$——微积分基本定理在"仅几乎处处可导"下失效，根源是 $F$ 不是 absolutely continuous（绝对连续）函数，其变化无法由导数积分回收。
 
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**Definition 13.120**：一个非空、无处稠密、紧致（compact）且无孤立点的实数集合，被称为 Cantor 集（Cantor set）。</span>
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**Definition 13.120**：一个非空、无处稠密、compact（紧致）且无孤立点的实数集合，被称为 Cantor set（Cantor 集）。</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 定义 13.120 用一个对象同时打包了四个看似互斥的要求：nonempty（非空）、nowhere dense（无处稠密）、compact（紧致）、no isolated point（无孤立点）。先拆解每个词的独立含义。无处稠密：任意开区间内都能挖出一个不含集合点的更小区间，即集合不占据任何处所的长度；等价地说，集合的闭包没有内点。无孤立点：每个点都是集合内别的点的极限，没有孤魂野点；形式化地说，对每个 $x$ 与每个 $\varepsilon>0$，$(x-\varepsilon,x+\varepsilon)$ 里都有集合中异于 $x$ 的点。紧致：在 $[0,1]$ 里就是闭有界子集（Heine–Borel theorem，海涅–博雷尔定理），序列取极限逃不出去，紧守疆域不逸出。非空则排除空集这个退化情形——空集无处稠密、紧致、无孤立点都平凡成立，若不加非空，整个定义就白打包了。
@@ -2304,7 +2304,7 @@ $\square$
 
 我们不妨问一句："$[0,1]$ 的大多数非空闭子集看起来是什么样子的呢？"
 
-<span style="color:#2471a3;font-weight:bold;">[question]</span> **问题 1**：$[0,1]$ 的大多数非空闭子集是否包含内点（interior points）？
+<span style="color:#2471a3;font-weight:bold;">[question]</span> **问题 1**：$[0,1]$ 的大多数非空闭子集是否包含 interior points（内点）？
 
 若一个闭集含有内点，则存在一个端点取有理数的闭区间 $I$ 含于该集合之中。
 
@@ -2364,7 +2364,7 @@ A=\bigcup_{k=1}^{\infty}A_k
 
 接下来我们探讨孤立点。
 
-<span style="color:#2471a3;font-weight:bold;">[question]</span> **问题 2**：$K$ 中的大多数成员是否有孤立点（isolated points）？
+<span style="color:#2471a3;font-weight:bold;">[question]</span> **问题 2**：$K$ 中的大多数成员是否有 isolated points（孤立点）？
 
 若 $K\in K$ 有一个孤立点 $x$，则存在 $n\in\mathbb{N}$ 使得
 ```math
@@ -2389,7 +2389,7 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 
 把（47）与（48）结合起来，我们看到我们已证明了如下定理。
 
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**Theorem 13.121**：设 $K$ 为 $[0,1]$ 的非空闭子集配上 Hausdorff 度量所成的度量空间，并设 $S$ 由 $[0,1]$ 中的 Cantor 集组成，则 $S$ 在 $K$ 中是剩余集（residual）。</span>
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**Theorem 13.121**：设 $K$ 为 $[0,1]$ 的非空闭子集配上 Hausdorff 度量所成的度量空间，并设 $S$ 由 $[0,1]$ 中的 Cantor 集组成，则 $S$ 在 $K$ 中是 residual（剩余集）。</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 定理 13.121 的证明是一台教科书级的 Baire 纲机器，值得提炼成可反复套用的三步骤模板，给它起名为“坏对象可数并 + 逐项无处稠密 + Baire 收口”。第一步，把坏集合（不满足目标性质的对象）写成可数并 $\bigcup_k A_k$。坏对象是含有内点的闭集：只要 $K$ 有内点，就包含某个端点取有理数的闭区间，于是用可数族 $\{I_k\}$ 枚举全部这种区间，得到 $A_k=\{K\in\mathcal{K}:K\supset I_k\}$。用有理端点是为了把不可数的连续选择压成可数枚举，这正是 6.042J 可数性的记账功能：$\mathbb{Q}$ 可数保证区间族可数，否则后续“并集仍是第一纲”的句法根本不合法——Baire 纲定理只接受可数并。孤立点情形则化作 $B=\bigcup_n B_n$，把“存在孤立点”这一存在量词拆成可数个带参数的有理球判定条件。这一步的直觉模板是“坏性质 = 存在一个可数测试证伪”：只要坏对象能被某个可数族成员作证，坏集合就被这个可数并一网打尽。
@@ -2403,7 +2403,7 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 ---
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> Cantor 集是 fractal geometry（分形几何）的原型，而它的维数恰好可以只靠读者手头的一维直觉一步步推出来。先回忆构造：$C_0=[0,1]$，每步把每个小区间挖掉中间三分之一，第 $k$ 步剩下 $2^k$ 个小区间，每个长度为 $3^{-k}$。这里已藏着 self-similarity（自相似性）：整体 $C$ 等于它自己的左三分之一拷贝 $\frac{1}{3}C$ 与右三分之一拷贝 $\frac{1}{3}C+\frac{2}{3}$ 之并，即 $C=\frac{1}{3}C\cup(\frac{1}{3}C+\frac{2}{3})$。补一句史实：据本机知识库检索结果，该集由 Henry John Stephen Smith 于 1874 年先发现，Cantor 于 1883 年在《Über unendliche, lineare Punktmannigfaltigkeiten V》（Math. Ann. 21:545–591）中提及；Cantor 本人是被 trigonometric series（三角级数）唯一性问题（uniqueness of trigonometric series）引导到点集与导集研究的。
+> Cantor 集是 fractal geometry（分形几何）的原型，而它的维数恰好可以只靠读者手头的一维直觉一步步推出来。先回忆构造：$C_0=[0,1]$，每步把每个小区间挖掉中间三分之一，第 $k$ 步剩下 $2^k$ 个小区间，每个长度为 $3^{-k}$。这里已藏着 self-similarity（自相似性）：整体 $C$ 等于它自己的左三分之一拷贝 $\frac{1}{3}C$ 与右三分之一拷贝 $\frac{1}{3}C+\frac{2}{3}$ 之并，即 $C=\frac{1}{3}C\cup(\frac{1}{3}C+\frac{2}{3})$。补一句史实：据本机知识库检索结果，该集由 Henry John Stephen Smith 于 1874 年先发现，Cantor 于 1883 年在《Über unendliche, lineare Punktmannigfaltigkeiten V》（Math. Ann. 21:545–591）中提及；Cantor 本人是被 trigonometric series（三角级数）的唯一性问题引导到点集与导集研究的。
 >
 > 下面做量级实验。若某集合的维数是 $s$，它的 $s$ 维总大小应当近似按 $2^k\cdot(3^{-k})^s=(2/3^s)^k$ 变化。第一性原理是：维数 $s$ 的定义就是“缩放因子 $\lambda$ 使 $s$ 维测度乘 $\lambda^s$”——长度乘 $\lambda$、面积乘 $\lambda^2$、体积乘 $\lambda^3$，非整数 $s$ 正是这串指数在中间插值出来的。当 $s=0$（数点）时，$2^k\to\infty$，因为 $C$ 里有不可数（cardinality of the continuum，连续统基数）那么多点；当 $s=1$（长度）时，$(2/3)^k\to 0$，这正是 Lebesgue measure（勒贝格测度）为零的机制：总长度每步乘 $2/3$。给个具体数：$k=10$ 时有 $2^{10}=1024$ 段，每段长 $3^{-10}=1/59049$，总长约 $0.0173$；到 $k=20$ 总长只剩 $(2/3)^{20}\approx 0.0003$，塌向零肉眼可见。
 >
@@ -2426,17 +2426,17 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 <!-- page 643: 书页 627, §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems -->
 > <span style="color:#7f8c8d;"> p 627 ｜ §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.15 第 13 章挑战性习题（Challenging Problems for Chapter 13）**
+<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）**
 
 本页顶部为 **§13.14 习题区**的收尾，其下为 **§13.15 挑战性习题**。两道 §13.14 习题的内容如下（均为习题区，按约定跳过）：
 
-> <span style="color:#7f8c8d">13.14.4　证明集合 $Y=\{\,f\in M[a,b]\,:\,f$ 是一对一的 $\}$ 是有界函数空间 $M[a,b]$ 的一个剩余子集（residual subset）。[参见 Note 376。]</span>
+> <span style="color:#7f8c8d">13.14.4　证明集合 $Y=\{\,f\in M[a,b]\,:\,f$ 是一对一的 $\}$ 是有界函数空间 $M[a,b]$ 的一个 residual subset（剩余子集）。[参见 Note 376。]</span>
 
-> <span style="color:#7f8c8d">13.14.5　证明集合 $Z=\{\,f\in M[a,b]\,:\,f$ 的值域（range）无处稠密（nowhere dense） $\}$ 是有界函数空间 $M[a,b]$ 的一个剩余子集。</span>
+> <span style="color:#7f8c8d">13.14.5　证明集合 $Z=\{\,f\in M[a,b]\,:\,f$ 的 range（值域）为 nowhere dense（无处稠密的） $\}$ 是有界函数空间 $M[a,b]$ 的一个剩余子集。</span>
 
 > <span style="color:#7f8c8d">*（书页 627 上引部分为 §13.14 习题区余留，按约定跳过。）*</span>
 
-> <span style="color:#7f8c8d">**§13.15 挑战性习题（Challenging Problems for Chapter 13）**——本页为 §13.15 挑战性习题区，含习题 13.15.1–13.15.12，按约定跳过，不翻译、不收录。</span>
+> <span style="color:#7f8c8d">**§13.15 Challenging Problems for Chapter 13（挑战性习题）**——本页为 §13.15 挑战性习题区，含习题 13.15.1–13.15.12，按约定跳过，不翻译、不收录。</span>
 
 > <span style="color:#7f8c8d">*（本页全部为 §13.15 挑战性习题 13.15.1–13.15.12，按约定跳过，不翻译、不收录。）*</span>
 
@@ -2446,7 +2446,7 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 <!-- page 645: 书页 629, §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems -->
 > <span style="color:#7f8c8d;"> p 629 ｜ §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems</span>
 
-> <span style="color:#7f8c8d">本节 §13.15 为第 13 章的整组选作难题（Challenging Problems），全部内容均属习题区 Exercises，按约定跳过、不逐句翻译，仅作灰色结构标注如下。</span>
+> <span style="color:#7f8c8d">本节 §13.15 为第 13 章的整组 Challenging Problems（选作难题），全部内容均属习题区 Exercises，按约定跳过、不逐句翻译，仅作灰色结构标注如下。</span>
 
 > <span style="color:#7f8c8d">*（本页为 §13.15 习题区，习题编号 13.15.12(g)–13.15.16，按约定跳过。）*</span>
 
@@ -2463,7 +2463,7 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 >
 > 提示 289（题 13.1.4）：例如可定义 $f\preceq g$，当 $g-f$ 在 $[0,1]$ 上既非负又可微。
 >
-> 提示 290（题 13.2.1）：前两个并非度量；(d)、(e) 中的度量较有意思，因它们有界（即对所有 $x,y$ 有 $d(x,y)\le 1$），却仍与通常度量密切相关：在这些度量下开集、闭集、收敛序列等皆相同。验证 (e) 的三角不等式时，先证 $f(t)=t/(1+t)$ 在 $[0,\infty)$ 上递增，再使用 $f(|x-y|)\le f(|x-y|+|y-z|)$；最后注意 (f) 是离散度量（discrete metric）。
+> 提示 290（题 13.2.1）：前两个并非度量；(d)、(e) 中的度量较有意思，因它们有界（即对所有 $x,y$ 有 $d(x,y)\le 1$），却仍与通常度量密切相关：在这些度量下开集、闭集、收敛序列等皆相同。验证 (e) 的三角不等式时，先证 $f(t)=t/(1+t)$ 在 $[0,\infty)$ 上递增，再使用 $f(|x-y|)\le f(|x-y|+|y-z|)$；最后注意 (f) 是 discrete metric（离散度量）。
 >
 > 提示 291（题 13.2.7）：这一想法已用于 $X=\mathbb{R}$ 上的度量 $d(x,y)=|x-y|$，参见题 13.2.1。
 >
@@ -2486,7 +2486,7 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 <!-- page 647: 书页 631, Notes（注释） -->
 > <span style="color:#7f8c8d;"> p 631 ｜ Notes（注释）</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> **第 13 章 Notes——习题提示（Exercise Hints）**
+<span style="color:#2471a3;font-weight:bold;">[section]</span> **第 13 章 Notes——Exercise Hints（习题提示）**
 
 本页及后续页属于全书的 Notes（提示）区，集中给出第 13 章各节习题的解答提示，供读者在自行完成习题后对照参考。
 
