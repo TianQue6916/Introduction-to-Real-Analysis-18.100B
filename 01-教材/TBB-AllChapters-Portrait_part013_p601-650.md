@@ -9,14 +9,12 @@
 
 ---
 
-
-
-<!-- ===== W1 ===== -->
-
 <!-- page 601: 书页 585, §13.9 Contraction Maps（压缩映射） -->
 > <span style="color:#7f8c8d;"> p 585 ｜ §13.9 Contraction Maps（压缩映射）</span>
 
-<span style="color:#7f8c8d">书页 585 · 第 13 章 §13.9 Contraction Maps（压缩映射）收尾</span>
+<span style="color:#2471a3;font-weight:bold;">[figure]</span>
+
+![图 13.5](data:image/png;base64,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)
 
 图 **Figure 13.5**：方程 $\cos x = x$ 的近似求解。<span style="color:#7f8c8d">（注：图中绘制的）“螺旋”曲线不断趋近 $y=\cos x$ 与 $y=x$ 两者图像的交点。</span>
 
@@ -78,8 +76,6 @@
 <!-- page 602: 书页 586, §13.9 Contraction Maps（压缩映射） -->
 > <span style="color:#7f8c8d;"> p 586 ｜ §13.9 Contraction Maps（压缩映射）</span>
 
-<span style="color:#7f8c8d">书页 586 · §13.9 续 + 习题区开始</span>
-
 在 $X$ 上定义一个函数 $A$，它由 $(A(f))(x)=g(x)=\int_0^x f(t)\,dt$ 给出，这里 $0\le x\le 1/2$。由于 $g$ 在 $[0,1/2]$ 上连续，故 $g\in X$，从而 $A:X\to X$。
 
 对 $f_1,f_2\in X$，令 $g_1=A(f_1)$，$g_2=A(f_2)$。于是有
@@ -102,25 +98,16 @@ d(g_1,g_2)&=\max_{x\in[0,1/2]}\,|g_1(x)-g_2(x)|
 
 在下一节（§13.10）中，我们将会看到定理 13.75 的一系列应用。
 
-<span style="color:#7f8c8d">*（本页余下部分为 §13.9 习题区 Exercises 13.9.1–13.9.4，按约定跳过。）*</span>
-
-<span style="color:#7f8c8d">题 13.9.1 证连续且满足 Lipschitz 条件 $|f(x)-f(y)|\le \alpha|x-y|$（$0<\alpha<1$）的 $f:\mathbb{R}\to\mathbb{R}$ 有唯一不动点；题 13.9.2 考察 $f(x)=x+1/x$ 在选点后迭代的后果、定理证明何处失效；题 13.9.3 证 $\cos x$ 在 $[1/2,1]$ 上是压缩映射但不在 $[0,\pi]$ 上；题 13.9.4 证 $\cos x$ 在 $\mathbb{R}$ 上不是压缩映射但其某次迭代是。</span>
-
-
-<!-- ===== W2 ===== -->
+> <span style="color:#7f8c8d">*（本页余下部分为 §13.9 习题区 Exercises 13.9.1–13.9.4，按约定跳过。）*</span>
 
 <!-- page 603: 书页 587, §13.9 Contraction Maps（压缩映射）, Problems -->
 > <span style="color:#7f8c8d;"> p 587 ｜ §13.9 Contraction Maps（压缩映射）, Problems</span>
 
 > <span style="color:#7f8c8d">书页 587 · §13.9 压缩映射（Contraction Maps）· 习题区</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span>
-
-# §13.9 压缩映射（Contraction Maps）——第 13.9.5–13.9.12 小节（习题区）
+### p587 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.9 习题区（Exercises 13.9.5–13.9.12）</span>
 
 本页全部为 §13.9 一节的课后习题（Exercises 13.9.5–13.9.12），按约定跳过，不翻译、不收录。
-
-> <span style="color:#7f8c8d">*（本页第 13.9.5–13.9.12 为 §13.9 压缩映射一节的习题区，按约定跳过。习题内容覆盖：**13.9.5** 证明度量空间上的压缩映射是连续的；**13.9.6** 说明若不要求 Theorem 13.75 中 $X$ 完备则结论失效；**13.9.7** 以 $f_0=e^x$ 与 $\sin x$ 为初始逼近的连续逼近序列；**13.9.8** 算子 $A(f)(x)=\int_0^x f(t)\,dt$ 的压缩性质与不动点判别；**13.9.9** 估计两个压缩映射不动点之间的距离 $d(a,b)$；**13.9.10** 迭代序列收敛率的估计 $d(A^n(x_0),x)\le \frac{\alpha^n}{1-\alpha}d(x_0,A(x_0))$；**13.9.11** 一族压缩映射 $\{A_n\}$ 的不动点极限；**13.9.12** Hilbert 空间 $\ell_2$ 上映射族的反例。）*</span>
 
 <!-- page 604: 书页 588, §13.9 Contraction Maps（压缩映射） -->
 > <span style="color:#7f8c8d;"> p 588 ｜ §13.9 Contraction Maps（压缩映射）</span>
@@ -129,11 +116,7 @@ d(g_1,g_2)&=\max_{x\in[0,1/2]}\,|g_1(x)-g_2(x)|
 
 本页起始的第 13.9.13 为 §13.9 习题区之尾，按约定跳过。
 
-> <span style="color:#7f8c8d">*（书页 588 开头的 13.9.13 为 §13.9 习题区的最后一道习题，讨论序列 $\{A_n\}$ 一致收敛时不动点的计算 $a=\lim_{n\to\infty}a_n$，按约定跳过。）*</span>
-
-<span style="color:#2471a3;font-weight:bold;">[section]</span>
-
-# §13.10 压缩映射的应用（I）（Applications of Contraction Maps (I)）
+> <span style="color:#7f8c8d">*（书页 588 开头为 §13.9 习题区最后一道习题 13.9.13，按约定跳过。）*</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > §13.10 开篇传达的是一个真正的第一性原理动作：把看似各不相干的代数方程 $ax=b$、线性方程组 $Ax=b$、无穷线性方程组、Fredholm integral equation（Fredholm 积分方程）、常微分方程初值问题，全部重写成同一个格式——求算子 $A$ 的不动点 $A(x)=x$。这个动作的机制在于：解方程本质上就是找一个输入 $x$，让它被算子作用一次之后"等于没变"；比如任给方程 $f(x)=0$，只要定义 $A(x)=x+f(x)$，那么 $f(x)=0$ 与 $A(x)=x$ 就完全等价，解方程被翻译成了找不动点。为什么值得这么绕？因为一旦进入这个框架，三个问题被一次性打包解决：存在性（有没有解）、唯一性（解有几个）、近似解（怎么算出来），全部统一交给定理 13.75（Banach fixed point theorem，Banach 不动点定理）管辖。你的工具箱就从"每种方程一个窍门"浓缩成一个通用的 successive approximation（逐次逼近法）：任取初值 $x_0$，迭代 $x_{k+1}=A(x_k)$，定理保证它收敛到唯一不动点。这与你在 CLRS 里反复见到的 reduction（归约）是同一个思维动作：不解决新问题，而是把新问题翻译成已解决问题。归约要求翻译函数保持实例与解之间的对应，这里则要求翻译之后的算子满足压缩三条件；两者共同点是"换一个表示，不换问题的本质"。
@@ -193,16 +176,10 @@ x_n &= c_{n1} x_1 + c_{n2} x_2 + \cdots + c_{nn} x_n + b_n
 ```
 其中（where），当 $j \neq i$ 时 $c_{ij} = -a_{ij}$，且 $c_{ii} = 1 - a_{ii}$。于是，我们可以通过求解等价的方程组 (14)，来得到方程组 (13) 的解（solutions）。
 
-
-<!-- ===== W3 ===== -->
-
-
 <!-- page 605: 书页 589, §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I）） -->
 > <span style="color:#7f8c8d;"> p 589 ｜ §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I））</span>
 
-<span style="color:#7f8c8d">书页 589 …</span>
-
-## <span style="color:#c0392b">§13.10 压缩映射的应用（一）</span>
+## p589 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.10 压缩映射的应用（I）（Applications of Contraction Maps (I)）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> 本节标题为 Contraction Maps 的应用（一），即 Applications of Contraction Maps (I)，开启第 13 章后半关于压缩映射不动点的若干经典应用。
 
@@ -304,8 +281,6 @@ f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
 <!-- page 606: 书页 590, §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I）） -->
 > <span style="color:#7f8c8d;"> p 590 ｜ §13.10 Applications of Contraction Maps (I)（压缩映射的应用（I））</span>
 
-<span style="color:#7f8c8d">书页 590 …</span>
-
 <span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.82（续）**：作为一个具体且熟悉的例子，我们可以要求出如下方程的解
 
 ```math
@@ -342,15 +317,11 @@ f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
 
 <span style="color:#2471a3;font-weight:bold;">[note]</span> 本节到此结束。§13.10 主要的工作是建立"把问题化为算子 A 的不动点"这一统一视角，具体的存在唯一性证明则留待下一节 §13.11。
 
-<span style="color:#7f8c8d">*（本页其余部分为 §13.10 节习题区 Exercises 13.10.1–13.10.3，按约定跳过，不翻译、不收录。）*</span>
-
-
-<!-- ===== W4 ===== -->
-
+> <span style="color:#7f8c8d">*（本页其余部分为 §13.10 节习题区 Exercises 13.10.1–13.10.3，按约定跳过，不翻译、不收录。）*</span>
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.11 压缩映射的应用 (II)（Applications of Contraction Maps (II)）**</span>
 
-<span style="color:#7f8c8d">*（本节为拓展小节，可省略。）*</span>
+> <span style="color:#7f8c8d">*（本节为拓展小节，可省略。）*</span>
 
 在本节中我们回看 §13.10 中的每一个例子，求出使相应算子成为压缩映射（contraction maps）的条件。
 
@@ -410,18 +381,14 @@ d(A(x), A(y)) = |A(x) − A(y)| = |(1 − a)(x − y)|
 <!-- page 607: 书页 591, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
 > <span style="color:#7f8c8d;"> p 591 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
 
-<span style="color:#7f8c8d">书页 591 … 本节开头为 §13.11 引言，随后依次为例 13.83、§13.11.1 小节标题。注脚 3：关于"拼贴定理"（collage theorem）的材料见 Bruckner, Bruckner, and Thomson, op. cit., p. 432。</span>
-
 <span style="color:#1e8449;font-weight:bold;">[note]</span> 注（脚注 3）：关于"拼贴定理"（collage theorem）的材料，见 Bruckner、Bruckner 及 Thomson 所著引书第 432 页。
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.11.1 方程组（Systems of Equations）（重访例 13.79）**</span>
 
-<span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
+> <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
 
 <!-- page 608: 书页 592, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
 > <span style="color:#7f8c8d;"> p 592 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
-
-<span style="color:#7f8c8d">书页 592 …（Metric Spaces，第 13 章页眉）</span>
 
 在例 13.79 中我们看到，方程组
 ```math
@@ -478,20 +445,15 @@ d(A(x), A(x^{*})) = d(y, y^{*}) = \max_{i} |y_i − y^{*}_i|
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.11.2 无限方程组（Infinite Systems）（重访例 13.80）**</span>
 
-<span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
+> <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
 
 这里我们在考虑无限方程组
 ```math
 x_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i \qquad (i = 1, 2, 3, \ldots). \qquad\qquad (18)
 ```
 
-
-<!-- ===== W5 ===== -->
-
 <!-- page 609: 书页 593, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
 > <span style="color:#7f8c8d;"> p 593 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
-
-<span style="color:#7f8c8d">书页 593 — 第 13 章 §13.11 Applications of Contraction Maps (II)（压缩映射的应用 II 续）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> 本节系统（18）引出算子 $y = A(x)$，其中 $x = \{x_i\}$、$y = \{y_i\}$，且
 
@@ -580,12 +542,10 @@ d(A(x^*), A(x)) \leq \alpha d_\infty (x^*, x),
 x_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i , \qquad i = 1, 2, 3, \dots
 ```
 
-<span style="color:#7f8c8d">（转下页续）</span>
+> <span style="color:#7f8c8d">（转下页续）</span>
 
 <!-- page 610: 书页 594, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
 > <span style="color:#7f8c8d;"> p 594 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
-
-<span style="color:#7f8c8d">书页 594 — Metric Spaces（度量空间）</span>
 
 满足以下两个条件：
 
@@ -609,7 +569,7 @@ x_1 = \tfrac{1}{2} x_2, \quad x_2 = \tfrac{1}{2} x_3, \quad x_3 = \tfrac{1}{2} x
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> 13.11.3 积分方程（Integral Equations）（重访 Example 13.81）
 
-<span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
+> <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
 
 这里我们寻求下述积分方程（integral equation）的解
 
@@ -650,19 +610,14 @@ d(g_1, g_2) = \max_{a \leq x \leq b} |g_1(x) - g_2(x)|
 
 <span style="color:#2471a3;font-weight:bold;">[note]</span> 因此，只要 $|\lambda|$ 不过大，就可以用逐次逼近法（method of successive approximations）获得（23）的唯一解。$\square$
 
-
-<!-- ===== W6 ===== -->
-
 <!-- page 611: 书页 595, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
 > <span style="color:#7f8c8d;"> p 595 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
 
-<span style="color:#7f8c8d">书页 595 §13.11 Applications of Contraction Maps (II) 续</span>
-
-## <span style="color:#2471a3;font-weight:bold;">[section]</span> §13.11.4 Picard 定理（Picard's Theorem）
+## p595 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.11.4 Picard 定理（Picard's Theorem）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[subsection]</span> **13.11.4 Picard 定理（Picard's Theorem，重访 Example 13.82）**
 
-<span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
+> <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> 我们的目标在于证明经典的 Picard 定理（Picard's Theorem）——它正是把压缩映射（contraction mapping）应用于微分方程（differential equation）问题的一个实例。为此我们首先需要一个定义。
 
@@ -724,9 +679,9 @@ N = [x_0 - \delta, \; x_0 + \delta] \times [y_0 - K\delta, \; y_0 + K\delta]
 <!-- page 612: 书页 596, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
 > <span style="color:#7f8c8d;"> p 596 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II））</span>
 
-<span style="color:#7f8c8d">书页 596 继续证明及图 13.6</span>
-
 <span style="color:#2471a3;font-weight:bold;">[figure]</span> **图 13.6**：Picard 定理证明中 $\delta$ 的选取。图中矩形 $N \subset D$，且在 $N$ 上有 $| f | \leq K$，横轴自 $x_0 - \delta$ 经 $x_0$ 至 $x_0 + \delta$，纵轴自 $y_0 - K\delta$ 经 $y_0$ 至 $y_0 + K\delta$。
+
+![图 13.6](data:image/png;base64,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)
 
 现在考察算子 $A$，将其定义为对 $x_0 - \delta \leq x \leq x_0 + \delta$ 成立
 
@@ -818,18 +773,14 @@ d(\psi_1, \psi_2) \leq M\delta \, d(\varphi_1, \varphi_2).
 
 ---
 
-<span style="color:#7f8c8d">*（本页其余部分为 §13.11 习题区，按约定跳过。）*</span>
-
-
-<!-- ===== W7 ===== -->
-
+> <span style="color:#7f8c8d">*（本页其余部分为 §13.11 习题区，按约定跳过。）*</span>
 
 ---
 
 <!-- page 613: 书页 597, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 597 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#7f8c8d">*（书页 597 — 页首为该节末尾的一个未编号定理，随后进入 §13.12。）*</span>
+> <span style="color:#7f8c8d">*（书页 597 — 页首为该节末尾的一个未编号定理，随后进入 §13.12。）*</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > §13.12 的引言值得当成一次定义哲学（definition philosophy）的示范来读，它与 §13 前半段定义完备性用的是同一种动作——把实直线 $\mathbb R$ 上某个工具的必要条件升格为他处定义。回顾你已掌握的：在 $\mathbb R$ 上 Cauchy 判别法是序列收敛的充要条件，"收敛必 Cauchy"在任何度量空间都成立，是必要条件；教材把这个必要条件单独拎出来，在一般度量空间里规定"凡 Cauchy 列必有极限"，于是必要与充分在定义中合二为一，这就是完备空间的来历。现在紧致性走同一条路，只是要先做一次抉择：把实直线上闭且有界集的哪个性质当种子？是 Bolzano-Weierstrass（任意点列有收敛子列，即列紧），还是 Heine-Borel（任意开覆盖有有限子覆盖）？教材在 §13.12.1 先用 Bolzano-Weierstrass 性质定义紧致，到 §13.12.3 再证明它与 Heine-Borel 等价，可以任选其一作为出发点。
@@ -860,11 +811,11 @@ F(x, f(x)) = 0.
 
 也就是说，方程 $F(x, y) = 0$ 可以在 $[a, b]$ 上唯一地把 $y$ 解成 $x$ 的连续函数。
 
-<span style="color:#7f8c8d">*（注：该定理的证明提示见书末 Notes 区 Note 355，按约定不在正文展开。）*</span>
+> <span style="color:#7f8c8d">*（注：该定理的证明提示见书末 Notes 区 Note 355，按约定不在正文展开。）*</span>
 
 ---
 
-### <span id="sec-13-12" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">p597 §13.12 紧致性（Compactness）</span>
+### p597 <span id="sec-13-12" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.12 紧致性（Compactness）</span>
 
 像度量空间研究这样的抽象学科，其目标之一就是把我们先前的思想与方法提升到这一抽象框架之中。
 
@@ -898,7 +849,7 @@ F(x, f(x)) = 0.
 
 ---
 
-#### <span id="sec-13-12-1" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">p597 §13.12.1 Bolzano-Weierstrass 性质（The Bolzano-Weierstrass Property）</span>
+#### p597 <span id="sec-13-12-1" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.12.1 Bolzano-Weierstrass 性质（The Bolzano-Weierstrass Property）</span>
 
 实数的每个有界序列（bounded sequence）都有收敛子序列（convergent subsequence）。
 
@@ -929,9 +880,9 @@ F(x, f(x)) = 0.
 <!-- page 614: 书页 598, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 598 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#7f8c8d">*（书页 598 — 例 13.87 的收尾，继而给出紧致性的定义。）*</span>
+> <span style="color:#7f8c8d">*（书页 598 — 例 13.87 的收尾，继而给出紧致性的定义。）*</span>
 
-<span style="color:#7f8c8d">*（接上页：）*</span>……因此 $X$ 的每一个子集都是有界的。
+> <span style="color:#7f8c8d">*（接上页：）*</span>……因此 $X$ 的每一个子集都是有界的。
 
 但 $\{x_n\}$ 不可能有任何收敛子序列。$\square$
 
@@ -975,13 +926,13 @@ F(x, f(x)) = 0.
 
 则 $K$ 满足以下四条：
 
-&nbsp;&nbsp;1. $K$ 是闭的（closed）。
+1. $K$ 是闭的（closed）。
 
-&nbsp;&nbsp;2. $K$ 是有界的（bounded）。
+2. $K$ 是有界的（bounded）。
 
-&nbsp;&nbsp;3. $K$ 是完备的（complete）。
+3. $K$ 是完备的（complete）。
 
-&nbsp;&nbsp;4. $K$ 是可分的（separable）。
+4. $K$ 是可分的（separable）。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 定理 13.90 一次性给出紧致集的四条性质——闭、有界、完备、可分，证明里藏着四把可复用的剑。先回顾前提：这里的紧致是列紧（每列都有收敛子列），四条性质全部由列紧推出，所以四把剑本质上是把“子列”这个工具分别劈向极限、距离、Cauchy 列和覆盖四种目标。逐把拆开看机制，每把剑都配一个可命名的模板。
@@ -1025,16 +976,10 @@ F(x, f(x)) = 0.
 K \subset \bigcup_{i=1}^{p} B(x_i, \varepsilon).
 ```
 
-<span style="color:#7f8c8d">*（证明在此处被页边界截断，下一页接续。）*</span>
-
-
-<!-- ===== W8 ===== -->
+> <span style="color:#7f8c8d">*（证明在此处被页边界截断，下一页接续。）*</span>
 
 <!-- page 615: 书页 599, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 599 ｜ §13.12 Compactness（紧致性）</span>
-
-<span style="color:#7f8c8d">书页 599 · §13.12</span>
-
 
 （本节为前一定理之证明的延续部分。）
 
@@ -1119,20 +1064,18 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 ---
 
-<span style="color:#7f8c8d">*（本页其余部分为 §13.12 习题区，含习题 13.12.1–13.12.4，按约定跳过：证明紧致集合的每个闭子集仍紧致、证明紧致性为拓扑性质、证明度量空间的每个有限子集紧致、并判别离散度量空间中的紧致子集等。）*</span>
+> <span style="color:#7f8c8d">*（本页其余部分为 §13.12 习题区，覆盖习题 13.12.1–13.12.4，按约定跳过。）*</span>
 
 ---
 
 <!-- page 616: 书页 600, §13.12 Compactness（紧致性）, Problems -->
 > <span style="color:#7f8c8d;"> p 600 ｜ §13.12 Compactness（紧致性）, Problems</span>
 
-<span style="color:#7f8c8d">书页 600</span>
-
-<span style="color:#7f8c8d">*（本页前半部分为 §13.12 习题区，按约定跳过。其中习题包括：13.12.5 证明收敛序列连同其极限构成的集合紧致；13.12.6 证明 $\mathbb{R}^n$ 中子集紧致当且仅当闭且有界；13.12.7 证明 Hilbert 立方体是 $\ell_2$ 的紧致子集；13.12.8 证明 $C[a,b]$ 中的单位球面非紧致；13.12.9 关于紧致集上最近点的存在性；13.12.10 关于两闭集的最近点存在性；13.12.11 证明装备乘积度量的两个紧致度量空间之积仍为紧致度量空间。）*</span>
+> <span style="color:#7f8c8d">*（本页前半部分为 §13.12 习题区，覆盖习题 13.12.5–13.12.11，按约定跳过。）*</span>
 
 ---
 
-#### <span id="sec-13-12-2" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">p600 §13.12.2 紧致集上的连续函数（Continuous Functions on Compact Sets）</span>
+#### p600 <span id="sec-13-12-2" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.12.2 紧致集上的连续函数（Continuous Functions on Compact Sets）</span>
 
 关于 $\mathbb{R}$ 或 $\mathbb{R}^n$ 的紧致子集上连续函数的许多标准定理，
 
@@ -1152,22 +1095,12 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.600</span>
 
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.91**　若 $f : (X, d) \to (Y, e)$，且对每个 $\varepsilon > 0$ 存在 $\delta > 0$，
-
-使得只要 $d(x, x_0) < \delta$ 就有 $e(f(x), f(x_0)) < \varepsilon$，
-
-则称 $f$ 在 $X$ 上一致连续。</span>
-
-
-<!-- ===== W9 ===== -->
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.91**　若 $f : (X, d) \to (Y, e)$，且对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $d(x, x_0) < \delta$ 就有 $e(f(x), f(x_0)) < \varepsilon$，则称 $f$ 在 $X$ 上一致连续。</span>
 
 <!-- page 617: 书页 601, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 601 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#7f8c8d">书页 601（§13.12 紧致性 Compactness 续，接上页）。</span>
-
-
-<span style="color:#2471a3;font-weight:bold;">[section]</span> 本节延续 §13.12 关于紧致性及其在连续函数上应用的内容，重点处理一致连续（uniform continuous）与像集紧致性。
+<span style="color:#2471a3;font-weight:bold;">[section]</span> 本节延续 §13.12 关于紧致性及其在连续函数上应用的内容，重点处理一致连续（uniformly continuous）与像集紧致性。
 
 我们首先处理一致连续。正如对定义在 $\mathbb{R}$ 的紧致子集上的连续函数所证明的那样，我们要证明定义在紧致空间上的连续函数必定一致连续。由于这些证明并不需要新的方法，它们被留作习题 13.12.17 与 13.12.18。
 
@@ -1179,20 +1112,18 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 > <span style="color:#7f8c8d;">TBB §13.12, p.601</span>
 <span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.93**：若 $f : X \to Y$ 连续且 $X$ 紧致，则集合 $f(X)$ 在 $Y$ 中紧致。
 
-关于上述定理的进一步推广——即连续、一一且映上的映射为同胚（homeomorphism）等结论，连同紧致空间自映射迭代等性质，均在本页习题中体现。
+关于**定理 13.93（连续映射下像集紧致）**的进一步推广——即连续、一一且映上的映射为同胚（homeomorphism）等结论，连同紧致空间自映射迭代等性质，均在本页习题中体现。
 
-<span style="color:#7f8c8d">*（本页其余部分为 §13.12 习题 13.12.12–13.12.20 区，涉及离散度量下的连续性、压缩映射的一致连续性、距离函数 $f(x)=\operatorname{dist}(x,A)$ 的一致连续性、一致连续函数保持 Cauchy 序列、紧致空间上连续函数的一致连续性、像集紧致性、紧致空间上连续双射为同胚、自映射迭代集 $X_1=f(X), X_{n}$ 的紧致不动性等，按约定跳过。）*</span>
+> <span style="color:#7f8c8d">*（本页其余部分为 §13.12 习题区，覆盖习题 13.12.12–13.12.20，按约定跳过。）*</span>
 
 <!-- page 618: 书页 602, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 602 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#7f8c8d">书页 602（§13.12 末 + §13.12.3 The Heine-Borel Property 前段）。</span>
-
 <span style="color:#2471a3;font-weight:bold;">[section]</span> 本页先是本节的尾题，随后进入拓展小节 §13.12.3 关于 Heine-Borel 性质的讨论。
 
-<span style="color:#7f8c8d">*（本页起始部分为 §13.12 习题 13.12.21–13.12.22 区：其中 13.12.21 定义弱压缩（weak contraction），要求证明其一致连续、未必为压缩、紧致时有唯一不动点、完备但非紧致时的重要性，并与 Banach 不动点定理比较（提示见 Note 360）；13.12.22 要求表述并证明 Dini 定理（定理 9.24）在紧致度量空间上连续实值函数序列的推广。均按约定跳过。）*</span>
+> <span style="color:#7f8c8d">*（本页起始部分为 §13.12 习题区，覆盖习题 13.12.21–13.12.22，按约定跳过。）*</span>
 
-#### <span id="sec-13-12-3" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">p602 §13.12.3 Heine-Borel 性质（The Heine-Borel Property）</span>
+#### p602 <span id="sec-13-12-3" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.12.3 Heine-Borel 性质（The Heine-Borel Property）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[note]</span> <span style="color:#7f8c8d">*（本节为拓展小节，可省略。）*</span>
 
@@ -1236,16 +1167,10 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 \bigcap_{N=1}^{\infty} A_N \ne \varnothing.
 ```
 
-（证明后续部分将利用这一非空交集与紧致性的关系，续于下页。)
-
-
-<!-- ===== W10 ===== -->
+（证明后续部分将利用这一非空交集与紧致性的关系，续于下页。）
 
 <!-- page 619: 书页 603, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 603 ｜ §13.12 Compactness（紧致性）</span>
-
-<span style="color:#7f8c8d">书页 603 · §13.12 Compactness（紧致性）· 接上页的定理证明尾部</span>
-
 
 <span style="color:#2471a3;font-weight:bold;">[proof]</span> **（上页定理的证明结尾）**
 
@@ -1255,18 +1180,16 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 
 我们现在证明这个子覆盖还可进一步被缩减为一个有限子覆盖（finite subcover）。若不然，则对每个 $N \in \mathbb{N}$ 都存在 $x_N \in X \setminus \bigcup_{i=1}^{N} U_i$，因为否则集族 $\{U_1, U_2, \ldots, U_N\}$ 就会覆盖 $X$。由于 $X$ 具有 Bolzano-Weierstrass 性质（Bolzano-Weierstrass property），集合 $\{x_1, x_2, \ldots\}$ 有一个聚点 $x_0$。但 $X = \bigcup_{i=1}^{\infty} U_i$，所以存在 $j \in \mathbb{N}$ 使得 $x_0 \in U_j$。这意味着对无穷多个 $i \in \mathbb{N}$ 都有 $x_i \in U_j$。这是不可能的，因为我们对点 $x_N$ 的选取方式决定了当 $N \geq j$ 时 $x_N \in X \setminus U_j$。这一矛盾说明集族 $U_1, U_2, \ldots$ 可被缩减为有限子覆盖，从而完成了 (1) ⇒ (2) 的证明。$\square$
 
-<span style="color:#7f8c8d">*（本页其余部分为 §13.12 的习题区，覆盖习题 13.12.23–13.12.30，按约定跳过。）*</span>
+> <span style="color:#7f8c8d">*（本页其余部分为 §13.12 的习题区，覆盖习题 13.12.23–13.12.30，按约定跳过。）*</span>
 
 ---
 
 <!-- page 620: 书页 604, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 604 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#7f8c8d">书页 604 · §13.12 习题续 + §13.12.4 Total Boundedness（全有界性）</span>
+> <span style="color:#7f8c8d">*（本页开头为 §13.12 的习题区，覆盖习题 13.12.31–13.12.34，按约定跳过。）*</span>
 
-<span style="color:#7f8c8d">*（本页开头为 §13.12 的习题区，覆盖习题 13.12.31–13.12.34，按约定跳过。）*</span>
-
-<span style="color:#c0392b">**§13.12.4　全有界性（Total Boundedness）**</span>
+#### p604 <span id="sec-13-12-4" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.12.4 全有界性（Total Boundedness）</span>
 
 <span style="color:#7f8c8d;font-weight:bold;">[note]</span> 本节为拓展小节，可省略（may be omitted）。
 
@@ -1297,13 +1220,8 @@ S \subset B(x_1, \varepsilon) \cup B(x_2, \varepsilon) \cup \cdots \cup B(x_n, \
 > <span style="color:#7f8c8d;">TBB §13.12, p.604</span>
 <span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.96（Theorem 13.96）：**度量空间 $X$ 是全有界的，当且仅当它的每个序列都拥有一个 Cauchy 子序列。
 
-
-<!-- ===== W11 ===== -->
-
 <!-- page 621: 书页 605, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 605 ｜ §13.12 Compactness（紧致性）</span>
-
-<span style="color:#7f8c8d">书页 605 —— §13.12 Compactness（紧致性），承接上一页证明的中段。</span>
 
 上一页正在证明的为定理 13.96（其精确表述见书页 604，此处是该证明的收尾部分）。
 
@@ -1338,23 +1256,14 @@ d(x_n, x_m) > \varepsilon ,
 <!-- page 622: 书页 606, §13.12 Compactness（紧致性）, Problems -->
 > <span style="color:#7f8c8d;"> p 606 ｜ §13.12 Compactness（紧致性）, Problems</span>
 
-<span style="color:#7f8c8d">书页 606 —— Metric Spaces（第 13 章）习题区。</span>
-
-<span style="color:#7f8c8d">*（书页 606 全部为 §13.12 的 Exercises 习题区 13.12.35 — 13.12.47，按约定跳过，不译、不收录。）*</span>
-
-<span style="color:#7f8c8d">习题 13.12.35 — 13.12.47 大致内容（供回顾）：13.12.35 证明 $S \subset X$ 全有界当且仅当对每个 $\varepsilon > 0$ 存在有限集 $\{x_1,\ldots,x_n\} \subset S$ 使 $S \subset \bigcup_{i=1}^n B(x_i, \varepsilon)$（见 Note 364）；13.12.36 解释 Herman Weyl 关于「紧致城市可由有限个任意近视警察守卫」的玩笑；13.12.37 全有界集的任意子集仍全有界；13.12.38 全有界集的闭包仍全有界；13.12.39 离散度量空间中哪些集是全有界的；13.12.40 每个全有界集都有界而反之不然；13.12.41 直接证明 $\mathbb{R}^n$ 中全有界当且仅当有界（见 Note 365）；13.12.42 全有界性在连续映射下不变吗、是否为拓扑性质、在一致连续映射与等距映射下是否不变；13.12.43 补全定理 13.96 证明的所有细节（见 Note 366）；13.12.44 用定理 13.97 证明 $C[a,b]$、$M[a,b]$、$\ell^\infty$ 中的闭球不紧致；13.12.45 证明全有界的度量空间必定可分（separable）（见 Note 367）；13.12.46 比较度量空间可能具有的若干性质；13.12.47 证明 $\ell^2$ 中闭且有界的集合 $E$ 紧致当且仅当 $\lim_{N\to\infty}\sum_{i=N}^{\infty} x_i^2 = 0$ 对 $x = (x_1, x_2, \ldots) \in E$ 一致成立，并在 $\ell^1$ 中陈述并证明相应版本。</span>
-
-
-<!-- ===== W12 ===== -->
+> <span style="color:#7f8c8d">*（书页 606 全部为 §13.12 的 Exercises 习题区 13.12.35 — 13.12.47，按约定跳过，不译、不收录。）*</span>
 
 <!-- page 623: 书页 607, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 607 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#7f8c8d">书页 607 — 第 13 章 §13.12 Compactness（紧致性）</span>
+#### p607 <span id="sec-13-12-5" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.12.5 区间 $C[a,b]$ 中的紧致集（Compact Sets in $C[a,b]$）</span>
 
-<span style="color:#c0392b;">**13.12.5 区间 $C[a,b]$ 中的紧致集（Compact Sets in $C[a,b]$）**</span>
-
-<span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
+> <span style="color:#7f8c8d">*（本小节为拓展小节，可省略。）*</span>
 
 在任何一个对我们重要的度量空间（metric space）中，确定哪些集合是紧致的（compact）同样至关重要。分析学中的许多存在性与唯一性定理都能从紧致性论证（compactness argument）中得出最佳结论。因此，我们需要知道在所处的空间中哪些集合容许这种论证。
 
@@ -1406,9 +1315,7 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 <!-- page 624: 书页 608, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 608 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#7f8c8d">书页 608 — 第 13 章 §13.12 Compactness（紧致性）续</span>
-
-<span style="color:#7f8c8d">*（接上页例 13.101 的翻译。）*</span>
+> <span style="color:#7f8c8d">*（接上页例 13.101 的翻译。）*</span>
 
 则 $\mathcal{F}$ 是 $[a,b]$ 上一族等度连续函数。只需取 $\delta = \varepsilon / M$ 即可。$\square$
 
@@ -1478,15 +1385,12 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 \text{（证明的下一部分接下一页书页，构建所需的 } \varepsilon \text{-网并完成论证。）}
 ```
 
-
-<!-- ===== W13 ===== -->
-
 <!-- page 625: 书页 609, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 609 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#7f8c8d">书页 609 · §13.12 Compactness（紧致性）续 · Theorem 13.102 证明收尾</span>
-
 <span style="color:#2471a3;font-weight:bold;">[figure]</span> **图 13.7** 在定理 13.102 的证明中，将区间 $[-M, M]$ 与 $[a,b]$ 加以划分（Partitioning the intervals $[-M, M]$ and $[a, b]$）的情形示意。
+
+![图 13.7](data:image/png;base64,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)
 
 <span style="color:#2471a3;font-weight:bold;">[proof]</span>（承接前页）具分割节点 $y_0, y_1, \ldots, y_{2Mm}$，即上述坐标点。
 
@@ -1537,32 +1441,23 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 
 至此我们证明了 $F$ 是一个 $\varepsilon$-网（ε-net），于是 $K$ 是全有界（totally bounded）的，定理得证。$\square$
 
-<span style="color:#7f8c8d">*（本页自 §13.12 习题 13.12.48 起的其余部分为习题区，按约定跳过，不翻译不收录。）*</span>
+> <span style="color:#7f8c8d">*（本页自 §13.12 习题 13.12.48 起的其余部分为习题区，按约定跳过，不翻译不收录。）*</span>
 
 <!-- page 626: 书页 610, §13.12 Compactness（紧致性）, Problems -->
 > <span style="color:#7f8c8d;"> p 610 ｜ §13.12 Compactness（紧致性）, Problems</span>
 
-<span style="color:#7f8c8d">书页 610 · §13.12 习题区（Exercises, 13.12.50–13.12.56 前半）</span>
-
-<span style="color:#7f8c8d">*（书页 610 全部为 §13.12 习题区——包含 13.12.50（一致连续函数的平移族等度连续）、13.12.51（$x^n$ 在 $[0,1]$ 与 $[0,1/2]$ 的等度连续性）、13.12.52（积分算子对 $C[a,b]$ 有界子集的作用）、13.12.53（积分算子 $A$ 的象集等度连续）、13.12.54（连续模 modulus of continuity 与 $C(\sigma)$、$\sqrt{x}$ 相关紧致性）、13.12.55（$C[a,b]$ 子空间 $\mathrm{Lip}_1[a,b]$ 中点态收敛等价收敛性强弱）以及 13.12.56 的 (a) 小题——按约定整体跳过，不翻译不收录。）*</span>
-
-
-<!-- ===== W14 ===== -->
+> <span style="color:#7f8c8d">*（书页 610 全部为 §13.12 习题区，覆盖习题 13.12.50–13.12.56（前半），按约定跳过。）*</span>
 
 <!-- page 627: 书页 611, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 611 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#7f8c8d">书页 611 · §13.12 Compactness（承前，续 §13.12 末）</span>
+> <span style="color:#7f8c8d">*（本页开头至 §13.12.6 之前为 §13.12 的习题区，含上题的 (b)(c) 小问及习题 13.12.57、13.12.58 等，按约定跳过。）*</span>
 
-<span style="color:#7f8c8d">*（本页开头至 §13.12.6 之前为 §13.12 的习题区，含上题的 (b)(c) 小问及习题 13.12.57、13.12.58 等，按约定跳过。）*</span>
+> <span style="color:#7f8c8d">*（书页 611 开头为 §13.12 习题区，覆盖习题 13.12.56(b)(c)–13.12.58，按约定跳过。）*</span>
 
-<span style="color:#7f8c8d">（跳过部分摘要：习题 13.12.56 之 (b) 问——若序列 $\{f_n\}$ 等度连续（equicontinuous），则对每个 $x\in[a,b]$ 极限 $\lim_{k\to\infty} f_{n_k}(x)$ 均存在且一致收敛（uniform convergence）；(c) 问要求借此给出 Arzelà-Ascoli 定理的另一证明。习题 13.12.57 用 Arzelà-Ascoli 定理证明集合 $\{f\in C[0,1]:\,|f(x)|\le 1\}$ 不能被一列紧致集覆盖；习题 13.12.58 证明 Arzelà-Ascoli 定理的更一般版本，即紧致度量空间 $X$ 上的连续函数空间 $C(X)$ 的闭子集 $K$ 紧致当且仅当 $K$ 一致有界（uniformly bounded）且等度连续。）</span>
+#### p611 <span id="sec-13-12-6" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.12.6 Peano 定理（Peano's Theorem）</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span>
-
-<span style="color:#c0392b">**§13.12.6 Peano 定理**</span>
-
-<span style="color:#7f8c8d">*（本节为拓展小节，可省略。）*</span>
+> <span style="color:#7f8c8d">*（本节为拓展小节，可省略。）*</span>
 
 在 §13.11.4 中我们见到压缩映射原理（contraction mapping principle）如何被用来证明微分方程（differential equation）$y'=f(x,\,y)$ 解的存在性与唯一性定理（existence and uniqueness theorem）。
 
@@ -1613,9 +1508,9 @@ y_n = y_{n-1} + f(x_{n-1},\,y_{n-1})(x_n-x_{n-1}).
 <!-- page 628: 书页 612, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 612 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#7f8c8d">书页 612 · Metric Spaces · Chapter 13</span>
-
 <span style="color:#2471a3;font-weight:bold;">[figure]</span>
+
+![图 13.8](data:image/png;base64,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)
 
 <span style="color:#c0392b">**图 13.8（Figure 13.8）**</span> 集合 $W$ 及其在 $x$ 轴上的投影到 $[a,b]$，即 Theorem 13.103 证明中所用到的情形。
 
@@ -1693,13 +1588,8 @@ W=\{(x,\,y)\in R : |y-y_0|\le M|x-x_0|\},
 
 由于 $W$ 在 $\mathbb{R}^2$ 中紧致，故 $f$ 在 $W$ 上一致连续（uniformly continuous）。
 
-
-<!-- ===== W15 ===== -->
-
 <!-- page 629: 书页 613, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 613 ｜ §13.12 Compactness（紧致性）</span>
-
-<span style="color:#7f8c8d">书页 613 · §13.12 Compactness（承前，续 Theorem 13.103 Peano 定理之证明收尾）</span>
 
 于是对每个 $\varepsilon>0$，都存在某个 $\delta\in(0,1)$，使得只要 $(x,y)\in W$ 与 $(x',y')\in W$ 且 $|x-x'|<\delta$、$|y-y'|<\delta$，就有
 
@@ -1783,8 +1673,6 @@ $k_\varepsilon'$ 在集合 $\{x_0,\,x_1,\ldots,x_n\}$ 上可能不存在，这�
 <!-- page 630: 书页 614, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 614 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#7f8c8d">书页 614 · Metric Spaces · Chapter 13</span>
-
 注意 $k$ 在 $[x_0,\,b]$ 上必然连续。
 
 由于 $f$ 在 $W$ 上一致连续，函数 $f(t,\,k_{(1/n_i)}(t))$ 在 $[x_0,\,b]$ 上一致收敛到函数 $f(t,\,k(t))$。
@@ -1815,13 +1703,11 @@ k(x), & x\in[a,\,x_0],
 
 $\square$
 
-<span style="color:#7f8c8d">*（接着是 §13.12 的习题区，含定理相关证明题；本页下方的习题部分按约定跳过。）*</span>
+> <span style="color:#7f8c8d">*（接着是 §13.12 的习题区，含定理相关证明题；本页下方的习题部分按约定跳过。）*</span>
 
-<span style="color:#7f8c8d">**Exercises 13.12.59 ·（Peano 的例子 Peano's Example）**——按约定跳过，仅作参考：本题要求证明 Theorem 13.103 中给出的假设不足以保证方程 $y'=f(x,\,y)$ 解的唯一性，所举例子为 $y'=3y^{2/3},\ y(0)=0$，并问该例是否与 Theorem 13.86 的唯一性论断相冲突（见 Note 373）。</span>
+> <span style="color:#7f8c8d">*（本页 §13.12 习题区覆盖习题 13.12.59（Peano 的例子，Peano's Example），按约定跳过。）*</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span>
-
-<span style="color:#c0392b">**§13.13 Baire 纲定理（Baire Category Theorem）**</span>
+### p614 <span id="sec-13-13" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.13 Baire 纲定理（Baire Category Theorem）</span>
 
 在 §6.4 中，我们证明了关于度量空间 $\mathbb{R}$ 的 Baire 纲定理（Baire category theorem）。
 
@@ -1837,9 +1723,7 @@ $\square$
 
 在给出一些无处稠密集的例子之后，我们转而给出 Baire 纲定理的证明——它断言：一个完备空间不能是任一序列的无处稠密集的并。
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span>
-
-<span style="color:#c0392b">**§13.13.1 无处稠密集（Nowhere Dense Sets）**</span>
+#### p614 <span id="sec-13-13-1" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.13.1 无处稠密集（Nowhere Dense Sets）</span>
 
 在实直线上，集合 $A$ 是无处稠密的，如果它不在任何区间内稠密。
 
@@ -1868,17 +1752,8 @@ $\square$
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.614</span>
 
-<span style="color:#7f8c8d">书页 614 结束</span>
-
-
-<!-- ===== W16 ===== -->
-
 <!-- page 631: 书页 615, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 615 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
-
-<span style="color:#7f8c8d">书页 615 · §13.13　Baire 纲定理（Baire Category Theorem）· 本节开端</span>
-
-<span style="color:#c0392b">**§13.13　Baire 纲定理（Baire Category Theorem）**</span>
 
 承接上一页刚确立的无处稠密（nowhere dense）定义，我们直接由此定义看到：若集合 $A$ 在任何开球（open ball）中都称不上稠密（dense），则 $A$ 就是无处稠密的。容易验证（见习题 13.13.6）：$A$ 是无处稠密的，当且仅当 $A$ 具有空内部（empty interior）。因此，一个闭集（closed set）是无处稠密的，当且仅当它的补集（complement）是稠密的。
 
@@ -1934,8 +1809,6 @@ B(g,\delta) \cap A = \varnothing.
 <!-- page 632: 书页 616, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 616 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
 
-<span style="color:#7f8c8d">书页 616 · 例 13.106 证明续 + 例 13.107　（第 13 章　度量空间 Metric Spaces）</span>
-
 为验证 (42)，设 $h \in B(g,\delta)$。我们通过证明
 ```math
 \limsup_{t\to a} h(t) - \liminf_{t\to a} h(t) > 0
@@ -1983,15 +1856,10 @@ L = \limsup_i x_i > \liminf_i x_i = l.
 y_i = \begin{cases} x_i, & \text{若 } i < N, \\ L + \varepsilon/2, & \text{若 } i \geq N \text{ 且 } i \text{ 为奇数}, \\ L - \varepsilon/2, & \text{若 } i \geq N \text{ 且 } i \text{ 为偶数}. \end{cases}
 ```
 
-<span style="color:#7f8c8d">*（本页在此处翻页，例 13.107 的论证在下一页继续。）*</span>
-
-
-<!-- ===== W17 ===== -->
+> <span style="color:#7f8c8d">*（本页在此处翻页，例 13.107 的论证在下一页继续。）*</span>
 
 <!-- page 633: 书页 617, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 617 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
-
-<span style="color:#7f8c8d">书页 617 · §13.13　Baire 纲定理（Baire Category Theorem）· 例 13.107 收尾 + §13.13.2 开端</span>
 
 于是 $d_\infty(x,y) = \sup_i |x_i - y_i| < \varepsilon$，故 $y \in B(x,\varepsilon)$。但
 ```math
@@ -2003,7 +1871,7 @@ y_i = \begin{cases} x_i, & \text{若 } i < N, \\ L + \varepsilon/2, & \text{若 
 
 <hr>
 
-<span style="color:#7f8c8d">*（本页中间部分为习题 13.13.1–13.13.10 区，按约定跳过。）*</span>
+> <span style="color:#7f8c8d">*（本页中间部分为习题 13.13.1–13.13.10 区，按约定跳过。）*</span>
 
 <hr>
 
@@ -2036,8 +1904,6 @@ y_i = \begin{cases} x_i, & \text{若 } i < N, \\ L + \varepsilon/2, & \text{若 
 
 <!-- page 634: 书页 618, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 618 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
-
-<span style="color:#7f8c8d">书页 618 · 定理 13.108 证明 + 定义 13.109　（第 13 章　度量空间 Metric Spaces）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b">**证明：**</span>设 $S = \bigcup_{n=1}^\infty S_n$，其中每个集合 $S_n$ 都是无处稠密的，并设 $B_0$ 是 $X$ 中的一个非空开球（open ball）。为证明 $X \setminus S$ 在 $X$ 中稠密，我们必须证明
 ```math
@@ -2092,13 +1958,8 @@ x \in \bigcap_{n=1}^\infty B_n \subset B_0 \cap (X \setminus S),
 
 对于不完备的空间，剩余集可能为空。还要注意，所有这些关于空间中集合的陈述都是相对于所考察的空间而言的。一个集合
 
-
-<!-- ===== W18 ===== -->
-
 <!-- page 635: 书页 619, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 619 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
-
-<span style="color:#7f8c8d">书页 619 · §13.13：Baire 纲定理（续，接前一书页）</span>
 
 （承上页）某个集合可能作为某个空间的子集是第一纲（first category）的，但作为另一个空间的子集却不是如此。
 
@@ -2159,18 +2020,16 @@ $\mathbb{N}$ 中唯一的剩余集就是 $\mathbb{N}$ 本身，而只有空集 $
 
 ---
 
-<span style="color:#7f8c8d">*（本页其余部分为 §13.13 习题区 Exercises 13.13.11–13.13.17，按约定跳过。）*</span>
+> <span style="color:#7f8c8d">*（本页其余部分为 §13.13 习题区 Exercises 13.13.11–13.13.17，按约定跳过。）*</span>
 
 <!-- page 636: 书页 620, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 620 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
 
-<span style="color:#7f8c8d">书页 620 · §13.13 习题收尾 + §13.14 Baire 纲定理的应用</span>
+> <span style="color:#7f8c8d">*（书页 620 开头为习题区 Exercises 13.13.18–13.13.19，内容涉及 $c_0$、$c_{\mathbb{Q}}$ 序列空间，按约定跳过。）*</span>
 
-<span style="color:#7f8c8d">*（书页 620 开头为习题区 Exercises 13.13.18–13.13.19，内容涉及 $c_0$、$c_{\mathbb{Q}}$ 序列空间，按约定跳过。）*</span>
+## p620 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.14 Baire 纲定理的应用（Applications of the Baire Category Theorem）</span>
 
-## <span style="color:#2471a3;font-weight:bold;">[section]</span> 13.14 Baire 纲定理的应用（Applications of the Baire Category Theorem）
-
-<span style="color:#7f8c8d">*（本章为拓展小节，可省略。）*</span>
+> <span style="color:#7f8c8d">*（本章为拓展小节，可省略。）*</span>
 
 Baire 纲定理有大量应用。
 
@@ -2198,7 +2057,7 @@ Baire 纲定理有大量应用。
 
 由 Baire 纲定理，它们必然大量存在，在该空间中构成一个既稠密又剩余（residual）的集合。
 
-### <span style="color:#2471a3;font-weight:bold;">[section]</span> 13.14.1 图形"不穿过任何直线"的函数（Functions Whose Graphs "Cross No Lines"）
+### p620 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.14.1 图形"不穿过任何直线"的函数（Functions Whose Graphs "Cross No Lines"）</span>
 
 我们先从一个对象为连续函数的例子开始。
 
@@ -2214,18 +2073,14 @@ Baire 纲定理有大量应用。
 
 > <span style="color:#7f8c8d;">TBB §13.14, p.620</span>
 
-<span style="color:#7f8c8d">*（定义 13.113 中"要么"后的两种情形在书页 620 末尾截断，接续至下一书页 621。）*</span>
-
-
-<!-- ===== W19 ===== -->
+> <span style="color:#7f8c8d">*（定义 13.113 中"要么"后的两种情形在书页 620 末尾截断，接续至下一书页 621。）*</span>
 
 <!-- page 637: 书页 621, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 621 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
 
-<span style="color:#7f8c8d">书页 621</span>
-
-
 <span style="color:#2471a3;font-weight:bold;">[figure]</span> 图 13.9：$f(x) = \sqrt{|x|}\sin(1/x)$ 与 $g(x) = |f(x)|$ 的图像。渐近线 $y = \pm\sqrt{|x|}$ 也一并画出。
+
+![图 13.9](data:image/png;base64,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)
 
 我们说直线 $y = f(x_0) + \gamma(x - x_0)$ 在点 $x_0$ 处**穿过（crosses）**函数 $f$ 的图像，
 
@@ -2301,8 +2156,6 @@ f_{-\gamma}(x) = f(x) - \gamma x.
 <!-- page 638: 书页 622, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 622 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
 
-<span style="color:#7f8c8d">书页 622</span>
-
 <span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.116**：集合
 
 > <span style="color:#7f8c8d;">TBB §13.14, p.622</span>
@@ -2377,21 +2230,18 @@ f_{-\gamma_0}(t) \geq f_{-\gamma_0}(x_0) \quad \text{当} \quad t \in [a, b] \ca
 
 可以选取一个具有许多陡峭齿的适当锯齿函数 $f$，使得 $f \in B(g, \varepsilon) \setminus A_n$。
 
-<span style="color:#7f8c8d">*（本页剩余为证明后半部分与后续内容。）*</span>
-
-
-<!-- ===== W20 ===== -->
+> <span style="color:#7f8c8d">*（本页剩余为证明后半部分与后续内容。）*</span>
 
 <!-- page 639: 书页 623, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 623 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
-
-<span style="color:#7f8c8d">书页 623 — Section 13.14 Applications of the Baire Category Theorem（接上一页）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14 应用 Baire 纲定理（Baire Category Theorem）收尾**
 
 图中标注的 $g+\varepsilon$、$g$、$f$、$g-\varepsilon$ 四条水平线，刻画了锯齿函数与带状邻域 $B(g,\varepsilon)$ 的几何关系。
 
 <span style="color:#2471a3;font-weight:bold;">[figure]</span> 图 13.10（Figure 13.10）：锯齿函数（sawtooth function）$f$ 在一个长度为 $1/n$ 的区间上的图像。
+
+![图 13.10](data:image/png;base64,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)
 
 直觉上说，构成 $f$ 图像的那些线段斜率如此陡峭，且线段又多到如此程度，以致任何斜率介于 $-n$ 与 $n$ 之间的直线，都无法像要求 $f\in A_n$ 那样去穿过该图像。[参见图 13.10：图中所示区间长度为 $1/n$。这些"牙齿"的斜率极大，使得斜率介于 $+n$ 与 $-n$ 之间的任何直线都无法在此区间内恰好穿过 $f$ 一次。这说明 $f\in B(g,\varepsilon)\setminus A_n$。]
 
@@ -2405,7 +2255,7 @@ f_{-\gamma_0}(t) \geq f_{-\gamma_0}(x_0) \quad \text{当} \quad t \in [a, b] \ca
 
 $\square$
 
-<span style="color:#7f8c8d">*（书页 623 其余部分为 §13.14 Exercises 习题区（13.14.1、13.14.2），按约定跳过。）*</span>
+> <span style="color:#7f8c8d">*（书页 623 其余部分为 §13.14 Exercises 习题区（13.14.1、13.14.2），按约定跳过。）*</span>
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14.2 无处单调函数（Nowhere Monotonic Functions）**
 
@@ -2417,8 +2267,6 @@ $\square$
 
 <!-- page 640: 书页 624, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 624 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
-
-<span style="color:#7f8c8d">书页 624 — Metric Spaces，Chapter 13（续 §13.14.2）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.117（Definition 13.117）**：区间 $[a,b]$ 上的函数 $f$ 被称为**无处单调**，如果不存在子区间 $[c,d]\subset[a,b]$ 使得 $f$ 在 $[c,d]$ 上单调。</span>
 
@@ -2478,13 +2326,8 @@ $\square$
 
 $\square$
 
-
-<!-- ===== W21 ===== -->
-
 <!-- page 641: 书页 625, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 625 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
-
-<span style="color:#7f8c8d">书页 625 — Section 13.14 Applications of the Baire Category Theorem（接上一页）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14 应用 Baire 纲定理（Baire Category Theorem）续**
 
@@ -2597,6 +2440,8 @@ B(S,\delta)\subset B(F,\varepsilon).
 
 <span style="color:#2471a3;font-weight:bold;">[figure]</span> 图 **Figure 13.11**：在证明 $K$ 中"大多数"成员无处稠密时的区间 $I$。
 
+![图 13.11](data:image/png;base64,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)
+
 图中标注了 $s_1$、$s_1+\delta$、$s_1-\delta$、$s_2$ 等刻度，其中点 $m$ 位于 $s_1$ 与 $s_2$ 的中点，这一几何背景将用于证明球 $B(S,\delta)$ 中的任一元都不能包含区间 $I$。
 
 从而 $T$ 不能含有 $I$。
@@ -2605,8 +2450,6 @@ B(S,\delta)\subset B(F,\varepsilon).
 
 <!-- page 642: 书页 626, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 626 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
-
-<span style="color:#7f8c8d">书页 626 — Metric Spaces，Chapter 13（§13.14.4 续）</span>
 
 由此可知，对区间 $I$ 的任何选择，后一集合在 $K$ 中都是无处稠密的。
 
@@ -2694,15 +2537,10 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 
 我们的定理说明：事实上，当"大多数"按"纲"（category）的意义来理解时，大多数闭集都是 Cantor 集。
 
-<span style="color:#7f8c8d">*（本页其余部分为 §13.14 Exercises 习题区（13.14.3），按约定跳过。）*</span>
-
-
-<!-- ===== W22 ===== -->
+> <span style="color:#7f8c8d">*（本页其余部分为 §13.14 Exercises 习题区（13.14.3），按约定跳过。）*</span>
 
 <!-- page 643: 书页 627, §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems -->
 > <span style="color:#7f8c8d;"> p 627 ｜ §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems</span>
-
-<span style="color:#7f8c8d">书页 627 — Section 13.15（第 13 章挑战性习题区）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.15 第 13 章挑战性习题（Challenging Problems for Chapter 13）**
 
@@ -2712,14 +2550,11 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 
 > <span style="color:#7f8c8d">13.14.5　证明集合 $Z=\{\,f\in M[a,b]\,:\,f$ 的值域（range）无处稠密（nowhere dense） $\}$ 是有界函数空间 $M[a,b]$ 的一个剩余子集。</span>
 
-<span style="color:#7f8c8d">*（书页 627 上引部分为 §13.14 习题区余留，按约定跳过。）*</span>
+> <span style="color:#7f8c8d">*（书页 627 上引部分为 §13.14 习题区余留，按约定跳过。）*</span>
 
 > <span style="color:#7f8c8d">**§13.15 挑战性习题（Challenging Problems for Chapter 13）**——本页为 §13.15 挑战性习题区，含习题 13.15.1–13.15.12，按约定跳过，不翻译、不收录。</span>
 
-<span style="color:#7f8c8d">*（本页全部为 §13.15 挑战性习题 13.15.1–13.15.12，按约定跳过，不翻译、不收录。）*</span>
-
-
-<!-- ===== W23 ===== -->
+> <span style="color:#7f8c8d">*（本页全部为 §13.15 挑战性习题 13.15.1–13.15.12，按约定跳过，不翻译、不收录。）*</span>
 
 <!-- page 644: 书页 628, §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems -->
 > <span style="color:#7f8c8d;"> p 628 ｜ §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems</span>
@@ -2727,91 +2562,42 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 <!-- page 645: 书页 629, §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems -->
 > <span style="color:#7f8c8d;"> p 629 ｜ §13.15 Challenging Problems for Chapter 13（第 13 章挑战性习题）, Problems</span>
 
-<span style="color:#7f8c8d">书页 629 · §13.15 Challenging Problems for Chapter 13（第 13 章难题）</span>
+> <span style="color:#7f8c8d">本节 §13.15 为第 13 章的整组选作难题（Challenging Problems），全部内容均属习题区 Exercises，按约定跳过、不逐句翻译，仅作灰色结构标注如下。</span>
 
-<span style="color:#7f8c8d">本节 §13.15 为第 13 章的整组选作难题（Challenging Problems），全部内容均属习题区 Exercises，按约定跳过、不逐句翻译，仅作灰色结构标注如下。</span>
-
-<span style="color:#7f8c8d">*（本页为 §13.15 习题区，习题编号 13.15.12(g)–13.15.16，按约定跳过。）*</span>
-
-<span style="color:#7f8c8d">题 13.15.12(g)：在 $(X,d)$ 中验证 Baire 纲定理（Baire category theorem）即使空间不完备也成立（提示见 Note 385）。</span>
-
-<span style="color:#7f8c8d">题 13.15.13：引续习题 13.15.12 的 $(X,d)$（并非完备），该题已表明此空间可重新度量（remetrized）为完备的 $(X,e)$。这意味着 $d$ 与 $e$ 是等价度量（equivalent metrics），$(X,d)$ 与 $(X,e)$ 是拓扑等价（即同胚 homeomorphic）的度量空间。此类空间称为拓扑完备（topologically complete）。本小题要求：(a) 验证 Baire 纲定理在每个拓扑完备的度量空间中都成立；(b) 给出一个非拓扑完备的度量空间的例子。</span>
-
-<span style="color:#7f8c8d">题 13.15.14（Urysohn 引理 Urysohn's Lemma）：证明如下的定理，它归功于 Pavel Urysohn（1898–1924）：设 $A,B$ 是度量空间 $(X,d)$ 中互不相交（disjoint）的非空闭子集，则存在连续函数 $g:X\to\mathbb{R}$，满足对所有 $x\in A$ 有 $g(x)=0$，对所有 $x\in B$ 有 $g(x)=1$，并对所有 $x\in X\setminus(A\cup B)$ 有 $0\lt g(x)<1$（提示见 Note 386）。</span>
-
-<span style="color:#7f8c8d">题 13.15.15：本题需要一些关于复数和超越数（transcendental numbers）的知识。要在 $\mathbb{R}^2$ 中构造两个集合 $R$ 与 $T$，使 $R$、$T$ 全等（congruent）且它们各自的并集 $S=R\cup T$ 也与之全等。对每个复数 $z$ 令 $t(z)=z+1$、$r(z)=e^{i}z$，于是 $t$ 是右移 1 单位、$r$ 是旋转 1 弧度。令 $S$ 为从原点出发经有限次应用 $t$、$r$ 所能到达的点，其每个成员可表为 $e^i$ 的多项式且系数为正整数（例如平移五次、旋转两次、再平移一次所得点可表为 $5e^{2i}+1$）。因 $e^i$ 是超越数，该表示唯一。令 $R$ 为表示中不含常数项的点，$T=S\setminus R$。要求证明 $t(S)=T$ 且 $r(S)=R$，从而 $R$、$T$ 与 $S=R\cup T$ 两两等距（isometric）。注意所涉等距是 $\mathbb{R}^2$ 到自身的等距映射，而非仅在 $R,S,T$ 之间。</span>
-
-<span style="color:#7f8c8d">题 13.15.16：设 $(X,d)$ 为度量空间，$M(X)$ 表示 $X$ 上一切有界实值函数配上上确界度量（sup metric）所成的集合。取定 $x_0\in X$，定义映射 $h:X\to M(X)$，令 $h(x)$ 为函数 $(h(x))(y)=d(x,y)-d(y,x_0)$（$y\in X$）。要求：(a) 证明每个 $h(x)$ 都是 $X$ 上的有界函数；(b) 证明 $h$ 是 $X$ 到 $M(X)$ 的某个子空间的一个等距（isometry）；(c) 证明每个度量空间都等距于某个完备函数空间（即定义在某个集上、配上上确界度量的实值函数所成的完备度量空间）的一个子空间。</span>
+> <span style="color:#7f8c8d">*（本页为 §13.15 习题区，习题编号 13.15.12(g)–13.15.16，按约定跳过。）*</span>
 
 <!-- page 646: 书页 630, Notes（注释） -->
 > <span style="color:#7f8c8d;"> p 630 ｜ Notes（注释）</span>
 
-<span style="color:#7f8c8d">书页 630 · Notes（第 13 章习题提示）</span>
+> <span style="color:#7f8c8d">本页为第 13 章 NOTES（Notes 提示区），内容是对前面各节习题的提示，按约定跳过、不逐句翻译，仅作灰色结构标注如下。</span>
 
-<span style="color:#7f8c8d">本页为第 13 章 NOTES（Notes 提示区），内容是对前面各节习题的提示，按约定跳过、不逐句翻译，仅作灰色结构标注如下。</span>
-
-<span style="color:#7f8c8d">*（本页为 Notes 习题提示区，覆盖题号 288–299，按约定跳过。）*</span>
-
-<span style="color:#7f8c8d">提示 288（题 13.1.2）：向量空间公理在任何初等线性代数课程或教材中都有讲述，此前已在定理 11.1 用它描述 $\mathbb{R}^n$ 的向量空间结构；注意本例中 (d) 是 (b) 的特殊情形，但一般而言标量乘法并非空间中元素乘法的特殊情形（此处标量可视作常值函数）。</span>
-
-<span style="color:#7f8c8d">提示 289（题 13.1.4）：例如可定义 $f\preceq g$，当 $g-f$ 在 $[0,1]$ 上既非负又可微。</span>
-
-<span style="color:#7f8c8d">提示 290（题 13.2.1）：前两个并非度量；(d)、(e) 中的度量较有意思，因它们有界（即对所有 $x,y$ 有 $d(x,y)\le 1$），却仍与通常度量密切相关：在这些度量下开集、闭集、收敛序列等皆相同。验证 (e) 的三角不等式时，先证 $f(t)=t/(1+t)$ 在 $[0,\infty)$ 上递增，再使用 $f(|x-y|)\le f(|x-y|+|y-z|)$；最后注意 (f) 是离散度量（discrete metric）。</span>
-
-<span style="color:#7f8c8d">提示 291（题 13.2.7）：这一想法已用于 $X=\mathbb{R}$ 上的度量 $d(x,y)=|x-y|$，参见题 13.2.1。</span>
-
-<span style="color:#7f8c8d">提示 292（题 13.3.5）：验证度量诸性质除条件 (2) 外全部成立。</span>
-
-<span style="color:#7f8c8d">提示 293（题 13.3.6）：此处虽有子集关系，却无子空间关系，因为三个空间中的度量并不一致。</span>
-
-<span style="color:#7f8c8d">提示 294（题 13.3.7）：本题只需判断所给集合中哪一个属于 $M(\mathbb{R})$ 的子集（这些类中哪一个可能含有无界函数）。</span>
-
-<span style="color:#7f8c8d">提示 295（题 13.4.1）：注意 $d(x_n,x)<1$ 当且仅当 $x_n=x$。</span>
-
-<span style="color:#7f8c8d">提示 296（题 13.4.2）：使用我们在例 13.16 中采用的同样想法与方法。</span>
-
-<span style="color:#7f8c8d">提示 297（题 13.4.3）：记号 $x^{(n)}=(x^{(n)}_1,x^{(n)}_2,x^{(n)}_3,\ldots)$ 起初可能有些费解；此处是空间 $\ell^2$ 中的点序列 $x^{(1)},x^{(2)},x^{(3)},\ldots$，而其中每个点本身又都是实数列。题中仅有一个方向为真：证明该条件必要但不充分，并找使得 $x^{(n)}=(x^{(n)}_1,x^{(n)}_2,x^{(n)}_3,\ldots)$ 逐坐标收敛到零却在度量下不收敛的反例。</span>
-
-<span style="color:#7f8c8d">提示 298（题 13.4.5）：这是错误的。构造一个连续函数序列，使 $d(f_n,0)\to 0$ 但不逐点收敛到零函数。</span>
-
-<span style="color:#7f8c8d">提示 299（题 13.4.6）：(a)、(b) 的证明可相当接近地照抄实数列的相应证明；此处还可利用实数列理论这一便利。例如证 (a) 可直接由不等式 $d(x,y)\le d(x,x_n)+d(y,x_n)$ 推出。进一步推广要小心：一般度量空间没有加法、乘法与序。即便度量空间确有加法等额外结构，仍须对空间上的度量添加某些特殊性质，才能获得诸如 $\lim_{n\to\infty}(x_n+y_n)=\lim_{n\to\infty}x_n+\lim_{n\to\infty}y_n$ 一类的性质。</span>
-
-
-<!-- ===== W24 ===== -->
+> <span style="color:#7f8c8d">*（本页为 Notes 习题提示区，覆盖题号 288–299，按约定跳过。）*</span>
 
 <!-- page 647: 书页 631, Notes（注释） -->
 > <span style="color:#7f8c8d;"> p 631 ｜ Notes（注释）</span>
-
-<span style="color:#7f8c8d">书页 631 — NOTES（第 13 章习题提示区开始）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> **第 13 章 Notes——习题提示（Exercise Hints）**
 
 本页及后续页属于全书的 Notes（提示）区，集中给出第 13 章各节习题的解答提示，供读者在自行完成习题后对照参考。
 
-<span style="color:#7f8c8d">*（本页为 §13.4–§13.6 Exercises 的 NOTES 提示区，按约定跳过。摘自其内容的概要——提示编号 300–315：涉及由 $t/(1+t)$ 的不等式在度量 $d$ 与 $e_2$ 之间推导等价收敛性（Exercise 13.4.9）、复用度量构造（13.4.10）、等价度量下的收敛判据（13.4.12）、多项式序列均匀收敛（13.4.17）、$(0,1)$ 中子空间上的 Cauchy 序列（13.4.18）、反例 $e^x$ 与 $-e^x$（13.5.4）、离散空间（13.5.7）、借助第 9 章定理（13.5.12）、包含聚点 $(0,0,0,\dots)$ 的开球（13.5.15）、Heine-Borel 定理的沿 Bolzano-Weierstrass 式证明（13.5.20）、连续性与常值函数（13.6.1）、沿路径 $f(x,x^2)$ 取序列（13.6.7）、逐点连续的 $\varepsilon$-$\delta$ 表述及其一致版本（13.6.8）、距离函数比式 $dist(x,E)[dist(x,E)+dist(x,F)]^{-1}$（13.6.11）。）*</span>
+> <span style="color:#7f8c8d">*（本页为 §13.4–§13.6 习题的 NOTES 提示区，覆盖提示编号 300–315，按约定跳过）*</span>
 
 <!-- page 648: 书页 632, Notes（注释） -->
 > <span style="color:#7f8c8d;"> p 632 ｜ Notes（注释）</span>
 
-<span style="color:#7f8c8d">书页 632 — NOTES（习题提示，续）</span>
-
-<span style="color:#7f8c8d">*（本页为 §13.6 Exercises 的 NOTES 提示区，按约定跳过。摘自其内容的概要——提示编号 316–327：先由 (g) 推 (h)，并告诫 $E$、$F$ 不必相距正距离（13.6.11/h）；意大利数学家 Giuseppe Peano（1858–1932）于 1890 年给出填满单位正方形的连续曲线，Hausdorff 1914 年称之为"集合论最卓越结果之一"，并指出一条单射连续曲线不可能填满单位正方形（13.6.12）；可用 Bessel 不等式，F. W. Bessel（1784–1846）（13.6.15）；$R^2$ 中有界闭集与实数闭集有相同紧致性质，可仿 Section 4.5、习题 5.6.12/13 证一致连续（13.6.18）；借助 Example 13.36 的同胚证明 $R$ 与 $(0,1)$ 同胚、$R$ 与 $[0,1]$ 不同胚（13.6.26）；同胚 $h:[0,\infty)\to R$ 必单调（13.6.27）；子空间 $X=\{1,1/2,1/3,1/4,\dots\}$ 拓扑等价于离散空间但 $\inf\{|x-y|\}=0$（13.6.29）；连通集讨论参见 Section 11.10（13.6.37）；借助 13.6.11(d) 构造非平凡连续实值函数（13.6.38）；$R^2$ 子空间中逆命题失效，用集合 $\{(x,\sin(1/x))\mid 0\lt x<1\}\cup\{(0,x)\mid -1\le x\le 1\}$（13.6.40）；映到 $x$ 轴的集合（13.6.41）；函数 $h:K\times K\to K$（13.6.42）。）*</span>
+> <span style="color:#7f8c8d">*（本页为 §13.6 习题的 NOTES 提示区，覆盖提示编号 316–327，按约定跳过）*</span>
 
 <!-- page 649: 书页 633, Notes（注释） -->
 > <span style="color:#7f8c8d;"> p 633 ｜ Notes（注释）</span>
 
-<span style="color:#7f8c8d">书页 633 — NOTES（习题提示，续）</span>
-
-<span style="color:#7f8c8d">*（本页为 §13.6–§13.8 Exercises 的 NOTES 提示区，按约定跳过。摘自其内容的概要——提示编号 328–339：对 $a,b\in K$ 的三进制表示交错置位定义 $h(a,b)=\text{.}\,a_1b_1a_2b_2\dots$（13.6.42）；$b_k=2a_k$（13.6.43）；左/右单侧聚点的对比（13.6.44）；集合 $A=\{2,3,4,\dots\}$ 与 $B=\{0\}\cup\{2,3,4,\dots\}$ 彼此各自等距同构于对方的子集却不等距同构（13.6.47）；$(0,1)\subset X$ 映至直径为 1 的集合（13.6.52）；$[0,1]$ 中有限有理集族构成 $K$ 的可数稠密子集（13.7.3）；多边形函数（polygonal function）逐点用一致连续性逼近并证其可数（13.7.4）；提示：已知的可数稠密子集未必是子空间的子集（13.7.5）；若干空间不可分可作反例（13.7.8）；借助 $C[0,1]$ 的可分性构造嵌入（13.7.11）；由三角不等式直接得（13.8.1）；仿定理 2.11 的证明（13.8.2）；Cauchy 序列蕴含 $\lim d(x_n,x_{n+1})=0$ 而逆命题不真，如 $x_n=\sqrt{n}$（13.8.3）；用三角不等式证 $\{d(x_n,y_n)\}$ 为实数 Cauchy 序列（13.8.4）。）*</span>
+> <span style="color:#7f8c8d">*（本页为 §13.6–§13.8 习题的 NOTES 提示区，覆盖提示编号 328–339，按约定跳过）*</span>
 
 <!-- page 650: 书页 634, Notes（注释） -->
 > <span style="color:#7f8c8d;"> p 634 ｜ Notes（注释）</span>
 
-<span style="color:#7f8c8d">书页 634 — NOTES（习题提示，续，本卷 PDF 末页/PDF 页 50）</span>
+> <span style="color:#7f8c8d">*（本页为 §13.8–§13.9 习题的 NOTES 提示区，覆盖提示编号 340–350，按约定跳过）*</span>
 
-<span style="color:#7f8c8d">*（本页为 §13.8–§13.9 Exercises 的 NOTES 提示区，按约定跳过。摘自其内容的概要——提示编号 340–350（编号 340 在原书概要中无对应记载；书页 633 概要以 339 收尾、本案以 341 起始，故 340 在此补注备查）：对 $\varepsilon_k=2^{-k}$ 取 $n_k$ 使 $d(x_m,x_n)<\varepsilon_k$（13.8.5）；仿定理 2.41 的证明（13.8.6）；一方向检验 $\sum_{k=1}^{\infty}d(x_k,x_{k+1})$ 收敛则序列 Cauchy，另一方向 Cauchy 序列必含某性质子序列（13.8.7）；用闭球序列选取 Cauchy 序列（13.8.8）；$[0,1]$ 中递减非空闭集族 $H_n\to H$（13.8.13）；强调完备性并非拓扑性质，联系 Example 13.36 的 $X=\mathbb{R}$ 与 $Y=(-1,1)$（13.8.16）；应用定理 13.66（13.8.18）；$A$ 非压缩但 $A^2$ 为压缩，不动点易求（13.9.8）；由 $d(A(x),A(y))\le\alpha d(x,y)$ 或 $d(B(x),B(y))\le\alpha d(x,y)$ 推 $d(a,b)<\varepsilon/(1-\alpha)$（13.9.9）；与 13.9.11/13.9.12 对照并使用 $d(a_n,A(a_n)) = d(A_n(a_n),A(a_n))\to 0$（13.9.13）。）*</span>
-
-<span style="color:#7f8c8d">*（以上即为第 13 章全部 Notes 提示内容，本卷随书页 634 结束。）*</span>
+> <span style="color:#7f8c8d">*（以上即为第 13 章全部 Notes 提示内容，本卷随书页 634 结束。）*</span>
 
 ---
 
