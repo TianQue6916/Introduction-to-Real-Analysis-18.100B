@@ -1112,6 +1112,8 @@ B_\infty(x, s) \subset B_1(x, r). \tag{6}
 
 > <span style="color:#7f8c8d">书页 566 …</span>
 
+## p566 定义 13.34（同胚 / 拓扑等价）
+
 <span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#c0392b;font-weight:bold;">定义 13.34：</span> 设 $(X, d)$ 与 $(Y, e)$ 是度量空间。一个函数 $h : X \to Y$ 称为 homeomorphism（同胚），如果它满足以下条件：
 若下列四条同时成立，则 $h$ 称为同胚。
 
@@ -1122,7 +1124,7 @@ B_\infty(x, s) \subset B_1(x, r). \tag{6}
 
 条件（4）等价于 $h$ 是一个 open map（开映射），即 $h$ 把 $X$ 中的开集映到 $Y$ 中的开集（**定理 13.28**）。若存在一个把其中一个空间映到另一个空间上的同胚，就称这两个 metric space 是 homeomorphic（同胚）的或 topologically equivalent（拓扑等价）。在同胚作用下保持不变的性质称为拓扑性质。一些拓扑性质列在**习题 13.6.21** 中。下面给出一些拓扑等价的空间的例子。
 
-## p567 例 13.35 / 13.36 / 13.37（开区间↔R，双曲线↔(0,∞)，三度量恒等映射）
+## p566 例 13.35（开区间 $(-1,1)$ 与 $\mathbb{R}$ 同胚）
 
 
 > <span style="color:#7f8c8d;">TBB §13.6, p.566</span>
@@ -1133,7 +1135,7 @@ B_\infty(x, s) \subset B_1(x, r). \tag{6}
 
 ---
 
-## p567 例 13.38 / 13.39（用拓扑不变量证不同胚）
+## p566 例 13.36 / 13.37（双曲线 ↔ $(0,\infty)$，三度量恒等映射）
 
 > <span style="color:#7f8c8d;">TBB §13.6, p.566</span>
 
@@ -1149,8 +1151,6 @@ $X = \{(x_1, x_2) \in \mathbb{R}^2 : x_2 = 1/x_1,\; x_1 > 0\}$
 
 ---
 
-## p567 定义 13.34（同胚 / 拓扑等价）
-
 > <span style="color:#7f8c8d;">TBB §13.6, p.566</span>
 
 <span style="color:#1e8449;font-weight:bold;">[note] Note（注）：</span> 在最后一个例子中，三种度量给出了 $\mathbb{R}^2$ 完全相同的开集族。然而，并不总成立：如果 $d$ 与 $e$ 是集合 $X$ 上的两个度量，且 $(X, d)$ 同胚于 $(X, e)$，那么 $d$ 与 $e$ 未必诱导出同一族开集。（见 Exercise 13.6.30。）事实上成立的是：若 $h : (X, d) \to (X, e)$ 是一个同胚，那么集合 $A \subset X$ 在 $(X, d)$ 中为开集，当且仅当集合 $h(A)$ 关于 $(X, e)$ 是开集。
@@ -1165,6 +1165,8 @@ $X = \{(x_1, x_2) \in \mathbb{R}^2 : x_2 = 1/x_1,\; x_1 > 0\}$
 > <span style="color:#7f8c8d;"> p 567 ｜ §13.6 Functions（函数）</span>
 
 > <span style="color:#7f8c8d">书页 567</span>
+
+## p567 例 13.38 / 13.39（用拓扑不变量证不同胚）
 
 <span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.38（Example 13.38）**：例如，$\mathbb{R}$ 中的开区间 $(a,b)$ 不能与闭区间 $[c,d]$（就通常度量而言）同胚。
 
