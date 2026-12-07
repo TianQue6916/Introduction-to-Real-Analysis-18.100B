@@ -27,7 +27,7 @@
 
 ---
 
-# p537 第 13 章 度量空间 METRIC SPACES
+## p537 第 13 章 度量空间 METRIC SPACES
 
 ## p537 §13.1 引言（Introduction）
 
@@ -172,7 +172,7 @@ d_2(x, y) = \sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2}
 
 > <span style="color:#7f8c8d">书页 541 …</span>
 
-# p541 <span style="color:#c0392b;">§13.2 度量空间——若干具体例子（Metric Spaces—Specific Examples）</span>
+## p541 <span style="color:#c0392b;">§13.2 度量空间——若干具体例子（Metric Spaces—Specific Examples）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[example]</span>
 > <span style="color:#7f8c8d;">TBB §13.2, p.541</span>
@@ -231,7 +231,7 @@ d(x, y) = |x - y|.
 
 我们此前已经提到，metric space（度量空间）的元素可以是种种不同集合里的对象。本节我们介绍几个重要的度量空间，它们的元素是序列或函数。习题 13.3.9 给出一个重要度量空间的例子，其元素是集合——即 $[0, 1]$ 的闭的非空子集。
 
-## p543 <span style="color:#c0392b;">13.3.1 序列空间（Sequence Spaces）</span>
+### p543 <span style="color:#c0392b;">13.3.1 序列空间（Sequence Spaces）</span>
 
 <span style="color:#2471a3;font-weight:bold;">[example]</span>
 > <span style="color:#7f8c8d;">TBB §13.3, p.543</span>
@@ -339,7 +339,7 @@ d_1(x, y) \ge d_2(x, y) \ge d_\infty(x, y).
 ![图 13.1](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAsUAAAHHCAIAAADYibLZAAAACXBIWXMAAC4jAAAuIwF4pT92AAA8U0lEQVR4nO3dB3iNZ//A8RIRatXo33qVipVaNUN5EbOoraJaFDXeKkXUSOlllqKKmiVa4zViV1vUSFCCIGoUCVKCEEmEDNn933/3+3/e1KreZ9xnfD+Xq5fmRPLLOU/O+Z5znud+XvgDAADANC/oHgAAANg9egIAAJiKngAAAKaiJwAAgKnoCQAAYCp6AgAAmIqeAAAApqInAACAqegJAABgKnoCAACYip4AAACmoicAAICp6AkAAGAqegIAAJiKngAAAKaiJwAAgKnoCQAAYCp6AgAAmIqeAAAApqInAACAqegJAABgKnoCAACYip4AAACmoicAAICp6AkAAGAqegIAAJiKngAAAKaiJwAAgKnoCQAAYCp6AgAAmIqeAAAApqInAACAqegJAABgKnoCAACYip4AAACmoicAAICp6AkAAGAqekLR1atXXV1d58yZo3sQAAD0oycU/fvf/37hhRfeeecd3YMAAKAfPaGIngAAwEBPKKInAAAw0BOK6AkAAAz0hCJ6AgAAAz2hiJ4AAMBATyiiJwAAMNATiugJAAAM9IQiegIAAAM9oYieAADAQE8ooicAADDQE4roCQAADPSEInoCAAADPaGIngAAwEBPKKInAAAw0BOK6AkAAAz0hCJ6AgAAAz2hiJ4AAMBATyiiJwAAMNATiugJAAAM9IQiegIAAAM9oYieAADAQE8ooicAADDQE4roCQAADPSEInoCAAADPaGIngAAwEBPKKInAAAw0BOK6AkAAAz0hCJ6AgAAAz2hiJ4AAMBATyiiJwAAMNATiugJAAAM9IQiegIAAAM9oYieAADAQE8ooicAADDQE4roCQAADPSEInoCAAADPaGIngAAwEBPKKInAAAw0BOK6AkAAAz0hCJ6AgAAAz2hiJ4AAMBATyiiJwAAMNATiugJAAAM9IQiegIAAAM9oYieAADAQE8ooicAADDQE4roCQAADPSEInoCAAADPaGIngAAwEBPKKInAAAw0BOK6AkAAAz0hCJ6AgAAAz2hiJ4AAMBATyiiJwAAMNATiugJAAAM9IQiegIAAAM9oYieAADAQE8ooicAADDQE4rsridWr17dpk2boUOHLl26NCgo6P79+7onAgA4DnpCkd31hLe39wt/Vrp06bZt244ePVqkRkhISEpKiu4ZAQD2ip5QZHc9kZycvHnz5smTJ7/99tseHh45cuR4JC9cXFwqVqzYtWvXiRMnbty4MTQ0NCMjQ/fUAAD7QE8osrueeERKSsqvv/4qforRo0e/9dZbZcqUeeEx+fPnb9q0qa+v77Zt2yIjI3WPDACwXfSEInvvicfdv3//yJEjS5cuHTp0qMiIQoUKPZIXpUqVevvtt2fNmnXw4MHExETd8wIAbAg9ocjxeuJxYWFh4sccMmSIp6dnzpw5H3lzpHr16gMHDly+fPnZs2d5ZwQAnBw9ocgZeiKr1NTUo0ePfv311++++2758uUfeekiX758Xl5eY8aM+fHHH+Pj43UPCwCwNnpCkbP1xCNiY2N37NgxceLENm3aFClS5JGXLurXr+/r67t3796kpCTdkwIArIGeUOTkPfGIS5curVmzZuDAgRUqVMjaFm5ubo0bN540adIvv/ySmpqqe0wAgKXQE4roiae5cePGypUr33///dKlS2dtizx58rRq1eqLL74IDg5OT0/XPSYAwJzoCUX0xPO4fPnysmXLxLVUrFixrG1RoECB9u3bi4uioqJ0zwgAMAN6QhE98XedO3duwYIFnTt3znokarZs2Tw9PSdPnnzy5MnMzEzdMwIAFNETiugJZRkZGSEhIbNmzfLy8sq6TGfx4sX79eu3ZcsWjhABALtDTyiiJ8wiLi5u/fr17733XuHChY2wcHV1bdGixZw5c8LCwnQPCAB4LvSEInrCvNLT0w8dOjRmzJgqVapk3dOifPnyw4YN27t3L6crAwBbRk8ooicsJzw8fP78+a1atXJzczPColChQoMHDz548CBrcQKADaInFNETVpCQkLBly5Z+/foVLVrUCIuSJUsOHTr08OHD7L8JALaDnlBET1iTSIcDBw4MHjw4a1i88sorI0aMOHr0qO7pAAD0hCp6Qov09PSAgIBBgwZlXeS7TJkyo0aNOnHihO7pAMB50ROK6Am9RFjs3r37gw8+yLqaRbly5Xx9fU+dOqV7OgBwOvSEInrCRqSmpu7YsaNPnz4vvfSSERYVK1YcP378+fPndU8HAM6CnlBET9ialJSU7du39+zZM3/+/EZY1KtXb8mSJXFxcbqnAwAHR08ooidsVnJy8tatWzt06GAsvpkrV64ePXrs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7Ns34bPPZkyfvnfPHnN9TVgUPaGInnAkS5cuzZ07t7hBCxYs6O/vb81vTU84rQsXLsiV1l577bXIyEjd46i4cuVKvXr1ZI6PGDGCZSudHD2hiJ5wMKGhocY9o7e3d0xMjHW+788//yy+Y6NGjazz7WBTwsPDy5QpIzaA8uXL2+Z68M+wdu1auQfS//zP/+zcuVP3ONCPnlBETzie9PT06dOn58yZUy5QsWPHDut80+HDh1vne8EGXb9+vUKFCmKTK1269CU7ORgyPj7eeJewVatWt27d0j0RbAI9oYiecFRnzpx5/fXX5X1l//792aUcliYej6tUqSK2t+LFi//222+6x/kLx48fL1++vJhWlLctrOAC20FPKKInHFhqaur48eNdXFzETVy2bNmDBw/qnggOLjo6umbNmmJ7e/nllzUevfxsaWlpM2fOlKt8iqQ4ceKE7olgW+gJRfSEwwsODvbw8JBnERs1ahT7msGi4uLi3njjDbG9vfTSS0eOHNE9zqNE5cjiEfr16+dIK2fAXOgJRfSEM3jw4MHHH38sj4WrXLnyyZMndU8ERyYepJs0aSI2trx58+7fv1/3OP+RlJQkelq+XOfu7h4QEKB7ItgoekIRPeE8AgMD5U74rq6uU6dOTUtL0z0RHJZ48H7zzTfFxpY7d+5du3bpHuePffv2iYaQJ+Pw8fFxyDXCYS70hCJ6wqncv3+/f//+8sXeunXrhoaG6p4IDislJaVjx46yX7du3aprjNjY2L59+8ptvmrVqsHBwbomgb2gJxTRE05ox44dclFh8dxx3rx57NkOC0lLS+vevbvY0nLkyLF27VrrD7Bx40a5fGfOnDknT56cmppq/Rlgd+gJRfSEcxJP2t599135pM3T05MnbbCQ9PT0Pn36iM0se/bs3377rdW+7/Xr1zt06CC38Pr169v+8auwHfSEInrCmW3atKlgwYLy0I/+/fvfuXNH90RwQJmZmR9++KHczMxykq2//HaLFi3Knz+/PK3XvHnzMjIyLP1N4UjoCUX0hJMTDdGvXz956EehQoXEHbHyne/69evZIQNPJB7jP/74Yyu8SnHhwoWGDRvKlyVatmwZHh5uue8FR0VPKKInIBw9erRWrVryXvj1118PCgr6u18hODhY/Nu2bdtaYjw4AEsnRWpq6uTJk93c3OT58L777juzfws4CXpCET0BKSMjY8mSJYULF5ZV8f7779++ffv5/znnF8VfypoUK1asMONX3rx5szx7iNC1a1fOxAFT0BOK6AlkdefOnQEDBsi3PwoUKDBv3rznXKaCnsDzMHtSnDx5snHjxrIkSpQosWXLFtO/JpwcPaGInsDjgoOD69atK++jq1Wr9jxLHNITeE5Zk2LVqlXKX+fmzZt9+vSR7ZsnT54pU6awShXMgp5QRE/giTIyMpYuXWq8/dGjRw9x9/2Mz6cn8PyyJsXq1av/7j8X3SDqQTSEPGZEVMWzN07gb6EnFNETeIbY2NhBgwbJp4B58+adNWvW097+oCfwt2RNCnEv9Pz/as2aNaVKlZKZ27hxY05GA7OjJxTRE/hL4i7b09NT3oN7eHjs3bv38c+hJ/B3ZU0KUQl/+flBQUHGduju7r5582YrDAknRE8ooifwPMRdv5+fX5EiReS9ebNmzY4ePZr1E+gJKMiaFM9YkPvq1aty3W6hcOHCX331VUpKijXnhFOhJxTRE3h+d+/eHTt2rHzfWmjXrt2vv/4qL6InoCZrUqxfv/6RS+Pj4319fXPlyiXPKzZixAixEWqZE86DnlBET+DvioqKEg8A8i4+W7Zs3bp1u3DhAj0BZU9MioyMDD8/v2LFisl47dixY1hYmN454SToCUX0BNREREQMGDBAPGUU24+Li0uzZs3oCSjLmhTr1q3z9/evVq2asWBrQECA7gHhROgJRfQETHH58uWePXvKA0AE8WySI/egRiTFkCFDXshCbE5+fn6czQtWRk8ooidgut9++61Vq1byMSBXrlw+Pj6cqhR/S3Jy8qJFi0qXLm3EhLhTSkhI0D0XnBE9oYiegLls2rSpRYsW8sEgb96848ePj4uL0z0UbJ2Ihi+//LJEiRJyyylevHijRo3EX3LkyLFx40bd08EZ0ROK6AmY16FDh7y8vORjQ8GCBUVV3LhxQ/dQsEUiN6dMmWIchFymTJnFixcnJycb+1K4urr+8MMPuseE06EnFNETsIQ9e/YYSw+JJ5rdu3dXOAc6HFVUVJSvr2/+/PnlFlKpUqWVK1dmXXpVJMXgwYPFRW5ubmJb0jgqnBA9oYiegOXs3LmzdevWxt6aderUEdsbKxE5s+vXrw8fPvzFF180jt3YsGHDE/e4FEnRp08f8Tm5c+c+ePCg9UeF06InFNETsLTQ0NCPPvoob968xk77kyZNun37tu65YFXHjx8fOHBgzpw55WZQv379H3/8UUTDM/5Jenq6t7e3+OT8+fMfO3bMaqPCydETiugJWMe9e/fmzJnj7u4uH07E40rv3r1PnDihey5Y1v3795csWVKzZk3jwI1mzZrt27fvOf95Wlpahw4d5L44p0+ftuiogERPKKInYE0ZGRnbt2+Xi19JDRs23LBhw9NOWwr7FRwc/MEHHxirs7u5ub377rsKu9GkpKTIo5GLFCly/vx5S4wKZEVPKKInoMXZs2cHDBiQO3du+WBTqlSp6dOnR0dH654Lprp3796iRYtef/11Ixk9PDy++uqrmJgY5a+ZmJjYuHFj8aVKlix56dIlM04LPI6eUERPQKPY2NgvvvjilVdekQ88Ii/69+//yJlLYS/EDde3b1/jBYlcuXK999575tqVMj4+Xh4xVLp06YiICLN8TeCJ6AlF9AS0S09P37hxo1zFSHJ3d//000/PnTunezT8tbi4uAULFlSvXt24+V577bW5c+eKWDT7N6pRo4b4+uXKlYuMjDTvFwcM9IQiegK248SJE3369ClQoIDxyFStWrXp06f//vvvukfDExw4cEDcXsbBn7ly5erVq9ehQ4cs9x2joqIqV64svleVKlXE3y33jeDM6AlF9ARsTXJy8pYtW7p16yZPiS41aNBAPAnmIUS7jIwMUQwjR440VsiWj+5ff/313bt3rTBAZGSkPEqoRo0aLOgOS6AnFNETsFnx8fGrVq1q06ZNjhw55OOWi4tLq1atVqxYce/ePd3TOZeUlJSdO3cOGDCgaNGiRkaIm6Nt27aHDx+28jARERHyzGH16tUTG4mVvzscHj2hiJ6A7YuOjl6yZEnjxo2NpTZz5crVuXPnTZs2JScn657OkYlHa39//+7duxtrY7/w8JRdAwcO3LVrl8alTsPCwkqWLCmGadKkSWJioq4x4JDoCUX0BOzI9evXv/zyy9q1axuPbXny5BFPkefOnfvbb7/pns5x3LlzZ9myZeKKdXNzM67q8uXLjxo1Kigo6InLY1vf+fPn5bnEWrVqxSLuMCN6QhE9AXsUGho6ceJE8Qj3QhYlSpTo3bv36tWrb926pXtAuxQeHv7VV181atQoe/bsxrVaq1atqVOn2uaxNr/++mvBggXFkB07dmRJNJgLPaGInoBdO3PmzOzZs1u3bm0cZSBVrVp1xIgRO3fu5MXwZ0hPTz916tT8+fO7d+8u90gwdoxo2rTp119/fe3aNd0z/oWjR4/K92LEjyB+HN3jwBHQE4roCTiGlJSUwMBAX1/fOnXqZH16nTNnTi8vr88//zw4ONhGXqjXKyEhISAgYOLEia1atcqXL1/WCMudO7d4or9ixQpT1rK0voMHD8qFVgcNGqR7FjgCekIRPQHHExsbu3HjxoEDB5YtWzbr42XBggVbtmz56aefbt269caNG7rHtJ7IyMhNmzZ9/PHHdevWdXFxyXqdFClSpF27djNnzjx06JD97oUgblAZkSIodc8Cu0dPKKIn4NiuXLmyZMmSLl26yDfasypevHj79u0nT578008/hYeH657UnBITE4ODg8UP3qtXL+Ocrln3rOzdu7efn58j7cQqfhz5082dO1f3LLBv9IQiegJOIiMj4/z58ytXrhwyZEi9evWyLpYl5c2bt06dOn369Jk1a9bOnTuvXr2qe+TndefOndOnT69bt048O+/QoUPZsmWNA2ulHDly1K1bd/jw4Zs3b3bgnVVnzJghf97Vq1frngV2jJ5QRE/AOaWlpYWEhCxdurR///7169fPusi3IV++fNWrV+/YseOIESPmz5+/ffv2s2fP3r9/X9fMqamp4eHhe/bs+eabb0aNGtWlS5caNWpkXRnCIHrC3d29U6dOU6ZMCQgISEpK0jWzlY0ePVr207Zt23TPAntFTyiiJwDp+vXru3btmj17dr9+/Tw9PZ/4OC0VKlSoUqVKDRs27NChwwcffDBmzJiZM2f6+flt2bIlMDDw9OnTly9fvnbtWuxDf3mASWZmZkxMTFhY2PHjxw8cOCBm8Pf3X758+fTp04cPH/7ee+81b968cuXKL7/88tPmeeHhCd9btmw5cuTIb7/9Vnwd5wmIR4grc8CAAS883LdUXJm6x4FdoicU0RPA00RGRoo++Oabb3x8fDp37ly/fv1//OMfxuLfWhQrVqxu3brdunUbNWrU4sWLRXxcvHiRRUKzSk9P79q1q7iuRBGKttM9DuwPPaGIngD+FvEM+ObNmyEhIT/++OO33347derUESNGvP/+++3bt2/YsGHlypWLFy/+0ksvPbIexrO99NCrr776+uuvN27cWHypnj17Dh06dMKECXPnzl21apV4qn3lyhX7Pf7CysQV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)
 **图 13.1**：$C[a,b]$ 中函数 $f$ 与 $g$ 之间的距离。图示在区间内取到最大值的一个点 $z$。
 
-## p545 <span style="color:#c0392b;">13.3.2 函数空间（Function Spaces）</span>
+### p545 <span style="color:#c0392b;">13.3.2 函数空间（Function Spaces）</span>
 
 当我们所指的度量空间的元素是函数时，我们常用"function space（函数空间）"这一术语。函数空间在二十世纪 analysis（分析学）的发展中扮演了重要角色。
 
@@ -500,7 +500,7 @@ d(f, g) = \sup_{a \le t \le b} |f(t) - g(t)|.
 
 
 
-# p548 第 13 章 度量空间（Metric Spaces）
+## p548 第 13 章 度量空间（Metric Spaces）
 
 
 <!-- page 565: 书页 549, §13.4 Convergence（收敛） -->
@@ -753,7 +753,7 @@ $\square$
 
 
 
-# p554 第 13 章 度量空间 §13.5（续）
+## p554 第 13 章 度量空间 §13.5（续）
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span> 这一段提出全章最关键的转念：同一个集合 $X$ 配两条度量 $d_1,d_2$，何时它们"本质相同"？答案是当两者诱导的 family of open sets（开集族）完全相同，即 $\mathcal{G}_1=\mathcal{G}_2$ 时，称这两个 metric 是 equivalent（等价）的。要理解为什么是开集族而非距离数值在起决定作用，只需看两个事实：收敛序列 $x_k\to x$ 的定义是"对 $x$ 的任一开邻域 $U$，最终有 $x_k\in U$"；连续性（定理 13.28）的刻画是"开集的原像是开集"。两者都只通过开集族说话，不关心 $d(x,y)$ 的具体大小。于是第一性原理的结论浮现：距离是更细的信息，开集族是更粗的骨架，而我们真正关心的收敛、连续等性质其实住在粗的那一层；两条度量只要骨架相同，行为就相同。这正是拓扑性质（topological property）概念的伏笔——§13.6.2 将用 homeomorphism（同胚）严格定义"两个空间长相一样"：双射且双向连续，即双向保持开集。例 13.33 中 $d_1,d_2,d_\infty$（Minkowski 度量：曼哈顿距离、欧氏距离、最大坐标差）在 $\mathbb{R}^n$ 上给出相同开集，就是这个抽象概念的具体例证：三种距离公式数值不同，却定义同一收敛与同一连续。你也可以用 6.042J（Mathematics for Computer Science，计算机科学中的数学）里的等价关系来组织：在固定 $X$ 上"诱导相同开集族"是自反、对称、传递的 equivalence relation（等价关系），把全体度量划分成等价类；"同胚"则是空间之间的等价关系（习题 13.6.20），两个同胚的空间具有相同的拓扑性质。CSAPP（Computer Systems: A Programmer's Perspective，计算机系统导论）的抽象层思想在这里有精确回响：上层程序（收敛/连续）只依赖接口（开集族），不依赖实现（具体度量公式）；改实现不改接口，上层行为不变——两个不同的度量公式只要编译出同一套开集，就是同一台"拓扑机器"。
 
@@ -765,7 +765,7 @@ $\square$
 
 > <span style="color:#7f8c8d">书页 555：§13.5 Sets in a Metric Space（度量空间中的集合）</span>
 
-# p555 度量空间中的集合（Sets in a Metric Space）
+## p555 度量空间中的集合（Sets in a Metric Space）（续）
 
 假设 $X$ 是一个配有两条不同度量 $d_1$ 与 $d_2$ 的集合。
 
@@ -789,7 +789,7 @@ $\square$
 
 习题 13.4.13 与 13.5.13 为这一现象提供了重要的 illustrations（例证）。
 
-# p555 两条度量之间的比较（Comparison Between Two Metrics）
+### p555 两条度量之间的比较（Comparison Between Two Metrics）
 
 <span style="color:#1e8449;font-weight:bold;">[note] Note（注）：</span> 这一小节提示我们：当两条度量 $d_1$ 与 $d_2$ 诱导出相同的开集类时，二者所对应的度量空间在收敛行为上便不可区分；反之，若开集类不同，则两种度量结构在本质上是不同的空间。此处所指的精确含义（子空间结构、收敛序列类的一致性）将在 §13.6.2 中系统阐述。习题 13.4.13 与 13.5.13 是理解上述差异的关键案例，建议重点练习。
 
@@ -850,7 +850,7 @@ $\square$
 
 > <span style="color:#7f8c8d">书页 559 — §13.6 Functions（函数）：例 13.22–13.25 与全节小结</span>
 
-## p559 <span style="color:#c0392b;">§13.6 函数（Functions）</span>
+## p559 <span style="color:#c0392b;">§13.6 函数（Functions）（续）</span>
 
 本节标题"函数"在上一页（书页 558）已经开启，其引言指出：对 $f : \mathbb{R} \to \mathbb{R}$ 的极限与连续性的研究，可以通过研究把某个度量空间映到另一个度量空间的函数来加以推广；我们先看一些从一个度量空间到另一个度量空间的函数例子。上一页已给出例 13.21，本页继续给出例 13.22 至 13.25。
 
@@ -908,7 +908,7 @@ b_k = \frac{2}{\pi} \int_0^{\pi} f(t) \sin kt \, dt
 
 我们对度量空间之间函数的研究从 continuity（连续性）开始。随后我们继续研究度量空间之间两种特殊的连续函数，即 isometries（等距同构）与 homeomorphisms（同胚）。同胚是这样一类函数：它们不仅自身连续，而且其 inverses（逆函数）也连续。等距同构则是保持距离（preserve distances）的连续函数。
 
-## p560 <span style="color:#c0392b;">13.6.1 连续性（Continuity）</span>
+### p560 <span style="color:#c0392b;">13.6.1 连续性（Continuity）</span>
 
 正如在从 $\mathbb{R}$ 到 $\mathbb{R}$ 的函数情形中那样，我们希望知道前面定义的这些函数（变换，transformations）的例子是否“连续”。在定义度量空间之间函数的连续性时，我们试图捕捉以下想法：
 若 $T : X \to Y$，则称 $T$ 在 $x_0 \in X$ continuous（处连续），前提是 $x_0$ 附近的所有点都被映射到 $T(x_0)$ 附近的点。
@@ -950,7 +950,7 @@ T^{-1}(G) = \{x : T(x) \in G\}
 
 
 
-## p560 §13.6 函数（Functions）
+## p560 §13.6 函数（Functions）（续）
 
 <!-- page 577: 书页 561, §13.6 Functions（函数） -->
 > <span style="color:#7f8c8d;"> p 561 ｜ §13.6 Functions（函数）</span>
@@ -1038,7 +1038,7 @@ D(f_k)(t)=f_k'(t)=t^{k-1},
 
 
 
-# p562 §13.6 续：同胚 Homeomorphisms
+## p562 §13.6 续：同胚 Homeomorphisms
 
 <!-- page 579: 书页 563, §13.6 Functions（函数）, Problems -->
 > <span style="color:#7f8c8d;"> p 563 ｜ §13.6 Functions（函数）, Problems</span>
@@ -1074,7 +1074,7 @@ d_\infty(x,y) = \max\{|x_1 - y_1|, |x_2 - y_2|\},
 
 
 
-# p564 第 13 章 度量空间（Metric Spaces）· §13.6
+## p564 第 13 章 度量空间（Metric Spaces）· §13.6
 
 <!-- page 581: 书页 565, §13.6 Functions（函数） -->
 > <span style="color:#7f8c8d;"> p 565 ｜ §13.6 Functions（函数）</span>
@@ -1159,7 +1159,7 @@ $X = \{(x_1, x_2) \in \mathbb{R}^2 : x_2 = 1/x_1,\; x_1 > 0\}$
 
 
 
-# p566 §13.6 函数（Functions）
+## p566 §13.6 函数（Functions）（续）
 
 <!-- page 583: 书页 567, §13.6 Functions（函数） -->
 > <span style="color:#7f8c8d;"> p 567 ｜ §13.6 Functions（函数）</span>
@@ -1215,7 +1215,7 @@ $X = \{(x_1, x_2) \in \mathbb{R}^2 : x_2 = 1/x_1,\; x_1 > 0\}$
 > <span style="color:#7f8c8d">*（本页前半部分仍为 §13.6 习题区尾声，含习题 13.6.43(b)(c)–13.6.45，按约定跳过。）*</span>
 
 
-# p570 §13.6.3 等距同构 Isometries
+### p570 §13.6.3 等距同构 Isometries
 
 当两个度量空间 $(X, d)$ 与 $(Y, e)$ topologically equivalent（拓扑等价）时，它们会共享某些性质——若其中一个空间具备某种性质，则另一个空间亦然。
 
@@ -1466,7 +1466,7 @@ A=\bigcup_{n=1}^\infty A_n .
 > <span style="color:#7f8c8d">*（书页 575 上半部分为 §13.7 习题区，含习题 13.7.4–13.7.11，按约定跳过。）*</span>
 
 
-# p575 §13.8 完备空间（Complete Spaces）
+## p575 §13.8 完备空间（Complete Spaces）
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）：</span> 这里 TBB 交给你一条可直接复用的三步完备性证明模板，务必固化。第一步猜极限候选：对每个 $t$ 取逐点极限，得到候选函数 $f_0$——逐点极限只是“猜测”，它提示候选者是谁。为什么允许先逐点猜测？因为逐点极限最容易算，而度量收敛的极限必然同时是逐点极限，先逐点后验证是安全的侦查顺序；若逐点极限不存在，序列在大多数函数度量下都无望收敛。第二步验证候选者真属于所在空间：这是本质一步，要依赖 Cauchy 性而非逐点极限性。例如在 $M[a,b]$ 中要证 $f_0$ 有界：取 $N$ 使 $n,m\ge N$ 时 $|f_n-f_m|<1$，固定 $n$ 让 $m\to\infty$ 得 $|f_n-f_0|\le1$，于是 $f_0$ 被 $f_n$ 的有界性控制；在 $C[a,b]$ 中则要证 $f_0$ 连续。第二步最容易漏：很多同学默认极限函数自动继承有界性、连续性，但那需要一致收敛或 Cauchy 条件支撑，逐点极限并不继承这些性质。第三步验证收敛是那个度量下的收敛：$\sup$ 度量下就是一致收敛，必须对全区间同步逼近，不能只停在逐点收敛。例 13.62 强调第二步的本质性：$P[0,1]$ 中的多项式序列 $\sum_{k=0}^{n}t^k/k!$ 逐点收敛到 $e^t$，但 $e^t$ 不是多项式——候选者越出空间正是不完备的根源。注意这里还必须说明该序列按 $\sup$ 度量是一致收敛（从而 Cauchy）的：Taylor 余项在 $[0,1]$ 上一致趋于零；单说逐点收敛不足以在 $\sup$ 度量下构成 Cauchy 列。三步法的核心洞见是：候选来自逐点、归属靠 Cauchy、收敛靠度量，三者各司其职。这与数值分析课程中的不动点迭代思路相近：先凭直觉给候选初值（第一步），再验证候选落在合法区间且迭代映射把区间映回自身（第二步），最后用压缩性验证迭代稳定逼近真实解（第三步）。套过例 13.63 一遍，这套模板就能内化。
 
@@ -1557,7 +1557,7 @@ p_k(t) = 1 + t + \frac{t^2}{2} + \cdots + \frac{t^k}{k!}
 
 > <span style="color:#7f8c8d;">TBB §13.8, p.576</span>
 
-# p576 §13.8.1 完备性证明（Completeness Proofs）
+### p576 §13.8.1 完备性证明（Completeness Proofs）
 
 我们怎样才能证明给定的度量空间 $(X,d)$ 是完备的呢？
 
@@ -1686,7 +1686,7 @@ d(f_n, f_N) \leq \frac{\varepsilon}{2},
 
 > <span style="color:#7f8c8d;">TBB §13.8, p.577</span>
 
-# p578 §13.8.2 完备空间的子空间（Subspaces of a Complete Space）
+### p578 §13.8.2 完备空间的子空间（Subspaces of a Complete Space）
 
 现在假设我们想要证明空间 $C[a,b]$ 是完备的。
 
@@ -1730,7 +1730,7 @@ d(f_n, f_N) \leq \frac{\varepsilon}{2},
 
 > <span style="color:#7f8c8d;">TBB §13.8, p.578</span>
 
-# p578 §13.8.3 Cantor 交集性质（Cantor Intersection Property）
+### p578 §13.8.3 Cantor 交集性质（Cantor Intersection Property）
 
 > <span style="color:#7f8c8d">*（本小节为 Enrichment section（拓展节），可略去。）*</span>
 
@@ -1857,7 +1857,7 @@ d(f_n, f_N) \leq \frac{\varepsilon}{2},
 ---
 
 
-# p581 §13.9 压缩映射 Contraction Maps
+## p581 §13.9 压缩映射 Contraction Maps
 
 设 $f$ 为把区间 $[a,b]$ 映到自身的 continuous function（连续函数）。
 则 $f$ 必有一个 fixed point（不动点）；也就是说，存在点 $x \in [a,b]$ 使得 $f(x) = x$。
@@ -1890,7 +1890,7 @@ d(f_n, f_N) \leq \frac{\varepsilon}{2},
 > <span style="color:#7f8c8d">书页 582 …</span>
 
 
-# p582 §13.9 压缩映射（续）
+## p582 §13.9 压缩映射（续）
 
 映射不动点的存在性在分析学中已被证明具有相当的重要性。
 
@@ -1996,7 +1996,7 @@ x_0,\; A(x_0),\; A\big(A(x_0)\big),\; A\Big(A\big(A(x_0)\big)\Big),\; \dots
 
 > <span style="color:#7f8c8d">书页 583 · §13.9 Contraction Maps（压缩映射）</span>
 
-# p583 §13.9 压缩映射（Contraction Maps）
+## p583 §13.9 压缩映射（Contraction Maps）（续）
 
 <span style="color:#2471a3;font-weight:bold;">[lemma]</span> **引理 13.73**：设 $A$ 是一个压缩映射 contraction map，令 $x_0$ 是（某个）度量空间中的元素，并构造序列
 
@@ -2132,11 +2132,5 @@ d(x_0, x_{m-n}) \le d(x_0, x_1) + d(x_1, x_2) + \cdots + d(x_{m-n-1}, x_{m-n})
 ```math
 d(x_n, x_m) \le \frac{\alpha^n\, d(x_0, x_1)}{1 - \alpha} < \varepsilon
 ```
-
-于是 $\{x_n\}$ 是 $X$ 中的 Cauchy 序列。由于 $X$ 完备，$\{x_n\}$ 收敛到某点 $x \in X$。又因压缩映射必连续（习题 13.9.5），故
-```math
-A(x) = A\Bigl(\lim_{n\to\infty} x_n\Bigr) = \lim_{n\to\infty} A(x_n) = \lim_{n\to\infty} x_{n+1} = x,
-```
-即 $A(x) = x$，$x$ 是 $A$ 的不动点。不动点的唯一性由引理 13.72 保证。$\square$
 
 > <span style="color:#7f8c8d;">TBB §13.9, p.584</span>
