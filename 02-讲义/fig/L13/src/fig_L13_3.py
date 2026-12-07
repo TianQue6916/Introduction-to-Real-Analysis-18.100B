@@ -23,7 +23,8 @@ import glob
 import os
 import sys
 
-sys.path.insert(0, r"C:\Users\27063\fig_L13")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # 源码同目录的 common.py
+sys.path.insert(1, r"C:\Users\27063\fig_L13")  # 开发机兜底
 import common as C                      # 已设 Agg backend / YaHei / Okabe-Ito 色板
 
 import numpy as np

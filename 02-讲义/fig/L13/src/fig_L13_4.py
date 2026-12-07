@@ -18,7 +18,8 @@
 import os
 import sys
 
-sys.path.insert(0, r"C:\Users\27063\fig_L13")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # 源码同目录的 common.py
+sys.path.insert(1, r"C:\Users\27063\fig_L13")  # 开发机兜底
 
 import numpy as np
 import matplotlib
@@ -299,12 +300,27 @@ def build_static():
 # ------------------------------------------------------------------ 动图
 FPS = 12
 HOLD = 9          # 每个 n 停留帧数（12*9 = 108 帧 > 60）
-TAIL = 14         # 末尾定帧
+# 末尾不留定帧：任何定帧都会产生"像素完全相同"的相邻帧对（末帧 alpha 已经是
+# 1.0，再加一帧就是原样复制），ffmpeg / Pillow 会把它合并成一次长停留 ——
+# 帧数指标虽然过了，动图却成了定格幻灯片。12*9 = 108 帧，每帧 83 ms，共 9 s。
+TAIL = 0
 TOTAL = HOLD * NG + TAIL
 
 
 def k_of(step):
+    """第 step 帧已经出现了几只帐篷。"""
     return int(min(step // HOLD + 1, NG))
+
+
+def alpha_of(step):
+    """最新那一只帐篷的 alpha：在它停留的 HOLD 帧里从 1/HOLD 升到 1。
+
+    没有这一步的话，每个 n 状态的 HOLD 帧像素完全相同，ffmpeg / Pillow
+    都会把它们合并成 12 帧定格幻灯片 —— 帧数指标过了，但动图不流畅。
+    """
+    if step >= HOLD * NG:
+        return 1.0
+    return (step % HOLD + 1.0) / HOLD
 
 
 def build_gif():
@@ -386,11 +402,14 @@ def build_gif():
                    va="center", fontsize=12, color="#333333", weight="bold",
                    zorder=7)
 
-    def render(k):
+    def render(k, a_new=1.0):
         for n in range(1, NG + 1):
-            curves[n].set_visible(n <= k)
+            vis = n <= k
+            curves[n].set_visible(vis)
+            curves[n].set_alpha(a_new if n == k else 1.0)
             if tags[n] is not None:
-                tags[n].set_visible(n <= k)
+                tags[n].set_visible(vis)
+                tags[n].set_alpha(a_new if n == k else 1.0)
         show = k >= 3                       # f_2、f_3 都在了才有那个落差
         arrow.set_visible(show)
         t_top.set_visible(show)
@@ -405,7 +424,7 @@ def build_gif():
 
     fdir = common.frame_dir("g4")
     for step in range(TOTAL):
-        render(k_of(step))
+        render(k_of(step), alpha_of(step))
         common.capture(fig, fdir, step)
     plt.close(fig)
 
