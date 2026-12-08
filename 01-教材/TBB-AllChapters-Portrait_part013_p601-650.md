@@ -29,24 +29,24 @@
 <span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.76**：让我们求解方程 $\cos x = x$。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 课文说迭代相当迅速地逼近 $0.73908513$，但“迅速”究竟是几步？在没有给数量级之前，这只是一个心理安慰。用第一性原理把它拆开：把误差的演化写成递推，而不是盯着 $x_n$ 本身。设 $x_*$ 是不动点，即 $x_*=\cos x_*$，定义误差 $e_n=x_n-x_*$。由中值定理（mean value theorem），存在 $\xi_n$ 夹在 $x_n$ 与 $x_*$ 之间，使得 $e_{n+1}=\cos x_n-\cos x_*=\cos'(\xi_n)\,e_n=-\sin(\xi_n)\,e_n.$ 这里的关键不是 $\xi_n$ 具体是谁，而是它永远落在 $x_n$ 与 $x_*$ 之间，所以当 $x_n$ 已接近 $x_*$ 时，$\cos'(\xi_n)\approx\cos'(x_*)=-\sin(x_*)\approx-0.674$。于是每走一步，误差的绝对值大约被乘上 $0.674$。这正是压缩映射误差按几何级数衰减的直观版本：下一代的误差是上一代误差的一个固定比例，而不是“碰运气地变小”。它对应定理 13.75 证明中的不等式 (10)： $d(A^n(x_0),x)\le\frac{\alpha^n}{1-\alpha}\,d(x_0,A(x_0)),$ 其中 $\alpha$ 是压缩因子。注意这个公式里的 $\alpha^n$ 才是主角，前面的 $1/(1-\alpha)$ 只是把初始距离 $d(x_0,A(x_0))$ 放大成一个一次性常数，不影响衰减速度的数量级。
+> 课文说迭代相当迅速地逼近 $0.73908513$，但“迅速”究竟是几步？在没有给数量级之前，这只是一个心理安慰。用第一性原理把它拆开：把误差的演化写成递推，而不是盯着 $x_n$ 本身。设 $x_*$ 是 fixed point（不动点），即 $x_*=\cos x_*$，定义误差 $e_n=x_n-x_*$。由中值定理（mean value theorem），存在 $\xi_n$ 夹在 $x_n$ 与 $x_*$ 之间，使得 $e_{n+1}=\cos x_n-\cos x_*=\cos'(\xi_n)\,e_n=-\sin(\xi_n)\,e_n.$ 这里的关键不是 $\xi_n$ 具体是谁，而是它永远落在 $x_n$ 与 $x_*$ 之间，所以当 $x_n$ 已接近 $x_*$ 时，$\cos'(\xi_n)\approx\cos'(x_*)=-\sin(x_*)\approx-0.674$。于是每走一步，误差的绝对值大约被乘上 $0.674$。这正是 contraction map（压缩映射）误差按几何级数衰减的直观版本：下一代的误差是上一代误差的一个固定比例，而不是“碰运气地变小”。它对应定理 13.75 证明中的不等式 (10)： $d(A^n(x_0),x)\le\frac{\alpha^n}{1-\alpha}\,d(x_0,A(x_0)),$ 其中 $\alpha$ 是压缩因子。注意这个公式里的 $\alpha^n$ 才是主角，前面的 $1/(1-\alpha)$ 只是把初始距离 $d(x_0,A(x_0))$ 放大成一个一次性常数，不影响衰减速度的数量级。
 >
-> 这种“每步误差乘一个小于 $1$ 的常数”的收敛，数值分析里叫 linear convergence（线性收敛），那个常数 $\alpha$ 叫 convergence ratio（收敛比）。命名模板要记住：这里的“线性”不是指误差是 $n$ 的线性函数，而是指误差的指数（对数）随步数线性下降——把 $e_n\approx\alpha^n e_0$ 两边取对数得 $\ln|e_n|\approx n\ln\alpha+\ln|e_0|$，对数误差是步数 $n$ 的一次函数。$\alpha$ 越接近 $0$，$\ln\alpha$ 越负，直线越陡，收敛越快；$\alpha$ 越接近 $1$，$\ln\alpha$ 越接近 $0$，直线越平，收敛越慢；$\alpha=1$ 时直线水平，误差不再下降，就完全不收敛了。这个“对数误差—步数”的图像，比任何公式都更直观，日后见到“线性收敛”四个字，脑中应浮现这条斜率为负的直线。
+> 这种“每步误差乘一个小于 $1$ 的常数”的收敛，数值分析里叫 linear convergence（线性收敛），那个常数 $\alpha$ 叫 convergence ratio（收敛比）。命名模板要记住：这里的“线性”不是指误差是 $n$ 的线性函数，而是指误差的指数（对数）随步数线性下降——把 $e_n\approx\alpha^n e_0$ 两边取对数得 $\ln|e_n|\approx n\ln\alpha+\ln|e_0|$，对数误差是步数 $n$ 的一次函数。$\alpha$ 越接近 $0$，$\ln\alpha$ 越负，直线越陡，收敛越快；$\alpha$ 越接近 $1$，$\ln\alpha$ 越接近 $0$，直线越平，收敛越慢；$\alpha=1$ 时直线水平，误差不再下降，就完全不收敛了。这个“对数误差—步数”的图像，比任何公式都更直观，日后见到“linear convergence（线性收敛）”四个字，脑中应浮现这条斜率为负的直线。
 >
 > 再把停机判据也算出来。若初始误差为 $e_0$、目标精度为 $\varepsilon$，令 $e_0\,\alpha^n\approx\varepsilon$，取对数解得 $n\approx\frac{\ln(\varepsilon/e_0)}{\ln\alpha}.$ 注意 $\ln\alpha<0$（因为 $0<\alpha<1$），而 $\varepsilon\lt e_0$ 时 $\ln(\varepsilon/e_0)$ 也为负，所以分子分母同号，$n$ 为正。这个“负负得正”不是细节，它提醒你：精度要求越苛刻，$\varepsilon/e_0$ 越小，分子绝对值越大，步数越多；收敛比越接近 $1$，分母绝对值越小，步数爆炸。代入具体数：从 $x_0=1$ 出发，$e_0\approx 1-0.73908513\approx0.26$，$\alpha=0.674$，$\varepsilon=10^{-7}$，则 $n\approx\frac{\ln(3.85\times10^{-7})}{\ln0.674}\approx\frac{-14.77}{-0.394}\approx37.5.$ 于是“相当迅速”的精确含义是：三十来次按键后落定到六七位有效数字。若目标精度放宽到 $10^{-3}$，$n$ 立刻降到大约 $15$ 步；若要求双精度的 $10^{-16}$，也就一百步上下——这就是几何级数收缩的力量，步数只随精度要求的对数值增长，而不是随精度本身增长。
 
 ---
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 例 13.76 揭示的是解方程与找不动点这两副面孔其实是同一件事。方程 $\cos x=x$ 没有封闭的代数解，任何三角恒等式也不能直接开出解来；第一性原理给出的出路是：与其正面硬解，不如把方程改写成可以反复执行的操作——输入 $x_0$，重复 $x_{n+1}=\cos x_n$，让误差按固定比例挤到真解。改写之所以可行，是因为 $\cos x=x$ 这个方程本身就在说“$x$ 是余弦函数的不动点”；硬解是静态地求一个数，迭代是动态地让一个过程收敛到这个数，两者目标相同，只是工作方式不同。$|(\cos x)'|=|\sin x|<1$ 正是压缩性的来源：在区间 $[1/2,1]$ 上，$\sin x$ 的最大值为 $\sin1\approx0.84<1$，于是任意两点的距离被缩短至少 $0.84$ 倍。更精细地，若只关心不动点 $x_*\approx0.739$ 附近，导数约为 $-\sin x_*\approx-0.674$，实际收敛更快；但 $\alpha=0.84$ 是覆盖整个区间的保守估计，它保证无论起点怎么取，迭代都收敛且不重不散。这里要区分清楚：$0.84$ 是“在整段区间上绝对安全的压缩因子”，$0.674$ 是“在不动点附近的局部收缩率”，前者保证全局收敛，后者给出实际速度。
+> 例 13.76 揭示的是解方程与找 fixed point（不动点）这两副面孔其实是同一件事。方程 $\cos x=x$ 没有封闭的代数解，任何三角恒等式也不能直接开出解来；第一性原理给出的出路是：与其正面硬解，不如把方程改写成可以反复执行的操作——输入 $x_0$，重复 $x_{n+1}=\cos x_n$，让误差按固定比例挤到真解。改写之所以可行，是因为 $\cos x=x$ 这个方程本身就在说“$x$ 是余弦函数的 fixed point（不动点）”；硬解是静态地求一个数，迭代是动态地让一个过程收敛到这个数，两者目标相同，只是工作方式不同。$|(\cos x)'|=|\sin x|<1$ 正是压缩性的来源：在区间 $[1/2,1]$ 上，$\sin x$ 的最大值为 $\sin1\approx0.84<1$，于是任意两点的距离被缩短至少 $0.84$ 倍。更精细地，若只关心 fixed point（不动点） $x_*\approx0.739$ 附近，导数约为 $-\sin x_*\approx-0.674$，实际收敛更快；但 $\alpha=0.84$ 是覆盖整个区间的保守估计，它保证无论起点怎么取，迭代都收敛且不重不散。这里要区分清楚：$0.84$ 是“在整段区间上绝对安全的压缩因子”，$0.674$ 是“在 fixed point（不动点）附近的局部收缩率”，前者保证全局收敛，后者给出实际速度。
 >
-> 把这个不动点迭代放进你已有的算法工具箱里对比，会看得更清楚。二分法（bisection）只要求 $f$ 连续且在端点变号：设 $f(x)=\cos x-x$，在 $[0,1]$ 上 $f(0)=1>0$、$f(1)=\cos1-1\approx-0.460<0$，于是中点 $0.5$ 处 $f(0.5)\approx0.378>0$，根必在 $[0.5,1]$，每次砍半。它也是线性收敛，收敛比 $\alpha=\tfrac12$，而且不需要导数信息；但它每步要算一次 $f$ 并判断符号，且只能处理函数穿过零点的方程。不动点迭代要求压缩性（更强的条件），但每步只算一次 $\cos x$，且对方程形式几乎没有要求——把 $x=\cos x$ 两边随便怎么挪都能迭代，只要挪完后的函数是压缩的。至于牛顿法（Newton's method）：解 $\cos x=x$，即 $f(x)=\cos x-x=0$，迭代格式为 $x_{n+1}=x_n-\tfrac{\cos x_n-x_n}{-\sin x_n-1}$。它在好初值下是 quadratic convergence（二次收敛），误差按平方级缩小——若第 $n$ 步有 $k$ 位正确数字，下一步大约有 $2k$ 位；但代价是每步要算 $f(x)$ 和 $f'(x)$ 并做一次除法，还要选好初值，否则可能发散或震荡。三种方法的比较正好构成一张“收敛速度 vs 每步成本 vs 适用条件”的权衡表，工程上的经典取舍就是：迭代简单但次数多，与每步昂贵但收敛快。
+> 把这个 fixed point（不动点）迭代放进你已有的算法工具箱里对比，会看得更清楚。二分法（bisection）只要求 $f$ 连续且在端点变号：设 $f(x)=\cos x-x$，在 $[0,1]$ 上 $f(0)=1>0$、$f(1)=\cos1-1\approx-0.460<0$，于是中点 $0.5$ 处 $f(0.5)\approx0.378>0$，根必在 $[0.5,1]$，每次砍半。它也是 linear convergence（线性收敛），收敛比 $\alpha=\tfrac12$，而且不需要导数信息；但它每步要算一次 $f$ 并判断符号，且只能处理函数穿过零点的方程。不动点（fixed point）迭代要求压缩性（更强的条件），但每步只算一次 $\cos x$，且对方程形式几乎没有要求——把 $x=\cos x$ 两边随便怎么挪都能迭代，只要挪完后的函数是压缩的。至于牛顿法（Newton's method）：解 $\cos x=x$，即 $f(x)=\cos x-x=0$，迭代格式为 $x_{n+1}=x_n-\tfrac{\cos x_n-x_n}{-\sin x_n-1}$。它在好初值下是 quadratic convergence（二次收敛），误差按平方级缩小——若第 $n$ 步有 $k$ 位正确数字，下一步大约有 $2k$ 位；但代价是每步要算 $f(x)$ 和 $f'(x)$ 并做一次除法，还要选好初值，否则可能发散或震荡。三种方法的比较正好构成一张“收敛速度 vs 每步成本 vs 适用条件”的权衡表，工程上的经典取舍就是：迭代简单但次数多，与每步昂贵但收敛快。
 
 ---
 
-通常的微积分技巧应使你确信存在唯一解，但又有哪种实用方法能够给出近似答案呢？没有任何代数方法或三角恒等式能径直导出解。取而代之，让我们将此问题理解为求函数 $f(x)=\cos x$ 的不动点。
+通常的微积分技巧应使你确信存在唯一解，但又有哪种实用方法能够给出近似答案呢？没有任何代数方法或三角恒等式能径直导出解。取而代之，让我们将此问题理解为求函数 $f(x)=\cos x$ 的 fixed point（不动点）。
 
-在区间 $[1/2, 1]$ 上，这显然是一个压缩。因此，若我们从任意值 $x_0\in [1/2,1]$ 出发，并循着序列 $x_n=\cos x_{n-1}$ 对 $n=1,2,3,\ldots$ 继续下去，定理 13.75 的证明将保证该序列必收敛到那个不动点。
+在区间 $[1/2, 1]$ 上，这显然是一个压缩。因此，若我们从任意值 $x_0\in [1/2,1]$ 出发，并循着序列 $x_n=\cos x_{n-1}$ 对 $n=1,2,3,\ldots$ 继续下去，定理 13.75 的证明将保证该序列必收敛到那个 fixed point（不动点）。
 
 事实上，这一过程可以在任何计算器上试验：先（比方说）输入数字 $1$，然后反复按下余弦键。你将看到这些数字相当迅速地逼近 $0.73908513$。从图形上观察正在发生的这一切是颇有教益的（参见图 13.5）。$\square$
 
@@ -55,9 +55,9 @@
 <span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.77**：设 $X=\mathscr{C}[0,1/2]$，一如既往地配备 sup metric（上确界度量）$d(f_1,f_2)=\max_{x\in[0,1/2]}|f_1(x)-f_2(x)|$。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 例 13.77 把本章前半的收敛工具全部串了起来：$X=\mathscr{C}[0,1/2]$ 配上 sup metric（上确界度量）后是完备空间，因为一致收敛的极限函数仍连续——这正是你在第 9 章学一致收敛时埋下的伏笔：逐点收敛不保证连续性，但按 $\|f-g\|_\infty=\sup_{x\in[0,1/2]}|f(x)-g(x)|$ 收敛则保证极限连续，所以 $\mathscr{C}[0,1/2]$ 在这个度量下没有“收敛到外面去”的洞。$A$ 是压缩映射（压缩因子 $\tfrac12$），于是定理 13.75 一次性给出唯一不动点。这里的关键在于压缩因子 $\tfrac12$ 从哪来：$A(f)(x)=\int_0^x f(t)\,dt$，两点 $f,g$ 的距离按确界度量计算，积分上下限区间长 $1/2$，于是 $\|Af-Ag\|_\infty=\sup_x\left|\int_0^x(f-g)\right|\le\sup_x\int_0^x|f-g|\le\|f-g\|_\infty\cdot\frac12,$ 长度 $1/2$ 自动成为压缩因子。
+> 例 13.77 把本章前半的收敛工具全部串了起来：$X=\mathscr{C}[0,1/2]$ 配上 sup metric（上确界度量）后是完备空间，因为 uniform convergence（一致收敛）的极限函数仍连续——这正是你在第 9 章学 uniform convergence（一致收敛）时埋下的伏笔：逐点收敛（pointwise convergence）不保证连续性，但按 $\|f-g\|_\infty=\sup_{x\in[0,1/2]}|f(x)-g(x)|$ 收敛则保证极限连续，所以 $\mathscr{C}[0,1/2]$ 在这个度量下没有“收敛到外面去”的洞。$A$ 是 contraction map（压缩映射）（压缩因子 $\tfrac12$），于是定理 13.75 一次性给出唯一 fixed point（不动点）。这里的关键在于压缩因子 $\tfrac12$ 从哪来：$A(f)(x)=\int_0^x f(t)\,dt$，两点 $f,g$ 的距离按确界度量计算，积分上下限区间长 $1/2$，于是 $\|Af-Ag\|_\infty=\sup_x\left|\int_0^x(f-g)\right|\le\sup_x\int_0^x|f-g|\le\|f-g\|_\infty\cdot\frac12,$ 长度 $1/2$ 自动成为压缩因子。
 >
-> 这里的可复用招式值得命名：积分算子求压缩模板。要估计 $\left|\int_{x_0}^{x}g\right|$，就用基本不等式链 $|\int_{x_0}^{x}g|\le\int_{x_0}^{x}|g|\le\sup|g|\cdot(x-x_0),$ 三步各有一句直觉：绝对值移进积分（三角不等式保证每一步都只可能放大不会缩小）、被积函数换成它在区间上的最大值、积分长度变成区间长度。于是积分号自动贡献一个区间长度作为压缩因子：积分是把函数磨平的运算，每积一次，函数的高频起伏就被长度因子压下去一截。这正是可用脚手架里“$\|g\|_\infty$ 乘以长度界”那句直觉的形式化，也是 CSAPP 数值分析、Strang 数值线代里反复出现的范数控制误差思想的雏形：CSAPP 里浮点舍入误差的界就是“相对误差单位 $\epsilon$ 乘以操作次数”，Strang 里 Jacobi 迭代的误差界就是“谱半径的 $n$ 次方乘以初始误差的范数”——三者都是同一个母题：用一个范数（或相对误差单位）把局部误差抓出来，再乘以一个几何因子，得到全局误差上界。区别在于：CSAPP 的舍入误差是机器强加的，$\epsilon$ 是硬件字长决定的常数；Strang 的谱半径是矩阵迭代的收敛比；而这里的压缩因子来自积分区间长度，是问题本身的几何尺寸。
+> 这里的可复用招式值得命名：积分算子求压缩模板。要估计 $\left|\int_{x_0}^{x}g\right|$，就用基本不等式链 $|\int_{x_0}^{x}g|\le\int_{x_0}^{x}|g|\le\sup|g|\cdot(x-x_0),$ 三步各有一句直觉：绝对值移进积分（triangle inequality（三角不等式）保证每一步都只可能放大不会缩小）、被积函数换成它在区间上的最大值、积分长度变成区间长度。于是积分号自动贡献一个区间长度作为压缩因子：积分是把函数磨平的运算，每积一次，函数的高频起伏就被长度因子压下去一截。这正是可用脚手架里“$\|g\|_\infty$ 乘以长度界”那句直觉的形式化，也是 CSAPP 数值分析、Strang 数值线代里反复出现的 norm（范数）控制误差思想的雏形：CSAPP 里浮点舍入误差的界就是“相对误差单位 $\epsilon$ 乘以操作次数”，Strang 里 Jacobi 迭代的误差界就是“spectral radius（谱半径）的 $n$ 次方乘以初始误差的 norm（范数）”——三者都是同一个母题：用一个 norm（范数）（或相对误差单位）把局部误差抓出来，再乘以一个几何因子，得到全局误差上界。区别在于：CSAPP 的舍入误差是机器强加的，$\epsilon$ 是硬件字长决定的常数；Strang 的 spectral radius（谱半径）是矩阵迭代的收敛比；而这里的压缩因子来自积分区间长度，是问题本身的几何尺寸。
 
 ---
 
@@ -80,9 +80,9 @@ d(g_1,g_2)&=\max_{x\in[0,1/2]}\,|g_1(x)-g_2(x)|
 
 由定理 13.75 我们可得出：存在唯一的函数 $f\in\mathscr{C}[0,1/2]$ 满足 $A(f)=f$，亦即满足对所有 $x\in[0,1/2]$ 都有 $f(x)=\int_0^x f(t)\,dt$。
 
-由于零函数 $f(x)=0$（对所有 $x\in[0,1/2]$）满足这一方程，而解又唯一，我们看到零函数是唯一解。假若我们没有觉察到这一点，原本也可以尝试逐次逼近法。
+由于零函数 $f(x)=0$（对所有 $x\in[0,1/2]$）满足这一方程，而解又唯一，我们看到零函数是唯一解。假若我们没有觉察到这一点，原本也可以尝试 successive approximation（逐次逼近）法。
 
-例如从 $f(t)=1$ 出发，我们得到序列 $t,\ \tfrac{t^2}{2},\ \tfrac{t^3}{6},\ldots,\tfrac{t^n}{n!},\ldots$，它在空间 $\mathscr{C}[0,1/2]$ 中收敛（即一致收敛）到不动点 $f\equiv 0$。$\square$
+例如从 $f(t)=1$ 出发，我们得到序列 $t,\ \tfrac{t^2}{2},\ \tfrac{t^3}{6},\ldots,\tfrac{t^n}{n!},\ldots$，它在空间 $\mathscr{C}[0,1/2]$ 中收敛（即 uniform convergence（一致收敛））到 fixed point（不动点） $f\equiv 0$。$\square$
 
 在下一节（§13.10）中，我们将会看到定理 13.75 的一系列应用。
 
@@ -107,7 +107,7 @@ d(g_1,g_2)&=\max_{x\in[0,1/2]}\,|g_1(x)-g_2(x)|
 > <span style="color:#7f8c8d">*（书页 588 开头为 §13.9 习题区最后一道习题 13.9.13，按约定跳过。）*</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> §13.10 开篇传达的是一个真正的第一性原理动作：把看似各不相干的代数方程 $ax=b$、线性方程组 $Ax=b$、无穷线性方程组、Fredholm integral equation（Fredholm 积分方程）、常微分方程初值问题，全部重写成同一个格式——求算子 $A$ 的不动点 $A(x)=x$。这个动作的机制在于：解方程本质上就是找一个输入 $x$，让它被算子作用一次之后"等于没变"；比如任给方程 $f(x)=0$，只要定义 $A(x)=x+f(x)$，那么 $f(x)=0$ 与 $A(x)=x$ 就完全等价，解方程被翻译成了找不动点。为什么值得这么绕？因为一旦进入这个框架，三个问题被一次性打包解决：存在性（有没有解）、唯一性（解有几个）、近似解（怎么算出来），全部统一交给定理 13.75（Banach fixed point theorem，Banach 不动点定理）管辖。你的工具箱就从"每种方程一个窍门"浓缩成一个通用的 successive approximation（逐次逼近法）：任取初值 $x_0$，迭代 $x_{k+1}=A(x_k)$，定理保证它收敛到唯一不动点。这与你在 CLRS 里反复见到的 reduction（归约）是同一个思维动作：不解决新问题，而是把新问题翻译成已解决问题。归约要求翻译函数保持实例与解之间的对应，这里则要求翻译之后的算子满足压缩三条件；两者共同点是"换一个表示，不换问题的本质"。
+> §13.10 开篇传达的是一个真正的第一性原理动作：把看似各不相干的代数方程 $ax=b$、线性方程组 $Ax=b$、无穷线性方程组、Fredholm integral equation（Fredholm 积分方程）、常微分方程 initial value problem（初值问题），全部重写成同一个格式——求算子 $A$ 的 fixed point（不动点） $A(x)=x$。这个动作的机制在于：解方程本质上就是找一个输入 $x$，让它被算子作用一次之后"等于没变"；比如任给方程 $f(x)=0$，只要定义 $A(x)=x+f(x)$，那么 $f(x)=0$ 与 $A(x)=x$ 就完全等价，解方程被翻译成了找 fixed point（不动点）。为什么值得这么绕？因为一旦进入这个框架，三个问题被一次性打包解决：存在性（有没有解）、唯一性（解有几个）、近似解（怎么算出来），全部统一交给定理 13.75（Banach fixed point theorem，Banach 不动点定理）管辖。你的工具箱就从"每种方程一个窍门"浓缩成一个通用的 successive approximation（逐次逼近法）：任取初值 $x_0$，迭代 $x_{k+1}=A(x_k)$，定理保证它收敛到唯一 fixed point（不动点）。这与你在 CLRS 里反复见到的 reduction（归约）是同一个思维动作：不解决新问题，而是把新问题翻译成已解决问题。归约要求翻译函数保持实例与解之间的对应，这里则要求翻译之后的算子满足压缩三条件；两者共同点是"换一个表示，不换问题的本质"。
 
 ---
 
@@ -134,9 +134,9 @@ ax = b, \quad (a \neq 0). \tag{12}
 **例 13.79：（线性方程组 Systems of Linear Equations）** 考虑如下 system of linear equations（线性方程组）
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 例 13.79 里把 $Ax=b$ 改写成 $x=(I-A)x+b$ 并令 $A:\mathbb{R}^n\to\mathbb{R}^n$，这个变形你在线代 Strang 里应该一见如故——它就是解线性方程组的 iterative method（迭代法）的出发点。机制是：把"一次解出"改成"反复修正"。设不动点为 $x^*$，则 $x^*=(I-A)x^*+b$ 展开后正是 $Ax^*=b$，所以不动点与解一一对应。教科书只在 $\mathbb{R}^n$ 上做重写，但数值线代（你 CSAPP 和 Strang 都沾过边）会当场把它变成可执行的算法：选初值 $x^{(0)}$，反复迭代 $x^{(k+1)}=(I-A)x^{(k)}+b$。这一格式最朴素的形式可视为 Jacobi iteration（Jacobi 迭代）型方法；严格说，若先把系数矩阵按对角元归一，$I-A$ 对应的正是 Jacobi 的迭代矩阵，而其变体 Gauss–Seidel iteration（Gauss–Seidel 迭代）则把刚算出的新分量立即投入使用，而不是等一整轮结束，通常省存储且常加速收敛。一个具体数值例子：取方程组 $x_1-0.2x_2=2$，$-0.1x_1+x_2=3$，即迭代 $x_1^{(k+1)}=2+0.2x_2^{(k)}$，$x_2^{(k+1)}=3+0.1x_1^{(k)}$。从 $(0,0)$ 出发得到 $(2,3)$、$(2.6,3.2)$、$(2.64,3.26)$，逐步逼近真解 $(132/49,\,160/49)\approx(2.653,\,3.265)$，误差肉眼可见地收缩。
+> 例 13.79 里把 $Ax=b$ 改写成 $x=(I-A)x+b$ 并令 $A:\mathbb{R}^n\to\mathbb{R}^n$，这个变形你在线代 Strang 里应该一见如故——它就是解线性方程组的 iterative method（迭代法）的出发点。机制是：把"一次解出"改成"反复修正"。设 fixed point（不动点）为 $x^*$，则 $x^*=(I-A)x^*+b$ 展开后正是 $Ax^*=b$，所以 fixed point（不动点）与解一一对应。教科书只在 $\mathbb{R}^n$ 上做重写，但数值线代（你 CSAPP 和 Strang 都沾过边）会当场把它变成可执行的算法：选初值 $x^{(0)}$，反复迭代 $x^{(k+1)}=(I-A)x^{(k)}+b$。这一格式最朴素的形式可视为 Jacobi iteration（Jacobi 迭代）型方法；严格说，若先把系数矩阵按对角元归一，$I-A$ 对应的正是 Jacobi 的迭代矩阵，而其变体 Gauss–Seidel iteration（Gauss–Seidel 迭代）则把刚算出的新分量立即投入使用，而不是等一整轮结束，通常省存储且常加速收敛。一个具体数值例子：取方程组 $x_1-0.2x_2=2$，$-0.1x_1+x_2=3$，即迭代 $x_1^{(k+1)}=2+0.2x_2^{(k)}$，$x_2^{(k+1)}=3+0.1x_1^{(k)}$。从 $(0,0)$ 出发得到 $(2,3)$、$(2.6,3.2)$、$(2.64,3.26)$，逐步逼近真解 $(132/49,\,160/49)\approx(2.653,\,3.265)$，误差肉眼可见地收缩。
 >
-> 判定收敛的条件也在这节给出了线索：§13.11.1 选 $d_\infty$ 度量后，要求每行满足 $\sum_j|c_{ij}|\le\alpha<1$，即行和小于 1；习题 13.11.1 再给一个列和条件。机制是：$d_\infty$ 下的压缩条件等价于迭代矩阵的无穷范数不超过 1，即 $\max_i\sum_j|c_{ij}|\le\alpha$，这就是"行和闸门"；换成 $d_1$ 度量，压缩条件就变成 $\max_j\sum_i|c_{ij}|\le\alpha$，即"列和闸门"。这两个闸门合起来正是 operator norm（算子范数）在不同度量下的两种具体计算，可以命名为"矩阵范数闸门法"：先选度量，再把压缩条件翻译成相应范数不等式。行和、列和这两个门槛，严格说正是线性代数里 row diagonal dominance（行对角占优）、column diagonal dominance（列对角占优）能让迭代收敛的雏形：Jacobi 迭代矩阵 $D^{-1}(L+U)$ 的行和条件恰好就是 $\sum_{j\ne i}|a_{ij}|<|a_{ii}|$，即对角元绝对值严格大于同行非对角元绝对值之和。机制是第一性原理式的：对角元足够大，意味着每次修正都把误差乘以一个小于 1 的因子。
+> 判定收敛的条件也在这节给出了线索：§13.11.1 选 $d_\infty$ 度量后，要求每行满足 $\sum_j|c_{ij}|\le\alpha<1$，即行和小于 1；习题 13.11.1 再给一个列和条件。机制是：$d_\infty$ 下的压缩条件等价于迭代矩阵的无穷 norm（范数）不超过 1，即 $\max_i\sum_j|c_{ij}|\le\alpha$，这就是"行和闸门"；换成 $d_1$ 度量，压缩条件就变成 $\max_j\sum_i|c_{ij}|\le\alpha$，即"列和闸门"。这两个闸门合起来正是 operator norm（算子范数）在不同度量下的两种具体计算，可以命名为"矩阵 norm（范数）闸门法"：先选度量，再把压缩条件翻译成相应 norm（范数）不等式。行和、列和这两个门槛，严格说正是线性代数里 row diagonal dominance（行对角占优）、column diagonal dominance（列对角占优）能让迭代收敛的雏形：Jacobi 迭代矩阵 $D^{-1}(L+U)$ 的行和条件恰好就是 $\sum_{j\ne i}|a_{ij}|<|a_{ii}|$，即对角元绝对值严格大于同行非对角元绝对值之和。机制是第一性原理式的：对角元足够大，意味着每次修正都把误差乘以一个小于 1 的因子。
 
 ---
 ```math
@@ -163,7 +163,7 @@ x_n &= c_{n1} x_1 + c_{n2} x_2 + \cdots + c_{nn} x_n + b_n
 
 ## p589 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.10 压缩映射的应用（I）（Applications of Contraction Maps (I)）</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> 本节标题为 Contraction Maps 的应用（一），即 Applications of Contraction Maps (I)，开启第 13 章后半关于压缩映射不动点的若干经典应用。
+<span style="color:#2471a3;font-weight:bold;">[section]</span> 本节标题为 Contraction Maps 的应用（一），即 Applications of Contraction Maps (I)，开启第 13 章后半关于 contraction map（压缩映射） fixed point（不动点）的若干经典应用。
 
 <span style="color:#2471a3;font-weight:bold;">[note]</span> 开篇承接上一节例 13.79（有限线性方程组）的收尾叙述。此时我们已经可以很方便地借助算子的 fixed point（不动点）来审视该问题：对于 $x = (x_1, \ldots, x_n) \in \mathbb{R}^n$，令 $y = A(x)$，其中 $y = (y_1, \ldots, y_n)$ 且
 
@@ -171,7 +171,7 @@ x_n &= c_{n1} x_1 + c_{n2} x_2 + \cdots + c_{nn} x_n + b_n
 y_i = \sum_{j=1}^{n} c_{ij} x_j + b_i .
 ```
 
-由此 $A : \mathbb{R}^n \to \mathbb{R}^n$。于是方程 (14) 的一个解正是算子 $A$ 的一个不动点。
+由此 $A : \mathbb{R}^n \to \mathbb{R}^n$。于是方程 (14) 的一个解正是算子 $A$ 的一个 fixed point（不动点）。
 
 <span style="color:#2471a3;font-weight:bold;">[note]</span> 文献中常用记号 $\blacksquare$（黑方块）表示一个示例的结束。以下为本页的三个重要例子。
 
@@ -180,11 +180,11 @@ y_i = \sum_{j=1}^{n} c_{ij} x_j + b_i .
 <span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.80（无穷线性方程组, Infinite Systems of Linear Equations）**：上述这些想法可以进一步应用于无穷线性方程组。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 例 13.80 的关键教训是选择正确的完备空间。从 $\mathbb{R}^n$ 跳到无穷序列后，所有 $x_i$ 之和收敛之类要求让算子的定义域与值域不再自动封闭，于是教科书列出一串候选国王：$\ell^1,\ \ell^2,\ \ell^\infty$（参见例 13.7–13.9）。机制在于：有限维线性空间里线性算子是自动连续的，闭性几乎免费；但到了无穷维序列空间，逐坐标给出的公式完全可能把有界序列映成无界序列，或把平方可和序列映成非平方可和序列，所以"映进自身"必须先验证。三个候选空间分别装备范数 $\|x\|_1=\sum_i|x_i|$、$\|x\|_2=\bigl(\sum_i|x_i|^2\bigr)^{1/2}$、$\|x\|_\infty=\sup_i|x_i|$，它们都完备：Cauchy 列收敛且极限仍留在同一空间。$A$ 是否为压缩、以及解落在哪个空间，完全取决于你的选择——这正是 §13.11.2 里"抉择是决定性的"一句的含义：定理 13.84 承诺的解在 $\ell^\infty$ 里，它不保证解也落在 $\ell^1$ 或 $\ell^2$ 里；换个空间，同一个算子可能连自映都做不到。
+> 例 13.80 的关键教训是选择正确的完备空间。从 $\mathbb{R}^n$ 跳到无穷序列后，所有 $x_i$ 之和收敛之类要求让算子的定义域与值域不再自动封闭，于是教科书列出一串候选国王：$\ell^1,\ \ell^2,\ \ell^\infty$（参见例 13.7–13.9）。机制在于：有限维线性空间里线性算子是自动连续的，闭性几乎免费；但到了无穷维序列空间，逐坐标给出的公式完全可能把有界序列映成无界序列，或把平方可和序列映成非平方可和序列，所以"映进自身"必须先验证。三个候选空间分别装备 norm（范数） $\|x\|_1=\sum_i|x_i|$、$\|x\|_2=\bigl(\sum_i|x_i|^2\bigr)^{1/2}$、$\|x\|_\infty=\sup_i|x_i|$，它们都完备：Cauchy 列收敛且极限仍留在同一空间。$A$ 是否为压缩、以及解落在哪个空间，完全取决于你的选择——这正是 §13.11.2 里"抉择是决定性的"一句的含义：定理 13.84 承诺的解在 $\ell^\infty$ 里，它不保证解也落在 $\ell^1$ 或 $\ell^2$ 里；换个空间，同一个算子可能连自映都做不到。
 >
-> 直觉上可这样理解：有限情形 $|c_{ij}|$ 若控制不当至多局部爆掉，而无穷情形必须对各坐标一致地有界，这正是 sup metric（上确界度量）出场的原因。有限矩阵的行和是有限和，最大行和天然存在，它就是整体闸门；无穷矩阵每行的行和是无穷级数，可能出现"每一行都收敛，但各行和的上确界不存在"的坏情形，此时一个有界输入 $x$ 会被逐行放大成无界输出，自映直接失败。所以需要 uniform boundedness（一致有界性）：$\sup_i\sum_j|c_{ij}|\le\alpha<1$ 是对所有行同时生效的闸门，可以命名为"一致有界闸门"。定理 13.84 表格里那两个条件（$\{b_i\}$ 有界加上每行 $\sum_j|c_{ij}|\le\alpha<1$）合起来干两件事：让 $A$ 把 $\ell^\infty$ 映进自身，并让 $A$ 成为压缩——缺一不可。机制逐条验证：由 $|A(x)_i|\le|b_i|+\sum_j|c_{ij}|\,|x_j|\le M+\alpha\|x\|_\infty$ 得到自映；对两个有界序列 $x,y$，$|A(x)_i-A(y)_i|\le\sum_j|c_{ij}|\,|x_j-y_j|\le\alpha\|x-y\|_\infty$，取上确界得 $d_\infty(Ax,Ay)\le\alpha\,d_\infty(x,y)$，得到压缩。若 $\{b_i\}$ 无界，连常序列 $x=0$ 的像都无界，自映失败；若行和条件破坏，压缩失败，Banach 定理无法启动。
+> 直觉上可这样理解：有限情形 $|c_{ij}|$ 若控制不当至多局部爆掉，而无穷情形必须对各坐标一致地有界，这正是 sup metric（上确界度量）出场的原因。有限矩阵的行和是有限和，最大行和天然存在，它就是整体闸门；无穷矩阵每行的行和是无穷级数，可能出现"每一行都收敛，但各行和的上确界不存在"的坏情形，此时一个有界输入 $x$ 会被逐行放大成无界输出，自映直接失败。所以需要 uniform boundedness（一致有界性）：$\sup_i\sum_j|c_{ij}|\le\alpha<1$ 是对所有行同时生效的闸门，可以命名为" uniformly bounded（一致有界）闸门"。定理 13.84 表格里那两个条件（$\{b_i\}$ 有界加上每行 $\sum_j|c_{ij}|\le\alpha<1$）合起来干两件事：让 $A$ 把 $\ell^\infty$ 映进自身，并让 $A$ 成为压缩——缺一不可。机制逐条验证：由 $|A(x)_i|\le|b_i|+\sum_j|c_{ij}|\,|x_j|\le M+\alpha\|x\|_\infty$ 得到自映；对两个有界序列 $x,y$，$|A(x)_i-A(y)_i|\le\sum_j|c_{ij}|\,|x_j-y_j|\le\alpha\|x-y\|_\infty$，取上确界得 $d_\infty(Ax,Ay)\le\alpha\,d_\infty(x,y)$，得到压缩。若 $\{b_i\}$ 无界，连常序列 $x=0$ 的像都无界，自映失败；若行和条件破坏，压缩失败，Banach 定理无法启动。
 >
-> 一个具体函数例子：取 $c_{ij}=2^{-(i+j)}$，$b_i=1$，即 $A(x)_i=1+\sum_{j=1}^{\infty}2^{-(i+j)}x_j$。每行行和 $\sum_j2^{-(i+j)}=2^{-i}\le 1/2$，所以 $\alpha=1/2$，且 $|A(x)_i|\le1+2^{-i}\|x\|_\infty\le1+\tfrac12\|x\|_\infty$，自映与压缩同时成立。从 $x^{(0)}=0$ 迭代一步得 $x^{(1)}_i=1$，两步得 $x^{(2)}_i=1+2^{-i}$；直接解不动点方程可得唯一有界解 $x^*_i=1+\tfrac32\,2^{-i}$，它在 $\ell^\infty$ 中趋于 1，但显然不属于 $\ell^1$，因为坐标不趋于零。这个例子把本节全部教训压缩在一个算式里：空间选对，三件套齐活，Banach 定理连具体解的闭形式都帮你逼近出来。
+> 一个具体函数例子：取 $c_{ij}=2^{-(i+j)}$，$b_i=1$，即 $A(x)_i=1+\sum_{j=1}^{\infty}2^{-(i+j)}x_j$。每行行和 $\sum_j2^{-(i+j)}=2^{-i}\le 1/2$，所以 $\alpha=1/2$，且 $|A(x)_i|\le1+2^{-i}\|x\|_\infty\le1+\tfrac12\|x\|_\infty$，自映与压缩同时成立。从 $x^{(0)}=0$ 迭代一步得 $x^{(1)}_i=1$，两步得 $x^{(2)}_i=1+2^{-i}$；直接解 fixed point（不动点）方程可得唯一有界解 $x^*_i=1+\tfrac32\,2^{-i}$，它在 $\ell^\infty$ 中趋于 1，但显然不属于 $\ell^1$，因为坐标不趋于零。这个例子把本节全部教训压缩在一个算式里：空间选对，三件套齐活，Banach 定理连具体解的闭形式都帮你逼近出来。
 
 ---
 
@@ -199,7 +199,7 @@ x_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i \qquad (i = 1, 2, 3, \ldots).
 \tag{15}
 ```
 
-我们寻求满足 (15) 的一个序列 $x = \{x_i\}$。类似例 13.79，我们可以考虑由 $y = A(x)$ 定义的算子 $A$，其中 $x = \{x_i\}$、$y = \{y_i\}$ 且 $y_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i$。与前面一样，(15) 的一个解可看作算子 $A$ 的不动点，但此处我们必须更加小心。
+我们寻求满足 (15) 的一个序列 $x = \{x_i\}$。类似例 13.79，我们可以考虑由 $y = A(x)$ 定义的算子 $A$，其中 $x = \{x_i\}$、$y = \{y_i\}$ 且 $y_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i$。与前面一样，(15) 的一个解可看作算子 $A$ 的 fixed point（不动点），但此处我们必须更加小心。
 
 在例 13.79 中，算子的定义域与值域显然都是 $\mathbb{R}^n$；而这里我们有若干可能考虑的 sequence spaces（序列空间），例如 $\ell^1$、$\ell^2$、$\ell^\infty$（这些空间在例 13.7–13.9 中已有描述）。我们在下一节继续讨论这个例子。
 
@@ -212,7 +212,7 @@ x_i = \sum_{j=1}^{\infty} c_{ij} x_j + b_i \qquad (i = 1, 2, 3, \ldots).
 >
 > 用你在 Strang 线性代数里练出的直觉看，积分算子 $f\mapsto \int_a^b K(x,\cdot)f$ 很像无穷维的矩阵乘向量。有限维时 $(Au)_i=\sum_j A_{ij}u_j$，把行指标 $i$ 换成连续变量 $x$、列指标 $j$ 换成连续变量 $y$、求和换成积分，就得到 $(Kf)(x)=\int_a^b K(x,y)f(y)\,dy$：$K$ 是无穷维矩阵，$f$ 是无穷维向量，解方程 $f-\lambda Kf=\varphi$ 与解 $(I-\lambda A)u=\varphi$ 形式完全一致。这里还回响着 6.042J 的可数性结论：你曾用对角线论证知道 $[a,b]$ 不可数，所以当有限矩阵的指标集 $\{1,\dots,n\}$ 推广为连续区间时，对不可数多列的“求和”只有积分这一种合理含义——连续指标的矩阵天生就该用积分来乘。
 >
-> §13.11.3 将证明只要 $|\lambda|<\tfrac{1}{M(b-a)}$，该算子就是压缩，逐次逼近成立。先用一个具体例子把结构摸实：取 $[a,b]=[0,1]$、$K(x,y)=1$、$\varphi(x)=x$，则 $M=1$、$b-a=1$，条件退化为 $|\lambda|<1$。从 $f_0=\varphi=x$ 出发，$K\varphi=\int_0^1 y\,dy=1/2$，而 $K(1/2)=\int_0^1 (1/2)\,dy=1/2$，由 6.042J 的归纳法一步即得 $K^n\varphi=1/2$ 对所有 $n\ge 1$ 成立，于是 $f=x+\lambda/2+\lambda^2/2+\cdots=x+\tfrac{\lambda}{2}(1+\lambda+\lambda^2+\cdots)=x+\tfrac{\lambda}{2(1-\lambda)}$。代回验证：$\int_0^1 f\,dy=\tfrac{1}{2(1-\lambda)}$，方程两边相等。分母中的 $1-\lambda$ 正是 geometric series（几何级数）的求和结果，条件 $|\lambda|<1$ 的本质被这个例子完全暴露。
+> §13.11.3 将证明只要 $|\lambda|<\tfrac{1}{M(b-a)}$，该算子就是压缩， successive approximation（逐次逼近）成立。先用一个具体例子把结构摸实：取 $[a,b]=[0,1]$、$K(x,y)=1$、$\varphi(x)=x$，则 $M=1$、$b-a=1$，条件退化为 $|\lambda|<1$。从 $f_0=\varphi=x$ 出发，$K\varphi=\int_0^1 y\,dy=1/2$，而 $K(1/2)=\int_0^1 (1/2)\,dy=1/2$，由 6.042J 的归纳法一步即得 $K^n\varphi=1/2$ 对所有 $n\ge 1$ 成立，于是 $f=x+\lambda/2+\lambda^2/2+\cdots=x+\tfrac{\lambda}{2}(1+\lambda+\lambda^2+\cdots)=x+\tfrac{\lambda}{2(1-\lambda)}$。代回验证：$\int_0^1 f\,dy=\tfrac{1}{2(1-\lambda)}$，方程两边相等。分母中的 $1-\lambda$ 正是 geometric series（几何级数）的求和结果，条件 $|\lambda|<1$ 的本质被这个例子完全暴露。
 
 ---
 
@@ -231,18 +231,18 @@ f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
 (A(f))(x) = g(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x).
 ```
 
-这个算子的一个不动点即给出 (16) 的一个解。与例 13.80 一样，我们必须明确此算子的值域。我们在下一节继续讨论。
+这个算子的一个 fixed point（不动点）即给出 (16) 的一个解。与例 13.80 一样，我们必须明确此算子的值域。我们在下一节继续讨论。
 
 > <span style="color:#7f8c8d;">TBB §13.10, p.589</span>
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.82（微分方程, Differential Equations）**：设 $D$ 是 $\mathbb{R}^2$ 中的开集，且 $f : D \to \mathbb{R}$。
+<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.82（微分方程, Differential Equations）**：设 $D$ 是 $\mathbb{R}^2$ 中的 open set（开集），且 $f : D \to \mathbb{R}$。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 例 13.82 的等价变形值得拆开两个方向看。若 $\varphi$ 是初值问题 $y'=f(x,y),\ y(x_0)=y_0$ 的解，对等式两边从 $x_0$ 到 $x$ 积分，fundamental theorem of calculus（微积分基本定理）立刻给出 $\varphi(x)=y_0+\int_{x_0}^{x}f(t,\varphi(t))\,dt$；反过来，若连续函数 $\varphi$ 满足积分方程，右端被积函数 $t\mapsto f(t,\varphi(t))$ 连续，积分上限函数可微，求导即得 $\varphi'(x)=f(x,\varphi(x))$，再把 $x=x_0$ 代入，上下限重合使积分为零，初值 $\varphi(x_0)=y_0$ 自动成立。两个方向的桥梁都是微积分基本定理，但真正的价值在反方向：微分方程被翻译成了一个不含导数的方程。
+> 例 13.82 的等价变形值得拆开两个方向看。若 $\varphi$ 是 initial value problem（初值问题） $y'=f(x,y),\ y(x_0)=y_0$ 的解，对等式两边从 $x_0$ 到 $x$ 积分，fundamental theorem of calculus（微积分基本定理）立刻给出 $\varphi(x)=y_0+\int_{x_0}^{x}f(t,\varphi(t))\,dt$；反过来，若连续函数 $\varphi$ 满足 integral equation（积分方程），右端被积函数 $t\mapsto f(t,\varphi(t))$ 连续，积分上限函数可微，求导即得 $\varphi'(x)=f(x,\varphi(x))$，再把 $x=x_0$ 代入，上下限重合使积分为零，初值 $\varphi(x_0)=y_0$ 自动成立。两个方向的桥梁都是 fundamental theorem of calculus（微积分基本定理），但真正的价值在反方向：微分方程被翻译成了一个不含导数的方程。
 >
-> 为什么非绕到积分形式不可？第一性原理的回答是：积分是平滑运算，微分是破坏运算。微分定义为差商的极限，先把两个相近点的函数值相减、再除以趋于零的 $h$，等于把函数的微小粗糙放大；连续函数可以处处不可导，说明求导对正则性要求极高。积分则相反，它本质上是 Riemann sum（黎曼和）取极限，是对函数值做平均：只要 $|f(t)|\le M$，就有 $|\int f|\le M\cdot(\text{区间长度})$，剧烈震荡在平均之后被抹平，积分把 $f$ 变成至少同样光滑、通常更光滑的对象。对 $f(x,y)=x^2\sin(xy)+ye^{xy}$ 这种右端，你没法用初等技巧把 $y$ 从导数里解出来，但“对两边积分”这步恒等式永远合法——这把难题从“求导反演”挪到了“压缩不动点”。
+> 为什么非绕到积分形式不可？第一性原理的回答是：积分是平滑运算，微分是破坏运算。微分定义为差商的极限，先把两个相近点的函数值相减、再除以趋于零的 $h$，等于把函数的微小粗糙放大；连续函数可以处处不可导，说明求导对正则性要求极高。积分则相反，它本质上是 Riemann sum（黎曼和）取极限，是对函数值做平均：只要 $|f(t)|\le M$，就有 $|\int f|\le M\cdot(\text{区间长度})$，剧烈震荡在平均之后被抹平，积分把 $f$ 变成至少同样光滑、通常更光滑的对象。对 $f(x,y)=x^2\sin(xy)+ye^{xy}$ 这种右端，你没法用初等技巧把 $y$ 从导数里解出来，但“对两边积分”这步恒等式永远合法——这把难题从“求导反演”挪到了“压缩 fixed point（不动点）”。
 >
-> 积分形式的另一个隐蔽好处是：它把初值 $y_0$ 直接焊进公式。候选解 $\varphi(x)=y_0+\int_{x_0}^{x}\cdots$ 无论怎么迭代，代入 $x=x_0$ 时积分都为零，所以候选解必然穿过点 $(x_0,y_0)$，初值条件从“额外约束”变成“自动满足”。用最简单的例子看全貌：$y'=y,\ y(0)=1$ 改写为 $\varphi(x)=1+\int_0^x\varphi(t)\,dt$。从 $\varphi_0=1$ 出发做逐次逼近（Picard iteration，皮卡迭代）：$\varphi_1=1+x$，$\varphi_2=1+x+x^2/2$，$\varphi_3=1+x+x^2/2+x^3/6$，每一步都过 $(0,1)$，序列的极限是 $e^x$。你看到的不只是逼近生效，而是每步多出的 $x^n/n!$ 正是把初值焊住后自然长出来的泰勒系数。这里也有 6.042J 归纳法的影子：$\varphi_{n+1}=A\varphi_n$ 是一条 recursive definition（递归定义），归纳只保证每一步迭代结果都有定义且连续，而“极限存在且满足方程”要靠压缩映射的解析论证补上，这正是离散归纳与连续极限的分工。
+> 积分形式的另一个隐蔽好处是：它把初值 $y_0$ 直接焊进公式。候选解 $\varphi(x)=y_0+\int_{x_0}^{x}\cdots$ 无论怎么迭代，代入 $x=x_0$ 时积分都为零，所以候选解必然穿过点 $(x_0,y_0)$，初值条件从“额外约束”变成“自动满足”。用最简单的例子看全貌：$y'=y,\ y(0)=1$ 改写为 $\varphi(x)=1+\int_0^x\varphi(t)\,dt$。从 $\varphi_0=1$ 出发做逐次逼近（Picard iteration，皮卡迭代）：$\varphi_1=1+x$，$\varphi_2=1+x+x^2/2$，$\varphi_3=1+x+x^2/2+x^3/6$，每一步都过 $(0,1)$，序列的极限是 $e^x$。你看到的不只是逼近生效，而是每步多出的 $x^n/n!$ 正是把初值焊住后自然长出来的泰勒系数。这里也有 6.042J 归纳法的影子：$\varphi_{n+1}=A\varphi_n$ 是一条 recursive definition（递归定义），归纳只保证每一步迭代结果都有定义且连续，而“极限存在且满足方程”要靠 contraction map（压缩映射）的解析论证补上，这正是离散归纳与连续极限的分工。
 
 ---
 
@@ -265,7 +265,7 @@ f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
 
 我们能确定这样的解一定存在吗？自然需要对 $f$ 施加某些条件。眼下我们仅看看如何把问题转化为 operator（算子）的语言。
 
-我们首先把问题改写成积分方程的形式。我们在某个包含 $x_0$ 的开区间上寻求一个函数 $\varphi$，使得
+我们首先把问题改写成 integral equation（积分方程）的形式。我们在某个包含 $x_0$ 的开区间上寻求一个函数 $\varphi$，使得
 
 ```math
 \varphi'(x) = f(x, \varphi(x)) \quad \text{且} \quad \varphi(x_0) = y_0 .
@@ -285,15 +285,15 @@ f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
 
 对本问题而言是自然的。我们必须小心地对 $f$ 施加条件，以便能在某个合适的函数空间上定义 $A$；这将在下一节完成。
 
-我们已呈现了几个历史上重要的问题示例，其解都归结为算子的不动点。在每一种情形下，对所要考虑的序列类或函数类施加恰当限制，使我们得以利用 Banach 不动点定理（Banach fixed point theorem, 定理 13.75）来证明在该空间中存在一个不动点——事实上是唯一的不动点。
+我们已呈现了几个历史上重要的问题示例，其解都归结为算子的 fixed point（不动点）。在每一种情形下，对所要考虑的序列类或函数类施加恰当限制，使我们得以利用 Banach fixed point（不动点）定理（Banach fixed point theorem, 定理 13.75）来证明在该空间中存在一个 fixed point（不动点）——事实上是唯一的 fixed point（不动点）。
 
 我们在下一节得到的每一个定理，都分别针对本节提到的这若干例子中的一个。
 
-<span style="color:#2471a3;font-weight:bold;">[note]</span> 本节到此结束。§13.10 主要的工作是建立"把问题化为算子 A 的不动点"这一统一视角，具体的存在唯一性证明则留待下一节 §13.11。
+<span style="color:#2471a3;font-weight:bold;">[note]</span> 本节到此结束。§13.10 主要的工作是建立"把问题化为算子 A 的 fixed point（不动点）"这一统一视角，具体的存在唯一性证明则留待下一节 §13.11。
 
 > <span style="color:#7f8c8d">*（本页其余部分为 §13.10 节习题区 Exercises 13.10.1–13.10.3，按约定跳过，不翻译、不收录。）*</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.11 压缩映射的应用 (II)（Applications of Contraction Maps (II)）**</span>
+<span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.11 contraction map（压缩映射）的应用 (II)（Applications of Contraction Maps (II)）**</span>
 
 > <span style="color:#7f8c8d">*（本节为拓展小节，可省略。）*</span>
 
@@ -307,7 +307,7 @@ f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
 
 并且我们可以用 method of successive approximations（逐次逼近法）求得这些解。
 
-注意在每一种情形下，我们都必须得到一个完整的度量空间，使得算子在该空间上是压缩映射。
+注意在每一种情形下，我们都必须得到一个完整的 metric space（度量空间），使得算子在该空间上是 contraction map（压缩映射）。
 
 这样，Theorem 13.75 的结论才会在该空间中适用。
 
@@ -319,18 +319,18 @@ f(x) = \lambda \int_a^b K(x, y)\, f(y)\, dy + \varphi(x),
 ```math
 A(x) = (1 − a)x + b
 ```
-的一个不动点。
+的一个 fixed point（不动点）。
 
-这里我们在度量空间 $\mathbb{R}$（带上通常的度量）中考虑。
+这里我们在 metric space（度量空间） $\mathbb{R}$（带上通常的度量）中考虑。
 
 我们发现 $A : \mathbb{R} \to \mathbb{R}$。
 
-为了判断 $A$ 是否是一个压缩映射，对 $x, y \in \mathbb{R}$，我们计算：
+为了判断 $A$ 是否是一个 contraction map（压缩映射），对 $x, y \in \mathbb{R}$，我们计算：
 ```math
 d(A(x), A(y)) = |A(x) − A(y)| = |(1 − a)(x − y)|
 = |1 − a||x − y| = |1 − a|\,d(x, y).
 ```
-因此，$A$ 是压缩映射当且仅当 $|1 − a| < 1$。
+因此，$A$ 是 contraction map（压缩映射）当且仅当 $|1 − a| < 1$。
 
 根据 Theorem 13.75，只要 $|1 − a| < 1$，即只要 $0 < a < 2$，方程 $ax = b$ 就在 $\mathbb{R}$ 中有唯一解。
 
@@ -338,7 +338,7 @@ d(A(x), A(y)) = |A(x) − A(y)| = |(1 − a)(x − y)|
 
 这里的要点在于：压缩映射原理（contraction mapping principle）的应用，仅在受限条件 $|1 − a| < 1$ 下才是可行的。$\square$
 
-我们给出这个例子，部分地是作为一个热身，部分地是为了强调：Theorem 13.75 给出的是唯一不动点的 sufficient condition（充分条件），而非 necessary condition（必要条件）。
+我们给出这个例子，部分地是作为一个热身，部分地是为了强调：Theorem 13.75 给出的是唯一 fixed point（不动点）的 sufficient condition（充分条件），而非 necessary condition（必要条件）。
 
 下面我们继续讨论几个在历史上很重要、可以应用 Banach fixed-point theorem（Banach 不动点定理）的例子。
 
@@ -377,13 +377,13 @@ a_{21} x_1 + a_{22} x_2 + \cdots + a_{2n} x_n = b_2
 ```math
 a_{n1} x_1 + a_{n2} x_2 + \cdots + a_{nn} x_n = b_n
 ```
-可以通过求算子 $A : \mathbb{R}^n \to \mathbb{R}^n$（由 $y = A(x)$ 定义）的一个不动点来求解，其中
+可以通过求算子 $A : \mathbb{R}^n \to \mathbb{R}^n$（由 $y = A(x)$ 定义）的一个 fixed point（不动点）来求解，其中
 ```math
 y_i = \sum_{j=1}^{n} c_{ij} x_j + b_i
 ```
 这里 $x = (x_1, \ldots, x_n)$，$y = (y_1, \ldots, y_n)$。
 
-为了应用 Theorem 13.75，我们必须指定 $\mathbb{R}^n$ 上的度量——$A$ 是否为压缩映射将取决于我们对度量的选择。
+为了应用 Theorem 13.75，我们必须指定 $\mathbb{R}^n$ 上的度量——$A$ 是否为 contraction map（压缩映射）将取决于我们对度量的选择。
 
 让我们选择度量
 ```math
@@ -411,9 +411,9 @@ d(A(x), A(x^{*})) = d(y, y^{*}) = \max_{i} |y_i − y^{*}_i|
 ```math
 \sum_{j} |c_{ij}| \leq \alpha < 1,
 ```
-则 $A$ 将是一个压缩映射。
+则 $A$ 将是一个 contraction map（压缩映射）。
 
-注意，只要存在这样的 $\alpha$，使得对一切 $i = 1, \ldots, n$ 都有 $\sum_{j} |c_{ij}| \leq \alpha < 1$，Theorem 13.75 就保证度量空间 $(\mathbb{R}^n, d_\infty)$ 中有一个唯一解。
+注意，只要存在这样的 $\alpha$，使得对一切 $i = 1, \ldots, n$ 都有 $\sum_{j} |c_{ij}| \leq \alpha < 1$，Theorem 13.75 就保证 metric space（度量空间） $(\mathbb{R}^n, d_\infty)$ 中有一个唯一解。
 
 习题 13.11.1 提供了一个不同的条件，其中用到的是 column sums（列和）而非 row sums（行和）。
 
@@ -460,7 +460,7 @@ d_\infty(x, y) = \sup_i (|x_i - y_i|) .
 \tag{21}
 ```
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> 现假设系统（18）满足条件（20）与（21），且 $A$ 由（19）定义，我们要证明 $A$ 是 $\ell^\infty$ 上的压缩映射。首先验证 $A$ 把 $\ell^\infty$ 映到 $\ell^\infty$。对空间 $\ell^\infty$ 的元素 $x = \{x_1, x_2, \dots\}$，记 $\|x\|_\infty = \sup_j |x_j|$。由（18）、（20）、（21）可得
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> 现假设系统（18）满足条件（20）与（21），且 $A$ 由（19）定义，我们要证明 $A$ 是 $\ell^\infty$ 上的 contraction map（压缩映射）。首先验证 $A$ 把 $\ell^\infty$ 映到 $\ell^\infty$。对空间 $\ell^\infty$ 的元素 $x = \{x_1, x_2, \dots\}$，记 $\|x\|_\infty = \sup_j |x_j|$。由（18）、（20）、（21）可得
 
 ```math
 |y_i| \leq \sum_{j=1}^{\infty} |c_{ij}| \|x\|_\infty + |b_i| \leq \alpha \|x\|_\infty + B .
@@ -475,7 +475,7 @@ d_\infty(x, y) = \sup_i (|x_i - y_i|) .
 
 故 $A(x) \in \ell^\infty$。于是 $A$ 把 $\ell^\infty$ 映到 $\ell^\infty$。
 
-接下来我们证明 $A$ 是压缩映射。设 $x, x^* \in \ell^\infty$，$y = A(x)$、$y^* = A(x^*)$，则
+接下来我们证明 $A$ 是 contraction map（压缩映射）。设 $x, x^* \in \ell^\infty$，$y = A(x)$、$y^* = A(x^*)$，则
 
 ```math
 y_i^* - y_i = \sum_{j=1}^{\infty} c_{ij} (x_j^* - x_j) .
@@ -493,20 +493,20 @@ y_i^* - y_i = \sum_{j=1}^{\infty} c_{ij} (x_j^* - x_j) .
 d(A(x^*), A(x)) \leq \alpha d_\infty (x^*, x),
 ```
 
-于是可见 $A$ 是压缩映射。我们将此讨论总结为一条定理。
+于是可见 $A$ 是 contraction map（压缩映射）。我们将此讨论总结为一条定理。
 
 > <span style="color:#7f8c8d;">TBB §13.11, p.593</span>
 
 <span style="color:#2471a3;font-weight:bold;">[theorem]</span> 定理 13.84：若方程组
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 定理 13.84 的完整证明是一个值得命名的模板，可称为“Banach 三步法”，今后所有不动点应用都照此清单执行。第①步：选定一个 complete metric space（完备度量空间）作战场——完备指其中每个 Cauchy sequence（柯西序列，项与项之间距离最终任意小）都有极限；本例选的是 $\ell^\infty$，即全体有界实数列配上 supremum norm（上确界范数）。第②步：验证算子 $A$ 把该空间映进自身，即 $A(X)\subseteq X$。第③步：验证 $A$ 是压缩——存在常数 $\alpha<1$ 使 $d(Ax,Ay)\le\alpha\,d(x,y)$，随即调用定理 13.75（压缩映射定理）得到唯一不动点。三步是一份完整清单，顺序不可乱：先有战场，再有子弹不出界的保证，最后才是误差收缩。
+> 定理 13.84 的完整证明是一个值得命名的模板，可称为“Banach 三步法”，今后所有 fixed point（不动点）应用都照此清单执行。第①步：选定一个 complete metric space（完备度量空间）作战场——完备指其中每个 Cauchy sequence（柯西序列，项与项之间距离最终任意小）都有极限；本例选的是 $\ell^\infty$，即全体有界实数列配上 supremum norm（上确界范数）。第②步：验证算子 $A$ 把该空间映进自身，即 $A(X)\subseteq X$。第③步：验证 $A$ 是压缩——存在常数 $\alpha<1$ 使 $d(Ax,Ay)\le\alpha\,d(x,y)$，随即调用定理 13.75（contraction map（压缩映射）定理）得到唯一 fixed point（不动点）。三步是一份完整清单，顺序不可乱：先有战场，再有子弹不出界的保证，最后才是误差收缩。
 >
-> 第②步在本定理里由条件 (20) 与 (21) 联合完成。设 $Ax=(b_i+\sum_j a_{ij}x_j)_i$，要证 $A$ 把有界序列映成有界序列：对任意 $x\in\ell^\infty$，$|\sum_j a_{ij}x_j|\le\sum_j |a_{ij}|\cdot\|x\|_\infty$，而条件 (21) 说每行的 row sum（行和）$\sum_j |a_{ij}|\le\alpha<1$，于是 $\|Ax\|_\infty\le\|b\|_\infty+\alpha\|x\|_\infty<\infty$，其中 $\|b\|_\infty<\infty$ 来自条件 (20)。行和在这里扮演的角色与 Strang 里矩阵范数相同：它是无穷维矩阵对“最坏方向”放大倍数的上界；行和 $\le\alpha<1$ 意味着矩阵把任何有界向量放大不超过 $\alpha$ 倍。条件 (20) 单独保证常数项有界，条件 (21) 单独保证线性部分增益有界，二者合起来才是完整的自映射保证。
+> 第②步在本定理里由条件 (20) 与 (21) 联合完成。设 $Ax=(b_i+\sum_j a_{ij}x_j)_i$，要证 $A$ 把有界序列映成有界序列：对任意 $x\in\ell^\infty$，$|\sum_j a_{ij}x_j|\le\sum_j |a_{ij}|\cdot\|x\|_\infty$，而条件 (21) 说每行的 row sum（行和）$\sum_j |a_{ij}|\le\alpha<1$，于是 $\|Ax\|_\infty\le\|b\|_\infty+\alpha\|x\|_\infty<\infty$，其中 $\|b\|_\infty<\infty$ 来自条件 (20)。行和在这里扮演的角色与 Strang 里矩阵 norm（范数）相同：它是无穷维矩阵对“最坏方向”放大倍数的上界；行和 $\le\alpha<1$ 意味着矩阵把任何有界向量放大不超过 $\alpha$ 倍。条件 (20) 单独保证常数项有界，条件 (21) 单独保证线性部分增益有界，二者合起来才是完整的自映射保证。
 >
-> 第③步与第②步共享同一条行和估计：$\|Ax-Ay\|_\infty=\sup_i|\sum_j a_{ij}(x_j-y_j)|\le\alpha\|x-y\|_\infty$，$\alpha<1$ 即压缩。三步缺一不可，各有各的失败模式。空间不完备：在开区间 $(0,1)$ 上，映射 $A(x)=x/2$ 是压缩（常数 $1/2$），但唯一可能的不动点 $0$ 不在空间里，逐次逼近得到的柯西序列没有空间内的极限。自映射被破坏：在 $[0,1]$ 上取 $A(x)=x/2+1$，它仍是压缩，但 $A([0,1])=[1,3/2]$ 越界，第一次迭代就出局，不动点 $2$ 在战场之外。非压缩：在 $[0,1]$ 上取 $A(x)=1-x$，距离不收缩（$\alpha=1$），迭代 $x_0,1-x_0,x_0,\dots$ 来回震荡，除非起点恰为不动点 $1/2$ 否则永不收敛。
+> 第③步与第②步共享同一条行和估计：$\|Ax-Ay\|_\infty=\sup_i|\sum_j a_{ij}(x_j-y_j)|\le\alpha\|x-y\|_\infty$，$\alpha<1$ 即压缩。三步缺一不可，各有各的失败模式。空间不完备：在开区间 $(0,1)$ 上，映射 $A(x)=x/2$ 是压缩（常数 $1/2$），但唯一可能的 fixed point（不动点） $0$ 不在空间里， successive approximation（逐次逼近）得到的 Cauchy sequence（柯西序列）没有空间内的极限。自映射被破坏：在 $[0,1]$ 上取 $A(x)=x/2+1$，它仍是压缩，但 $A([0,1])=[1,3/2]$ 越界，第一次迭代就出局， fixed point（不动点） $2$ 在战场之外。非压缩：在 $[0,1]$ 上取 $A(x)=1-x$，距离不收缩（$\alpha=1$），迭代 $x_0,1-x_0,x_0,\dots$ 来回震荡，除非起点恰为 fixed point（不动点） $1/2$ 否则永不收敛。
 >
-> 定理给出的反例恰好是第①步的注脚。把方程 $x_1=\tfrac12 x_2,\ x_2=\tfrac12 x_3,\dots$ 写成 $x_i=\tfrac12 x_{i+1}$，对任意常数 $c$，序列 $\{c,2c,4c,\dots\}$ 即 $x_i=2^{i-1}c$ 都满足它：代入得 $2^{i-1}c=\tfrac12\cdot 2^i c$。当 $c\neq 0$ 时该序列无界，根本不属于 $\ell^\infty$；只有 $c=0$ 的解留在战场内，而它正是定理保证的唯一不动点。所以“无穷多个解”并不与定理矛盾——它们生活在更大的序列空间里，而压缩映射定理只在自己选定的完备空间内发言。这正是第①步“选战场”的威力：同一个方程在更大的空间里可能有多解，完备空间的选取限定了唯一性论断的管辖范围。
+> 定理给出的反例恰好是第①步的注脚。把方程 $x_1=\tfrac12 x_2,\ x_2=\tfrac12 x_3,\dots$ 写成 $x_i=\tfrac12 x_{i+1}$，对任意常数 $c$，序列 $\{c,2c,4c,\dots\}$ 即 $x_i=2^{i-1}c$ 都满足它：代入得 $2^{i-1}c=\tfrac12\cdot 2^i c$。当 $c\neq 0$ 时该序列无界，根本不属于 $\ell^\infty$；只有 $c=0$ 的解留在战场内，而它正是定理保证的唯一 fixed point（不动点）。所以“无穷多个解”并不与定理矛盾——它们生活在更大的序列空间里，而 contraction map（压缩映射）定理只在自己选定的完备空间内发言。这正是第①步“选战场”的威力：同一个方程在更大的空间里可能有多解，完备空间的选取限定了唯一性论断的管辖范围。
 
 ---
 
@@ -558,7 +558,7 @@ f(x) = \lambda \int_a^b K(x, y) f(y)\, dy + \varphi(x)
 
 我们把「$A : C[a,b] \to C[a,b]$，即对每个 $f \in C[a,b]$，$A(f) = g$ 也在 $[a,b]$ 上连续」这一事实留作习题 13.11.2。
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> 我们想找出 $A$ 成为压缩映射的条件。设 $f_1, f_2 \in C[a,b]$，令 $g_1 = A(f_1)$、$g_2 = A(f_2)$，并令
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> 我们想找出 $A$ 成为 contraction map（压缩映射）的条件。设 $f_1, f_2 \in C[a,b]$，令 $g_1 = A(f_1)$、$g_2 = A(f_2)$，并令
 
 ```math
 M = \max\{ |K(x, y)| : a \leq x \leq b, \; a \leq y \leq b \}.
@@ -578,7 +578,7 @@ d(g_1, g_2) = \max_{a \leq x \leq b} |g_1(x) - g_2(x)|
 \leq |\lambda| M (b - a)\, d(f_1, f_2) .
 ```
 
-由此推出，只要 $|\lambda| < \dfrac{1}{M(b-a)}$，$A$ 就是压缩映射。
+由此推出，只要 $|\lambda| < \dfrac{1}{M(b-a)}$，$A$ 就是 contraction map（压缩映射）。
 
 <span style="color:#2471a3;font-weight:bold;">[note]</span> 因此，只要 $|\lambda|$ 不过大，就可以用 method of successive approximations（逐次逼近法）获得（23）的唯一解。$\square$
 
@@ -601,9 +601,9 @@ d(g_1, g_2) = \max_{a \leq x \leq b} |g_1(x) - g_2(x)|
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 定义 13.85 把第 12 章你已熟悉的一元 Lipschitz condition（Lipschitz 条件）沿第二变量搬进二元函数：对每个固定的 $x$，把 $f(x,\cdot)$ 看成只关于 $y$ 的一元函数，要求存在与 $x$ 无关的常数 $M$，使对一切 $y_1,y_2$ 都有 $|f(x,y_2)-f(x,y_1)|\le M|y_2-y_1|$。第一性原理：它只追问一件事——输出增量能否被输入增量线性控制，即沿 $y$ 方向所有割线斜率被同一个 $M$ 压住。具体例子：$f(x,y)=y\cos(x^2)$。固定 $x$ 时 $|f(x,y_2)-f(x,y_1)|=|\cos(x^2)|\,|y_2-y_1|\le|y_2-y_1|$，取 $M=1$ 即可；与此同时 $\partial f/\partial x=-2xy\sin(x^2)$ 随 $|x|$ 增长而无界。这个函数在 $x$ 方向抖得再凶，也不影响它满足定义 13.85——这就是“单方向条件”的直觉。
 >
-> 为什么不用更强的 $\partial f/\partial y$ 连续来替代？若偏导连续，它在闭矩形上有界，一元中值定理（端点差等于中间某点导数乘区间长）立即给出 Lipschitz 估计——Lipschitz 只是这条推理链消费的终点，导数连续只是充分条件之一。但把假设钉死在可微上会排除许多 Picard 论证仍能处理的函数：$f(x,y)=|y|$ 满足 $M=1$ 的 Lipschitz 条件，但 $\partial f/\partial y$ 在 $y=0$ 处不存在。反过来，有界变差 bounded variation（有界变差：摆动的总账有限）又太弱：$f(x,y)=\sqrt{y}$（$y\in[0,1]$）对每个固定 $x$ 单调故有界变差，但增量比 $|f(x,y)-f(x,0)|/|y-0|=1/\sqrt{y}$ 在 $0$ 附近发散，任何常数 $M$ 都压不住，压缩估计(27)所需的几何衰减无从谈起。于是偏导连续 $\Rightarrow$ Lipschitz $\Rightarrow$ 有界变差，两个箭头都不可逆。Lipschitz 恰好把证明要消费的那行估计直接写成假设：不多要光滑性，也不少要控制力。
+> 为什么不用更强的 $\partial f/\partial y$ 连续来替代？若偏导连续，它在闭矩形上有界，一元中值定理（端点差等于中间某点导数乘区间长）立即给出 Lipschitz 估计——Lipschitz 只是这条推理链消费的终点，导数连续只是充分条件之一。但把假设钉死在可微上会排除许多 Picard 论证仍能处理的函数：$f(x,y)=|y|$ 满足 $M=1$ 的 Lipschitz 条件，但 $\partial f/\partial y$ 在 $y=0$ 处不存在。反过来， bounded variation（有界变差） bounded variation（有界变差：摆动的总账有限）又太弱：$f(x,y)=\sqrt{y}$（$y\in[0,1]$）对每个固定 $x$ 单调故 bounded variation（有界变差），但增量比 $|f(x,y)-f(x,0)|/|y-0|=1/\sqrt{y}$ 在 $0$ 附近发散，任何常数 $M$ 都压不住，压缩估计(27)所需的几何衰减无从谈起。于是偏导连续 $\Rightarrow$ Lipschitz $\Rightarrow$ bounded variation（有界变差），两个箭头都不可逆。Lipschitz 恰好把证明要消费的那行估计直接写成假设：不多要光滑性，也不少要控制力。
 >
-> 工具箱对照：§13.9 习题 13.9.1 的一维 contraction mapping（压缩映射）假设是 $|g(y_2)-g(y_1)|\le\alpha|y_2-y_1|$ 且 $\alpha<1$，由 Banach fixed point theorem（Banach 不动点定理：完备度量空间上的压缩映射有唯一不动点）保证。定义 13.85 正是同一行估计按第二变量重写：对每个固定 $x$，$f(x,\cdot)$ 是以 $x$ 为参数的一族 Lipschitz 映射，公共常数 $M$ 扮演一维情形里 $\alpha$ 的角色。唯一区别：Picard 定理中 $M$ 不必小于 $1$，因为进入压缩估计(27)的是 $M$ 乘积分区间长度，只要区间取得足够短，$M\delta<1$ 的收缩因子就出现——这是把“全局收缩”改装成“局部收缩”的标准操作。这和 Strang 的 Linear Algebra（线性代数）里矩阵迭代法机制同构：Jacobi 迭代解 $Ax=b$ 时把 $A$ 分裂为 $D-L-U$，迭代矩阵的 spectral radius（谱半径：特征值模的最大值）$\rho(D^{-1}(L+U))<1$ 保证收敛且速率由 $\rho$ 决定；这里的 $M\delta$ 就是函数空间版的“谱半径替身”。区别：有限维时 $\rho<1$ 是充要判据，而函数空间无限维、谱难以计算，我们改用 $\sup$ 范数下的 Lipschitz 界——它只给充分条件，但恰好够用。
+> 工具箱对照：§13.9 习题 13.9.1 的一维 contraction mapping（压缩映射）假设是 $|g(y_2)-g(y_1)|\le\alpha|y_2-y_1|$ 且 $\alpha<1$，由 Banach fixed point theorem（Banach 不动点定理：完备度量空间上的压缩映射有唯一不动点）保证。定义 13.85 正是同一行估计按第二变量重写：对每个固定 $x$，$f(x,\cdot)$ 是以 $x$ 为参数的一族 Lipschitz 映射，公共常数 $M$ 扮演一维情形里 $\alpha$ 的角色。唯一区别：Picard 定理中 $M$ 不必小于 $1$，因为进入压缩估计(27)的是 $M$ 乘积分区间长度，只要区间取得足够短，$M\delta<1$ 的收缩因子就出现——这是把“全局收缩”改装成“局部收缩”的标准操作。这和 Strang 的 Linear Algebra（线性代数）里矩阵 iterative method（迭代法）机制同构：Jacobi 迭代解 $Ax=b$ 时把 $A$ 分裂为 $D-L-U$，迭代矩阵的 spectral radius（谱半径：特征值模的最大值）$\rho(D^{-1}(L+U))<1$ 保证收敛且速率由 $\rho$ 决定；这里的 $M\delta$ 就是函数空间版的“spectral radius（谱半径）替身”。区别：有限维时 $\rho<1$ 是充要判据，而函数空间无限维、谱难以计算，我们改用 $\sup$ norm（范数）下的 Lipschitz 界——它只给充分条件，但恰好够用。
 >
 > 理解二元 Lipschitz 的关键是逐点冻结 $x$、只沿 $y$ 方向切片：把 $x$ 当成参数指标而不是活动变量。机制上，Picard iteration（Picard 迭代）的算子 $T(\varphi)(x)=y_0+\int_{x_0}^{x}f(s,\varphi(s))\,ds$ 在比较两次迭代时，差异只从 $f(s,\varphi(s))-f(s,\psi(s))$ 进入，Lipschitz 界把它压成 $M|\varphi(s)-\psi(s)|$，积分后变成 $M$ 乘区间长度再乘 $\|\varphi-\psi\|_\infty$。所以 $x$ 方向再粗糙也被积分平滑掉；唯一幸存进入收缩因子的是 $y$ 方向斜率界 $M$。可复用命名模板：我称之为「$x$-冻结切片法」——先把 $x$ 冻结成切片参数，再对整族切片验证一个公共常数 $M$；若每个切片各有 $M(x)$ 而 $\sup_x M(x)=\infty$，积分后的估计就失效，“一致”二字是初学者最容易漏的。
 
@@ -628,7 +628,7 @@ d(g_1, g_2) = \max_{a \leq x \leq b} |g_1(x) - g_2(x)|
 \varphi(x) = y_0 + \int_{x_0}^{x} f(t, \varphi(t))\, dt , \qquad (26)
 ```
 
-该方程应当在区间 $[x_0 - \delta, \; x_0 + \delta]$ 上成立。由于 $D$ 是开集，故存在一个以 $(x_0, y_0)$ 为中心的 closed sphere（闭球）$S$，它完全含于开集 $D$ 内部。由于 $f$ 在 $D$ 上连续，可令 $K$ 为 $| f(x, y) |$ 在球 $S$ 中诸点 $(x, y)$ 上取到的最大值。
+该方程应当在区间 $[x_0 - \delta, \; x_0 + \delta]$ 上成立。由于 $D$ 是 open set（开集），故存在一个以 $(x_0, y_0)$ 为中心的 closed sphere（闭球）$S$，它完全含于 open set（开集） $D$ 内部。由于 $f$ 在 $D$ 上连续，可令 $K$ 为 $| f(x, y) |$ 在球 $S$ 中诸点 $(x, y)$ 上取到的最大值。
 
 现在利用 Lipschitz 常数 $M$〔定义如不等式 (24)〕。选取 $\delta > 0$，使得 $\delta < 1/M$，并使满足
 
@@ -642,7 +642,7 @@ d(g_1, g_2) = \max_{a \leq x \leq b} |g_1(x) - g_2(x)|
 N = [x_0 - \delta, \; x_0 + \delta] \times [y_0 - K\delta, \; y_0 + K\delta]
 ```
 
-它完全位于开集 $D$ 内部（图 13.6）。
+它完全位于 open set（开集） $D$ 内部（图 13.6）。
 
 <!-- page 612: 书页 596, §13.11 Applications of Contraction Maps (II)（压缩映射的应用（II）） -->
 > <span style="color:#7f8c8d;"> p 596 ｜ §13.11 Applications of Contraction Maps (II)（压缩映射的应用）</span>
@@ -657,7 +657,7 @@ N = [x_0 - \delta, \; x_0 + \delta] \times [y_0 - K\delta, \; y_0 + K\delta]
 (A(\varphi))(x) = \psi(x) = y_0 + \int_{x_0}^{x} f(t, \varphi(t))\, dt,
 ```
 
-注意：此式未必能定义成空间 $C[x_0 - \delta, \; x_0 + \delta]$ 上的一个算子，因为函数 $\varphi(t)$ 的取值未必能保证 $(t, \varphi(t))$ 落在 $D$ 中，从而未必能保证 $f(t, \varphi(t))$ 有定义。因此我们转而考虑一个子空间。
+注意：此式未必能定义成空间 $C[x_0 - \delta, \; x_0 + \delta]$ 上的一个算子，因为函数 $\varphi(t)$ 的取值未必能保证 $(t, \varphi(t))$ 落在 $D$ 中，从而未必能保证 $f(t, \varphi(t))$ 有定义。因此我们转而考虑一个 subspace（子空间）。
 
 设 $C_1$ 由 $C[x_0 - \delta, \; x_0 + \delta]$ 中满足 $\varphi(x_0) = y_0$、并且对一切 $x \in [x_0 - \delta, x_0 + \delta]$ 有
 
@@ -667,7 +667,7 @@ N = [x_0 - \delta, \; x_0 + \delta] \times [y_0 - K\delta, \; y_0 + K\delta]
 
 的那些成员构成。
 
-那么 $C_1$ 是空间 $C[x_0 - \delta, x_0 + \delta]$ 的一个 closed subspace（闭子空间），因而由定理 13.64 知它是 complete（完备的）。我们要证明前面定义的算子 $A$ 把 $C_1$ 映入自身。设 $x \in [x_0 - \delta, x_0 + \delta]$，并设 $\varphi \in C_1$。于是
+那么 $C_1$ 是空间 $C[x_0 - \delta, x_0 + \delta]$ 的一个 closed subspace（闭 subspace（子空间）），因而由定理 13.64 知它是 complete（完备的）。我们要证明前面定义的算子 $A$ 把 $C_1$ 映入自身。设 $x \in [x_0 - \delta, x_0 + \delta]$，并设 $\varphi \in C_1$。于是
 
 ```math
 | \psi(x) - y_0 |
@@ -678,7 +678,7 @@ N = [x_0 - \delta, \; x_0 + \delta] \times [y_0 - K\delta, \; y_0 + K\delta]
 
 所以 $\psi = A(\varphi) \in C_1$，从而 $A : C_1 \to C_1$。
 
-下面证明 $A$ 是 $C_1$ 上的压缩映射。为验证压缩条件，设 $\varphi_1, \varphi_2 \in C_1$，令 $\psi_1 = A(\varphi_1)$、$\psi_2 = A(\varphi_2)$。于是对一切 $x \in [x_0 - \delta, x_0 + \delta]$，
+下面证明 $A$ 是 $C_1$ 上的 contraction map（压缩映射）。为验证压缩条件，设 $\varphi_1, \varphi_2 \in C_1$，令 $\psi_1 = A(\varphi_1)$、$\psi_2 = A(\varphi_2)$。于是对一切 $x \in [x_0 - \delta, x_0 + \delta]$，
 
 ```math
 |\psi_1(x) - \psi_2(x)|
@@ -692,40 +692,40 @@ N = [x_0 - \delta, \; x_0 + \delta] \times [y_0 - K\delta, \; y_0 + K\delta]
 d(\psi_1, \psi_2) \leq M\delta \, d(\varphi_1, \varphi_2).
 ```
 
-因 $M\delta < 1$，故 $A$ 是压缩映射，于是方程 $\varphi = A(\varphi)$ 在 $C_1$ 中有唯一解。换言之，方程 (26) 及其等价的方程 (25) 都具有唯一的 local solution（局部解）。$\square$
+因 $M\delta < 1$，故 $A$ 是 contraction map（压缩映射），于是方程 $\varphi = A(\varphi)$ 在 $C_1$ 中有唯一解。换言之，方程 (26) 及其等价的方程 (25) 都具有唯一的 local solution（局部解）。$\square$
 
 ---
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> Picard iteration（Picard 迭代）不只是存在性证明，它本身就是一台可执行的 constructive machine（构造机器）：从常数函数 $\varphi_0(x)\equiv y_0$ 出发，逐次计算 $\varphi_{n+1}(x)=y_0+\int_{x_0}^x f(t,\varphi_n(t))dt$。它的第一性原理藏在一句话里：若真解 $\varphi$ 满足 $\varphi'=f(x,\varphi)$ 且 $\varphi(x_0)=y_0$，两边从 $x_0$ 积分到 $x$ 就得到等价积分方程 $\varphi(x)=y_0+\int_{x_0}^x f(t,\varphi(t))dt$，也就是说真解正是积分算子 $A(\varphi)=y_0+\int f$ 的 fixed point（不动点）。迭代 $\varphi_{n+1}=A(\varphi_n)$ 就是反复把当前猜测解塞回方程右边，让方程自己修正自己：上一轮输出变成下一轮被积函数里的输入。这台机器可命名为"积分算子自修正迭代"：先猜、代入、积分、再猜，直到猜与算出的结果重合。
+> Picard iteration（Picard 迭代）不只是存在性证明，它本身就是一台可执行的 constructive machine（构造机器）：从常数函数 $\varphi_0(x)\equiv y_0$ 出发，逐次计算 $\varphi_{n+1}(x)=y_0+\int_{x_0}^x f(t,\varphi_n(t))dt$。它的第一性原理藏在一句话里：若真解 $\varphi$ 满足 $\varphi'=f(x,\varphi)$ 且 $\varphi(x_0)=y_0$，两边从 $x_0$ 积分到 $x$ 就得到等价 integral equation（积分方程） $\varphi(x)=y_0+\int_{x_0}^x f(t,\varphi(t))dt$，也就是说真解正是积分算子 $A(\varphi)=y_0+\int f$ 的 fixed point（不动点）。迭代 $\varphi_{n+1}=A(\varphi_n)$ 就是反复把当前猜测解塞回方程右边，让方程自己修正自己：上一轮输出变成下一轮被积函数里的输入。这台机器可命名为"积分算子自修正迭代"：先猜、代入、积分、再猜，直到猜与算出的结果重合。
 >
-> 对线性方程 $y'=y,\ y(0)=1$ 跑一遍：$\varphi_0=1$，$\varphi_1=1+\int_0^x 1\,dt=1+x$，$\varphi_2=1+\int_0^x(1+t)\,dt=1+x+\tfrac{x^2}{2}$，归纳一步得 $\varphi_n(x)=1+x+\tfrac{x^2}{2}+\cdots+\tfrac{x^n}{n!}$，收敛到 $e^x$。这正是 Taylor series（泰勒级数）与幂级数解法的元算法：逐次逼近每转一圈就多精确一项，把泰勒展开从"凑出来的公式"变成"机器吐出来的序列"；而 $f(x,y)=y$ 正是例 13.77 里那个通用构造的最简特例，等于把同一台机器在最小输入上又跑了一次。这个归纳步骤可以照搬 6.042J 的 mathematical induction（数学归纳法）模板：基底 $\varphi_0$ 成立；归纳假设 $\varphi_n$ 是前 $n$ 项部分和；把假设代入积分并逐项积出第 $n+1$ 项，机器就自动产出了全部项。区别在于归纳对象：6.042J 里归纳的是自然数上的谓词，这里归纳的是函数序列上的逐项恒等式。
+> 对线性方程 $y'=y,\ y(0)=1$ 跑一遍：$\varphi_0=1$，$\varphi_1=1+\int_0^x 1\,dt=1+x$，$\varphi_2=1+\int_0^x(1+t)\,dt=1+x+\tfrac{x^2}{2}$，归纳一步得 $\varphi_n(x)=1+x+\tfrac{x^2}{2}+\cdots+\tfrac{x^n}{n!}$，收敛到 $e^x$。这正是 Taylor series（泰勒级数）与幂级数解法的元算法：逐次逼近（successive approximation）每转一圈就多精确一项，把泰勒展开从"凑出来的公式"变成"机器吐出来的序列"；而 $f(x,y)=y$ 正是例 13.77 里那个通用构造的最简特例，等于把同一台机器在最小输入上又跑了一次。这个归纳步骤可以照搬 6.042J 的 mathematical induction（数学归纳法）模板：基底 $\varphi_0$ 成立；归纳假设 $\varphi_n$ 是前 $n$ 项部分和；把假设代入积分并逐项积出第 $n+1$ 项，机器就自动产出了全部项。区别在于归纳对象：6.042J 里归纳的是自然数上的谓词，这里归纳的是函数序列上的逐项恒等式。
 >
-> 这也解释了为什么 completeness（完备性）与一致收敛必须同时在场：完备性保证 Cauchy 列（项与项的距离最终任意小）有极限可收；一致收敛（即 $\sup_x|\varphi_n(x)-\varphi(x)|\to 0$，误差不随点逃逸）保证极限仍在连续函数空间 $C$ 里，且逐点极限 $\varphi=\lim\varphi_n$ 连续——这正是第 9 章上确界度量 $\|f-g\|_\infty=\sup_x|f(x)-g(x)|$ 的用处。而要让 $\varphi$ 仍是积分方程的解，还需要 $f$ 的连续性：它保证 $f(t,\varphi_n(t))\to f(t,\varphi(t))$，从而极限与积分可以交换。构造性、一致收敛、完备性在此第一次齐声亮相：全章由此从"证明存在"升级为"制造解"。可复用的直觉模板：凡是要证明"极限对象满足某个方程"，都依次问三件事——迭代是否良定义、序列是否 Cauchy、极限与算子是否可交换。
+> 这也解释了为什么 completeness（完备性）与 uniform convergence（一致收敛）必须同时在场：完备性（completeness）保证 Cauchy 列（项与项的距离最终任意小）有极限可收；一致收敛（uniform convergence）（即 $\sup_x|\varphi_n(x)-\varphi(x)|\to 0$，误差不随点逃逸）保证极限仍在连续函数空间 $C$ 里，且逐点极限 $\varphi=\lim\varphi_n$ 连续——这正是第 9 章 sup metric（上确界度量） $\|f-g\|_\infty=\sup_x|f(x)-g(x)|$ 的用处。而要让 $\varphi$ 仍是 integral equation（积分方程）的解，还需要 $f$ 的连续性：它保证 $f(t,\varphi_n(t))\to f(t,\varphi(t))$，从而极限与积分可以交换。构造性、 uniform convergence（一致收敛）、 completeness（完备性）在此第一次齐声亮相：全章由此从"证明存在"升级为"制造解"。可复用的直觉模板：凡是要证明"极限对象满足某个方程"，都依次问三件事——迭代是否良定义、序列是否 Cauchy、极限与算子是否可交换。
 
 ---
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 定理 13.86 以法国数学家 Charles Émile Picard（1856–1941）命名：存在性成果于 1890 年发表，1893 年他在《分析教程》(Traité d'Analyse) 中给出更系统的叙述，故常标作 Picard（1890/1893）；后来 Lindelöf 补强，故又称 Picard–Lindelöf theorem（Picard–Lindelöf 定理）。
 >
-> 但 successive approximation（逐次逼近）这一工具远早于此：先有 Cauchy 在 1820–30 年代给出存在性论证（当时只要求 $f$ 连续大致足够）；Liouville 于 1838 年把 Cauchy 的证明简化成逐次逼近——正是你在例 13.76、13.77 亲身体验的那个迭代；1876 年 Lipschitz 把连续偏导放宽成 Lipschitz condition（Lipschitz 条件，即函数值差被自变量差线性控制：$|f(x,y_1)-f(x,y_2)|\le M|y_1-y_2|$）；Picard 1890 年再把它系统化成一个通用的构造性方法。底层的抽象化发生在 1922 年：Banach 在《Fundamenta Mathematicae》发表不动点定理（Fund. Math. 3 (1922) 133–181），把某个可微方程或积分方程的具体迭代一举收编为：任何完备空间上的压缩映射都有唯一不动点，也就是本章的定理 13.75。
+> 但 successive approximation（逐次逼近）这一工具远早于此：先有 Cauchy 在 1820–30 年代给出存在性论证（当时只要求 $f$ 连续大致足够）；Liouville 于 1838 年把 Cauchy 的证明简化成 successive approximation（逐次逼近）——正是你在例 13.76、13.77 亲身体验的那个迭代；1876 年 Lipschitz 把连续偏导放宽成 Lipschitz condition（Lipschitz 条件，即函数值差被自变量差线性控制：$|f(x,y_1)-f(x,y_2)|\le M|y_1-y_2|$）；Picard 1890 年再把它系统化成一个通用的构造性方法。底层的抽象化发生在 1922 年：Banach 在《Fundamenta Mathematicae》发表 fixed point（不动点）定理（Fund. Math. 3 (1922) 133–181），把某个可微方程或 integral equation（积分方程）的具体迭代一举收编为：任何完备空间上的 contraction map（压缩映射）都有唯一 fixed point（不动点），也就是本章的定理 13.75。
 >
-> 这条时间线的第一性原理是：逐次逼近之所以能工作，关键不在"微分"而在"压缩"。Cauchy 与 Liouville 手里的是具体方程的具体积分；Lipschitz 提取出让迭代收缩的那个条件。为什么是 Lipschitz 条件而不是仅仅连续？因为压缩估计 $d(A\varphi_1,A\varphi_2)\le M\delta\,d(\varphi_1,\varphi_2)$ 要求 $f$ 在第二个变量上的变化被线性控制，仅仅连续给不出严格小于 $1$ 的收缩系数；1876 年的放宽本质上是把压缩系数的来源从"导数有界"降级为"割线斜率有界"。Banach 再看到：只要空间完备、映射压缩，具体方程是什么根本不重要。
+> 这条时间线的第一性原理是：逐次逼近（successive approximation）之所以能工作，关键不在"微分"而在"压缩"。Cauchy 与 Liouville 手里的是具体方程的具体积分；Lipschitz 提取出让迭代收缩的那个条件。为什么是 Lipschitz 条件而不是仅仅连续？因为压缩估计 $d(A\varphi_1,A\varphi_2)\le M\delta\,d(\varphi_1,\varphi_2)$ 要求 $f$ 在第二个变量上的变化被线性控制，仅仅连续给不出严格小于 $1$ 的收缩系数；1876 年的放宽本质上是把压缩系数的来源从"导数有界"降级为"割线斜率有界"。Banach 再看到：只要空间完备、映射压缩，具体方程是什么根本不重要。
 
 ---
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 定理 13.86 的证明把 §13.11.4 之前的积木全用上了，值得抽成一份"Picard 迭代三步"operation template（操作模板）。第一步：把初值问题转成等价积分方程 $\varphi(x)=y_0+\int_{x_0}^x f(t,\varphi(t))dt$。这一步的合法性就是微积分基本定理：微分方程两边积分，把"求导"翻译成"积分"，于是解方程变成求积分算子 $A$ 的不动点，例 13.82 已经铺过路。
+> 定理 13.86 的证明把 §13.11.4 之前的积木全用上了，值得抽成一份"Picard 迭代三步"operation template（操作模板）。第一步：把 initial value problem（初值问题）转成等价 integral equation（积分方程） $\varphi(x)=y_0+\int_{x_0}^x f(t,\varphi(t))dt$。这一步的合法性就是 fundamental theorem of calculus（微积分基本定理）：微分方程两边积分，把"求导"翻译成"积分"，于是解方程变成求积分算子 $A$ 的 fixed point（不动点），例 13.82 已经铺过路。
 >
-> 第二步：划定战场。因为 $D$ 是 open set（开集，每个点都带一个完全落在集合内的小邻域），必须先画一个含于 $D$ 的闭球，在它上面取定 $|f|\le K$ 与 Lipschitz 常数 $M$，再选一个足够小的 $\delta$，要求 $\delta<1/M$ 且矩形 $N=\{|x-x_0|\le\delta,\ |y-y_0|\le K\delta\}\subset D$。然后构造闭子空间 $C_1=\{\text{连续}\ \varphi:\ \varphi(x_0)=y_0,\ \|\varphi-y_0\|_\infty\le K\delta\}$，并验证 $A(\varphi)(x)=y_0+\int_{x_0}^x f(t,\varphi(t))dt$ 把 $C_1$ 映进 $C_1$：对任意 $\varphi\in C_1$，被积的 $f(t,\varphi(t))$ 取值在矩形里，故 $|f|\le K$ 给出 $\sup|A\varphi-y_0|\le K\delta$。
+> 第二步：划定战场。因为 $D$ 是 open set（开集，每个点都带一个完全落在集合内的小邻域），必须先画一个含于 $D$ 的 closed ball（闭球），在它上面取定 $|f|\le K$ 与 Lipschitz 常数 $M$，再选一个足够小的 $\delta$，要求 $\delta<1/M$ 且矩形 $N=\{|x-x_0|\le\delta,\ |y-y_0|\le K\delta\}\subset D$。然后构造闭 subspace（子空间） $C_1=\{\text{连续}\ \varphi:\ \varphi(x_0)=y_0,\ \|\varphi-y_0\|_\infty\le K\delta\}$，并验证 $A(\varphi)(x)=y_0+\int_{x_0}^x f(t,\varphi(t))dt$ 把 $C_1$ 映进 $C_1$：对任意 $\varphi\in C_1$，被积的 $f(t,\varphi(t))$ 取值在矩形里，故 $|f|\le K$ 给出 $\sup|A\varphi-y_0|\le K\delta$。
 >
-> 第三步：验证压缩性。对 $\varphi_1,\varphi_2\in C_1$，用 Lipschitz 条件与积分线性性得 $d(A\varphi_1,A\varphi_2)\le M\delta\,d(\varphi_1,\varphi_2)$；因 $M\delta<1$，$A$ 是 $C_1$ 上的 contraction mapping（压缩映射，即存在 $\alpha<1$ 使 $d(Au,Av)\le\alpha\,d(u,v)$），由定理 13.75 得 $C_1$ 中唯一不动点，也就是局部唯一解。
+> 第三步：验证压缩性。对 $\varphi_1,\varphi_2\in C_1$，用 Lipschitz 条件与积分线性性得 $d(A\varphi_1,A\varphi_2)\le M\delta\,d(\varphi_1,\varphi_2)$；因 $M\delta<1$，$A$ 是 $C_1$ 上的 contraction mapping（压缩映射，即存在 $\alpha<1$ 使 $d(Au,Av)\le\alpha\,d(u,v)$），由定理 13.75 得 $C_1$ 中唯一 fixed point（不动点），也就是局部唯一解。
 >
 > 举一个具体数值例子把三个数对上：$y'=y,\ y(0)=1$，取 $D=\mathbb{R}^2$。若选 $\delta=1/2$，要保证 $C_1$ 里函数值落在 $[0,2]$（因为 $\|\varphi-1\|_\infty\le K\delta=1$），取 $K=2$ 时在该矩形上 $|f|=|y|\le 2$；Lipschitz 常数 $M=1$，于是 $M\delta=1/2<1$，压缩系数就是 $1/2$。注意 $1/2$ 只是最坏情形的误差收缩因子，真实迭代 $\varphi_n$ 的误差衰减得快得多，因为 $e^x$ 的泰勒余项是阶乘级小量。
 >
-> 最值得反复咀嚼的是那个小包围——$C_1$ 的选取。$f$ 只在开集 $D$ 上有定义，$|f|\le K$ 与 Lipschitz 常数 $M$ 都只在闭矩形内成立，因此你只能证明局部唯一解；必须用 $\delta$ 把邻域压进 $D$，并让 $C_1$ 成为 $A$ 的 invariant set（不变集，即 $A(C_1)\subseteq C_1$，任何在圈内的对象被映射后仍在圈内），迭代才永远不越界。这正是 $y'=f(x,y)$ 一般只有局部解、而 $\cos x=x$ 全局唯一的对比来源：$\cos$ 把整个 $\mathbb{R}$ 压进 $[-1,1]$，且在 $[-1,1]$ 上 $|(\cos)'|=|\sin|\le\sin 1<1$，全局压缩所以全局唯一；微分方程的 $f$ 则未必在一个全局矩形上有界且 Lipschitz。
+> 最值得反复咀嚼的是那个小包围——$C_1$ 的选取。$f$ 只在 open set（开集） $D$ 上有定义，$|f|\le K$ 与 Lipschitz 常数 $M$ 都只在闭矩形内成立，因此你只能证明局部唯一解；必须用 $\delta$ 把邻域压进 $D$，并让 $C_1$ 成为 $A$ 的 invariant set（不变集，即 $A(C_1)\subseteq C_1$，任何在圈内的对象被映射后仍在圈内），迭代才永远不越界。这正是 $y'=f(x,y)$ 一般只有局部解、而 $\cos x=x$ 全局唯一的对比来源：$\cos$ 把整个 $\mathbb{R}$ 压进 $[-1,1]$，且在 $[-1,1]$ 上 $|(\cos)'|=|\sin|\le\sin 1<1$，全局压缩所以全局唯一；微分方程的 $f$ 则未必在一个全局矩形上有界且 Lipschitz。
 >
-> 这套三步模板与 CLRS 的 loop invariant（循环不变量）证明法同构：初始化是 $\varphi_0\in C_1$；保持是 $A(C_1)\subseteq C_1$，保证每轮迭代仍留在包围圈内；终止由压缩映射定理给出。区别在于，CLRS 的不变量通常是离散状态上的布尔性质，而这里的不变量是度量空间里的一个闭球。模板可命名为"δ-包围压缩"：先等价改写、再圈出不变闭球、最后验压缩系数。
+> 这套三步模板与 CLRS 的 loop invariant（循环不变量）证明法同构：初始化是 $\varphi_0\in C_1$；保持是 $A(C_1)\subseteq C_1$，保证每轮迭代仍留在包围圈内；终止由 contraction map（压缩映射）定理给出。区别在于，CLRS 的不变量通常是离散状态上的布尔性质，而这里的不变量是 metric space（度量空间）里的一个 closed ball（闭球）。模板可命名为"δ-包围压缩"：先等价改写、再圈出不变 closed ball（闭球）、最后验压缩系数。
 
 ---
 
@@ -739,11 +739,11 @@ d(\psi_1, \psi_2) \leq M\delta \, d(\varphi_1, \varphi_2).
 > <span style="color:#7f8c8d">*（书页 597 — 页首为该节末尾的一个未编号定理，随后进入 §13.12。）*</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> §13.12 的引言值得当成一次定义哲学的示范来读，它与 §13 前半段定义完备性用的是同一种动作——把实直线 $\mathbb R$ 上某个工具的必要条件升格为他处定义。回顾你已掌握的：在 $\mathbb R$ 上 Cauchy 判别法是序列收敛的充要条件，"收敛必 Cauchy"在任何度量空间都成立，是必要条件；教材把这个必要条件单独拎出来，在一般度量空间里规定"凡 Cauchy 列必有极限"，于是必要与充分在定义中合二为一，这就是完备空间的来历。现在紧致性走同一条路，只是要先做一次抉择：把实直线上闭且有界集的哪个性质当种子？是 Bolzano-Weierstrass（任意点列有收敛子列，即列紧），还是 Heine-Borel（任意开覆盖有有限子覆盖）？教材在 §13.12.1 先用 Bolzano-Weierstrass 性质定义紧致，到 §13.12.3 再证明它与 Heine-Borel 等价，可以任选其一作为出发点。
+> §13.12 的引言值得当成一次定义哲学的示范来读，它与 §13 前半段定义 completeness（完备性）用的是同一种动作——把实直线 $\mathbb R$ 上某个工具的必要条件升格为他处定义。回顾你已掌握的：在 $\mathbb R$ 上 Cauchy 判别法是序列收敛的充要条件，"收敛必 Cauchy"在任何 metric space（度量空间）都成立，是必要条件；教材把这个必要条件单独拎出来，在一般 metric space（度量空间）里规定"凡 Cauchy 列必有极限"，于是必要与充分在定义中合二为一，这就是完备空间的来历。现在 compactness（紧致性）走同一条路，只是要先做一次抉择：把实直线上闭且有界集的哪个性质当种子？是 Bolzano-Weierstrass（任意点列有收敛子列，即列紧），还是 Heine-Borel（任意 open cover（开覆盖）有 finite subcover（有限子覆盖））？教材在 §13.12.1 先用 Bolzano-Weierstrass 性质定义紧致，到 §13.12.3 再证明它与 Heine-Borel 等价，可以任选其一作为出发点。
 >
-> 第一性原理上，这种升格能成立的条件只有一个：被选中的性质必须只用度量语言就能写出来——距离、球、序列、极限——而不借用 $\mathbb R$ 特有的序结构、四则运算或确界存在性。Cauchy 条件只用距离；列紧只用序列与极限，两者都是纯度量概念，所以能原封不动搬到任何度量空间。而"闭且有界"虽然也是度量语言，却只是列紧的一个推论而非等价物：你在第 12 章学到的"闭且有界 $\iff$ 紧致"，在一般度量空间里会断成两截——紧致 $\Rightarrow$ 闭且有界仍然成立（即后面的定理 13.90），但闭且有界 $\Rightarrow$ 紧致不再成立，两者从此分家。
+> 第一性原理上，这种升格能成立的条件只有一个：被选中的性质必须只用度量语言就能写出来——距离、球、序列、极限——而不借用 $\mathbb R$ 特有的序结构、四则运算或确界存在性。Cauchy 条件只用距离；列紧只用序列与极限，两者都是纯度量概念，所以能原封不动搬到任何 metric space（度量空间）。而"闭且有界"虽然也是度量语言，却只是列紧的一个推论而非等价物：你在第 12 章学到的"闭且有界 $\iff$ 紧致"，在一般 metric space（度量空间）里会断成两截——紧致 $\Rightarrow$ 闭且有界仍然成立（即后面的定理 13.90），但闭且有界 $\Rightarrow$ 紧致不再成立，两者从此分家。
 >
-> 具体例子能把断裂看得一清二楚：在 $\mathbb R$ 里 $[0,1]$ 闭且有界，Bolzano-Weierstrass 定理保证任何点列都能抽出收敛子列，所以紧致。但在由平方可和数列构成的度量空间 $\ell^2$ 里，闭单位球 $\{x:\|x\|_2\le 1\}$ 闭且有界却不紧：取标准单位向量列 $e_1=(1,0,0,\dots)$，$e_2=(0,1,0,\dots)$，依此类推，任意两项距离都是 $\sqrt{2}$，任何子列都保持这个间距，压不出收敛子列。这就是"闭且有界 $\neq$ 紧致"的活标本，也解释了教材为何不肯沿用 $\mathbb R$ 上的外形描述来定义紧致。
+> 具体例子能把断裂看得一清二楚：在 $\mathbb R$ 里 $[0,1]$ 闭且有界，Bolzano-Weierstrass 定理保证任何点列都能抽出收敛子列，所以紧致。但在由平方可和数列构成的 metric space（度量空间） $\ell^2$ 里，闭单位球 $\{x:\|x\|_2\le 1\}$ 闭且有界却不紧：取标准单位向量列 $e_1=(1,0,0,\dots)$，$e_2=(0,1,0,\dots)$，依此类推，任意两项距离都是 $\sqrt{2}$，任何子列都保持这个间距，压不出收敛子列。这就是"闭且有界 $\neq$ 紧致"的活标本，也解释了教材为何不肯沿用 $\mathbb R$ 上的外形描述来定义紧致。
 
 ---
 
@@ -769,53 +769,53 @@ F(x, f(x)) = 0.
 
 ### p597 <span id="sec-13-12" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.12 紧致性（Compactness）</span>
 
-像度量空间研究这样的抽象学科，其目标之一就是把我们先前的思想与方法提升到这一抽象框架之中。
+像 metric space（度量空间）研究这样的抽象学科，其目标之一就是把我们先前的思想与方法提升到这一抽象框架之中。
 
-我们已经见到 Cauchy criterion（Cauchy 判别法）是如何进入度量空间的一般理论的。
+我们已经见到 Cauchy criterion（Cauchy 判别法）是如何进入 metric space（度量空间）的一般理论的。
 
 在实直线上，Cauchy 判别法是序列收敛的 necessary and sufficient condition（充分必要条件）。
 
 在我们的新理论中，当且仅当某个空间具有这一同一性质时，我们才把它定义为 complete（完备的）。
 
-因此，我们可以把方法从实直线提升到度量空间理论：我们验证所研究的某个空间是完备的，于是 Cauchy 序列理论就可供我们使用。
+因此，我们可以把方法从实直线提升到 metric space（度量空间）理论：我们验证所研究的某个空间是完备的，于是 Cauchy 序列理论就可供我们使用。
 
-以类似的方式，我们现在希望把 §4.5 中的 compactness arguments（紧致性论证）提升到度量空间理论。
+以类似的方式，我们现在希望把 §4.5 中的 compactness arguments（紧致性论证）提升到 metric space（度量空间）理论。
 
 你会记得，Bolzano-Weierstrass 定理与 Heine-Borel 定理在连续函数性质的研究中提供了强有力的工具。
 
 在实直线上，这些工具可用于任何 closed and bounded（闭且有界）的集合。
 
-然而，它们并非在每个度量空间中都可使用，因为闭且有界集未必具有这些性质。
+然而，它们并非在每个 metric space（度量空间）中都可使用，因为闭且有界集未必具有这些性质。
 
 反之，我们将在一个集合恰好在 Bolzano-Weierstrass 与 Heine-Borel 定理都可用时，把它定义为紧致的。
 
-在 §13.12.1 中，我们取 Bolzano-Weierstrass 性质作为紧致性的定义，并推出一些推论。
+在 §13.12.1 中，我们取 Bolzano-Weierstrass 性质作为 compactness（紧致性）的定义，并推出一些推论。
 
-在 §13.12.2 中，我们说明实函数初等分析中的某些定理可以推广到定义在度量空间中紧致集上的连续函数。
+在 §13.12.2 中，我们说明实函数初等分析中的某些定理可以推广到定义在 metric space（度量空间）中 compact set（紧致集）上的连续函数。
 
-在 §13.12.3 中，我们说明在任何度量空间中，Heine-Borel 性质与 Bolzano-Weierstrass 性质是等价的，因此二者都可取作紧致性的定义。
+在 §13.12.3 中，我们说明在任何 metric space（度量空间）中，Heine-Borel 性质与 Bolzano-Weierstrass 性质是等价的，因此二者都可取作 compactness（紧致性）的定义。
 
 如果你打算走向更抽象、更一般的层面，我们应当提醒你：在那里——即在拓扑学这一学科中——这两个概念并不等价。
 
-并且紧致性通常只用 Heine-Borel 性质来定义。
+并且 compactness（紧致性）通常只用 Heine-Borel 性质来定义。
 
 ---
 
 #### p597 <span id="sec-13-12-1" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.12.1 Bolzano-Weierstrass 性质（The Bolzano-Weierstrass Property）</span>
 
-实数的每个有界序列（bounded sequence）都有 convergent subsequence（收敛子序列）。
+实数的每个有界序列（bounded sequence）都有 convergent subsequence（收敛 subsequence（子序列））。
 
-这一命题在一般度量空间中是错误的。
+这一命题在一般 metric space（度量空间）中是错误的。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.597</span>
 <span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#c0392b">**例 13.87：**</span>设 $X$ 是赋予 discrete metric（离散度量）的无限集。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 例 13.87 是一个短小却致命的 counterexample（反例）：把任意无限集 $X$ 配上 discrete metric（离散度量）——任意两个不同点的距离定义为 $1$，同点距离为 $0$——整个空间 $X$ 的 diameter（直径），即全体点对距离的上确界，只有 $1$。于是 $X$ 的一切子集都有界，甚至全空间都被一个半径大于 $1$ 的球整个套住（例如 $B(x_0,2)$ 就等于 $X$；而半径小于 $1$ 的球只含球心一个点）。但"有界"在这里彻底失灵：从互异点列 $\{x_n\}$ 里抓不出任何收敛子序列，因为任意两点的距离恒为 $1$，根本压不紧。
+> 例 13.87 是一个短小却致命的 counterexample（反例）：把任意无限集 $X$ 配上 discrete metric（离散度量）——任意两个不同点的距离定义为 $1$，同点距离为 $0$——整个空间 $X$ 的 diameter（直径），即全体点对距离的上确界，只有 $1$。于是 $X$ 的一切子集都有界，甚至全空间都被一个半径大于 $1$ 的球整个套住（例如 $B(x_0,2)$ 就等于 $X$；而半径小于 $1$ 的球只含球心一个点）。但"有界"在这里彻底失灵：从互异点列 $\{x_n\}$ 里抓不出任何收敛 subsequence（子序列），因为任意两点的距离恒为 $1$，根本压不紧。
 >
-> 机制的第一性解释在于离散度量下"收敛"的判据苛刻到几乎不可能：一个序列收敛到 $x$，当且仅当它 eventually constant（最终常值）——存在指标 $N$，使所有 $n\ge N$ 的项都等于 $x$。理由只需一步：一旦 $x_n\neq x$，就有 $d(x_n,x)=1$，它永远落不进以 $x$ 为心、半径为 $1/2$ 的小球。因此任何由互异点组成的序列及其任何子序列都保持互异，每项离任何候选极限至少 $1$，收敛子序列无从谈起。具体取 $X=\mathbb N$，$x_n=n$ 即可：序列 $1,2,3,\dots$ 有界（直径 $1$）却无收敛子列，是有界不紧的最小标本。
+> 机制的第一性解释在于 discrete metric（离散度量）下"收敛"的判据苛刻到几乎不可能：一个序列收敛到 $x$，当且仅当它 eventually constant（最终常值）——存在指标 $N$，使所有 $n\ge N$ 的项都等于 $x$。理由只需一步：一旦 $x_n\neq x$，就有 $d(x_n,x)=1$，它永远落不进以 $x$ 为心、半径为 $1/2$ 的小球。因此任何由互异点组成的序列及其任何 subsequence（子序列）都保持互异，每项离任何候选极限至少 $1$，收敛 subsequence（子序列）无从谈起。具体取 $X=\mathbb N$，$x_n=n$ 即可：序列 $1,2,3,\dots$ 有界（diameter（直径） $1$）却无收敛子列，是有界不紧的最小标本。
 >
-> 这个反例的第一性含义是：compactness（紧致性）测的不是集合的"大小"，而是集合能否承受无穷的信息压缩。有界只做一次粗测量——所有点对距离的上确界有限，回答"装得下吗"；紧致却要求对任意精度 $\varepsilon>0$，都能用有限个半径为 $\varepsilon$ 的球盖住整个集合，回答"任意细的格子下能否用有限条信息概括"。离散度量的无限集在 $\varepsilon<1$ 时，每个点都得独占一个球，所需球数与点数一样多，无穷信息一丁点都压不掉——这就是"学院派的装得下，紧致却要求连细到 $\varepsilon$ 的格子都装得下但盖得住"的精确含义。
+> 这个反例的第一性含义是：compactness（紧致性）测的不是集合的"大小"，而是集合能否承受无穷的信息压缩。有界只做一次粗测量——所有点对距离的上确界有限，回答"装得下吗"；紧致却要求对任意精度 $\varepsilon>0$，都能用有限个半径为 $\varepsilon$ 的球盖住整个集合，回答"任意细的格子下能否用有限条信息概括"。离散度量（discrete metric）的无限集在 $\varepsilon<1$ 时，每个点都得独占一个球，所需球数与点数一样多，无穷信息一丁点都压不掉——这就是"学院派的装得下，紧致却要求连细到 $\varepsilon$ 的格子都装得下但盖得住"的精确含义。
 
 ---
 
@@ -832,41 +832,41 @@ F(x, f(x)) = 0.
 
 > <span style="color:#7f8c8d">*（接上页：）*</span>……因此 $X$ 的每一个子集都是有界的。
 
-但 $\{x_n\}$ 不可能有任何收敛子序列。$\square$
+但 $\{x_n\}$ 不可能有任何收敛 subsequence（子序列）。$\square$
 
-由此可知，$\mathbb{R}$ 的闭有界子集的一个特殊性质——即 Bolzano-Weierstrass 性质——在一般度量空间中失效。
+由此可知，$\mathbb{R}$ 的闭有界子集的一个特殊性质——即 Bolzano-Weierstrass 性质——在一般 metric space（度量空间）中失效。
 
-该性质断言：若 $K \subset \mathbb{R}$ 是 closed and bounded（闭且有界）的，则 $K$ 中每个点列的某个子序列收敛到 $K$ 中的某点。
+该性质断言：若 $K \subset \mathbb{R}$ 是 closed and bounded（闭且有界）的，则 $K$ 中每个点列的某个 subsequence（子序列）收敛到 $K$ 中的某点。
 
 我们把 $\mathbb{R}$ 的闭有界子集称为紧致的，但过去实际需要的主要正是这类集合的这一性质。
 
-在一般度量空间中，自然的做法是认识到「闭且有界」不再扮演重要角色，而是把 Bolzano-Weierstrass 性质本身转变成「紧致」之含义的定义。
+在一般 metric space（度量空间）中，自然的做法是认识到「闭且有界」不再扮演重要角色，而是把 Bolzano-Weierstrass 性质本身转变成「紧致」之含义的定义。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.598</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.88：**</span>度量空间中的集合 $K$ 称为 compact（紧致的），当且仅当该集合具有 Bolzano-Weierstrass 性质。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.88：**</span> metric space（度量空间）中的集合 $K$ 称为 compact（紧致的），当且仅当该集合具有 Bolzano-Weierstrass 性质。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 定义 13.88 把 compact set（紧致集）直接定义为具有 Bolzano-Weierstrass 性质：$K$ 中每个点列都有收敛到 $K$ 中某点的子序列。请把这句话拆成两个隐含要求来读：其一，任意点列都必须能抽出一个收敛子列，这是"压得紧"的部分；其二，子列的极限必须落回 $K$ 本身，这是"闭得严"的部分。两条要求被打包进同一条定义里，这正是它比"闭且有界"这个外形描述高明的地方。
+> 定义 13.88 把 compact set（紧致集）直接定义为具有 Bolzano-Weierstrass 性质：$K$ 中每个点列都有收敛到 $K$ 中某点的 subsequence（子序列）。请把这句话拆成两个隐含要求来读：其一，任意点列都必须能抽出一个收敛子列，这是"压得紧"的部分；其二，子列的极限必须落回 $K$ 本身，这是"闭得严"的部分。两条要求被打包进同一条定义里，这正是它比"闭且有界"这个外形描述高明的地方。
 >
-> 两个具体例子能立刻让你看见这两个要求各自在防什么：$K=(0,1)$ 在 $\mathbb R$ 中不是紧集，因为点列 $x_n=1/n$ 收敛（自然有收敛子列），但极限 $0\notin(0,1)$，第二条失败——边界上有洞，点列从洞里漏出去；$K=[0,\infty)$ 也不是紧集，因为点列 $x_n=n$ 的任何子列都趋向无穷，在 $\mathbb R$ 中没有收敛极限，第一条失败——集合无界，点列从无穷远处逃逸。对照之下 $K=[0,1]$ 两条都满足，是紧集。这两个失败模式恰好对应定理 13.90 的两半：紧致 $\Rightarrow$ 闭，堵住"漏出去"；紧致 $\Rightarrow$ 有界，堵住"逃到无穷"。
+> 两个具体例子能立刻让你看见这两个要求各自在防什么：$K=(0,1)$ 在 $\mathbb R$ 中不是紧集，因为点列 $x_n=1/n$ 收敛（自然有收敛子列），但极限 $0\notin(0,1)$，第二条失败—— boundary（边界）上有洞，点列从洞里漏出去；$K=[0,\infty)$ 也不是紧集，因为点列 $x_n=n$ 的任何子列都趋向无穷，在 $\mathbb R$ 中没有收敛极限，第一条失败——集合无界，点列从无穷远处逃逸。对照之下 $K=[0,1]$ 两条都满足，是紧集。这两个失败模式恰好对应定理 13.90 的两半：紧致 $\Rightarrow$ 闭，堵住"漏出去"；紧致 $\Rightarrow$ 有界，堵住"逃到无穷"。
 >
-> 这是定义重构的一课：教材不肯再用 $\mathbb R$ 上"闭且有界"这样的描述性写照来定义，因为作为定义条款，它在一般度量空间里既非必要也非充分（对照例 13.87）。说"非必要"是指：列紧性自己就会推出闭与有界，不必把"闭且有界"写进定义当额外要求；说"非充分"是指：离散度量的全空间闭且有界，却不列紧。教材做的是一个反客为主的升格——让"收敛子序列"这一本质属性本身当定义，把实直线上的具体刻画（闭且有界）降级为推论。逻辑方向被整个调转：原先的定理说"闭且有界 $\Rightarrow$ 有收敛子列"，新定义把"有收敛子列"立为公理，再反手证明"紧致 $\Rightarrow$ 闭且有界"（定理 13.90）。
+> 这是定义重构的一课：教材不肯再用 $\mathbb R$ 上"闭且有界"这样的描述性写照来定义，因为作为定义条款，它在一般 metric space（度量空间）里既非必要也非充分（对照例 13.87）。说"非必要"是指：列紧性自己就会推出闭与有界，不必把"闭且有界"写进定义当额外要求；说"非充分"是指：离散度量（discrete metric）的全空间闭且有界，却不列紧。教材做的是一个反客为主的升格——让"收敛 subsequence（子序列）"这一本质属性本身当定义，把实直线上的具体刻画（闭且有界）降级为推论。逻辑方向被整个调转：原先的定理说"闭且有界 $\Rightarrow$ 有收敛子列"，新定义把"有收敛子列"立为公理，再反手证明"紧致 $\Rightarrow$ 闭且有界"（定理 13.90）。
 
 ---
 
-所谓 Bolzano-Weierstrass 性质，即 $K$ 中每个点列都有收敛到 $K$ 中某点的子序列。
+所谓 Bolzano-Weierstrass 性质，即 $K$ 中每个点列都有收敛到 $K$ 中某点的 subsequence（子序列）。
 
-若 $(X, d)$ 是度量空间，且集合 $X$ 本身是紧致的（即 $X$ 具有 Bolzano-Weierstrass 性质），则我们称该度量空间是 compact（紧致的）。
+若 $(X, d)$ 是 metric space（度量空间），且集合 $X$ 本身是紧致的（即 $X$ 具有 Bolzano-Weierstrass 性质），则我们称该 metric space（度量空间）是 compact（紧致的）。
 
-让我们首先指出每个紧致集都必定具备的一些性质。
+让我们首先指出每个 compact set（紧致集）都必定具备的一些性质。
 
 其中第一条已留作习题 13.12.2（Exercise 13.12.2）。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.598</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.89：**</span>紧致性是拓扑性质（topological property，即在同胚下保持的不变量）。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.89：**</span> compactness（紧致性）是拓扑性质（topological property，即在同胚下保持的不变量）。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.598</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.90：**</span>设 $K$ 是度量空间 $(X, d)$ 中的紧致集。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.90：**</span>设 $K$ 是 metric space（度量空间） $(X, d)$ 中的 compact set（紧致集）。
 
 则 $K$ 满足以下四条：
 
@@ -879,17 +879,17 @@ F(x, f(x)) = 0.
 4. $K$ 是 separable（可分的）。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 定理 13.90 一次性给出紧致集的四条性质——闭、有界、完备、可分，证明里藏着四把可复用的剑。先回顾前提：这里的紧致是列紧（每列都有收敛子列），四条性质全部由列紧推出，所以四把剑本质上是把“子列”这个工具分别劈向极限、距离、Cauchy 列和覆盖四种目标。逐把拆开看机制，每把剑都配一个可命名的模板。
+> 定理 13.90 一次性给出 compact set（紧致集）的四条性质——闭、有界、完备、 separable（可分），证明里藏着四把可复用的剑。先回顾前提：这里的紧致是列紧（每列都有收敛子列），四条性质全部由列紧推出，所以四把剑本质上是把“子列”这个工具分别劈向极限、距离、Cauchy 列和覆盖四种目标。逐把拆开看机制，每把剑都配一个可命名的模板。
 >
-> 闭性这把剑可命名为封口。设 $(x_n)$ 在 $K$ 中收敛到 $x$，要证 $x\in K$。列紧性保证 $(x_n)$ 有子列收敛到 $K$ 中某点 $y$；而收敛序列的任意子列只能收敛到同一个极限，所以 $x=y\in K$。这把剑的直觉是：极限唯一，子列逃不掉，极限点被锁在 $K$ 内。为什么子列极限一定等于全列极限？因为子列下标 $n_k\ge k$，只要 $k$ 大到超过收敛定义里的 $N$，子列项就同样落在极限的任意小邻域内。
+> 闭性这把剑可命名为封口。设 $(x_n)$ 在 $K$ 中收敛到 $x$，要证 $x\in K$。列紧性保证 $(x_n)$ 有子列收敛到 $K$ 中某点 $y$；而 convergent sequence（收敛序列）的任意子列只能收敛到同一个极限，所以 $x=y\in K$。这把剑的直觉是：极限唯一，子列逃不掉， limit point（极限点）被锁在 $K$ 内。为什么子列极限一定等于全列极限？因为子列下标 $n_k\ge k$，只要 $k$ 大到超过收敛定义里的 $N$，子列项就同样落在极限的任意小邻域内。
 >
-> 有界性用反证法，可命名为放逐法：若 $K$ 无界，则对每个 $N$ 存在 $x_N\in K$ 使 $d(x_0,x_N)>N$。任何子列 $(x_{N_k})$ 都满足 $d(x_0,x_{N_k})>N_k\to\infty$，于是子列无界；而收敛序列必有界（极限附近用三角不等式 $d(x_0,x_n)\le d(x_0,L)+d(L,x_n)$ 控制尾部，前有限项取最大），所以任何子列都不能收敛。这把剑的模板是：假设存在任意远的点，再证明它毒死一切子列。
+> 有界性（boundedness）用反证法，可命名为放逐法：若 $K$ 无界，则对每个 $N$ 存在 $x_N\in K$ 使 $d(x_0,x_N)>N$。任何子列 $(x_{N_k})$ 都满足 $d(x_0,x_{N_k})>N_k\to\infty$，于是子列无界；而 convergent sequence（收敛序列）必有界（极限附近用 triangle inequality（三角不等式） $d(x_0,x_n)\le d(x_0,L)+d(L,x_n)$ 控制尾部，前有限项取最大），所以任何子列都不能收敛。这把剑的模板是：假设存在任意远的点，再证明它毒死一切子列。
 >
-> 完备性这把剑可命名为子列锚定法：$K$ 中的 Cauchy 列 $(x_n)$ 由列紧性抽出收敛子列 $(x_{n_k})\to L$。习题 13.8.6 的引理正是：有收敛子列的 Cauchy 列本身收敛到同一极限。机制是半 $\varepsilon$ 夹逼：对任意 $\varepsilon>0$，先由 Cauchy 性取 $N_1$ 使 $m,n\ge N_1$ 时 $d(x_m,x_n)<\varepsilon/2$；再由子列收敛取 $k$ 足够大使 $n_k\ge N_1$ 且 $d(x_{n_k},L)<\varepsilon/2$；于是对任意 $n\ge N_1$，$d(x_n,L)\le d(x_n,x_{n_k})+d(x_{n_k},L)<\varepsilon$。子列像一根钉子，把整个 Cauchy 列钉在极限上：Cauchy 性负责让同批项彼此靠近，子列负责提供一根伸向极限的绳子。
+> 完备性（completeness）这把剑可命名为子列锚定法：$K$ 中的 Cauchy 列 $(x_n)$ 由列紧性抽出收敛子列 $(x_{n_k})\to L$。习题 13.8.6 的引理正是：有收敛子列的 Cauchy 列本身收敛到同一极限。机制是半 $\varepsilon$ 夹逼：对任意 $\varepsilon>0$，先由 Cauchy 性取 $N_1$ 使 $m,n\ge N_1$ 时 $d(x_m,x_n)<\varepsilon/2$；再由子列收敛取 $k$ 足够大使 $n_k\ge N_1$ 且 $d(x_{n_k},L)<\varepsilon/2$；于是对任意 $n\ge N_1$，$d(x_n,L)\le d(x_n,x_{n_k})+d(x_{n_k},L)<\varepsilon$。子列像一根钉子，把整个 Cauchy 列钉在极限上：Cauchy 性负责让同批项彼此靠近，子列负责提供一根伸向极限的绳子。
 >
-> 可分性最精巧，用的是贪婪选点法。先定义有限 $\varepsilon$-网：$K$ 中有限个点 $F$，使 $K\subseteq\cup_{x\in F}B(x,\varepsilon)$，即任意点离 $F$ 中某点距离小于 $\varepsilon$。反设对某个 $\varepsilon$ 没有有限 $\varepsilon$-网，就递推地选 $x_1\in K$，再选 $x_n\notin\cup_{i\lt n}B(x_i,\varepsilon)$。选择规则保证任意 $i\lt j$ 有 $d(x_i,x_j)\ge\varepsilon$，所以这个序列没有 Cauchy 子列（Cauchy 列要求尾部任意两项距离趋于零，而这里尾部任意两项都保持 $\varepsilon$ 以上）。这与 CLRS 的贪心算法同构：每步抓当前能抓到的、离已选点都至少 $\varepsilon$ 远的点，贪心选择性质由已选点两两 $\varepsilon$-分离这个循环不变量保证——初始时已选集合两两分离，每次插入新点后仍两两分离，正像 CLRS 用循环不变量证明贪心正确性；递推定义无穷序列又是 6.042J 的归纳构造（给定了 $x_1,\ldots,x_{n-1}$ 就唯一决定下一步的选法）。具体到 $[0,1]$ 取 $\varepsilon=1/2$，贪婪选点停在 $\{1/4,3/4\}$：$B(1/4,1/2)$ 与 $B(3/4,1/2)$ 已盖满 $[0,1]$，选不出第三点。紧致性正是保证这个贪婪过程对每个 $\varepsilon$ 都必然停机。
+> 可分性（separability）最精巧，用的是贪婪选点法。先定义有限 $\varepsilon$-网：$K$ 中有限个点 $F$，使 $K\subseteq\cup_{x\in F}B(x,\varepsilon)$，即任意点离 $F$ 中某点距离小于 $\varepsilon$。反设对某个 $\varepsilon$ 没有有限 $\varepsilon$-网，就递推地选 $x_1\in K$，再选 $x_n\notin\cup_{i\lt n}B(x_i,\varepsilon)$。选择规则保证任意 $i\lt j$ 有 $d(x_i,x_j)\ge\varepsilon$，所以这个序列没有 Cauchy 子列（Cauchy 列要求尾部任意两项距离趋于零，而这里尾部任意两项都保持 $\varepsilon$ 以上）。这与 CLRS 的贪心算法同构：每步抓当前能抓到的、离已选点都至少 $\varepsilon$ 远的点，贪心选择性质由已选点两两 $\varepsilon$-分离这个循环不变量保证——初始时已选集合两两分离，每次插入新点后仍两两分离，正像 CLRS 用循环不变量证明贪心正确性；递推定义无穷序列又是 6.042J 的归纳构造（给定了 $x_1,\ldots,x_{n-1}$ 就唯一决定下一步的选法）。具体到 $[0,1]$ 取 $\varepsilon=1/2$，贪婪选点停在 $\{1/4,3/4\}$：$B(1/4,1/2)$ 与 $B(3/4,1/2)$ 已盖满 $[0,1]$，选不出第三点。紧致性（compactness）正是保证这个贪婪过程对每个 $\varepsilon$ 都必然停机。
 >
-> 停机之后还要把有限网缝成可数稠密集：对每个 $n$ 取 $1/n$-网 $F_n$，并集 $\cup_n F_n$ 是可数多个有限集的并，由 6.042J 的可数性（$\mathbb{N}\times\mathbb{N}$ 枚举）仍是可数的，且对任意 $x\in K$、任意 $n$ 都有 $F_n$ 中的点离 $x$ 不到 $1/n$，所以稠密。教材第 599 页把紧致推出存在有限 $\varepsilon$-网单独标注为有独立价值的点子：这套边挑边盖的构造直接通向 §13.12.4 的全有界性（每个 $\varepsilon$ 都有有限 $\varepsilon$-网）。读懂这一步，你就握住了紧致约等于列紧加全有界这条通往泛函分析的核心直觉的一半。
+> 停机之后还要把有限网缝成可数稠密集：对每个 $n$ 取 $1/n$-网 $F_n$，并集 $\cup_n F_n$ 是可数多个有限集的并，由 6.042J 的可数性（$\mathbb{N}\times\mathbb{N}$ 枚举）仍是可数的，且对任意 $x\in K$、任意 $n$ 都有 $F_n$ 中的点离 $x$ 不到 $1/n$，所以稠密。教材第 599 页把紧致推出存在有限 $\varepsilon$-网单独标注为有独立价值的点子：这套边挑边盖的构造直接通向 §13.12.4 的 totally bounded（全有界）性（每个 $\varepsilon$ 都有有限 $\varepsilon$-网）。读懂这一步，你就握住了紧致约等于列紧加 totally bounded（全有界）这条通往泛函分析的核心直觉的一半。
 
 <span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b">**证明。**</span>若 $K$ 具有 Bolzano-Weierstrass 性质，则 $K$ 中每个收敛到某点 $z$ 的点列都必须满足 $z \in K$。
 
@@ -899,21 +899,21 @@ F(x, f(x)) = 0.
 
 若不然，则对每个整数 $N$ 与任一固定点 $x_0$，必有点 $x_N \in K$ 满足 $d(x_0, x_N) > N$。
 
-这构造出一个每个子序列都无界、从而不可能有收敛子序列的序列。
+这构造出一个每个 subsequence（子序列）都无界、从而不可能有收敛 subsequence（子序列）的序列。
 
 因此，若 $K$ 具有 Bolzano-Weierstrass 性质，则 $K$ 不可能无界。
 
 再次，$K$ 必定完备。
 
-若 $\{x_n\}$ 是 $K$ 中的 Cauchy 序列，则由 Bolzano-Weierstrass 性质，存在收敛到某点 $z \in K$ 的子序列 $\{x_{n_k}\}$。
+若 $\{x_n\}$ 是 $K$ 中的 Cauchy 序列，则由 Bolzano-Weierstrass 性质，存在收敛到某点 $z \in K$ 的 subsequence（子序列） $\{x_{n_k}\}$。
 
-但任何具有收敛子序列的 Cauchy 序列，其本身收敛（习题 13.8.6）。
+但任何具有收敛 subsequence（子序列）的 Cauchy 序列，其本身收敛（习题 13.8.6）。
 
-最后，让我们证明 $K$ 是可分的。
+最后，让我们证明 $K$ 是 separable（可分）的。
 
-我们只需在度量空间 $(K, d)$ 中工作。
+我们只需在 metric space（度量空间） $(K, d)$ 中工作。
 
-假设 $K$ 不可分。
+假设 $K$ 不 separable（可分）。
 
 则对某个 $\varepsilon > 0$，不存在有限点集 $x_1, x_2, x_3, \dots, x_p$，使得
 ```math
@@ -937,11 +937,11 @@ K \subset \bigcup_{i=1}^{p} B(x_i, \varepsilon).
 x_n \notin \bigcup_{i=1}^{n-1} B(x_i, \varepsilon).
 ```
 
-这样的一列点不可能含有 Cauchy 子序列，
+这样的一列点不可能含有 Cauchy subsequence（子序列），
 
 因为对所有 $n > M$ 都有 $d(x_N, x_m) > \varepsilon$。
 
-因而它也没有收敛子序列。
+因而它也没有收敛 subsequence（子序列）。
 
 由于这与 Bolzano-Weierstrass 性质相矛盾，
 
@@ -951,11 +951,11 @@ x_n \notin \bigcup_{i=1}^{n-1} B(x_i, \varepsilon).
 
 <span style="color:#2471a3;font-weight:bold;">[note]</span> <span style="color:#1e8449">**Note（注）**</span>　在我们的证明中遇到一个具有独立价值的技术思想。
 
-若 $K$ 紧致，则已证得它具有一种强意义上的有界性。
+若 $K$ 紧致，则已证得它具有一种强意义上的 boundedness（有界性）。
 
 给定任意半径 $\varepsilon$，我们都能用有限多个该半径的球覆盖 $K$。
 
-更确切地说，对每个 $\varepsilon > 0$，存在 $n \in \mathbb{N}$ 与开球 $B(x_1, \varepsilon), \ldots, B(x_n, \varepsilon)$ 使得：
+更确切地说，对每个 $\varepsilon > 0$，存在 $n \in \mathbb{N}$ 与 open ball（开球） $B(x_1, \varepsilon), \ldots, B(x_n, \varepsilon)$ 使得：
 
 ```math
 K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
@@ -969,7 +969,7 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 不仅 $K$ 包含在某个大球中（即有界），
 
-而且 $K$ 包含在有限多个任意给定直径的球之并中。
+而且 $K$ 包含在有限多个任意给定 diameter（直径）的球之并中。
 
 这一点将在 §13.12.4 中发挥作用。
 
@@ -977,16 +977,16 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 我们或许曾希望定理 13.90 中列出的那些性质，
 
-即紧致集的各种显然必要条件，同时也是充分条件。
+即 compact set（紧致集）的各种显然必要条件，同时也是充分条件。
 
 定理 13.89 给出了一个线索。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 定理 13.89 说紧致性是拓扑性质——在同胚（homeomorphism，连续双射且逆也连续）下保持不变。先把为什么成立的机制拆开：设 $f:K\to f(K)$ 连续，$K$ 紧致，任取 $f(K)$ 的开覆盖 $\{U_\alpha\}$。连续性的定义正是开集的原像是开集，所以 $\{f^{-1}(U_\alpha)\}$ 是 $K$ 的开覆盖；由 $K$ 紧致，抽出有限子覆盖 $f^{-1}(U_{\alpha_1}),\ldots,f^{-1}(U_{\alpha_n})$；再映回去，$U_{\alpha_1},\ldots,U_{\alpha_n}$ 盖住 $f(K)$。这招可命名为原像拉回法：把像空间的覆盖沿连续映射拉回定义域，用定义域的紧致性收成有限，再推回像空间。注意这里只用了连续性，所以连续映射也保持紧致性；同胚要求逆也连续，是为了两个空间互为对方的像，紧致性才能双向保持，这是拓扑性质的标准含义。
+> 定理 13.89 说 compactness（紧致性）是 topological property（拓扑性质）——在同胚（homeomorphism，连续双射且逆也连续）下保持不变。先把为什么成立的机制拆开：设 $f:K\to f(K)$ 连续，$K$ 紧致，任取 $f(K)$ 的 open cover（开覆盖） $\{U_\alpha\}$。连续性的定义正是 open set（开集）的原像是 open set（开集），所以 $\{f^{-1}(U_\alpha)\}$ 是 $K$ 的 open cover（开覆盖）；由 $K$ 紧致，抽出 finite subcover（有限子覆盖） $f^{-1}(U_{\alpha_1}),\ldots,f^{-1}(U_{\alpha_n})$；再映回去，$U_{\alpha_1},\ldots,U_{\alpha_n}$ 盖住 $f(K)$。这招可命名为原像拉回法：把像空间的覆盖沿连续映射拉回定义域，用定义域的 compactness（紧致性）收成有限，再推回像空间。注意这里只用了连续性，所以连续映射也保持 compactness（紧致性）；同胚（homeomorphism）要求逆也连续，是为了两个空间互为对方的像， compactness（紧致性）才能双向保持，这是 topological property（拓扑性质）的标准含义。
 >
-> 现在看它如何剔除有界这个伪候选人。若用闭且有界当紧致的定义，问题出在有界性依赖具体度量，而拓扑性质只依赖开集族。标准例子：在通常度量 $d(x,y)=|x-y|$ 上定义等价度量 $d'(x,y)=\frac{d(x,y)}{1+d(x,y)}$。它产生完全相同的开集（$d'\le d$，且 $d$ 小时 $d'$ 与 $d$ 同阶），因此收敛序列、开集、闭集全部不变；但 $d'$ 把整条实数轴压缩到直径 $1$ 以内，例如 $d'(0,10^6)=\frac{10^6}{1+10^6}\approx 0.999999$。于是 $\mathbb{R}$ 在 $d'$ 下有界，任何集合都有界，有界彻底失效。这就是习题 13.2.1 那类等价度量变体的杀伤力：同样的拓扑、不同的尺子，有界性整体蒸发。另一个更直观的例子：$(0,1)$ 与 $\mathbb{R}$ 同胚（$f(x)=\tan(\pi(x-1/2))$ 连续双射且反函数 $\arctan$ 连续），前者有界后者无界，可见有界连同胚都扛不住。
+> 现在看它如何剔除有界这个伪候选人。若用闭且有界当紧致的定义，问题出在 boundedness（有界性）依赖具体度量，而 topological property（拓扑性质）只依赖 open set（开集）族。标准例子：在通常度量 $d(x,y)=|x-y|$ 上定义等价度量 $d'(x,y)=\frac{d(x,y)}{1+d(x,y)}$。它产生完全相同的 open set（开集）（$d'\le d$，且 $d$ 小时 $d'$ 与 $d$ 同阶），因此 convergent sequence（收敛序列）、 open set（开集）、 closed set（闭集）全部不变；但 $d'$ 把整条实数轴压缩到 diameter（直径） $1$ 以内，例如 $d'(0,10^6)=\frac{10^6}{1+10^6}\approx 0.999999$。于是 $\mathbb{R}$ 在 $d'$ 下有界，任何集合都有界，有界彻底失效。这就是习题 13.2.1 那类等价度量变体的杀伤力：同样的拓扑、不同的尺子， boundedness（有界性）整体蒸发。另一个更直观的例子：$(0,1)$ 与 $\mathbb{R}$ homeomorphism（同胚）（$f(x)=\tan(\pi(x-1/2))$ 连续双射且反函数 $\arctan$ 连续），前者有界后者无界，可见有界连 homeomorphism（同胚）都扛不住。
 
-尽管紧致性是一个 topological property（拓扑性质），有界性却不是。
+尽管 compactness（紧致性）是一个 topological property（拓扑性质）， boundedness（有界性）却不是。
 
 一个简单的例子也能说明问题。
 
@@ -1019,7 +1019,7 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 关于 $\mathbb{R}$ 或 $\mathbb{R}^n$ 的紧致子集上连续函数的许多标准定理，
 
-都可推广到一般度量空间。
+都可推广到一般 metric space（度量空间）。
 
 若 $f : [a,b] \to \mathbb{R}$ 连续，则：
 
@@ -1029,25 +1029,25 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 3. $f$ 取得其最大值与最小值。
 
-现在我们问，对于连续函数 $f : X \to Y$，其中 $X$ 为紧致度量空间，
+现在我们问，对于连续函数 $f : X \to Y$，其中 $X$ 为紧致 metric space（度量空间），
 
 这些结论的对应物（analogue）是什么？
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.600</span>
 
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.91**　若 $f : (X, d) \to (Y, e)$，且对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $d(x, x_0) < \delta$ 就有 $e(f(x), f(x_0)) < \varepsilon$，则称 $f$ 在 $X$ 上一致连续。</span>
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.91**　若 $f : (X, d) \to (Y, e)$，且对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $d(x, x_0) < \delta$ 就有 $e(f(x), f(x_0)) < \varepsilon$，则称 $f$ 在 $X$ 上 uniform continuity（一致连续）。</span>
 
 <!-- page 617: 书页 601, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 601 ｜ §13.12 Compactness（紧致性）</span>
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> 本节延续 §13.12 关于紧致性及其在连续函数上应用的内容，重点处理 uniformly continuous（一致连续）与像集紧致性。
+<span style="color:#2471a3;font-weight:bold;">[section]</span> 本节延续 §13.12 关于 compactness（紧致性）及其在连续函数上应用的内容，重点处理 uniformly continuous（一致连续）与像集 compactness（紧致性）。
 
-我们首先处理一致连续。正如对定义在 $\mathbb{R}$ 的紧致子集上的连续函数所证明的那样，我们要证明定义在紧致空间上的连续函数必定一致连续。由于这些证明并不需要新的方法，它们被留作习题 13.12.17 与 13.12.18。
+我们首先处理 uniform continuity（一致连续）。正如对定义在 $\mathbb{R}$ 的紧致子集上的连续函数所证明的那样，我们要证明定义在紧致空间上的连续函数必定 uniform continuity（一致连续）。由于这些证明并不需要新的方法，它们被留作习题 13.12.17 与 13.12.18。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.601</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.92**：若 $X$ 紧致且 $f : X \to Y$ 连续，则 $f$ 一致连续。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.92**：若 $X$ 紧致且 $f : X \to Y$ 连续，则 $f$ uniform continuity（一致连续）。
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> 接下来我们推广那个基本定理：它断言定义在紧致区间 $[a, b]$ 上的连续实值函数在 $[a, b]$ 上取得绝对最大最小值。若记得对于连续函数 $f : [a, b] \to \mathbb{R}$，其像集 $f([a, b])$ 必为 $\mathbb{R}$ 中的一个紧致区间，我们便能预料这一结论在一般度量空间中会具何种形式。
+<span style="color:#2471a3;font-weight:bold;">[section]</span> 接下来我们推广那个基本定理：它断言定义在紧致区间 $[a, b]$ 上的连续实值函数在 $[a, b]$ 上取得绝对最大最小值。若记得对于连续函数 $f : [a, b] \to \mathbb{R}$，其像集 $f([a, b])$ 必为 $\mathbb{R}$ 中的一个紧致区间，我们便能预料这一结论在一般 metric space（度量空间）中会具何种形式。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.601</span>
 <span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.93**：若 $f : X \to Y$ 连续且 $X$ 紧致，则集合 $f(X)$ 在 $Y$ 中紧致。
@@ -1067,31 +1067,31 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 <span style="color:#2471a3;font-weight:bold;">[note]</span> <span style="color:#7f8c8d">*（本节为拓展小节，可省略。）*</span>
 
-我们回顾：在实数轴上，紧致集可以用几种不同的方式刻画。对于紧致性论证的目的而言，其中最有用的刻画之一是 Heine-Borel 性质，即闭且有界集的任何由一族开区间构成的覆盖，都能约化为有限子覆盖。这一性质在一般度量空间中同样可用。不过它不再对一切闭且有界集成立，而是对所有紧致集成立——正如我们在前面各节中所定义的紧致集那样。
+我们回顾：在实数轴上， compact set（紧致集）可以用几种不同的方式刻画。对于 compactness（紧致性）论证的目的而言，其中最有用的刻画之一是 Heine-Borel 性质，即闭且有界集的任何由一族开区间构成的覆盖，都能约化为 finite subcover（有限子覆盖）。这一性质在一般 metric space（度量空间）中同样可用。不过它不再对一切闭且有界集成立，而是对所有 compact set（紧致集）成立——正如我们在前面各节中所定义的 compact set（紧致集）那样。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.602</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义（开覆盖 open cover）**：设 $X$ 为度量空间，$K \subset X$。一族集合 $\mathcal{U}$ 若满足
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义（open cover（开覆盖） open cover）**：设 $X$ 为 metric space（度量空间），$K \subset X$。一族集合 $\mathcal{U}$ 若满足
 
 ```math
 K \subset \bigcup_{U\in\mathcal{U}} U,
 ```
 
-则称 $\mathcal{U}$ 为 $K$ 的**开覆盖**，其中每个 $U \in \mathcal{U}$ 均为开集。
+则称 $\mathcal{U}$ 为 $K$ 的**open cover（开覆盖）**，其中每个 $U \in \mathcal{U}$ 均为 open set（开集）。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.602</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.94**：设 $K$ 为度量空间 $X$ 中的集合，则下列条件彼此等价。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.94**：设 $K$ 为 metric space（度量空间） $X$ 中的集合，则下列条件彼此等价。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 紧致性在这里呈现第三种相貌：除你熟悉的有界闭（在 $\mathbb{R}^n$ 中有效）与每列都有收敛子列（列紧，sequential compactness）之外，现在多了 Heine-Borel 性质——任一开覆盖都能约出有限子覆盖。三种说法在一般度量空间里都不等价于有界闭，却又彼此等价，这正是定理 13.94 的价值：紧致性不是某个偶然的度量巧合，而是一种稳定的结构。
+> 紧致性（compactness）在这里呈现第三种相貌：除你熟悉的有界闭（在 $\mathbb{R}^n$ 中有效）与每列都有收敛子列（列紧，sequential compactness）之外，现在多了 Heine-Borel 性质——任一 open cover（开覆盖）都能约出 finite subcover（有限子覆盖）。三种说法在一般 metric space（度量空间）里都不等价于有界闭，却又彼此等价，这正是定理 13.94 的价值：紧致性（compactness）不是某个偶然的度量巧合，而是一种稳定的结构。
 >
-> 证明的骨架可命名为逐层有限化法，分两层把无穷逐层化成有限。第一层用 Lindelöf 定理把任意开覆盖缩成可数子覆盖，机制是有理半径贴片：由可分性取可数稠密集 $\{q_n\}$，对覆盖中每个点 $x$，找一个包含 $x$ 的开集 $U$，再选一个以某 $q_n$ 为心、有理数 $1/m$ 为半径的球夹在 $x$ 与 $U$ 之间；所有这种球只有可数个（下标 $(n,m)\in\mathbb{N}\times\mathbb{N}$，6.042J 的可数性），每个球再配一个包含它的 $U$，就得到可数子覆盖。第二层靠 Bolzano-Weierstrass 性质把可数子覆盖坍缩成有限：若 $\{U_n\}$ 无有限子覆盖，则每个 $n$ 都可取 $x_n\in K\setminus(U_1\cup\cdots\cup U_n)$；列紧性抽出 $x_{n_k}\to x\in K$，而 $x\in U_N$ 对某个 $N$ 成立，于是当 $n_k>N$ 时 $x_{n_k}\in U_N\subseteq U_1\cup\cdots\cup U_{n_k}$，与 $x_{n_k}$ 的选法矛盾。这就是反证序列法：假设没有有限子覆盖，就构造一条永远逃出前 $n$ 个覆盖成员的序列，再用极限把它逼进某个成员，自相矛盾。
+> 证明的骨架可命名为逐层有限化法，分两层把无穷逐层化成有限。第一层用 Lindelöf 定理把任意 open cover（开覆盖）缩成 countable subcover（可数子覆盖），机制是有理半径贴片：由 separability（可分性）取可数稠密集 $\{q_n\}$，对覆盖中每个点 $x$，找一个包含 $x$ 的 open set（开集） $U$，再选一个以某 $q_n$ 为心、有理数 $1/m$ 为半径的球夹在 $x$ 与 $U$ 之间；所有这种球只有可数个（下标 $(n,m)\in\mathbb{N}\times\mathbb{N}$，6.042J 的可数性），每个球再配一个包含它的 $U$，就得到 countable subcover（可数子覆盖）。第二层靠 Bolzano-Weierstrass 性质把 countable subcover（可数子覆盖）坍缩成有限：若 $\{U_n\}$ 无 finite subcover（有限子覆盖），则每个 $n$ 都可取 $x_n\in K\setminus(U_1\cup\cdots\cup U_n)$；列紧性抽出 $x_{n_k}\to x\in K$，而 $x\in U_N$ 对某个 $N$ 成立，于是当 $n_k>N$ 时 $x_{n_k}\in U_N\subseteq U_1\cup\cdots\cup U_{n_k}$，与 $x_{n_k}$ 的选法矛盾。这就是反证序列法：假设没有 finite subcover（有限子覆盖），就构造一条永远逃出前 $n$ 个覆盖成员的序列，再用极限把它逼进某个成员，自相矛盾。
 
 ---
 
 1. （Bolzano-Weierstrass 性质）$K$ 紧致。
-2. （Heine-Borel 性质）$K$ 的每个开覆盖都能约化为有限子覆盖。
+2. （Heine-Borel 性质）$K$ 的每个 open cover（开覆盖）都能约化为 finite subcover（有限子覆盖）。
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> **证明**：全程可假设 $X = K$。设 $K$ 满足条件 (2)，并设 $\{x_n\}$ 为 $K$ 中的序列。对每个 $N \in \mathbb{N}$，令 $A_N = \{x_n : n \geq N\}$，并令 $U_N = X \setminus A_N$。注意 $\{U_N\}$ 形成一列递增的开集，且对任何 $N$ 都有 $U_N \ne K$。特别地，每个集合 $U_N$ 都是开集，并且 $\{U_N\}$ 的任何有限子族都不覆盖 $K$。由于 $K$ 满足条件 (2)，故 $\{U_N\}$ 不能构成 $K$ 的开覆盖，从而有
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> **证明**：全程可假设 $X = K$。设 $K$ 满足条件 (2)，并设 $\{x_n\}$ 为 $K$ 中的序列。对每个 $N \in \mathbb{N}$，令 $A_N = \{x_n : n \geq N\}$，并令 $U_N = X \setminus A_N$。注意 $\{U_N\}$ 形成一列递增的 open set（开集），且对任何 $N$ 都有 $U_N \ne K$。特别地，每个集合 $U_N$ 都是 open set（开集），并且 $\{U_N\}$ 的任何有限子族都不覆盖 $K$。由于 $K$ 满足条件 (2)，故 $\{U_N\}$ 不能构成 $K$ 的 open cover（开覆盖），从而有
 
 ```math
 \bigcup_{N=1}^{\infty} U_N \ne X;
@@ -1103,7 +1103,7 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 \bigcap_{N=1}^{\infty} A_N \ne \varnothing.
 ```
 
-（证明后续部分将利用这一非空交集与紧致性的关系，续于下页。）
+（证明后续部分将利用这一非空交集与 compactness（紧致性）的关系，续于下页。）
 
 <!-- page 619: 书页 603, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 603 ｜ §13.12 Compactness（紧致性）</span>
@@ -1114,7 +1114,7 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 
 现在假设 $K$ 满足条件 (1)。我们需要从定理 13.90 回忆起 $K$ 是 separable（可分的），因为要证明 $K$ 具有 Heine-Borel 性质需要用到这一点。现在设 $\mathcal{U}$ 是 $X$ 的一个 open cover（开覆盖）。由 Lindelöf 定理（Lindelöf's theorem，见习题 13.12.30）可知，$\mathcal{U}$ 可被缩减为一个 countable subcover（可数子覆盖）$\{U_1, U_2, U_3, \ldots\}$。
 
-我们现在证明这个子覆盖还可进一步被缩减为一个 finite subcover（有限子覆盖）。若不然，则对每个 $N \in \mathbb{N}$ 都存在 $x_N \in X \setminus \bigcup_{i=1}^{N} U_i$，因为否则集族 $\{U_1, U_2, \ldots, U_N\}$ 就会覆盖 $X$。由于 $X$ 具有 Bolzano-Weierstrass property（Bolzano-Weierstrass 性质），集合 $\{x_1, x_2, \ldots\}$ 有一个聚点 $x_0$。但 $X = \bigcup_{i=1}^{\infty} U_i$，所以存在 $j \in \mathbb{N}$ 使得 $x_0 \in U_j$。这意味着对无穷多个 $i \in \mathbb{N}$ 都有 $x_i \in U_j$。这是不可能的，因为我们对点 $x_N$ 的选取方式决定了当 $N \geq j$ 时 $x_N \in X \setminus U_j$。这一矛盾说明集族 $U_1, U_2, \ldots$ 可被缩减为有限子覆盖，从而完成了 (1) ⇒ (2) 的证明。$\square$
+我们现在证明这个 subcover（子覆盖）还可进一步被缩减为一个 finite subcover（有限子覆盖）。若不然，则对每个 $N \in \mathbb{N}$ 都存在 $x_N \in X \setminus \bigcup_{i=1}^{N} U_i$，因为否则集族 $\{U_1, U_2, \ldots, U_N\}$ 就会覆盖 $X$。由于 $X$ 具有 Bolzano-Weierstrass property（Bolzano-Weierstrass 性质），集合 $\{x_1, x_2, \ldots\}$ 有一个 limit point（聚点） $x_0$。但 $X = \bigcup_{i=1}^{\infty} U_i$，所以存在 $j \in \mathbb{N}$ 使得 $x_0 \in U_j$。这意味着对无穷多个 $i \in \mathbb{N}$ 都有 $x_i \in U_j$。这是不可能的，因为我们对点 $x_N$ 的选取方式决定了当 $N \geq j$ 时 $x_N \in X \setminus U_j$。这一矛盾说明集族 $U_1, U_2, \ldots$ 可被缩减为 finite subcover（有限子覆盖），从而完成了 (1) ⇒ (2) 的证明。$\square$
 
 > <span style="color:#7f8c8d">*（本页其余部分为 §13.12 的习题区，覆盖习题 13.12.23–13.12.30，按约定跳过。）*</span>
 
@@ -1129,17 +1129,17 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 
 <span style="color:#7f8c8d;font-weight:bold;">[note]</span> 本节为拓展小节，可省略。
 
-在 $\mathbb{R}^n$ 中，一个集合是 compact（紧致的）当且仅当它既闭又有界。我们已看到，这一说法在一般的度量空间中是不成立的。与其完全抛弃这个想法，我们仍可追求这样一种思路：对集合而言，若它在某种更强的意义下是闭的且"有界的"，或许就足以保证它是紧致的。
+在 $\mathbb{R}^n$ 中，一个集合是 compact（紧致的）当且仅当它既闭又有界。我们已看到，这一说法在一般的 metric space（度量空间）中是不成立的。与其完全抛弃这个想法，我们仍可追求这样一种思路：对集合而言，若它在某种更强的意义下是闭的且"有界的"，或许就足以保证它是紧致的。
 
 关键的想法已经出现在定理 13.90 的证明之中。在那里我们证明了：若 $X$ 是紧致的，那么对每个 $\varepsilon > 0$ 都存在一个 $\varepsilon$-网（$\varepsilon$-net），即存在一个有限集 $\{x_1, x_2, \ldots, x_n\} \subset X$，使得球的有限集族 $\{B(x_i, \varepsilon)\}$ 覆盖 $X$。当一个空间 $X$ 对每个 $\varepsilon > 0$ 都拥有 $\varepsilon$-网时，我们就说 $X$ 是 totally bounded（全有界的）。我们将其正式表述如下。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.604</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义 13.95（Definition 13.95）**：设 $X$ 是度量空间。我们说集合 $S \subset X$ 是全有界的，若对每个 $\varepsilon > 0$ 都存在一个有限集 $\{x_1, x_2, \ldots, x_n\} \subset X$，使得
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义 13.95（Definition 13.95）**：设 $X$ 是 metric space（度量空间）。我们说集合 $S \subset X$ 是 totally bounded（全有界）的，若对每个 $\varepsilon > 0$ 都存在一个有限集 $\{x_1, x_2, \ldots, x_n\} \subset X$，使得
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> total boundedness（全有界）给出的是一副"逐尺度有限化"的骨架：对每个 $\varepsilon>0$，都存在有限个 $\varepsilon$-球盖住整个集合，这组球心就构成一个 $\varepsilon$-net（$\varepsilon$-网）。先看最朴素的机制：闭区间 $[0,1]$ 在通常度量下是全有界的，对任意 $\varepsilon$，取球心 $0,\varepsilon,2\varepsilon,\dots,k\varepsilon$（直到覆盖住 $1$），球数不超过 $\lceil 1/\varepsilon\rceil+1$，永远有限。反过来，无限维空间里的单位闭球会打破这个直觉：在平方可和序列空间 $\ell^2$（所有满足 $\sum x_i^2<\infty$ 的实数列）里，标准单位向量 $e_1,e_2,\dots$ 两两距离为 $\sqrt{2}$，当 $\varepsilon<\sqrt{2}/2$ 时一个 $\varepsilon$-球至多装下一个 $e_i$（否则两个 $e_i$ 同球，距离不超过 $2\varepsilon<\sqrt{2}$，矛盾），于是有限个球只能盖住有限个 $e_i$，单位闭球有界却全无界。这就是"有界"与"全有界"的分水岭：有界只保证存在一个大球包住全体，全有界则要求在任意小的尺度上都能用有限个球逼近，是"可被有限采样"的均匀逼近性质。
+> total boundedness（全有界）给出的是一副"逐尺度有限化"的骨架：对每个 $\varepsilon>0$，都存在有限个 $\varepsilon$-球盖住整个集合，这组球心就构成一个 $\varepsilon$-net（$\varepsilon$-网）。先看最朴素的机制：闭区间 $[0,1]$ 在通常度量下是 totally bounded（全有界）的，对任意 $\varepsilon$，取球心 $0,\varepsilon,2\varepsilon,\dots,k\varepsilon$（直到覆盖住 $1$），球数不超过 $\lceil 1/\varepsilon\rceil+1$，永远有限。反过来，无限维空间里的单位 closed ball（闭球）会打破这个直觉：在平方可和序列空间 $\ell^2$（所有满足 $\sum x_i^2<\infty$ 的实数列）里，标准单位向量 $e_1,e_2,\dots$ 两两距离为 $\sqrt{2}$，当 $\varepsilon<\sqrt{2}/2$ 时一个 $\varepsilon$-球至多装下一个 $e_i$（否则两个 $e_i$ 同球，距离不超过 $2\varepsilon<\sqrt{2}$，矛盾），于是有限个球只能盖住有限个 $e_i$，单位 closed ball（闭球）有界却全无界。这就是"有界"与" totally bounded（全有界）"的分水岭：有界只保证存在一个大球包住全体， totally bounded（全有界）则要求在任意小的尺度上都能用有限个球逼近，是"可被有限采样"的均匀逼近性质。
 >
-> 定理 13.97 把本章前面的成果浓缩成一句漂亮话：度量空间紧致 $\Longleftrightarrow$ 完备且全有界。用第一性原理拆开看：完备性负责"极限一定存在"，任何 Cauchy sequence（柯西列，指项与项之间的距离随下标增大而趋于零的序列）的极限不会跑出集合；全有界负责"总有有限覆盖"，让无穷多个候选者能被有限个球分层管理。二者合起来，可以看作有限维里"有界闭必紧致"（Heine–Borel 定理）在无限维的正确替身：在无限维里，有界闭不再自动给出紧致性，必须把"有界"加强成"全有界"，把"闭"加强成"完备"。
+> 定理 13.97 把本章前面的成果浓缩成一句漂亮话：度量空间（metric space）紧致 $\Longleftrightarrow$ 完备且 totally bounded（全有界）。用第一性原理拆开看：完备性（completeness）负责"极限一定存在"，任何 Cauchy sequence（柯西列，指项与项之间的距离随下标增大而趋于零的序列）的极限不会跑出集合；全有界（totally bounded）负责"总有有限覆盖"，让无穷多个候选者能被有限个球分层管理。二者合起来，可以看作有限维里"有界闭必紧致"（Heine–Borel 定理）在无限维的正确替身：在无限维里，有界闭不再自动给出 compactness（紧致性），必须把"有界"加强成" totally bounded（全有界）"，把"闭"加强成"完备"。
 >
 > 证明里蕴含一个值得命名并反复使用的模板：diagonal extraction（对角线抽取子列）。机制是"逐层套叠、沿对角线取公共子列"：第一层按 $\varepsilon=1$ 的有限网选出一个装了无穷多项的球，取出子列；第二层按 $\varepsilon=1/2$ 的网在这个子列里再选一个球，取出更细的子列；依此类推。令 $x^{(k)}$ 表示第 $k$ 层子列，把 $x^{(k)}_k$（第 $k$ 层的第 $k$ 项）拼起来，就得到对角线子列；当 $m,n\ge N$ 时，$x^{(m)}_m$ 与 $x^{(n)}_n$ 都落在第 $N$ 层被选中的那个 $1/N$-球里，距离不超过 $2/N$，所以它是 Cauchy 列。注意这与 6.042J 的 Cantor 对角线论证形似而神不同：Cantor 是对角线上"逐位取反"构造出一个不在任何一行里的新对象，本质是反证构造；这里是对角线"从第 $k$ 行取第 $k$ 项"的抽取选择，本质是子列选取。二者共同的底座是 6.042J 的可数性：指标集 $\mathbb{N}$ 可数，才允许把层层子列排成一个方阵。
 
@@ -1149,10 +1149,10 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 S \subset B(x_1, \varepsilon) \cup B(x_2, \varepsilon) \cup \cdots \cup B(x_n, \varepsilon).
 ```
 
-我们还可以用 Cauchy 序列来刻画全有界性。注意，下述定理的表述语言与 Bolzano-Weierstrass 性质的表述语言十分接近。
+我们还可以用 Cauchy 序列来刻画 totally bounded（全有界）性。注意，下述定理的表述语言与 Bolzano-Weierstrass 性质的表述语言十分接近。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.604</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.96（Theorem 13.96）**：度量空间 $X$ 是全有界的，当且仅当它的每个序列都拥有一个 Cauchy 子序列。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> **定理 13.96（Theorem 13.96）**：度量空间（metric space） $X$ 是 totally bounded（全有界）的，当且仅当它的每个序列都拥有一个 Cauchy subsequence（子序列）。
 
 <!-- page 621: 书页 605, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 605 ｜ §13.12 Compactness（紧致性）</span>
@@ -1171,21 +1171,21 @@ x_n \notin \bigcup_{i=1}^{n-1} B(x_i, \varepsilon).
 ```math
 d(x_n, x_m) > \varepsilon ,
 ```
-即任意两个不同的项之间距离都超过 $\varepsilon$，故任何子序列两点间距都不会趋于零。
+即任意两个不同的项之间距离都超过 $\varepsilon$，故任何 subsequence（子序列）两点间距都不会趋于零。
 
-反过来，若 $X$ 是全有界的，且 $\{x_n\}$ 是任意一列点，则可如下构造一个 Cauchy 子序列：$X$ 可表示为有限个半径为 $1$ 的开球之并，于是 $\{x_n\}$ 必有一个子序列完全落在其中某个球里。这个球又可用有限个半径为 $1/2$ 的球再作细分；在该子序列中再抽取合适的子序列，便可得到一个直径不超过 $1/2$ 的球内的子序列。不断重复这一过程，并逐步取出套叠的子序列，最终得到一个逐步收敛的子序列。我们将在习题 13.12.43 中请你对这一过程给出精确描述，并验证所构造出的序列确实是 $\{x_n\}$ 的一个 Cauchy 子序列。 $\square$
+反过来，若 $X$ 是 totally bounded（全有界）的，且 $\{x_n\}$ 是任意一列点，则可如下构造一个 Cauchy subsequence（子序列）：$X$ 可表示为有限个半径为 $1$ 的 open ball（开球）之并，于是 $\{x_n\}$ 必有一个 subsequence（子序列）完全落在其中某个球里。这个球又可用有限个半径为 $1/2$ 的球再作细分；在该 subsequence（子序列）中再抽取合适的 subsequence（子序列），便可得到一个 diameter（直径）不超过 $1/2$ 的球内的 subsequence（子序列）。不断重复这一过程，并逐步取出套叠的 subsequence（子序列），最终得到一个逐步收敛的 subsequence（子序列）。我们将在习题 13.12.43 中请你对这一过程给出精确描述，并验证所构造出的序列确实是 $\{x_n\}$ 的一个 Cauchy subsequence（子序列）。 $\square$
 
-现在我们可以重新解释已有的标准结论：$\mathbb{R}^n$ 中的紧致等价于闭且有界。$\mathbb{R}^n$ 的闭子集是 complete（完备的）；$\mathbb{R}^n$ 的有界子集是全有界的。于是我们同样可以说：$\mathbb{R}^n$ 的紧致子集正是那些既完备又全有界的子集。改述成这样之后，我们就得到了一条在任意度量空间中都成立的定理。
+现在我们可以重新解释已有的标准结论：$\mathbb{R}^n$ 中的紧致等价于闭且有界。$\mathbb{R}^n$ 的闭子集是 complete（完备的）；$\mathbb{R}^n$ 的有界子集是 totally bounded（全有界）的。于是我们同样可以说：$\mathbb{R}^n$ 的紧致子集正是那些既完备又 totally bounded（全有界）的子集。改述成这样之后，我们就得到了一条在任意 metric space（度量空间）中都成立的定理。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.605</span>
 
-<span style="color:#c0392b">**定理 13.97：**</span> 一个度量空间是紧致的，当且仅当它既完备又全有界。
+<span style="color:#c0392b">**定理 13.97：**</span> 一个 metric space（度量空间）是紧致的，当且仅当它既完备又 totally bounded（全有界）。
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> **证明。** 设 $X$ 是紧致的，取 $X$ 中任一 Cauchy 序列 $\{x_n\}$。由 Bolzano-Weierstrass 性质，$\{x_n\}$ 含有收敛子序列；而带有一个收敛子序列的 Cauchy 序列本身必收敛（见习题 13.8.6）。故 $X$ 是完备的。
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> **证明。** 设 $X$ 是紧致的，取 $X$ 中任一 Cauchy 序列 $\{x_n\}$。由 Bolzano-Weierstrass 性质，$\{x_n\}$ 含有收敛 subsequence（子序列）；而带有一个收敛 subsequence（子序列）的 Cauchy 序列本身必收敛（见习题 13.8.6）。故 $X$ 是完备的。
 
-同理可证 $X$ 是全有界的：若 $\{x_n\}$ 是 $X$ 中任意一列点，则它必有收敛子序列；该子序列为 Cauchy 序列，据此并直接由定理 13.94 立即推出 $X$ 是全有界的。
+同理可证 $X$ 是 totally bounded（全有界）的：若 $\{x_n\}$ 是 $X$ 中任意一列点，则它必有收敛 subsequence（子序列）；该 subsequence（子序列）为 Cauchy 序列，据此并直接由定理 13.94 立即推出 $X$ 是 totally bounded（全有界）的。
 
-反过来，设 $X$ 完备且全有界。若 $\{x_n\}$ 是 $X$ 中的任意一列点，则由定理 13.96 知 $\{x_n\}$ 有一个 Cauchy 子序列；又因 $X$ 完备，该子序列收敛。于是按定义 $X$ 即为紧致。 $\square$
+反过来，设 $X$ 完备且 totally bounded（全有界）。若 $\{x_n\}$ 是 $X$ 中的任意一列点，则由定理 13.96 知 $\{x_n\}$ 有一个 Cauchy subsequence（子序列）；又因 $X$ 完备，该 subsequence（子序列）收敛。于是按定义 $X$ 即为紧致。 $\square$
 
 <!-- page 622: 书页 606, §13.12 Compactness（紧致性）, Problems -->
 > <span style="color:#7f8c8d;"> p 606 ｜ §13.12 Compactness（紧致性）, Problems</span>
@@ -1207,31 +1207,31 @@ d(x_n, x_m) > \varepsilon ,
 d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 ```
 
-的区间 $[a,b]$ 上连续函数空间 $C[a,b]$，是一个 complete separable metric space（完备可分度量空间）。它的哪些子集是紧致的呢？
+的区间 $[a,b]$ 上连续函数空间 $C[a,b]$，是一个 complete separable metric space（完备 separable（可分） metric space（度量空间））。它的哪些子集是紧致的呢？
 
-尽管所有紧致集都必然是有界闭集，但在这一空间中，并非所有有界闭集都是紧致的。我们这里的目的，是获得 $C[a,b]$ 的紧致子集的一个有用刻画。这一刻画涉及 $[a,b]$ 上一族函数可能具备也可能不具备的两个性质。就第一个性质来说，我们不妨追问：是什么刻画了 $C[a,b]$ 中的有界子集？因为每个紧致集也必然是有界的。
+尽管所有 compact set（紧致集）都必然是有界 closed set（闭集），但在这一空间中，并非所有有界 closed set（闭集）都是紧致的。我们这里的目的，是获得 $C[a,b]$ 的紧致子集的一个有用刻画。这一刻画涉及 $[a,b]$ 上一族函数可能具备也可能不具备的两个性质。就第一个性质来说，我们不妨追问：是什么刻画了 $C[a,b]$ 中的有界子集？因为每个 compact set（紧致集）也必然是有界的。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
 <span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.98：**</span>区间 $[a,b]$ 上的一族函数 $\mathcal{F}$ 称为在 $[a,b]$ 上 uniformly bounded（一致有界），如果存在 $M > 0$，使得对所有 $x \in [a,b]$ 与所有 $f \in \mathcal{F}$ 都有 $|f(x)| \leq M$。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> equicontinuous（等度连续）的核心是让一致性从单个函数扩展到整族函数：全体成员共享同一个 $\delta$。理解它为何不平凡，最好搭一条"依赖性梯子"。连续函数在一点的 $\delta$ 依赖三元组 $(x_0,\varepsilon,f)$：对每个点、每个精度、每个函数都要单独配一个 $\delta$。uniform continuity（一致连续）因为 $[a,b]$ 紧致（定理 5.48：紧区间上的连续函数必一致连续）去掉对 $x_0$ 的依赖：同一个 $\delta$ 对整个区间处处有效，但仍随函数而变。等度连续更进一步去掉对 $f$ 的依赖，让 $\delta$ 只由 $\varepsilon$ 决定、对族内所有 $f$ 同时成立。用 6.042J 的一阶逻辑量词顺序看，这条梯子就是"谁能先选 $\delta$"的问题：逐点连续是 $\forall f\,\forall x_0\,\forall\varepsilon\,\exists\delta$（$\delta$ 最后选，依赖前面全部变量）；一致连续把 $x_0$ 挪到 $\delta$ 后面，变成 $\forall f\,\forall\varepsilon\,\exists\delta\,\forall x_0$；等度连续再进一步变成 $\forall\varepsilon\,\exists\delta\,\forall f\,\forall x_0$。6.042J 教过，$\forall x\,\exists y$ 一般推不出 $\exists y\,\forall x$，量词交换不免费；紧致性就是买下第一次交换的货币，而"全族共享 $\delta$"正是第二次交换的定义本身。
+> equicontinuous（等度连续）的核心是让一致性从单个函数扩展到整族函数：全体成员共享同一个 $\delta$。理解它为何不平凡，最好搭一条"依赖性梯子"。连续函数在一点的 $\delta$ 依赖三元组 $(x_0,\varepsilon,f)$：对每个点、每个精度、每个函数都要单独配一个 $\delta$。uniform continuity（一致连续）因为 $[a,b]$ 紧致（定理 5.48：紧区间上的连续函数必 uniform continuity（一致连续））去掉对 $x_0$ 的依赖：同一个 $\delta$ 对整个区间处处有效，但仍随函数而变。等度连续（equicontinuous）更进一步去掉对 $f$ 的依赖，让 $\delta$ 只由 $\varepsilon$ 决定、对族内所有 $f$ 同时成立。用 6.042J 的一阶逻辑量词顺序看，这条梯子就是"谁能先选 $\delta$"的问题：逐点连续是 $\forall f\,\forall x_0\,\forall\varepsilon\,\exists\delta$（$\delta$ 最后选，依赖前面全部变量）；一致连续（uniform continuity）把 $x_0$ 挪到 $\delta$ 后面，变成 $\forall f\,\forall\varepsilon\,\exists\delta\,\forall x_0$；等度连续（equicontinuous）再进一步变成 $\forall\varepsilon\,\exists\delta\,\forall f\,\forall x_0$。6.042J 教过，$\forall x\,\exists y$ 一般推不出 $\exists y\,\forall x$，量词交换不免费；紧致性（compactness）就是买下第一次交换的货币，而"全族共享 $\delta$"正是第二次交换的定义本身。
 >
-> 例 13.101 是温温柔柔的开胃菜：携带一个公共 Lipschitz 常数 $M$ 的函数族就是等度连续的，直接取 $\delta=\varepsilon/M$ 即可，因为 $|f(x)-f(y)|\le M|x-y|$ 保证只要 $|x-y|<\varepsilon/M$ 就有 $|f(x)-f(y)|<\varepsilon$。具体例子：函数族 $f_n(x)=\sin(nx)/n$（$n=1,2,\dots$）在 $[0,1]$ 上导数 $\cos(nx)$ 的绝对值不超过 $1$，公共 Lipschitz 常数 $M=1$，因此 $\delta=\varepsilon$ 全族通用。反过来，族 $g_n(x)=x^n$ 在 $[0,1]$ 上每个成员单独看都一致连续（定理 5.48 对每个 $n$ 都适用），但整族不等度连续：取 $x=1$、$y=1-\delta$，$|g_n(1)-g_n(1-\delta)|=1-(1-\delta)^n$ 随 $n\to\infty$ 趋于 $1$，任何固定 $\delta$ 都无法把所有 $n$ 同时压到 $\varepsilon<1$ 以下。这个小例子说明"去掉对 $f$ 的依赖"是实质性的一步，不是文字游戏。
+> 例 13.101 是温温柔柔的开胃菜：携带一个公共 Lipschitz 常数 $M$ 的函数族就是 equicontinuous（等度连续）的，直接取 $\delta=\varepsilon/M$ 即可，因为 $|f(x)-f(y)|\le M|x-y|$ 保证只要 $|x-y|<\varepsilon/M$ 就有 $|f(x)-f(y)|<\varepsilon$。具体例子：函数族 $f_n(x)=\sin(nx)/n$（$n=1,2,\dots$）在 $[0,1]$ 上导数 $\cos(nx)$ 的绝对值不超过 $1$，公共 Lipschitz 常数 $M=1$，因此 $\delta=\varepsilon$ 全族通用。反过来，族 $g_n(x)=x^n$ 在 $[0,1]$ 上每个成员单独看都 uniform continuity（一致连续）（定理 5.48 对每个 $n$ 都适用），但整族不 equicontinuous（等度连续）：取 $x=1$、$y=1-\delta$，$|g_n(1)-g_n(1-\delta)|=1-(1-\delta)^n$ 随 $n\to\infty$ 趋于 $1$，任何固定 $\delta$ 都无法把所有 $n$ 同时压到 $\varepsilon<1$ 以下。这个小例子说明"去掉对 $f$ 的依赖"是实质性的一步，不是文字游戏。
 
 ---
 
-这一概念刻画了度量空间 $C[a,b]$ 中的有界子集。其证明直截了当，留给习题。
+这一概念刻画了 metric space（度量空间） $C[a,b]$ 中的有界子集。其证明直截了当，留给习题。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
-<span style="color:#2471a3;font-weight:bold;">[lemma]</span> <span style="color:#c0392b;">**引理 13.99：**</span>设 $\mathcal{F}$ 是 $[a,b]$ 上一族连续函数。则 $\mathcal{F}$ 在 $[a,b]$ 上一致有界，当且仅当 $\mathcal{F}$ 是度量空间 $C[a,b]$ 的有界子集。
+<span style="color:#2471a3;font-weight:bold;">[lemma]</span> <span style="color:#c0392b;">**引理 13.99：**</span>设 $\mathcal{F}$ 是 $[a,b]$ 上一族连续函数。则 $\mathcal{F}$ 在 $[a,b]$ 上 uniformly bounded（一致有界），当且仅当 $\mathcal{F}$ 是 metric space（度量空间） $C[a,b]$ 的有界子集。
 
-另一个相关的概念，涉及 $C[a,b]$ 中紧致子集内连续函数之连续性行为的一致性问题。设 $f \in C[a,b]$、$x_0 \in X$、$\varepsilon > 0$。则存在 $\delta > 0$，使得当 $|x - x_0| < \delta$ 时有 $|f(x) - f(x_0)| < \varepsilon$。数 $\delta$ 依赖于 $x_0$、$\varepsilon$ 与 $f$，或许应当写作 $\delta = \delta(x_0, \varepsilon, f)$。由于 $[a,b]$ 上任何连续函数也都是一致连续的（uniformly continuous，定理 5.48），我们知道对于给定的 $\varepsilon$ 与 $f$，$\delta$ 可选取得与 $x_0$ 无关。若 $\mathcal{F} \subset C[a,b]$，且我们能把 $\delta$ 选取得同时与 $f \in \mathcal{F}$ 无关，则称 $\mathcal{F}$ 为 equicontinuous family（等度连续族）。这一概念归功于 Giulio Ascoli（1843–1896）。
+另一个相关的概念，涉及 $C[a,b]$ 中紧致子集内连续函数之连续性行为的一致性问题。设 $f \in C[a,b]$、$x_0 \in X$、$\varepsilon > 0$。则存在 $\delta > 0$，使得当 $|x - x_0| < \delta$ 时有 $|f(x) - f(x_0)| < \varepsilon$。数 $\delta$ 依赖于 $x_0$、$\varepsilon$ 与 $f$，或许应当写作 $\delta = \delta(x_0, \varepsilon, f)$。由于 $[a,b]$ 上任何连续函数也都是 uniform continuity（一致连续）的（uniformly continuous，定理 5.48），我们知道对于给定的 $\varepsilon$ 与 $f$，$\delta$ 可选取得与 $x_0$ 无关。若 $\mathcal{F} \subset C[a,b]$，且我们能把 $\delta$ 选取得同时与 $f \in \mathcal{F}$ 无关，则称 $\mathcal{F}$ 为 equicontinuous family（等度连续族）。这一概念归功于 Giulio Ascoli（1843–1896）。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.100：**</span>度量空间 $(X, d)$ 上一族函数 $\mathcal{F}$ 是 equicontinuous（等度连续的），如果对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $x, y \in X$ 且 $d(x, y) < \delta$，就有对所有 $f \in \mathcal{F}$ 成立 $|f(x) - f(y)| < \varepsilon$。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.100：**</span> metric space（度量空间） $(X, d)$ 上一族函数 $\mathcal{F}$ 是 equicontinuous（等度连续的），如果对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $x, y \in X$ 且 $d(x, y) < \delta$，就有对所有 $f \in \mathcal{F}$ 成立 $|f(x) - f(y)| < \varepsilon$。
 
-举个简单的例子：注意，凡满足 uniform Lipschitz condition（一致 Lipschitz 条件）的函数收集都是等度连续的。
+举个简单的例子：注意，凡满足 uniform Lipschitz condition（一致 Lipschitz 条件）的函数收集都是 equicontinuous（等度连续）的。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
 <span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#c0392b;">**例 13.101：**</span>设 $M > 0$，且
@@ -1245,25 +1245,25 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 
 > <span style="color:#7f8c8d">*（接上页例 13.101 的翻译。）*</span>
 
-则 $\mathcal{F}$ 是 $[a,b]$ 上一族等度连续函数。只需取 $\delta = \varepsilon / M$ 即可。$\square$
+则 $\mathcal{F}$ 是 $[a,b]$ 上一族 equicontinuous（等度连续）函数。只需取 $\delta = \varepsilon / M$ 即可。$\square$
 
-我们接下来的主要定理通常同时归功于 Ascoli 与 Cesare Arzelà（1847–1912）。该定理如今运用一致有界与等度连续这两个概念，获得了空间 $C[a,b]$ 中 compactness（紧致性）的一个刻画。
+我们接下来的主要定理通常同时归功于 Ascoli 与 Cesare Arzelà（1847–1912）。该定理如今运用 uniformly bounded（一致有界）与 equicontinuous（等度连续）这两个概念，获得了空间 $C[a,b]$ 中 compactness（紧致性）的一个刻画。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.608</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b;">**定理 13.102（Arzelà-Ascoli 定理）**：</span>设 $K$ 是度量空间 $C[a,b]$ 的一个闭子集。则 $K$ 是紧致的，当且仅当 $K$ 一致有界且等度连续。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b;">**定理 13.102（Arzelà-Ascoli 定理）**：</span>设 $K$ 是 metric space（度量空间） $C[a,b]$ 的一个闭子集。则 $K$ 是紧致的，当且仅当 $K$ uniformly bounded（一致有界）且 equicontinuous（等度连续）。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 这条定理回答在无穷维空间 $C[a,b]$ 里哪些集合是紧致的这一大问题，它最反直觉的一句是：在 $C[a,b]$ 中有界闭并不保证紧致（习题 13.12.44 想让你亲自撞一下这面墙），必须再加上等度连续。撞墙的现成例子是 $C[0,1]$ 里的闭单位球 $\{f:\|f\|_\infty\le 1\}$：它显然有界且闭，但其中的序列 $f_n(x)=x^n$ 没有一致收敛子列——它的逐点极限是 $x<1$ 处为 $0$、$x=1$ 处为 $1$ 的不连续函数，任何一致收敛子列都必须以这个不连续函数为极限，而 $C[0,1]$ 里的元素都是连续函数，矛盾。这说明有限维的 Heine–Borel 经验（有界闭必紧致）在函数空间里失效了。
+> 这条定理回答在无穷维空间 $C[a,b]$ 里哪些集合是紧致的这一大问题，它最反直觉的一句是：在 $C[a,b]$ 中有界闭并不保证紧致（习题 13.12.44 想让你亲自撞一下这面墙），必须再加上 equicontinuous（等度连续）。撞墙的现成例子是 $C[0,1]$ 里的闭单位球 $\{f:\|f\|_\infty\le 1\}$：它显然有界且闭，但其中的序列 $f_n(x)=x^n$ 没有 uniform convergence（一致收敛）子列——它的逐点极限是 $x<1$ 处为 $0$、$x=1$ 处为 $1$ 的不连续函数，任何 uniform convergence（一致收敛）子列都必须以这个不连续函数为极限，而 $C[0,1]$ 里的元素都是连续函数，矛盾。这说明有限维的 Heine–Borel 经验（有界闭必紧致）在函数空间里失效了。
 >
-> 用第一性原理拆开看十分清晰：紧致 $\Longleftrightarrow$ 完备且全有界（定理 13.97），而对 $C[a,b]$ 的闭子集，完备性自动成立（连续函数的一致极限仍连续），于是问题归结为"一族函数什么时候全有界"。单靠同一个 $M$ 压住还不够：值域有界只保证所有函数值落在 $[-M,M]$ 这个竖直条带里，但函数可以在 $x$ 方向上任意疯狂地上下抖动，无法被有限个简单模板函数逼近。必须再加上等度连续，让它们在 $x$ 方向上变化足够均匀，才能被有限个折线网盖住。证明正是借 $[-M,M]\times[a,b]$ 上的细分网格加分段线性函数构造出 $\varepsilon$-网（图 13.7）：先由等度连续取出 $\delta$，把 $[a,b]$ 切成若干长度小于 $\delta$ 的小区间；再把 $[-M,M]$ 切成若干长度为 $\varepsilon/3$ 的小段；取所有"节点处取值落在网格点上、节点之间线性连接"的分段线性函数，它们只有有限多个（节点数有限、每个节点的取值层数有限，组合数有限），却能把族里每个函数逼近到误差 $\varepsilon$ 以内。
+> 用第一性原理拆开看十分清晰：紧致 $\Longleftrightarrow$ 完备且 totally bounded（全有界）（定理 13.97），而对 $C[a,b]$ 的闭子集， completeness（完备性）自动成立（连续函数的一致极限仍连续），于是问题归结为"一族函数什么时候 totally bounded（全有界）"。单靠同一个 $M$ 压住还不够：值域有界只保证所有函数值落在 $[-M,M]$ 这个竖直条带里，但函数可以在 $x$ 方向上任意疯狂地上下抖动，无法被有限个简单模板函数逼近。必须再加上 equicontinuous（等度连续），让它们在 $x$ 方向上变化足够均匀，才能被有限个折线网盖住。证明正是借 $[-M,M]\times[a,b]$ 上的细分网格加 piecewise linear（分段线性）函数构造出 $\varepsilon$-网（图 13.7）：先由 equicontinuous（等度连续）取出 $\delta$，把 $[a,b]$ 切成若干长度小于 $\delta$ 的小区间；再把 $[-M,M]$ 切成若干长度为 $\varepsilon/3$ 的小段；取所有"节点处取值落在网格点上、节点之间线性连接"的 piecewise linear（分段线性）函数，它们只有有限多个（节点数有限、每个节点的取值层数有限，组合数有限），却能把族里每个函数逼近到误差 $\varepsilon$ 以内。
 >
-> 证明里反复出现的 $\varepsilon/3$ 拆分是把中间项夹出的小技巧，值得命名为 $\varepsilon/3$ 技巧（误差预算三等分法）：先把总误差拆成三个来源——节点处函数值被网格点取整的误差、区间内部由等度连续控制的漂移、分段线性插值相对真值的摆动——每个来源分配 $\varepsilon/3$ 的预算，再用三角不等式把三项加起来。其中关键一步是凸组合估计：分段线性函数在节点之间是两端取值的凸组合，所以取整误差经过插值后不会放大，仍被 $\varepsilon/3$ 压住。这个"先列误差清单、再均分预算"的模板在数值分析与算法分析里到处能复用。
+> 证明里反复出现的 $\varepsilon/3$ 拆分是把中间项夹出的小技巧，值得命名为 $\varepsilon/3$ 技巧（误差预算三等分法）：先把总误差拆成三个来源——节点处函数值被网格点取整的误差、区间内部由 equicontinuous（等度连续）控制的漂移、 piecewise linear（分段线性）插值相对真值的摆动——每个来源分配 $\varepsilon/3$ 的预算，再用 triangle inequality（三角不等式）把三项加起来。其中关键一步是凸组合估计：分段线性（piecewise linear）函数在节点之间是两端取值的凸组合，所以取整误差经过插值后不会放大，仍被 $\varepsilon/3$ 压住。这个"先列误差清单、再均分预算"的模板在数值分析与算法分析里到处能复用。
 
 ---
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b;">**证明：**</span>首先注意到，由于 $K$ 被假定为我们已知之所处的完备空间的一个闭子集，$K$ 本身是完备的。由定理 13.97，$K$ 是紧致的当且仅当 $K$ 是 totally bounded（全有界的）。因此，我们只需证明：$K$ 一致有界且等度连续，当且仅当 $K$ 全有界。
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b;">**证明：**</span>首先注意到，由于 $K$ 被假定为我们已知之所处的完备空间的一个闭子集，$K$ 本身是完备的。由定理 13.97，$K$ 是紧致的当且仅当 $K$ 是 totally bounded（全有界的）。因此，我们只需证明：$K$ uniformly bounded（一致有界）且 equicontinuous（等度连续），当且仅当 $K$ totally bounded（全有界）。
 
-先假设 $K$ 在 $C[a,b]$ 中全有界。则 $K$ 在 $C[a,b]$ 中有界，因而是函数的一族一致有界族。我们来证明 $K$ 是等度连续的。设 $\varepsilon > 0$，并令 $f_1, f_2, \ldots, f_n$ 为 $K$ 中的一个 $(\varepsilon/3)$-网（$(\varepsilon/3)$-net）。设 $f \in K$。存在 $j \leq n$，使得
+先假设 $K$ 在 $C[a,b]$ 中 totally bounded（全有界）。则 $K$ 在 $C[a,b]$ 中有界，因而是函数的一族 uniformly bounded（一致有界）族。我们来证明 $K$ 是 equicontinuous（等度连续）的。设 $\varepsilon > 0$，并令 $f_1, f_2, \ldots, f_n$ 为 $K$ 中的一个 $(\varepsilon/3)$-网（$(\varepsilon/3)$-net）。设 $f \in K$。存在 $j \leq n$，使得
 
 ```math
 \max_{z \in [a,b]} |f(z) - f_j(z)| < \tfrac13 \varepsilon .
@@ -1277,25 +1277,25 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 \tag{29}
 ```
 
-每个函数 $f_i$ 都是一致连续的。因此，由于它们只有有限多个，存在 $\delta > 0$，使得
+每个函数 $f_i$ 都是 uniform continuity（一致连续）的。因此，由于它们只有有限多个，存在 $\delta > 0$，使得
 
 ```math
 |x - y| < \delta, \ \ 1 \leq i \leq n \ \ \Rightarrow \ \ |f_i(x) - f_i(y)| < \varepsilon/3 .
 \tag{30}
 ```
 
-现在由 (28)、(29)、(30) 推出，对所有满足 $|x - y| < \delta$ 的 $x, y \in [a,b]$ 以及所有 $f \in K$，都有 $|f(x) - f(y)| < \varepsilon$。这表明 $K$ 是等度连续的。
+现在由 (28)、(29)、(30) 推出，对所有满足 $|x - y| < \delta$ 的 $x, y \in [a,b]$ 以及所有 $f \in K$，都有 $|f(x) - f(y)| < \varepsilon$。这表明 $K$ 是 equicontinuous（等度连续）的。
 
-为证其逆，假设 $K$ 一致有界且等度连续。我们要证明 $K$ 是全有界的。设 $\varepsilon > 0$。我们将在空间中为 $K$ 找一个 $\varepsilon$-网 $\mathcal{F}$。这意味着 $\mathcal{F}$ 必须是 $C[a,b]$ 中函数的一个有限收集，使得 $K$ 的每个成员都距离 $\mathcal{F}$ 的某个成员小于 $\varepsilon > 0$。（注意，我们并不必须从 $K$ 当中选取 $\mathcal{F}$ 的成员，尽管这样做是可能的。）
+为证其逆，假设 $K$ uniformly bounded（一致有界）且 equicontinuous（等度连续）。我们要证明 $K$ 是 totally bounded（全有界）的。设 $\varepsilon > 0$。我们将在空间中为 $K$ 找一个 $\varepsilon$-网 $\mathcal{F}$。这意味着 $\mathcal{F}$ 必须是 $C[a,b]$ 中函数的一个有限收集，使得 $K$ 的每个成员都距离 $\mathcal{F}$ 的某个成员小于 $\varepsilon > 0$。（注意，我们并不必须从 $K$ 当中选取 $\mathcal{F}$ 的成员，尽管这样做是可能的。）
 
-选取 $M \in \mathbb{N}$，使得对所有 $x \in X$ 与 $g \in K$ 有 $|g(x)| \leq M$。设 $\varepsilon > 0$。由于 $K$ 等度连续，存在 $\delta > 0$，使得
+选取 $M \in \mathbb{N}$，使得对所有 $x \in X$ 与 $g \in K$ 有 $|g(x)| \leq M$。设 $\varepsilon > 0$。由于 $K$ equicontinuous（等度连续），存在 $\delta > 0$，使得
 
 ```math
 |x - y| < \delta, \ \ g \in K \ \ \Rightarrow \ \ |g(x) - g(y)| < \varepsilon/4 .
 \tag{31}
 ```
 
-利用此数 $\delta$，我们用足够靠近的点 $x_1, x_2, \ldots, x_n$ 来细分 $[a,b]$，使得 $[a,b]$ 中每个点都落在这些点某一点的 $\delta$ 邻域之内。（注意，这将构成紧致度量空间 $[a,b]$ 的一个 $\delta$-网。）
+利用此数 $\delta$，我们用足够靠近的点 $x_1, x_2, \ldots, x_n$ 来细分 $[a,b]$，使得 $[a,b]$ 中每个点都落在这些点某一点的 $\delta$ 邻域之内。（注意，这将构成紧致 metric space（度量空间） $[a,b]$ 的一个 $\delta$-网。）
 
 选取 $m \in \mathbb{N}$ 使 $1/m < \varepsilon/4$，并把区间 $[-M, M]$ 剖分为 $2Mm$ 个 congruent intervals（全等的小区间）：
 
@@ -1385,7 +1385,7 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 
 在 §13.11.4 中我们见到 contraction mapping principle（压缩映射原理）如何被用来证明 differential equation（微分方程）$y'=f(x,\,y)$ 解的 existence and uniqueness theorem（存在性与唯一性定理）。
 
-当时为应用压缩映射原理所需的假设，是函数 $f$ 必须满足一个 Lipschitz condition（Lipschitz 条件）。
+当时为应用 contraction map（压缩映射）原理所需的假设，是函数 $f$ 必须满足一个 Lipschitz condition（Lipschitz 条件）。
 
 要在更弱的假设下（这一次不再有唯一性）获得一个存在性定理，我们需要换一种途径。
 
@@ -1403,7 +1403,7 @@ y' = f(x,\,y),\qquad y(x_0)=y_0,
 x_0 < x_1 < x_2 < \cdots < x_n = b,
 ```
 
-再用一条分段线性函数（piecewise linear function）来近似解。
+再用一条 piecewise linear function（分段线性函数）来近似解。
 
 写出
 
@@ -1427,7 +1427,7 @@ y_n = y_{n-1} + f(x_{n-1},\,y_{n-1})(x_n-x_{n-1}).
 
 在实际操作中，这个方法能给出解的一个合理近似。
 
-若我们能证明序列 $\{k_n\}$ 一致收敛到一个函数 $k$、且这个函数 $k$ 确实解出了该初值问题，就可把它作为存在性证明的基础。
+若我们能证明序列 $\{k_n\}$ uniform convergence（一致收敛）到一个函数 $k$、且这个函数 $k$ 确实解出了该 initial value problem（初值问题），就可把它作为存在性证明的基础。
 
 <!-- page 628: 书页 612, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 612 ｜ §13.12 Compactness（紧致性）</span>
@@ -1439,25 +1439,25 @@ y_n = y_{n-1} + f(x_{n-1},\,y_{n-1})(x_n-x_{n-1}).
 <span style="color:#c0392b">**图 13.8（Figure 13.8）**</span> 集合 $W$ 及其在 $x$ 轴上的投影到 $[a,b]$，即 Theorem 13.103 证明中所用到的情形。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> Peano existence theorem（佩亚诺存在定理）是本小节的高潮之一：它把微分方程解的存在性从 Lipschitz condition（利普希茨条件）放宽到只要求 $f$ 连续，代价是失去唯一性。第一性原理地看，§13.11 的 contraction mapping（压缩映射）能同时给出存在与唯一，是因为压缩映射自带一个小于 1 的收缩因子，让 Picard 迭代每走一步都把误差乘以这个因子，几何级数式地挤向唯一不动点；这与 Strang 的 Jacobi 迭代收敛判据——谱半径 $\rho(B)<1$——同源：收缩因子小于 1 是离散迭代收敛的充分条件，压缩映射只是把这套判据搬到度量空间中，把范数压缩换成度量压缩。连续性只保证 $f$ 不跳跃，不保证两条解曲线彼此靠拢，所以存在与唯一在这里第一次分家。这值得当成一条思维模板：存在性问“至少有一个”，唯一性问“至多有一个”，它们是两条独立的问题线，不能默认打包处理。
+> Peano existence theorem（佩亚诺存在定理）是本小节的高潮之一：它把微分方程解的存在性从 Lipschitz condition（利普希茨条件）放宽到只要求 $f$ 连续，代价是失去唯一性。第一性原理地看，§13.11 的 contraction mapping（压缩映射）能同时给出存在与唯一，是因为 contraction map（压缩映射）自带一个小于 1 的收缩因子，让 Picard 迭代每走一步都把误差乘以这个因子，几何级数式地挤向唯一 fixed point（不动点）；这与 Strang 的 Jacobi 迭代收敛判据—— spectral radius（谱半径） $\rho(B)<1$——同源：收缩因子小于 1 是离散迭代收敛的充分条件， contraction map（压缩映射）只是把这套判据搬到 metric space（度量空间）中，把 norm（范数）压缩换成度量压缩。连续性只保证 $f$ 不跳跃，不保证两条解曲线彼此靠拢，所以存在与唯一在这里第一次分家。这值得当成一条思维模板：存在性问“至少有一个”，唯一性问“至多有一个”，它们是两条独立的问题线，不能默认打包处理。
 >
 > 证明的骨架是 Euler method（欧拉折线法，Euler 1768 年提出，即今天数值解 ODE 的前向 Euler 方法）。取步长 $\varepsilon>0$，在节点 $t_n=t_0+n\varepsilon$ 上用递推 $k_\varepsilon(t_{n+1})=k_\varepsilon(t_n)+\varepsilon f(t_n,k_\varepsilon(t_n))$ 搭出逐段线性的近似解 $k_\varepsilon$。这条递推可用 6.042J 的归纳法读：给定 $k_\varepsilon(t_n)$，下一步被唯一确定，整条折线由归纳定义；也可用 CLRS 的 loop invariant（循环不变量）读：第 $n$ 步循环开始前，折线已在 $[t_0,t_n]$ 上定义好且相邻节点满足递推式。区别在于，CLRS 的循环不变量服务于有限步停机后的正确性，而这里的归纳只负责造近似对象，真正的结论要靠后面的取极限，归纳本身并不终结。CSAPP 的资源视角同样精确：真实硬件上 $\varepsilon$ 越小截断误差越小，但步数 $1/\varepsilon$ 越多，IEEE 754 浮点舍入逐步累积，$\varepsilon$ 不能无限小；Peano 证明里 $\varepsilon\to 0$ 发生在精确算术的数学世界，没有舍入——这是数值实验与存在性证明的关键区别。
 >
-> 技术核心是把一族 $\{k_\varepsilon\}$ 装进一个有界且 equicontinuous（等度连续）的集合 $K$。有界来自 $f$ 在紧集 $W$ 上有最大模 $M$，于是斜率 $|k_\varepsilon'|\le M$ 被统一控制；等度连续的意思是全族的振荡速度被同一块表控制，不会出现某些成员抖得越来越快。Arzelà–Ascoli theorem（阿尔泽拉–阿斯科利定理）随即抽出一致收敛子列 $k_{1/n_i}\to k$。这个抽取动作内部用的是 6.042J 的对角线论证：先在可数稠密点集上逐点抽子列，再用等度连续把逐点收敛升级为一致收敛；区别在于，6.042J 的对角线用于制造矛盾（实数不可数），这里用于制造对象（一条子列），可命名为“对角线抽取法”。
+> 技术核心是把一族 $\{k_\varepsilon\}$ 装进一个有界且 equicontinuous（等度连续）的集合 $K$。有界来自 $f$ 在紧集 $W$ 上有最大模 $M$，于是斜率 $|k_\varepsilon'|\le M$ 被统一控制；等度连续（equicontinuous）的意思是全族的振荡速度被同一块表控制，不会出现某些成员抖得越来越快。Arzelà–Ascoli theorem（阿尔泽拉–阿斯科利定理）随即抽出 uniform convergence（一致收敛）子列 $k_{1/n_i}\to k$。这个抽取动作内部用的是 6.042J 的对角线论证：先在可数稠密点集上逐点抽子列，再用 equicontinuous（等度连续）把 pointwise convergence（逐点收敛）升级为 uniform convergence（一致收敛）；区别在于，6.042J 的对角线用于制造矛盾（实数不可数），这里用于制造对象（一条子列），可命名为“对角线抽取法”。
 >
-> 最后把 $k_\varepsilon$ 写成积分形式再取极限。每个折线段上，$k_\varepsilon(t)$ 与 $y_0+\int_{t_0}^{t}f(s,k_\varepsilon(s))\,ds$ 只差一个小区间内的积分误差项，随 $\varepsilon\to 0$ 一致趋于零；又因 $f$ 在 $W$ 上 uniform continuity（一致连续），$k_{1/n_i}\to k$ 一致收敛，故 $f(s,k_{1/n_i}(s))\to f(s,k(s))$ 一致收敛，极限号穿过积分号，得到 $k(t)=y_0+\int_{t_0}^{t}f(s,k(s))\,ds$，即 $k$ 是真解。整条证明可命名为“近似造族—紧性抽子列法”：先造一簇近似解，再从近似解中抽取收敛子列得到真解，这比硬凑一个解万能得多，也是日后泛函分析中紧性、弱紧性证存在性的雏形。
+> 最后把 $k_\varepsilon$ 写成积分形式再取极限。每个折线段上，$k_\varepsilon(t)$ 与 $y_0+\int_{t_0}^{t}f(s,k_\varepsilon(s))\,ds$ 只差一个小区间内的积分误差项，随 $\varepsilon\to 0$ 一致趋于零；又因 $f$ 在 $W$ 上 uniform continuity（一致连续），$k_{1/n_i}\to k$ uniform convergence（一致收敛），故 $f(s,k_{1/n_i}(s))\to f(s,k(s))$ uniform convergence（一致收敛），极限号穿过积分号，得到 $k(t)=y_0+\int_{t_0}^{t}f(s,k(s))\,ds$，即 $k$ 是真解。整条证明可命名为“近似造族—紧性抽子列法”：先造一簇近似解，再从近似解中抽取收敛子列得到真解，这比硬凑一个解万能得多，也是日后泛函分析中紧性、弱紧性证存在性的雏形。
 >
-> 仅连续时解不必唯一。Peano 自己 1890 年举出 $y'=3y^{2/3},\ y(0)=0$（习题 13.12.59）：$f(y)=3y^{2/3}$ 在 $0$ 附近连续，但导数 $2y^{-1/3}$ 爆炸，故非 Lipschitz。该方程有 $y\equiv 0$ 与 $y=x^3$（$x\ge 0$）两个解，更有无穷多个“先停在零、再从任意 $c\ge 0$ 处起飞”的解 $y=\max\{0,(x-c)^3\}$。数值上，从 $y(0)=0$ 出发的 Euler 方法因 $f(0)=0$ 会永远停在零解，看不见其他解。这正与 §13.11 压缩映射的“存在且唯一”形成对照：连续性买到存在，Lipschitz 才买到唯一。
+> 仅连续时解不必唯一。Peano 自己 1890 年举出 $y'=3y^{2/3},\ y(0)=0$（习题 13.12.59）：$f(y)=3y^{2/3}$ 在 $0$ 附近连续，但导数 $2y^{-1/3}$ 爆炸，故非 Lipschitz。该方程有 $y\equiv 0$ 与 $y=x^3$（$x\ge 0$）两个解，更有无穷多个“先停在零、再从任意 $c\ge 0$ 处起飞”的解 $y=\max\{0,(x-c)^3\}$。数值上，从 $y(0)=0$ 出发的 Euler 方法因 $f(0)=0$ 会永远停在零解，看不见其他解。这正与 §13.11 contraction map（压缩映射）的“存在且唯一”形成对照：连续性买到存在，Lipschitz 才买到唯一。
 
 ---
 
-遗憾的是，我们想采用的假设——函数 $f$ 的连续性——实在太弱，不足以证明序列 $\{k_n\}$ 一致收敛。
+遗憾的是，我们想采用的假设——函数 $f$ 的连续性——实在太弱，不足以证明序列 $\{k_n\}$ uniform convergence（一致收敛）。
 
-但我们可以用 compactness argument（紧致性论证）来获得一个一致收敛的 subsequence（子序列）。
+但我们可以用 compactness argument（紧致性论证）来获得一个 uniform convergence（一致收敛）的 subsequence（子序列）。
 
-关键在于利用 $f$ 的连续性来设计一个区间 $[x_0,\,b]$，使得这样的函数序列 $\{k_n\}$ 在其中既有界又等度连续。
+关键在于利用 $f$ 的连续性来设计一个区间 $[x_0,\,b]$，使得这样的函数序列 $\{k_n\}$ 在其中既有界又 equicontinuous（等度连续）。
 
-于是 Arzelà-Ascoli 定理便提供了那个子序列。
+于是 Arzelà-Ascoli 定理便提供了那个 subsequence（子序列）。
 
 这一对 Cauchy 与 Lipschitz 经典存在性定理的改进，是 Peano 在 1886 年取得的。
 
@@ -1490,7 +1490,7 @@ k(x_0)=y_0,\qquad k'(x)=f(x,\,k(x))\ \text{ 对所有 } x\in[a,\,b].
 
 我们的策略实质上是：在 $[a,\,b]$ 上构造一簇穿过 $(x_0,\,y_0)$ 的 approximate solution（近似解），称此簇为 $K$。
 
-然后我们证明该集合 $K$ 在 $C([a,\,b])$ 中是紧致的，并利用紧致性来证明作为 $K$ 中一点的函数 $k$ 的存在性。
+然后我们证明该集合 $K$ 在 $C([a,\,b])$ 中是紧致的，并利用 compactness（紧致性）来证明作为 $K$ 中一点的函数 $k$ 的存在性。
 
 我们首先选取区间 $[a,\,b]$。
 
@@ -1590,14 +1590,14 @@ k_\varepsilon(x)=y_0+\int_{x_0}^{x} k_\varepsilon'(t)\,dt
 
 $k_\varepsilon'$ 在集合 $\{x_0,\,x_1,\ldots,x_n\}$ 上可能不存在，这一事实并不影响上述积分。
 
-由于序列 $\{k_{(1/n)}\}$ 含于 $K$ 且 $K$ 紧致，故该序列包含一个一致收敛到某个函数 $k\in K$ 的子序列 $\{k_{(1/n_i)}\}$。
+由于序列 $\{k_{(1/n)}\}$ 含于 $K$ 且 $K$ 紧致，故该序列包含一个 uniform convergence（一致收敛）到某个函数 $k\in K$ 的 subsequence（子序列） $\{k_{(1/n_i)}\}$。
 
 <!-- page 630: 书页 614, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 614 ｜ §13.12 Compactness（紧致性）</span>
 
 注意 $k$ 在 $[x_0,\,b]$ 上必然连续。
 
-由于 $f$ 在 $W$ 上一致连续，函数 $f(t,\,k_{(1/n_i)}(t))$ 在 $[x_0,\,b]$ 上一致收敛到函数 $f(t,\,k(t))$。
+由于 $f$ 在 $W$ 上 uniform continuity（一致连续），函数 $f(t,\,k_{(1/n_i)}(t))$ 在 $[x_0,\,b]$ 上 uniform convergence（一致收敛）到函数 $f(t,\,k(t))$。
 
 注意到 (35)，我们现在可从 (36) 推出
 
@@ -1631,7 +1631,7 @@ $\square$
 
 ### p614 <span id="sec-13-13" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.13 Baire 纲定理（Baire Category Theorem）</span>
 
-在 §6.4 中，我们证明了关于度量空间 $\mathbb{R}$ 的 Baire category theorem（Baire 纲定理）。
+在 §6.4 中，我们证明了关于 metric space（度量空间） $\mathbb{R}$ 的 Baire category theorem（Baire 纲定理）。
 
 现在我们完全有能力对任意 complete metric space（完备度量空间）建立同样这一定理。
 
@@ -1639,30 +1639,30 @@ $\square$
 
 然后，在 §13.14 中，我们给出这个定理的一些应用。
 
-在你继续进行同一套思想在抽象度量空间中的展开之前，也许应当复习一下 §6.3 与 §6.4，看看这些思想在实直线这一特殊背景下是如何表现的。
+在你继续进行同一套思想在抽象 metric space（度量空间）中的展开之前，也许应当复习一下 §6.3 与 §6.4，看看这些思想在实直线这一特殊背景下是如何表现的。
 
-我们首先回顾度量空间中 nowhere dense set（无处稠密集）的定义（该定义见于 §13.5，且已在习题 13.5.21 与 13.6.21 中使用过）。
+我们首先回顾 metric space（度量空间）中 nowhere dense set（无处稠密集）的定义（该定义见于 §13.5，且已在习题 13.5.21 与 13.6.21 中使用过）。
 
-在给出一些无处稠密集的例子之后，我们转而给出 Baire 纲定理的证明——它断言：一个完备空间不能是任一序列的无处稠密集的并。
+在给出一些 nowhere dense（无处稠密）集的例子之后，我们转而给出 Baire 纲定理的证明——它断言：一个完备空间不能是任一序列的 nowhere dense（无处稠密）集的并。
 
 #### p614 <span id="sec-13-13-1" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.13.1 无处稠密集（Nowhere Dense Sets）</span>
 
-在实直线上，集合 $A$ 是无处稠密的，如果它不在任何区间内稠密。
+在实直线上，集合 $A$ 是 nowhere dense（无处稠密）的，如果它不在任何区间内稠密。
 
 这意味着，给定任意一个区间 $(a,\,b)$，总存在一个子区间 $(c,\,d)\subset(a,\,b)$ 它不含 $A$ 的任何点。
 
-在度量空间中，开区间的角色由 open ball（开球）来扮演。
+在 metric space（度量空间）中，开区间的角色由 open ball（开球）来扮演。
 
 下面是其正式定义。
 
 <span style="color:#2471a3;font-weight:bold;">[definition]</span>
 
-<span style="color:#00838f">**Definition 13.104.** 设 $(X,\,d)$ 是一个度量空间。集合 $A\subset X$ 称为 nowhere dense（无处稠密的），如果给定 $X$ 中的任意开球 $B(x,\,\varepsilon)$，总存在一个开球 $B(y,\,\delta)\subset B(x,\,\varepsilon)$ 使得 $A\cap B(y,\,\delta)=\varnothing$。</span>
+<span style="color:#00838f">**Definition 13.104.** 设 $(X,\,d)$ 是一个 metric space（度量空间）。集合 $A\subset X$ 称为 nowhere dense（无处稠密的），如果给定 $X$ 中的任意 open ball（开球） $B(x,\,\varepsilon)$，总存在一个 open ball（开球） $B(y,\,\delta)\subset B(x,\,\varepsilon)$ 使得 $A\cap B(y,\,\delta)=\varnothing$。</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> nowhere dense（无处稠密）是一把度量稀疏的尺子：集合 $E$ 无处稠密，指它在每个开球里都留下一个不含它的子球，等价于闭包内部为空 $\operatorname{int}(\overline E)=\varnothing$。第一性原理地拆开：稠密刻画“处处有它的点”，无处稠密刻画“处处有避开它的洞”——连闭包都装不下任何开球。一个具体例子：$\{1/n:n\in\mathbb N\}$ 在 $\mathbb R$ 中无处稠密，因为其闭包 $\{0\}\cup\{1/n:n\in\mathbb N\}$ 内部为空；而 $\mathbb Q$ 在 $\mathbb R$ 中稠密却并不无处稠密，因为 $\overline{\mathbb Q}=\mathbb R$ 内部非空。可见“稠密”与“无处稠密”不是简单反义词：$\mathbb Q$ 是处处有点的厚集，$\{1/n\}$ 是处处有洞的薄集，二者度量的是不同维度。
+> nowhere dense（无处稠密）是一把度量稀疏的尺子：集合 $E$ nowhere dense（无处稠密），指它在每个 open ball（开球）里都留下一个不含它的子球，等价于 closure（闭包）内部为空 $\operatorname{int}(\overline E)=\varnothing$。第一性原理地拆开：稠密刻画“处处有它的点”， nowhere dense（无处稠密）刻画“处处有避开它的洞”——连 closure（闭包）都装不下任何 open ball（开球）。一个具体例子：$\{1/n:n\in\mathbb N\}$ 在 $\mathbb R$ 中 nowhere dense（无处稠密），因为其 closure（闭包） $\{0\}\cup\{1/n:n\in\mathbb N\}$ 内部为空；而 $\mathbb Q$ 在 $\mathbb R$ 中稠密却并不 nowhere dense（无处稠密），因为 $\overline{\mathbb Q}=\mathbb R$ 内部非空。可见“稠密”与“nowhere dense（无处稠密）”不是简单反义词：$\mathbb Q$ 是处处有点的厚集，$\{1/n\}$ 是处处有洞的薄集，二者度量的是不同维度。
 >
-> 真正冲击直觉的是例 13.106：所有连续函数 $C[a,b]$ 作为所有有界函数 $M[a,b]$ 的子集竟无处稠密，即在所有有界函数里连续函数是极稀有的窄带。证明机制：取任意 $f\in C[a,b]$ 和任意 $\varepsilon>0$，在区间内部取点 $c$，构造 $g$：当 $x\le c$ 时 $g(x)=f(x)$，当 $x>c$ 时 $g(x)=f(x)+\varepsilon/2$，也就是把 $f$ 在 $c$ 右侧整体抬升 $\varepsilon/2$。$g$ 有界且 $\|g-f\|_\infty=\varepsilon/2<\varepsilon$，落在开球内；但 $g$ 在 $c$ 处左极限为 $f(c)$、右极限为 $f(c)+\varepsilon/2$，上下极限之差为 $\varepsilon/2\ne 0$，故 $g$ 在 $c$ 不连续。于是每个开球都装不进 $C[a,b]$；又 $C[a,b]$ 在 $M[a,b]$ 中闭（一致收敛的连续函数列极限仍连续），所以无处稠密。落地例子：取 $f\equiv 0$ 于 $[0,1]$、$\varepsilon=2$、$c=1/2$，则 $g$ 是 $x\le 1/2$ 取 $0$、$x>1/2$ 取 $1$ 的阶跃函数，$\|g-f\|_\infty=1<2$ 却在 $c$ 处跳跃。这个证明的精髓可命名为“跳板编码法”：把“在 $c$ 连续”这个逐点性质编码成上下极限之差是否为零这个数值量，用一次 $\varepsilon/2$ 抬升制造出可比较的差。这正可比拟 CSAPP 里用位模式把布尔性质编码成可比较数值：IEEE 754 把符号、阶码、尾数拼进 32 位或 64 位模式，使浮点数可以按位比较和舍入；这里把连续性编码成极限差，使稠密性论证可以动手构造。区别在于位模式是有限精度编码，必有舍入误差；极限差是精确数学量，不损失信息。
+> 真正冲击直觉的是例 13.106：所有连续函数 $C[a,b]$ 作为所有有界函数 $M[a,b]$ 的子集竟 nowhere dense（无处稠密），即在所有有界函数里连续函数是极稀有的窄带。证明机制：取任意 $f\in C[a,b]$ 和任意 $\varepsilon>0$，在区间内部取点 $c$，构造 $g$：当 $x\le c$ 时 $g(x)=f(x)$，当 $x>c$ 时 $g(x)=f(x)+\varepsilon/2$，也就是把 $f$ 在 $c$ 右侧整体抬升 $\varepsilon/2$。$g$ 有界且 $\|g-f\|_\infty=\varepsilon/2<\varepsilon$，落在 open ball（开球）内；但 $g$ 在 $c$ 处左极限为 $f(c)$、右极限为 $f(c)+\varepsilon/2$，上下极限之差为 $\varepsilon/2\ne 0$，故 $g$ 在 $c$ 不连续。于是每个 open ball（开球）都装不进 $C[a,b]$；又 $C[a,b]$ 在 $M[a,b]$ 中闭（uniform convergence（一致收敛）的连续函数列极限仍连续），所以 nowhere dense（无处稠密）。落地例子：取 $f\equiv 0$ 于 $[0,1]$、$\varepsilon=2$、$c=1/2$，则 $g$ 是 $x\le 1/2$ 取 $0$、$x>1/2$ 取 $1$ 的阶跃函数，$\|g-f\|_\infty=1<2$ 却在 $c$ 处跳跃。这个证明的精髓可命名为“跳板编码法”：把“在 $c$ 连续”这个逐点性质编码成上下极限之差是否为零这个数值量，用一次 $\varepsilon/2$ 抬升制造出可比较的差。这正可比拟 CSAPP 里用位模式把布尔性质编码成可比较数值：IEEE 754 把符号、阶码、尾数拼进 32 位或 64 位模式，使浮点数可以按位比较和舍入；这里把连续性编码成极限差，使稠密性论证可以动手构造。区别在于位模式是有限精度编码，必有舍入误差；极限差是精确数学量，不损失信息。
 >
 > 这些例子是为 Baire 纲定理铺路：既然连续函数都如此小众，则大多数有界函数可以很坏。这里“大多数”是纲意义——坏集的补集稠密——而不是 6.042J 的计数意义，也不是测度意义。这正是下一条定理在哲学上担保的事实。
 
@@ -1673,15 +1673,15 @@ $\square$
 <!-- page 631: 书页 615, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 615 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
 
-承接上一页刚确立的 nowhere dense（无处稠密）定义，我们直接由此定义看到：若集合 $A$ 在任何 open ball（开球）中都称不上 dense（稠密），则 $A$ 就是无处稠密的。容易验证（见习题 13.13.6）：$A$ 是无处稠密的，当且仅当 $A$ 具有 empty interior（空内部）。因此，一个 closed set（闭集）是无处稠密的，当且仅当它的 complement（补集）是稠密的。
+承接上一页刚确立的 nowhere dense（无处稠密）定义，我们直接由此定义看到：若集合 $A$ 在任何 open ball（开球）中都称不上 dense（稠密），则 $A$ 就是 nowhere dense（无处稠密）的。容易验证（见习题 13.13.6）：$A$ 是 nowhere dense（无处稠密）的，当且仅当 $A$ 具有 empty interior（空内部）。因此，一个 closed set（闭集）是 nowhere dense（无处稠密）的，当且仅当它的 complement（补集）是稠密的。
 
 让我们来看一些例子。
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.105（Example 13.105）**：设 $K$ 是区间 $[0,1]$ 中的 Cantor set（Cantor 集）。把它看作 $[0,1]$ 的子集时，它显然是无处稠密的。〔此地要小心：若改取度量空间（metric space）$(K,d)$，其中 $d$ 是通常度量，则 $K$ 就不再是无处稠密集了，恰恰相反，它是稠密的。〕 $\square$
+<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.105（Example 13.105）**：设 $K$ 是区间 $[0,1]$ 中的 Cantor set（Cantor 集）。把它看作 $[0,1]$ 的子集时，它显然是 nowhere dense（无处稠密）的。〔此地要小心：若改取度量空间（metric space）$(K,d)$，其中 $d$ 是通常度量，则 $K$ 就不再是 nowhere dense（无处稠密）集了，恰恰相反，它是稠密的。〕 $\square$
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.615</span>
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.106（Example 13.106）**：我们要证明：所有连续函数（continuous function）构成的集合 $A = C[a,b]$，作为有界函数空间 $M[a,b]$ 的子集时，是无处稠密的。（再次强调，我们是在空间 $M[a,b]$ 中考察这一点，而非在 $C[a,b]$ 中。）设 $B(f,\varepsilon)$ 是 $M[a,b]$ 中的任意一个开球。我们将找出另一个开球 $B(g,\delta)$，它包含在 $B(f,\varepsilon)$ 之内，却不含 $A$ 的任何成员，也就是说，这个球 $B(g,\delta)$ 必须不含任何连续函数。
+<span style="color:#2471a3;font-weight:bold;">[example]</span> **例 13.106（Example 13.106）**：我们要证明：所有连续函数（continuous function）构成的集合 $A = C[a,b]$，作为有界函数空间 $M[a,b]$ 的子集时，是 nowhere dense（无处稠密）的。（再次强调，我们是在空间 $M[a,b]$ 中考察这一点，而非在 $C[a,b]$ 中。）设 $B(f,\varepsilon)$ 是 $M[a,b]$ 中的任意一个 open ball（开球）。我们将找出另一个 open ball（开球） $B(g,\delta)$，它包含在 $B(f,\varepsilon)$ 之内，却不含 $A$ 的任何成员，也就是说，这个球 $B(g,\delta)$ 必须不含任何连续函数。
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.615</span>
 
@@ -1755,7 +1755,7 @@ B(g,\delta) \cap A = \varnothing.
 ```math
 d_\infty(x,y) = \sup_i |x_i - y_i|
 ```
-（参见例 13.9）。我们要证明：收敛序列（convergent sequence）构成的子集 $c$ 在 $\ell_\infty$ 中是无处稠密的。为此，我们证明 $c$ 是闭的，并且它的补集是稠密的。
+（参见例 13.9）。我们要证明：收敛序列（convergent sequence）构成的子集 $c$ 在 $\ell_\infty$ 中是 nowhere dense（无处稠密）的。为此，我们证明 $c$ 是闭的，并且它的补集是稠密的。
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.616</span>
 
@@ -1769,7 +1769,7 @@ L = \limsup_i x_i > \liminf_i x_i = l.
 ```
 于是 $y \in \ell_\infty \setminus c$。这就证明了 $\ell_\infty \setminus c$ 是开的：每个 $x \in \ell_\infty \setminus c$ 都有一个包含在 $\ell_\infty \setminus c$ 中的邻域。
 
-还需检验 $c$ 的补集是稠密的。设 $B(x,\varepsilon)$ 是 $\ell_\infty$ 中的一个开球，我们希望证明 $B(x,\varepsilon)$ 含有 $\ell_\infty \setminus c$ 中的点。若 $x \notin c$，则无须再证，故假设 $x \in c$。设 $L = \lim_i x_i$，则存在 $N \in \mathbb{N}$，使得当 $i \geq N$ 时 $|x_i - L| < \varepsilon/2$。考虑这样的序列 $y = \{y_i\}$：
+还需检验 $c$ 的补集是稠密的。设 $B(x,\varepsilon)$ 是 $\ell_\infty$ 中的一个 open ball（开球），我们希望证明 $B(x,\varepsilon)$ 含有 $\ell_\infty \setminus c$ 中的点。若 $x \notin c$，则无须再证，故假设 $x \in c$。设 $L = \lim_i x_i$，则存在 $N \in \mathbb{N}$，使得当 $i \geq N$ 时 $|x_i - L| < \varepsilon/2$。考虑这样的序列 $y = \{y_i\}$：
 ```math
 y_i = \begin{cases} x_i, & \text{若 } i < N, \\ L + \varepsilon/2, & \text{若 } i \geq N \text{ 且 } i \text{ 为奇数}, \\ L - \varepsilon/2, & \text{若 } i \geq N \text{ 且 } i \text{ 为偶数}. \end{cases}
 ```
@@ -1795,22 +1795,22 @@ y_i = \begin{cases} x_i, & \text{若 } i < N, \\ L + \varepsilon/2, & \text{若 
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">**13.13.2　The Baire Category Theorem（Baire 纲定理）**</span>
 
-在实直线（real line）上，Baire 纲定理断言：任意可数个无处稠密集（nowhere dense set）的并集都是"小"的，小到其 complement（补集）在实直线上是稠密的。我们或可预期这一结论能推广到一般的 metric space（度量空间）。
+在实直线（real line）上，Baire 纲定理断言：任意可数个 nowhere dense set（无处稠密集）的并集都是"小"的，小到其 complement（补集）在实直线上是稠密的。我们或可预期这一结论能推广到一般的 metric space（度量空间）。
 
 事实上只需要补充一个假设：该空间是完备的（complete）。
 
-这样我们便得到一般度量空间中 Baire 纲定理的陈述。
+这样我们便得到一般 metric space（度量空间）中 Baire 纲定理的陈述。
 
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.108（Baire）**</span>设 $(X,d)$ 是完备度量空间，并设 $S$ 是 $X$ 中可数个无处稠密集的并集。那么 $X \setminus S$ 在 $X$ 中是稠密的。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.108（Baire）**</span>设 $(X,d)$ 是 complete metric space（完备度量空间），并设 $S$ 是 $X$ 中可数个 nowhere dense（无处稠密）集的并集。那么 $X \setminus S$ 在 $X$ 中是稠密的。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> Baire category theorem（贝尔纲定理）是全章最深刻的断言之一：完备度量空间不能被可数个无处稠密集的并集盖满；更精确地说，这些集合并集的补集仍然稠密。第一性原理：完备空间是厚实的，因为每个 Cauchy 列都有极限，没有缝隙；无处稠密集是薄片，因为每个开球里都挖得出避开它的子球；可数无穷个薄片叠起来依旧盖不住一块厚实空间。为表述方便引入术语：first category（第一纲，又称贫集）指可数个无处稠密集的并集，其补集称为 residual set（剩余集）。Baire 定理即：完备空间中剩余集稠密。
+> Baire category theorem（贝尔纲定理）是全章最深刻的断言之一：完备度量空间（complete metric space）不能被可数个 nowhere dense（无处稠密）集的并集盖满；更精确地说，这些集合并集的补集仍然稠密。第一性原理：完备空间是厚实的，因为每个 Cauchy 列都有极限，没有缝隙；无处稠密（nowhere dense）集是薄片，因为每个 open ball（开球）里都挖得出避开它的子球；可数无穷个薄片叠起来依旧盖不住一块厚实空间。为表述方便引入术语：first category（第一纲，又称贫集）指可数个 nowhere dense（无处稠密）集的并集，其补集称为 residual set（剩余集）。Baire 定理即：完备空间中 residual set（剩余集）稠密。
 >
-> 证明的精髓是嵌套闭球加完备性只用一次。任取开球 $B_0$，目标是证明 $B_0$ 碰到补集。因为 $\overline{S_1}$ 内部为空，$B_0\setminus\overline{S_1}$ 是非空开集，可取开球 $B_1$ 使 $\overline{B_1}\subset B_0\setminus\overline{S_1}$ 且半径 $<1$；归纳地，第 $n$ 步取 $B_{n+1}$ 使 $\overline{B_{n+1}}\subset B_n\setminus\overline{S_{n+1}}$ 且半径 $<1/(n+1)$。这一步可命名为“冻结切片法”：每一步把已选好的球冻结住，再针对下一张薄片 $S_{n+1}$ 切出一个更小的洞，保证新球同时避开所有已处理的薄片。归纳不变量是“$B_n$ 避开前 $n$ 张薄片”，这形似 CLRS 的 loop invariant（循环不变量）；区别在于 CLRS 的循环有限步停机、由算法本身保证终止，而这里的循环可数无限，终止由完备性这个外部引擎提供。球心列 $\{x_n\}$ 因直径趋于零而成为 Cauchy sequence（柯西列），完备性只用在这里：$x_n\to x$；对每个 $n$，$x\in\overline{B_{n+1}}\subset B_n\setminus\overline{S_{n+1}}$，所以 $x$ 落在所有 $B_n$ 里，而 $B_n$ 又避开 $\overline{S_n}\supset S_n$，故 $x$ 落在每个 $S_n$ 之外，同时 $x\in B_0$，于是 $B_0$ 与补集相交。可数多个薄片之所以盖不住，正因每个薄片只挡住一个阶段，球列却把“避开已处理薄片”这件事一路继承下去。
+> 证明的精髓是嵌套 closed ball（闭球）加 completeness（完备性）只用一次。任取 open ball（开球） $B_0$，目标是证明 $B_0$ 碰到补集。因为 $\overline{S_1}$ 内部为空，$B_0\setminus\overline{S_1}$ 是非空 open set（开集），可取 open ball（开球） $B_1$ 使 $\overline{B_1}\subset B_0\setminus\overline{S_1}$ 且半径 $<1$；归纳地，第 $n$ 步取 $B_{n+1}$ 使 $\overline{B_{n+1}}\subset B_n\setminus\overline{S_{n+1}}$ 且半径 $<1/(n+1)$。这一步可命名为“冻结切片法”：每一步把已选好的球冻结住，再针对下一张薄片 $S_{n+1}$ 切出一个更小的洞，保证新球同时避开所有已处理的薄片。归纳不变量是“$B_n$ 避开前 $n$ 张薄片”，这形似 CLRS 的 loop invariant（循环不变量）；区别在于 CLRS 的循环有限步停机、由算法本身保证终止，而这里的循环可数无限，终止由 completeness（完备性）这个外部引擎提供。球心列 $\{x_n\}$ 因 diameter（直径）趋于零而成为 Cauchy sequence（柯西列）， completeness（完备性）只用在这里：$x_n\to x$；对每个 $n$，$x\in\overline{B_{n+1}}\subset B_n\setminus\overline{S_{n+1}}$，所以 $x$ 落在所有 $B_n$ 里，而 $B_n$ 又避开 $\overline{S_n}\supset S_n$，故 $x$ 落在每个 $S_n$ 之外，同时 $x\in B_0$，于是 $B_0$ 与补集相交。可数多个薄片之所以盖不住，正因每个薄片只挡住一个阶段，球列却把“避开已处理薄片”这件事一路继承下去。
 >
-> 一个具体例子把定理落到地面：取 $\mathbb R$ 与有理数枚举 $\{q_n\}$，令 $S_n=\{q_n\}$。每个单点集无处稠密，故 $\mathbb Q=\bigcup_n S_n$ 是第一纲集；Baire 定理推出 $\mathbb R\setminus\mathbb Q$（无理数集）稠密，且 $\mathbb R$ 本身不是第一纲。这与 6.042J 形成漂亮的对照：对角线论证证明 $\mathbb R$ 不可数、$\mathbb Q$ 可数；Baire 定理证明 $\mathbb Q$ 是薄片之并、其补集稠密。两者都说“$\mathbb R$ 比 $\mathbb Q$ 大”，但“大”的含义不同：一个是基数意义（数数），一个是纲意义（厚薄），互不替代。
+> 一个具体例子把定理落到地面：取 $\mathbb R$ 与有理数枚举 $\{q_n\}$，令 $S_n=\{q_n\}$。每个 singleton set（单点集） nowhere dense（无处稠密），故 $\mathbb Q=\bigcup_n S_n$ 是 first category（第一纲）集；Baire 定理推出 $\mathbb R\setminus\mathbb Q$（无理数集）稠密，且 $\mathbb R$ 本身不是 first category（第一纲）。这与 6.042J 形成漂亮的对照：对角线论证证明 $\mathbb R$ 不可数、$\mathbb Q$ 可数；Baire 定理证明 $\mathbb Q$ 是薄片之并、其补集稠密。两者都说“$\mathbb R$ 比 $\mathbb Q$ 大”，但“大”的含义不同：一个是基数意义（数数），一个是纲意义（厚薄），互不替代。
 >
-> 与前面的紧致性论证互补：紧致性靠 finite subcover（有限子覆盖），用有限多个开集控制全局，是“有限资源”型论证；这里靠完备性给极限，把一列越来越小的球的描述兑换成一个真实存在的点，是“极限”型论证。两者是分析里两座取之不尽的宝库。Strang 的 Jacobi 迭代也消费完备性：谱半径 $\rho(B)<1$ 时迭代序列是 Cauchy 列，靠 $\mathbb R^n$ 完备收敛到线性方程组的不动点解；Baire 定理同样消费完备性，但极限点不是迭代不动点，而是球套共同夹住的点。区别：Jacobi 的收敛由谱半径小于 1 驱动，Baire 的收敛由直径趋于零驱动。
+> 与前面的 compactness（紧致性）论证互补：紧致性（compactness）靠 finite subcover（有限子覆盖），用有限多个 open set（开集）控制全局，是“有限资源”型论证；这里靠 completeness（完备性）给极限，把一列越来越小的球的描述兑换成一个真实存在的点，是“极限”型论证。两者是分析里两座取之不尽的宝库。Strang 的 Jacobi 迭代也消费 completeness（完备性）：谱半径（spectral radius） $\rho(B)<1$ 时迭代序列是 Cauchy 列，靠 $\mathbb R^n$ 完备收敛到线性方程组的 fixed point（不动点）解；Baire 定理同样消费 completeness（完备性），但 limit point（极限点）不是迭代 fixed point（不动点），而是球套共同夹住的点。区别：Jacobi 的收敛由 spectral radius（谱半径）小于 1 驱动，Baire 的收敛由 diameter（直径）趋于零驱动。
 
 ---
 
@@ -1821,7 +1821,7 @@ y_i = \begin{cases} x_i, & \text{若 } i < N, \\ L + \varepsilon/2, & \text{若 
 <!-- page 634: 书页 618, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 618 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b">**证明：**</span>设 $S = \bigcup_{n=1}^\infty S_n$，其中每个集合 $S_n$ 都是无处稠密的，并设 $B_0$ 是 $X$ 中的一个非空 open ball（开球）。为证明 $X \setminus S$ 在 $X$ 中稠密，我们必须证明
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b">**证明：**</span>设 $S = \bigcup_{n=1}^\infty S_n$，其中每个集合 $S_n$ 都是 nowhere dense（无处稠密）的，并设 $B_0$ 是 $X$ 中的一个非空 open ball（开球）。为证明 $X \setminus S$ 在 $X$ 中稠密，我们必须证明
 ```math
 (X \setminus S) \cap B_0 \neq \varnothing.
 ```
@@ -1833,7 +1833,7 @@ B_n = B_n(x_n, r_n) \qquad (r_n < 1/n)
 ```math
 B_{n+1} \subset B_n \setminus \overline{S_{n+1}}.
 ```
-为看出这是可行的，首先注意到 $B_n \setminus \overline{S_{n+1}} \neq \varnothing$，因为 $S_{n+1}$、从而 $\overline{S_{n+1}}$，都是无处稠密的。由此我们可选取 $x_{n+1} \in B_n \setminus \overline{S_{n+1}}$。
+为看出这是可行的，首先注意到 $B_n \setminus \overline{S_{n+1}} \neq \varnothing$，因为 $S_{n+1}$、从而 $\overline{S_{n+1}}$，都是 nowhere dense（无处稠密）的。由此我们可选取 $x_{n+1} \in B_n \setminus \overline{S_{n+1}}$。
 
 由于 $\overline{S_{n+1}}$ 是闭的，故 $\mathrm{dist}(x_{n+1}, \overline{S_{n+1}}) > 0$，因此我们能按所需选取 $B_{n+1}$。
 
@@ -1849,26 +1849,26 @@ x \in \bigcap_{n=1}^\infty B_n \subset B_0 \cap (X \setminus S),
 
 下列术语是标准的：
 
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.109：**</span>设 $(X,d)$ 是度量空间。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.109：**</span>设 $(X,d)$ 是 metric space（度量空间）。
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.618</span>
 
-1. 若集合 $A \subset X$ 是可数个无处稠密集的并集，则称 $A$ 为 first category set（第一纲集）。
-2. 不属于第一纲的集合称为 second category set（第二纲集）。
-3. 第一纲集的补集称为 residual set（剩余集）。
+1. 若集合 $A \subset X$ 是可数个 nowhere dense（无处稠密）集的并集，则称 $A$ 为 first category set（第一纲集）。
+2. 不属于 first category（第一纲）的集合称为 second category set（第二纲集）。
+3. 第一纲（first category）集的补集称为 residual set（剩余集）。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> category（纲）这套词汇真正的野心，是造一把不靠概率的大小标尺。先看零件：一个集合 $A$ 在空间 $X$ 中 nowhere dense（无处稠密），指它的闭包 $\overline{A}$ 没有内点，等价地说，任何开球里都能再找到一个更小的开球与 $A$ 不相交；直觉上它是薄片，任何局部都盖不满一丁点体积。第一纲（first category）等于可数个无处稠密集之并，形象地说就是把至多可数层薄片叠起来；第二纲就是非第一纲；剩余集（residual set）等于第一纲集的补集。这条标尺有一项厚集不动的性质：剩余集的超集仍是剩余集，且剩余集的可数交仍是剩余集——正因为如此它才当得起尺子，否则补集一放大就失效。
+> category（纲）这套词汇真正的野心，是造一把不靠概率的大小标尺。先看零件：一个集合 $A$ 在空间 $X$ 中 nowhere dense（无处稠密），指它的 closure（闭包） $\overline{A}$ 没有 interior points（内点），等价地说，任何 open ball（开球）里都能再找到一个更小的 open ball（开球）与 $A$ 不相交；直觉上它是薄片，任何局部都盖不满一丁点体积。第一纲（first category）等于可数个 nowhere dense（无处稠密）集之并，形象地说就是把至多可数层薄片叠起来；第二纲就是非 first category（第一纲）；剩余集（residual set）等于 first category（第一纲）集的补集。这条标尺有一项厚集不动的性质：剩余集（residual set）的超集仍是 residual set（剩余集），且 residual set（剩余集）的可数交仍是 residual set（剩余集）——正因为如此它才当得起尺子，否则补集一放大就失效。
 >
-> 这里最关键的认识是：剩余集并非体积意义上的大半，而是稠密加可数交之下仍大的两栖性大，这正是定理 13.108 直接赋予的结果。其第一性原理在于：在完备度量空间里，可数个稠密开集的交仍然稠密。构造上，你从任意开球出发，逐层在每个稠密开集 $G_n$ 里选一个半径越来越小的闭球，球心序列成为 Cauchy 列；完备性保证它收敛，极限点落在所有 $G_n$ 里，也落在出发球里。换句话说，稠密性负责处处都有，完备性负责可数次也不丢，二者合起来才保证剩余集在可数交下仍大。这是一种拓扑势序上的 genericity（一般性），没有概率分布、没有随机抽样；数学里普遍成立可以出自完全不同的理由——这与你熟悉的那种靠测度或计数的多数是两把尺子。
+> 这里最关键的认识是：剩余集（residual set）并非体积意义上的大半，而是稠密加可数交之下仍大的两栖性大，这正是定理 13.108 直接赋予的结果。其第一性原理在于：在 complete metric space（完备度量空间）里，可数个稠密 open set（开集）的交仍然稠密。构造上，你从任意 open ball（开球）出发，逐层在每个稠密 open set（开集） $G_n$ 里选一个半径越来越小的 closed ball（闭球），球心序列成为 Cauchy 列；完备性（completeness）保证它收敛， limit point（极限点）落在所有 $G_n$ 里，也落在出发球里。换句话说，稠密性负责处处都有， completeness（完备性）负责可数次也不丢，二者合起来才保证 residual set（剩余集）在可数交下仍大。这是一种拓扑势序上的 genericity（一般性），没有概率分布、没有随机抽样；数学里普遍成立可以出自完全不同的理由——这与你熟悉的那种靠测度或计数的多数是两把尺子。
 >
-> 看一个具体例子：平面 $\mathbb{R}^2$ 中至少有一个坐标是有理数的点集 $(\mathbb{Q}\times\mathbb{R})\cup(\mathbb{R}\times\mathbb{Q})$，它是可数条竖直线与可数条水平线的并，每条线都是闭而无内的薄片，所以它是第一纲；于是它的补集——两个坐标都为无理数的点——是剩余集。注意这个断言不依赖面积，只依赖开球结构，这正是纲的尺度和体积尺度的分野。
+> 看一个具体例子：平面 $\mathbb{R}^2$ 中至少有一个坐标是有理数的点集 $(\mathbb{Q}\times\mathbb{R})\cup(\mathbb{R}\times\mathbb{Q})$，它是可数条竖直线与可数条水平线的并，每条线都是闭而无内的薄片，所以它是 first category（第一纲）；于是它的补集——两个坐标都为无理数的点——是 residual set（剩余集）。注意这个断言不依赖面积，只依赖 open ball（开球）结构，这正是纲的尺度和体积尺度的分野。
 
-对于完备度量空间而言，按 category（纲）的意义，第一纲集是"小"集，而剩余集是"大"集。第二纲集仅仅是"不小"。
+对于 complete metric space（完备度量空间）而言，按 category（纲）的意义， first category（第一纲）集是"小"集，而 residual set（剩余集）是"大"集。第二纲集（second category set）仅仅是"不小"。
 
-剩余集之所以"大"，是因为它们是稠密的，且一列剩余集的交集仍是稠密的。第一纲集之所以"小"，是因为（尽管它们可能稠密）它们的补集总是稠密的，并且一列第一纲集的并集的补集仍然稠密。
+剩余集（residual set）之所以"大"，是因为它们是稠密的，且一列 residual set（剩余集）的交集仍是稠密的。第一纲（first category）集之所以"小"，是因为（尽管它们可能稠密）它们的补集总是稠密的，并且一列 first category（第一纲）集的并集的补集仍然稠密。
 
-对于不完备的空间，剩余集可能为空。还要注意，所有这些关于空间中集合的陈述都是相对于所考察的空间而言的。一个集合
+对于不完备的空间， residual set（剩余集）可能为空。还要注意，所有这些关于空间中集合的陈述都是相对于所考察的空间而言的。一个集合
 
 <!-- page 635: 书页 619, §13.13 Baire Category Theorem（Baire 纲定理） -->
 > <span style="color:#7f8c8d;"> p 619 ｜ §13.13 Baire Category Theorem（Baire 纲定理）</span>
@@ -1879,56 +1879,56 @@ x \in \bigcap_{n=1}^\infty B_n \subset B_0 \cap (X \setminus S),
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.619</span>
 
-它同时也是第一纲的，因为对每个 $q\in\mathbb{Q}$，单点集 $\{q\}$ 都是 $\mathbb{R}$ 的 nowhere dense（无处稠密）子集，并且
+它同时也是 first category（第一纲）的，因为对每个 $q\in\mathbb{Q}$， singleton set（单点集） $\{q\}$ 都是 $\mathbb{R}$ 的 nowhere dense（无处稠密）子集，并且
 
 ```math
 \mathbb{Q}=\bigcup_{q\in\mathbb{Q}}\{q\}
 ```
 
-式 (45) 把 $\mathbb{Q}$ 表示为可数个无处稠密集的并。
+式 (45) 把 $\mathbb{Q}$ 表示为可数个 nowhere dense（无处稠密）集的并。
 
 注意这一点也意味着无理数集是 residual（剩余集）。$\square$
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#cd6155;">**例 13.111**</span>：整个不完备度量空间 $\mathbb{Q}$（赋以通常实度量）属于第一纲。
+<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#cd6155;">**例 13.111**</span>：整个不 complete metric space（完备度量空间） $\mathbb{Q}$（赋以通常实度量）属于 first category（第一纲）。
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.619</span>
 
-式 (45) 再次可用来把这个空间表示为在其中对 $\mathbb{Q}$ 无处稠密的集合的可数并。
+式 (45) 再次可用来把这个空间表示为在其中对 $\mathbb{Q}$ nowhere dense（无处稠密）的集合的可数并。
 
-于是 $\mathbb{Q}$ 在 $\mathbb{Q}$ 中的补集，即空集 $\varnothing$，按我们的定义将是一个剩余集。（在不完备度量空间中，剩余集不一定是"大的"。）$\square$
+于是 $\mathbb{Q}$ 在 $\mathbb{Q}$ 中的补集，即 empty set（空集） $\varnothing$，按我们的定义将是一个 residual set（剩余集）。（在不 complete metric space（完备度量空间）中， residual set（剩余集）不一定是"大的"。）$\square$
 
-<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#cd6155;">**例 13.112**</span>：考虑 $\mathbb{R}$ 的子空间 $\mathbb{N}$。
+<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#cd6155;">**例 13.112**</span>：考虑 $\mathbb{R}$ 的 subspace（子空间） $\mathbb{N}$。
 
 > <span style="color:#7f8c8d;">TBB §13.13, p.619</span>
 
-作为 $\mathbb{R}$ 的子集，$\mathbb{N}$ 属于第一纲，因为对每个 $n$，$\{n\}$ 在 $\mathbb{R}$ 中都是无处稠密的，且
+作为 $\mathbb{R}$ 的子集，$\mathbb{N}$ 属于 first category（第一纲），因为对每个 $n$，$\{n\}$ 在 $\mathbb{R}$ 中都是 nowhere dense（无处稠密）的，且
 
 ```math
 \mathbb{N}=\bigcup_{n=1}^{\infty}\{n\}
 ```
 
-式 (46) 把 $\mathbb{N}$ 表示为可数个无处稠密集的并。
+式 (46) 把 $\mathbb{N}$ 表示为可数个 nowhere dense（无处稠密）集的并。
 
-但若把 $\mathbb{N}$ 视为一个空间本身，它是一个完备度量空间。
+但若把 $\mathbb{N}$ 视为一个空间本身，它是一个 complete metric space（完备度量空间）。
 
-由 Baire 纲定理，它不能被表示为可数个无处稠密集的并。
+由 Baire 纲定理，它不能被表示为可数个 nowhere dense（无处稠密）集的并。
 
-然而这怎么可能呢？式 (46) 不是把 $\mathbb{N}$ 表示为可数个无处稠密集的并吗？
+然而这怎么可能呢？式 (46) 不是把 $\mathbb{N}$ 表示为可数个 nowhere dense（无处稠密）集的并吗？
 
 事实上请注意，在空间 $\mathbb{N}$ 中，每个集合 $\{n\}$ 在 $B(n,\tfrac12)$ 中都是稠密的。
 
-$\mathbb{N}$ 中唯一的剩余集就是 $\mathbb{N}$ 本身，而只有空集 $\varnothing$ 才是无处稠密的或第一纲的。$\square$
+$\mathbb{N}$ 中唯一的 residual set（剩余集）就是 $\mathbb{N}$ 本身，而只有 empty set（空集） $\varnothing$ 才是 nowhere dense（无处稠密）的或 first category（第一纲）的。$\square$
 
 ---
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 三个例子看似重复，实则在用具体空间澄清同一件事——纲的一切断言都相对所含空间而成立。先看 $\mathbb{Q}$ 在 $\mathbb{R}$ 中。稠密性的机制是：任给两个实数，总能取足够大的整数 $n$，使区间长度超过 $1/n$，从而在两个实数之间夹进一个有理数。第一纲的机制是：把 $\mathbb{Q}$ 写成可数个单点 $\{q\}$ 的并（例 13.110）；在 $\mathbb{R}$ 中每个单点闭而无内，因为任何开区间都装不下一个点，所以无处稠密；可数并给出第一纲。于是无理数集 $\mathbb{R}\setminus\mathbb{Q}$ 是剩余集：无理数是绝大多数实数这个反直觉判断被严格化，而且它同时稠密，这正是注释 26 说的两栖性大。换句话说，单点薄片的可数并盖不出任何开区间，但它的补集却处处有据点。
+> 三个例子看似重复，实则在用具体空间澄清同一件事——纲的一切断言都相对所含空间而成立。先看 $\mathbb{Q}$ 在 $\mathbb{R}$ 中。稠密性的机制是：任给两个实数，总能取足够大的整数 $n$，使区间长度超过 $1/n$，从而在两个实数之间夹进一个有理数。第一纲（first category）的机制是：把 $\mathbb{Q}$ 写成可数个单点 $\{q\}$ 的并（例 13.110）；在 $\mathbb{R}$ 中每个单点闭而无内，因为任何开区间都装不下一个点，所以 nowhere dense（无处稠密）；可数并给出 first category（第一纲）。于是无理数集 $\mathbb{R}\setminus\mathbb{Q}$ 是 residual set（剩余集）：无理数是绝大多数实数这个反直觉判断被严格化，而且它同时稠密，这正是注释 26 说的两栖性大。换句话说，单点薄片的可数并盖不出任何开区间，但它的补集却处处有据点。
 >
-> 同一套计数还能把代数数也判成极少。6.042J 的可数性给出：整系数多项式按次数加系数的配对编码可数，每个多项式只有有限个根，可数个有限集的并仍可数，所以代数数可数；在 $\mathbb{R}$ 里可数集就是可数个单点的并，从而是第一纲，于是超越数集是剩余集。这呼应书页 620 追忆的 Cantor 论证，但要注意区别：Cantor 原证用的是 6.042J 的对角线论证，得到的是基数意义上的多——超越数不可数而代数数可数；这里用的是 Baire 纲，得到的是拓扑意义上的多——超越数剩余。两把尺子可以打架：Cantor set（Cantor 集）在 $\mathbb{R}$ 中不可数，却无处稠密、从而是第一纲，基数大不等于拓扑厚。这正是需要把纲和计数分开的原因。
+> 同一套计数还能把代数数也判成极少。6.042J 的可数性给出：整系数多项式按次数加系数的配对编码可数，每个多项式只有有限个根，可数个有限集的并仍可数，所以代数数可数；在 $\mathbb{R}$ 里可数集就是可数个单点的并，从而是 first category（第一纲），于是超越数集是 residual set（剩余集）。这呼应书页 620 追忆的 Cantor 论证，但要注意区别：Cantor 原证用的是 6.042J 的对角线论证，得到的是基数意义上的多——超越数不可数而代数数可数；这里用的是 Baire 纲，得到的是拓扑意义上的多——超越数剩余。两把尺子可以打架：Cantor set（Cantor 集）在 $\mathbb{R}$ 中不可数，却 nowhere dense（无处稠密）、从而是 first category（第一纲），基数大不等于拓扑厚。这正是需要把纲和计数分开的原因。
 >
-> 例 13.111 用不完备的 $\mathbb{Q}$ 本身当空间，给出致命警示：把空间从 $\mathbb{R}$ 换成 $\mathbb{Q}$，同一个集合的纲可以反转，因为剩余集是相对给定空间取的。在 $\mathbb{Q}$ 里，单点 $\{q\}$ 的闭包还是 $\{q\}$，而它的内部仍空，因为任何有理区间都含无穷多个有理数，装不下单点，所以 $\mathbb{Q}$ 在自己的空间里仍可写成可数个无处稠密单点之并；于是 $\mathbb{Q}$ 作为空间是第一纲，它的补集——在 $\mathbb{Q}$ 内部的剩余集——是空集。完备性在这里缺席，定理 13.108 的嵌套球构造会卡在 Cauchy 列没有极限：比如 $\sqrt{2}$ 的十进制截断列 $1.4,1.41,1.414,\ldots$ 是 $\mathbb{Q}$ 中的 Cauchy 列，却无处收敛。所以剩余集必大是完备空间的特权，不是纲定义免费送的。
+> 例 13.111 用不完备的 $\mathbb{Q}$ 本身当空间，给出致命警示：把空间从 $\mathbb{R}$ 换成 $\mathbb{Q}$，同一个集合的纲可以反转，因为 residual set（剩余集）是相对给定空间取的。在 $\mathbb{Q}$ 里，单点 $\{q\}$ 的 closure（闭包）还是 $\{q\}$，而它的内部仍空，因为任何有理区间都含无穷多个有理数，装不下单点，所以 $\mathbb{Q}$ 在自己的空间里仍可写成可数个 nowhere dense（无处稠密）单点之并；于是 $\mathbb{Q}$ 作为空间是 first category（第一纲），它的补集——在 $\mathbb{Q}$ 内部的 residual set（剩余集）——是 empty set（空集）。完备性（completeness）在这里缺席，定理 13.108 的嵌套球构造会卡在 Cauchy 列没有极限：比如 $\sqrt{2}$ 的十进制截断列 $1.4,1.41,1.414,\ldots$ 是 $\mathbb{Q}$ 中的 Cauchy 列，却无处收敛。所以 residual set（剩余集）必大是完备空间的特权，不是纲定义免费送的。
 >
-> 例 13.112 最精妙：把 $\mathbb{N}$ 当作独立空间，它完备，因为任意两个自然数距离至少 $1$，Cauchy 列最终常数，按定理 13.108 不该是第一纲。可它作为集合仍可写成可数个单点之并，矛盾吗？不矛盾，因为每个单点在自己空间里并不无处稠密：半径 $1/2$ 的球里只有它自己，单点是开集，闭包有非空内部。相对性的机制是：子空间里的开集是原空间开集与子空间的交，闭包与内部也都要回到所在空间计算；同一个集合换空间后，薄片可能变厚块。可复用的命名模板是“锚定空间三步”：先问在哪个空间、再用 $\operatorname{int}_X(\overline{A})=\emptyset$ 检验无处稠密、最后才谈纲；这正是 §13.13 最容易踩空的地方。
+> 例 13.112 最精妙：把 $\mathbb{N}$ 当作独立空间，它完备，因为任意两个自然数距离至少 $1$，Cauchy 列最终常数，按定理 13.108 不该是 first category（第一纲）。可它作为集合仍可写成可数个单点之并，矛盾吗？不矛盾，因为每个单点在自己空间里并不 nowhere dense（无处稠密）：半径 $1/2$ 的球里只有它自己，单点是 open set（开集）， closure（闭包）有非空内部。相对性的机制是：子空间（subspace）里的 open set（开集）是原空间 open set（开集）与 subspace（子空间）的交， closure（闭包）与内部也都要回到所在空间计算；同一个集合换空间后，薄片可能变厚块。可复用的命名模板是“锚定空间三步”：先问在哪个空间、再用 $\operatorname{int}_X(\overline{A})=\emptyset$ 检验 nowhere dense（无处稠密）、最后才谈纲；这正是 §13.13 最容易踩空的地方。
 
 ---
 
@@ -1949,13 +1949,13 @@ Baire 纲定理有大量应用。
 
 我们已经在前面遇到过 Baire 纲定理的一些简单应用（定理 6.13、习题 6.4.7 与 13.13.17）。
 
-前两个是展示某些"逐点"（pointwise）条件实际上在某个开集上"一致"（uniformly）成立的定理。
+前两个是展示某些"逐点"（pointwise）条件实际上在某个 open set（开集）上"一致"（uniformly）成立的定理。
 
-第三个表明，没有一个 isolated points（孤立点）的完备度量空间不可能是可数的。
+第三个表明，没有一个 isolated points（孤立点）的 complete metric space（完备度量空间）不可能是可数的。
 
 在本节中，我们强调运用 Baire 纲定理来证明一些难以想象或难以构造的对象的存在性。
 
-其方法是将这些对象视为某个适当完备度量空间的成员，然后说明具有所需性质的对象在该空间中构成一个剩余子集。
+其方法是将这些对象视为某个适当 complete metric space（完备度量空间）的成员，然后说明具有所需性质的对象在该空间中构成一个剩余子集。
 
 在这里我们会想起 Cantor 的一个论证。
 
@@ -1965,7 +1965,7 @@ Baire 纲定理有大量应用。
 
 剩下的是一个很大的稠密数集，因此超越实数不仅存在，而且极其丰富（详见习题 2.3.10）。
 
-此处我们本质上把同样的推理运用于完备度量空间：我们力图证明其存在的那些对象，正是该空间中移除一个第一纲集合后余下的对象。
+此处我们本质上把同样的推理运用于 complete metric space（完备度量空间）：我们力图证明其存在的那些对象，正是该空间中移除一个 first category（第一纲）集合后余下的对象。
 
 由 Baire 纲定理，它们必然大量存在，在该空间中构成一个既稠密又 residual（剩余）的集合。
 
@@ -2043,9 +2043,9 @@ $\square$
 在陈述定理 13.116 之前，我们先引入一些记号，这会方便我们的证明。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 本节用纲论证证明一连串反直觉的绝大多数：绝大多数连续函数的图像不被任何直线穿过（定理 13.116），绝大多数连续函数在任何区间上都不单调（定理 13.118），绝大多数连续函数处处不可导（定理 13.119）。这里的绝大多数全部是注释 26 的 genericity 意义：在 $C[0,1]$（配备一致范数 $\|f\|=\sup_{x\in[0,1]}|f(x)|$，完备）里取剩余集。先拆解这套论证的发动机——“纲论证三步模板”：第一步，把想排除的坏对象按坏的程度用一个自然数参数 $n$ 分层，写成可数个集合 $A_1,A_2,\ldots$ 的并；第二步，逐层证明每个 $A_n$ 是闭的且无处稠密的，闭性保证取极限不会逃出，无处稠密保证它薄到不占任何开球；第三步，调用 Baire 纲定理（定理 13.108）断言这个可数并是第一纲，于是它的补集——好对象的集合——是剩余集，即纲意义下的绝大多数。
+> 本节用纲论证证明一连串反直觉的绝大多数：绝大多数连续函数的图像不被任何直线穿过（定理 13.116），绝大多数连续函数在任何区间上都不单调（定理 13.118），绝大多数连续函数处处不可导（定理 13.119）。这里的绝大多数全部是注释 26 的 genericity 意义：在 $C[0,1]$（配备一致 norm（范数） $\|f\|=\sup_{x\in[0,1]}|f(x)|$，完备）里取 residual set（剩余集）。先拆解这套论证的发动机——“纲论证三步模板”：第一步，把想排除的坏对象按坏的程度用一个自然数参数 $n$ 分层，写成可数个集合 $A_1,A_2,\ldots$ 的并；第二步，逐层证明每个 $A_n$ 是闭的且 nowhere dense（无处稠密）的，闭性保证取极限不会逃出， nowhere dense（无处稠密）保证它薄到不占任何 open ball（开球）；第三步，调用 Baire 纲定理（定理 13.108）断言这个可数并是 first category（第一纲），于是它的补集——好对象的集合——是 residual set（剩余集），即纲意义下的绝大多数。
 >
-> 模板的迷你版先跑一遍：在 $\mathbb{R}$ 中把坏集 $\mathbb{Q}$ 编号成 $A_n=\{q_n\}$，每个 $A_n$ 闭而无处稠密，可数并第一纲，补集无理数剩余。函数空间里的定理 13.116 只是把同样的三层结构搬过去，但每层的证明要动用一致收敛。这里直线穿过图像理解为 cross（横穿）：在交点两侧图像分别落在直线的两侧。若 $f$ 在 $[c,d]$ 上单调且 $f(c)\neq f(d)$，则任一介于 $f(c)$ 与 $f(d)$ 之间的水平线都被图像从下穿到上，介值定理加单调性保证恰有一次横穿；若 $f$ 在 $x_0$ 可微，则过 $(x_0,f(x_0))$ 的任一条非切线，其斜率 $m\neq f'(x_0)$，在局部一阶展开里差为 $(f'(x_0)-m)(x-x_0)+o(|x-x_0|)$，符号在 $x_0$ 两侧变号，于是横穿图像。反过来，不被任何直线横穿的函数必不单调于任何区间、也必不可微于任何点；常值函数这类退化情形单独处理，它们显然不构成开球，同样落进第一纲。这就是定理 13.118 与 13.119 几乎白手起家的原因：Z 集（不被任何直线横穿的函数族）是剩余集，而它包含在无处单调函数族和无处可微函数族里，剩余集的超集仍是剩余集——一旦定理 13.116 得证，比它更坏的两族函数自动跟着变成剩余集，一个子列抽取都不用重做。
+> 模板的迷你版先跑一遍：在 $\mathbb{R}$ 中把坏集 $\mathbb{Q}$ 编号成 $A_n=\{q_n\}$，每个 $A_n$ 闭而 nowhere dense（无处稠密），可数并 first category（第一纲），补集无理数剩余。函数空间里的定理 13.116 只是把同样的三层结构搬过去，但每层的证明要动用 uniform convergence（一致收敛）。这里直线穿过图像理解为 cross（横穿）：在交点两侧图像分别落在直线的两侧。若 $f$ 在 $[c,d]$ 上单调且 $f(c)\neq f(d)$，则任一介于 $f(c)$ 与 $f(d)$ 之间的水平线都被图像从下穿到上，介值定理加单调性保证恰有一次横穿；若 $f$ 在 $x_0$ 可微，则过 $(x_0,f(x_0))$ 的任一条非切线，其斜率 $m\neq f'(x_0)$，在局部一阶展开里差为 $(f'(x_0)-m)(x-x_0)+o(|x-x_0|)$，符号在 $x_0$ 两侧变号，于是横穿图像。反过来，不被任何直线横穿的函数必不单调于任何区间、也必不可微于任何点；常值函数这类退化情形单独处理，它们显然不构成 open ball（开球），同样落进 first category（第一纲）。这就是定理 13.118 与 13.119 几乎白手起家的原因：Z 集（不被任何直线横穿的函数族）是 residual set（剩余集），而它包含在 nowhere monotonic（无处单调）函数族和 nowhere differentiable（无处可微）函数族里， residual set（剩余集）的超集仍是 residual set（剩余集）——一旦定理 13.116 得证，比它更坏的两族函数自动跟着变成 residual set（剩余集），一个子列抽取都不用重做。
 
 ---
 
@@ -2074,7 +2074,7 @@ Z = \{f \in C[a, b] : f \text{ 不被任何直线穿过}\}
 
 是 $C[a, b]$ 中的一个 residual subset（剩余集）。
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> 我们希望将 $X \setminus Z$ 表示为可数个无处稠密集的并。注意到如果 $f \in X \setminus Z$，
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> 我们希望将 $X \setminus Z$ 表示为可数个 nowhere dense（无处稠密）集的并。注意到如果 $f \in X \setminus Z$，
 
 则至少存在一条直线在某点 $x$ 处穿过 $f$。用专业术语来说，$f$（或 $-f$）属于如下定义的集合 $A_n$ 之一。
 
@@ -2096,11 +2096,11 @@ f_{-\gamma}(t) \geq f_{-\gamma}(x) \quad \text{当} \quad t \in [a, b] \cap (x, 
 
 此外，$1/n$ 指定了一个区间的长度，直线必须在该区间内（再次穿过之前）保持在函数的上方或下方。
 
-令 $A = \bigcup_{n=1}^\infty A_n$。我们将证明对每个 $n \in \mathbb{N}$，$A_n$ 是闭集且 $A_n$ 的补集是稠密的。
+令 $A = \bigcup_{n=1}^\infty A_n$。我们将证明对每个 $n \in \mathbb{N}$，$A_n$ 是 closed set（闭集）且 $A_n$ 的补集是稠密的。
 
-由此可得每个 $A_n$ 都是无处稠密的，因此 $A$ 是 $C[a, b]$ 中的 first category（第一纲）子集。
+由此可得每个 $A_n$ 都是 nowhere dense（无处稠密）的，因此 $A$ 是 $C[a, b]$ 中的 first category（第一纲）子集。
 
-为了验证 $A_n$ 是闭集，设 $\{f_k\}$ 是 $A_n$ 中满足 $f_k \to f$（在空间 $C[a, b]$ 中）的函数序列。我们必须证明 $f \in A_n$。
+为了验证 $A_n$ 是 closed set（闭集），设 $\{f_k\}$ 是 $A_n$ 中满足 $f_k \to f$（在空间 $C[a, b]$ 中）的函数序列。我们必须证明 $f \in A_n$。
 
 对每个 $k \in \mathbb{N}$，函数 $f_k$ 是 $A_n$ 的成员，因此存在 $\gamma_k \in [-n, n]$ 和 $x_k \in [a, b]$，使得
 
@@ -2130,11 +2130,11 @@ f_{-\gamma_0}(t) \leq f_{-\gamma_0}(x_0) \quad \text{当} \quad t \in [a, b] \ca
 f_{-\gamma_0}(t) \geq f_{-\gamma_0}(x_0) \quad \text{当} \quad t \in [a, b] \cap (x_0, x_0 + 1/n).
 ```
 
-因此 $f \in A_n$。由于对从 $A_n$ 中选取的所有收敛序列这都成立，我们得出结论：$A_n$ 在 $C[a, b]$ 中是闭集。
+因此 $f \in A_n$。由于对从 $A_n$ 中选取的所有 convergent sequence（收敛序列）这都成立，我们得出结论：$A_n$ 在 $C[a, b]$ 中是 closed set（闭集）。
 
-为了证明 $A_n$ 是无处稠密的，我们验证 $C[a, b]$ 中的每个开球都包含不属于 $A_n$ 的点。
+为了证明 $A_n$ 是 nowhere dense（无处稠密）的，我们验证 $C[a, b]$ 中的每个 open ball（开球）都包含不属于 $A_n$ 的点。
 
-设 $B(g, \varepsilon)$ 是 $C[a, b]$ 中的一个开球。我们不难直观看出（尽管解析验证很繁琐），
+设 $B(g, \varepsilon)$ 是 $C[a, b]$ 中的一个 open ball（开球）。我们不难直观看出（尽管解析验证很繁琐），
 
 可以选取一个具有许多陡峭齿的适当锯齿函数 $f$，使得 $f \in B(g, \varepsilon) \setminus A_n$。
 
@@ -2155,9 +2155,9 @@ f_{-\gamma_0}(t) \geq f_{-\gamma_0}(x_0) \quad \text{当} \quad t \in [a, b] \ca
 
 因此 $A_n$ nowhere dense（无处稠密），于是 $A$ 为 first category（第一纲）集合。
 
-完全相同的论证可表明集合 $B=\{\,f\in C[a,b] \,:\, -f\in A\,\}$ 也是第一纲的。
+完全相同的论证可表明集合 $B=\{\,f\in C[a,b] \,:\, -f\in A\,\}$ 也是 first category（第一纲）的。
 
-从而 $A\cup B$ 是第一纲的，由此可知 $Z=C[a,b]\setminus(A\cup B)$ 是 residual（剩余集）。
+从而 $A\cup B$ 是 first category（第一纲）的，由此可知 $Z=C[a,b]\setminus(A\cup B)$ 是 residual（剩余集）。
 
 可以验证，$Z$ 中每一成员都穿过不了任何直线。
 
@@ -2176,11 +2176,11 @@ $\square$
 <!-- page 640: 书页 624, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 624 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
 
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.117（Definition 13.117）**：区间 $[a,b]$ 上的函数 $f$ 被称为**无处单调**，如果不存在子区间 $[c,d]\subset[a,b]$ 使得 $f$ 在 $[c,d]$ 上单调。</span>
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.117（Definition 13.117）**：区间 $[a,b]$ 上的函数 $f$ 被称为**nowhere monotonic（无处单调）**，如果不存在子区间 $[c,d]\subset[a,b]$ 使得 $f$ 在 $[c,d]$ 上单调。</span>
 
 > <span style="color:#7f8c8d;">TBB §13.14, p.624</span>
 
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.118（Theorem 13.118）**：连续且无处单调的函数类构成 $C[a,b]$ 的一个 residual subset（剩余子集）。</span>
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.118（Theorem 13.118）**：连续且 nowhere monotonic（无处单调）的函数类构成 $C[a,b]$ 的一个 residual subset（剩余子集）。</span>
 
 > <span style="color:#7f8c8d;">TBB §13.14, p.624</span>
 
@@ -2190,11 +2190,11 @@ $\square$
 
 因此，上一节（定理 13.116）所讨论的函数类 $Z$ 中的任一成员，都不可能在任何区间上单调。
 
-于是，由于无处单调函数之集**包含**剩余集 $Z$，从而也必为剩余集，本定理便可直接由定理 13.116 推出。
+于是，由于 nowhere monotonic（无处单调）函数之集**包含** residual set（剩余集） $Z$，从而也必为 residual set（剩余集），本定理便可直接由定理 13.116 推出。
 
 $\square$
 
-<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14.3 Continuous Nowhere Differentiable Functions（连续无处可微函数）**
+<span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14.3 Continuous Nowhere Differentiable Functions（连续 nowhere differentiable（无处可微）函数）**
 
 至此，我们已借助 line crossing arguments（直线穿过论证）连同 Baire 纲论证，证明了一类难以形象化的、具有几何性质的连续函数的存在性。
 
@@ -2222,7 +2222,7 @@ $\square$
 
 我们称一个函数为 nowhere differentiable（无处可微）的，如果它在任何点处都没有有限导数。
 
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.119（Theorem 13.119）**：连续且无处可微的函数类构成 $C[a,b]$ 的一个剩余子集。</span>
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.119（Theorem 13.119）**：连续且 nowhere differentiable（无处可微）的函数类构成 $C[a,b]$ 的一个剩余子集。</span>
 
 > <span style="color:#7f8c8d;">TBB §13.14, p.624</span>
 
@@ -2230,7 +2230,7 @@ $\square$
 
 这蕴含定理 13.116 中所讨论的函数类 $Z$ 的每个成员都在任何点处不可微。
 
-于是，由于无处可微函数之集包含剩余集 $Z$，从而也必为剩余集，本定理便直接由定理 13.116 推出。
+于是，由于 nowhere differentiable（无处可微）函数之集包含 residual set（剩余集） $Z$，从而也必为 residual set（剩余集），本定理便直接由定理 13.116 推出。
 
 $\square$
 
@@ -2240,11 +2240,11 @@ $\square$
 <span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14 应用 Baire Category Theorem（Baire 纲定理）续**
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> Baire category（纲）说"大多数"时，用的是一把和"个数"完全不同的尺子：一个集合若能被表成可数个 nowhere dense（无处稠密）集的并，就称为 first category（第一纲），在纲的天平上视为"瘦"。Cantor 三分集无处稠密，所以它瘦到可以忽略，可它偏偏不可数。这个反直觉与 CSAPP 第 2.4 节的 floating point（浮点）世界惊人地同构。
+> Baire category（纲）说"大多数"时，用的是一把和"个数"完全不同的尺子：一个集合若能被表成可数个 nowhere dense（无处稠密）集的并，就称为 first category（第一纲），在纲的天平上视为"瘦"。Cantor 三分集 nowhere dense（无处稠密），所以它瘦到可以忽略，可它偏偏不可数。这个反直觉与 CSAPP 第 2.4 节的 floating point（浮点）世界惊人地同构。
 >
 > IEEE 754 的 single precision（单精度）float 与 double precision（双精度）double 用固定位数的 sign（符号位）、exponent（阶码）、fraction（尾数）编码：单精度 32 位、双精度 64 位，因此全体可表示浮点数只是有限个 bit pattern（位模式）的集合，当然可数（双精度至多 $2^{64}$ 个，还要扣除 NaN（非数）、无穷大等特殊值）。于是单位区间 $[0,1]$ 中能被精确表出的只有极少数 binary rational（二进制有理数，分母为 $2$ 的幂），绝大多数实数是机器里不可表示的。你写下的 $0.1$（即 $\frac{1}{10}$，分母含因子 $5$，不是 $2$ 的幂，二进制下必然无限循环），其二进制展开是 $0.0001100110011\ldots_2$，"$0011$"无限循环，而双精度尾数只有 $52$ 位，存进去的其实是它的最近二进制近似 $0.1000000000000000055511151231257827021181583404541015625$，误差约 $5.55\times10^{-18}$；在 $1$ 附近，相邻双精度数的间距约 $2^{-52}\approx2.22\times10^{-16}$，这就是 rounding（舍入）的量子。任何有限编码都必然如此：有限个位模式只能给出有限个精确值，其余实数只能被舍入到最近的可表示点。
 >
-> 这与 Cantor 三分集几乎完全平行：一个实数若三进制展开含数字 $1$，就在挖洞时被删掉——含 $1$ 被排斥；浮点世界则被有限尾数卡住——二进制展开无限长的数被排斥出可表示集。两种排斥机制不同：一个是三进制符号禁忌，一个是位宽截断；但结构性结论相同：一个在集合论上巨大（不可数）的类，在度量/测度天平上渺小到可以忽略。更具体地，三分构造挖掉的区间总长 $\frac{1}{3}+\frac{2}{9}+\frac{4}{27}+\cdots=1$，所以 Cantor 集的 Lebesgue measure（勒贝格测度）为零；浮点可表示集作为有限集更是测度为零。
+> 这与 Cantor 三分集几乎完全平行：一个实数若 ternary（三进制）展开含数字 $1$，就在挖洞时被删掉——含 $1$ 被排斥；浮点世界则被有限尾数卡住——二进制展开无限长的数被排斥出可表示集。两种排斥机制不同：一个是 ternary（三进制）符号禁忌，一个是位宽截断；但结构性结论相同：一个在集合论上巨大（不可数）的类，在度量/测度天平上渺小到可以忽略。更具体地，三分构造挖掉的区间总长 $\frac{1}{3}+\frac{2}{9}+\frac{4}{27}+\cdots=1$，所以 Cantor 集的 Lebesgue measure（勒贝格测度）为零；浮点可表示集作为有限集更是测度为零。
 
 ---
 
@@ -2256,9 +2256,9 @@ $\square$
 
 <span style="color:#2471a3;font-weight:bold;">[section]</span> **§13.14.4 Cantor Sets（Cantor 集）**
 
-现在我们转向一个研究对象是闭集的例子。
+现在我们转向一个研究对象是 closed set（闭集）的例子。
 
-回忆关于实数的 Cantor ternary（三进位）集合，即"三分集"（middle-third set），它是最早的非空、nowhere dense（无处稠密）且无孤立点的实数集例子。
+回忆关于实数的 Cantor ternary（三进位）集合，即"三分集"（middle-third set），它是最早的非空、nowhere dense（无处稠密）且无 isolated points（孤立点）的实数集例子。
 
 对十九世纪的数学家而言，这样的集合极难形象化，在 Cantor 的构造为人所知之前，人们犯过许多错误。
 
@@ -2269,34 +2269,34 @@ $\square$
 >
 > 机制的难点在第一性原理上很清楚：三角级数是无限项求和，pointwise convergence（点态收敛）不像有限和那样可以逐项比对系数。有限个三角函数的线性组合为零，由线性无关性立即推出系数全零；无限级数的点态极限却可能吞掉信息。这套论证的武器是把级数形式地积分两次，得到连续函数 $F$：若级数处处收敛到 $0$，$F$ 的 generalized second derivative（广义二阶导数）为零，$F$ 必为线性函数，反推系数全零。Cantor 1870 年据此证明级数处处收敛到零则系数全为零。经典例子 $\sum_{n=1}^{\infty}\frac{\sin nx}{n}$ 在 $(0,2\pi)$ 上等于 $\frac{\pi-x}{2}$，说明非平凡表示确实存在，唯一性问题并非空转。
 >
-> 1872 年他再大刀阔斧地推广：至多在一个可数紧集上例外（即级数允许在一个可数紧集上不收敛到零），唯一性依然成立。正是这一步迫使他刻画可数集、limit point（聚点）、聚点的聚点——即 derived set（导出集）$E',E'',\ldots$ 的迭代。这里的证明策略可以命名复用：derived-set peeling（导出集剥皮法）——对例外集 $E$ 逐层取导出集，$E'$ 是 $E$ 的聚点集，$E''$ 是聚点的聚点集，每剥一层就删掉一层孤立的极限信息；只要某层剥空，例外集就薄到无害，唯一性随之成立。这套薄度分层后来也成为 transfinite ordinal（超限序数，即在有限层之外还能继续计数的序型）概念的出发点之一。最终在 1883 年关于无限线性点流形的长篇回忆录第五部分写成三分集构造，当时他称之为 perfect nowhere dense set（完备的无处稠密集）。
+> 1872 年他再大刀阔斧地推广：至多在一个可数紧集上例外（即级数允许在一个可数紧集上不收敛到零），唯一性依然成立。正是这一步迫使他刻画可数集、limit point（聚点）、 limit point（聚点）的 limit point（聚点）——即 derived set（导出集）$E',E'',\ldots$ 的迭代。这里的证明策略可以命名复用：derived-set peeling（导出集剥皮法）——对例外集 $E$ 逐层取导出集，$E'$ 是 $E$ 的 limit point（聚点）集，$E''$ 是 limit point（聚点）的 limit point（聚点）集，每剥一层就删掉一层孤立的极限信息；只要某层剥空，例外集就薄到无害，唯一性随之成立。这套薄度分层后来也成为 transfinite ordinal（超限序数，即在有限层之外还能继续计数的序型）概念的出发点之一。最终在 1883 年关于无限线性点流形的长篇回忆录第五部分写成三分集构造，当时他称之为 perfect nowhere dense set（完备的 nowhere dense（无处稠密）集）。
 >
-> 需要诚实标注的是：H. J. S. Smith 早在 1875 年就已印出过类似的挖孔构造——一个不可数却任意小 outer content（外包容量，测度的前身）的集合的先例，只是因无人重视而被长期埋没。同年（1883 年）11 月 Cantor 又在信中定义了 Cantor function（Cantor 函数）——在挖掉区间上取常值的连续增函数：在 $(\frac13,\frac23)$ 上取 $\frac12$，在 $(\frac19,\frac29)$ 上取 $\frac14$，在 $(\frac79,\frac89)$ 上取 $\frac34$，逐层如此。它后来成为 almost everywhere（几乎处处）可导却与原函数无关一类反例的源头：$F$ 连续递增，在挖掉区间的并（测度为 $1$）上导数为零，于是 $F'=0$ 几乎处处，但 $F(1)-F(0)=1\ne\int_0^1 F'=0$——微积分基本定理在"仅几乎处处可导"下失效，根源是 $F$ 不是 absolutely continuous（绝对连续）函数，其变化无法由导数积分回收。
+> 需要诚实标注的是：H. J. S. Smith 早在 1875 年就已印出过类似的挖孔构造——一个不可数却任意小 outer content（外包容量，测度的前身）的集合的先例，只是因无人重视而被长期埋没。同年（1883 年）11 月 Cantor 又在信中定义了 Cantor function（Cantor 函数）——在挖掉区间上取常值的连续增函数：在 $(\frac13,\frac23)$ 上取 $\frac12$，在 $(\frac19,\frac29)$ 上取 $\frac14$，在 $(\frac79,\frac89)$ 上取 $\frac34$，逐层如此。它后来成为 almost everywhere（几乎处处）可导却与原函数无关一类反例的源头：$F$ 连续递增，在挖掉区间的并（测度为 $1$）上导数为零，于是 $F'=0$ 几乎处处，但 $F(1)-F(0)=1\ne\int_0^1 F'=0$—— fundamental theorem of calculus（微积分基本定理）在"仅几乎处处可导"下失效，根源是 $F$ 不是 absolutely continuous（绝对连续）函数，其变化无法由导数积分回收。
 
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**Definition 13.120**：一个非空、无处稠密、compact（紧致）且无孤立点的实数集合，被称为 Cantor set（Cantor 集）。</span>
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**Definition 13.120**：一个非空、 nowhere dense（无处稠密）、compact（紧致）且无 isolated points（孤立点）的实数集合，被称为 Cantor set（Cantor 集）。</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 定义 13.120 用一个对象同时打包了四个看似互斥的要求：nonempty（非空）、nowhere dense（无处稠密）、compact（紧致）、no isolated point（无孤立点）。先拆解每个词的独立含义。无处稠密：任意开区间内都能挖出一个不含集合点的更小区间，即集合不占据任何处所的长度；等价地说，集合的闭包没有内点。无孤立点：每个点都是集合内别的点的极限，没有孤魂野点；形式化地说，对每个 $x$ 与每个 $\varepsilon>0$，$(x-\varepsilon,x+\varepsilon)$ 里都有集合中异于 $x$ 的点。紧致：在 $[0,1]$ 里就是闭有界子集（Heine–Borel theorem，海涅–博雷尔定理），序列取极限逃不出去，紧守疆域不逸出。非空则排除空集这个退化情形——空集无处稠密、紧致、无孤立点都平凡成立，若不加非空，整个定义就白打包了。
+> 定义 13.120 用一个对象同时打包了四个看似互斥的要求：nonempty（非空）、nowhere dense（无处稠密）、compact（紧致）、no isolated point（无 isolated points（孤立点））。先拆解每个词的独立含义。无处稠密（nowhere dense）：任意开区间内都能挖出一个不含集合点的更小区间，即集合不占据任何处所的长度；等价地说，集合的 closure（闭包）没有 interior points（内点）。无 isolated points（孤立点）：每个点都是集合内别的点的极限，没有孤魂野点；形式化地说，对每个 $x$ 与每个 $\varepsilon>0$，$(x-\varepsilon,x+\varepsilon)$ 里都有集合中异于 $x$ 的点。紧致：在 $[0,1]$ 里就是闭有界子集（Heine–Borel theorem，海涅–博雷尔定理），序列取极限逃不出去，紧守疆域不逸出。非空则排除 empty set（空集）这个退化情形—— empty set（空集） nowhere dense（无处稠密）、紧致、无 isolated points（孤立点）都平凡成立，若不加非空，整个定义就白打包了。
 >
-> 直觉上，无处稠密应当意味着集合很小，而无孤立点仿佛要求点连成片，二者似乎互斥。第一性原理式的提问是：矛盾究竟在哪一环被化解？答案是长度与极限是两把不同的尺子：无处稠密封锁的仅是占据长度的可能——任何开区间都要被挖出空隙；无孤立点要求的只是处处为自身极限点——每点周围都要有同集合的邻居，至于这些邻居是否隔着被挖空的中途区间，毫不相干。
+> 直觉上， nowhere dense（无处稠密）应当意味着集合很小，而无 isolated points（孤立点）仿佛要求点连成片，二者似乎互斥。第一性原理式的提问是：矛盾究竟在哪一环被化解？答案是长度与极限是两把不同的尺子：无处稠密（nowhere dense）封锁的仅是占据长度的可能——任何开区间都要被挖出空隙；无 isolated points（孤立点）要求的只是处处为自身 limit point（极限点）——每点周围都要有同集合的邻居，至于这些邻居是否隔着被挖空的中途区间，毫不相干。
 >
-> 于是 Cantor 集既能像尘埃般稀疏，又能似链条般连而不封。这里"连而不封"要小心：它不是 connected（连通）的——$C$ 完全不连通，任何两点之间都有洞隔开；它是 perfect（完备）的——闭集且无孤立点。还要防一个术语陷阱：完备集的 perfect 与 complete metric space（完备度量空间）的 complete 是两个词，前者说"每个点都是聚点"，后者说 Cauchy sequence（柯西列）都收敛。紧致加无孤立点恰好给出 perfect：紧致提供闭性，无孤立点提供聚点性，两者合起来就是"闭且无孤立点"。
+> 于是 Cantor 集既能像尘埃般稀疏，又能似链条般连而不封。这里"连而不封"要小心：它不是 connected（连通）的——$C$ 完全不连通，任何两点之间都有洞隔开；它是 perfect（完备）的—— closed set（闭集）且无 isolated points（孤立点）。还要防一个术语陷阱：完备集的 perfect 与 complete metric space（完备度量空间）的 complete 是两个词，前者说"每个点都是 limit point（聚点）"，后者说 Cauchy sequence（柯西列）都收敛。紧致加无 isolated points（孤立点）恰好给出 perfect：紧致提供闭性，无 isolated points（孤立点）提供 limit point（聚点）性，两者合起来就是"闭且无 isolated points（孤立点）"。
 
 ---
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> Cantor 三分集最透彻的理解，不在几何上反复挖空的动作，而在一句ternary（三进制）刻画：$[0,1]$ 中恰能写成三进制展开、且展开里不出现数字 $1$ 的那些数，全体正是 Cantor 集。要看清这一点，只需把构造逐位翻译。第一步删除开区间 $(1/3,2/3)$，而一个数落在该开区间内，当且仅当其每个三进制展开的第一位都是 $1$：$0.1d_2d_3\ldots$ 的取值范围正是闭区间 $[1/3,2/3]$，两个端点由替身写法排除。第二步在每个剩余闭区间 $[0,1/3]$、$[2/3,1]$ 里再删中段，这恰好筛掉那些第一位是 $0$ 或 $2$、第二位是 $1$ 的数。归纳下去，第 $k$ 步删除的中间三分之一，正是三进制第 $k$ 位取 $1$ 的cylinder set（柱集，指前若干位固定、其余位任意的数构成的区间）。于是挖洞与筛数成为同一件事：幸存者恰好是三进制每一位都属于 $\{0,2\}$ 的数。可以把这套思路命名为“按位过滤法”：构造删除什么，等价于在数字展开的每一位上设卡，把含某个禁用符号的对象全部淘汰。
+> Cantor 三分集最透彻的理解，不在几何上反复挖空的动作，而在一句ternary（三进制）刻画：$[0,1]$ 中恰能写成 ternary（三进制）展开、且展开里不出现数字 $1$ 的那些数，全体正是 Cantor 集。要看清这一点，只需把构造逐位翻译。第一步删除开区间 $(1/3,2/3)$，而一个数落在该开区间内，当且仅当其每个 ternary（三进制）展开的第一位都是 $1$：$0.1d_2d_3\ldots$ 的取值范围正是闭区间 $[1/3,2/3]$，两个端点由替身写法排除。第二步在每个剩余闭区间 $[0,1/3]$、$[2/3,1]$ 里再删中段，这恰好筛掉那些第一位是 $0$ 或 $2$、第二位是 $1$ 的数。归纳下去，第 $k$ 步删除的中间三分之一，正是 ternary（三进制）第 $k$ 位取 $1$ 的cylinder set（柱集，指前若干位固定、其余位任意的数构成的区间）。于是挖洞与筛数成为同一件事：幸存者恰好是 ternary（三进制）每一位都属于 $\{0,2\}$ 的数。可以把这套思路命名为“按位过滤法”：构造删除什么，等价于在数字展开的每一位上设卡，把含某个禁用符号的对象全部淘汰。
 >
-> 这条刻画最震撼之处在于它与可数性（6.042J 的对角线论证）直接接轨。把数字 $2$ 映成 $1$（即对每个三元位执行 $c_k\mapsto c_k/2$），Cantor 集的元素就与二值无限序列全体 $\{0,1\}^{\mathbb{N}}$ 一一对应；后者与二进制小数全体一样多，正是对角线论证证明不可数的对象：假设存在序列 $x_1,x_2,\ldots$ 枚举全部二值序列，沿对角线取反构造 $y$，$y$ 在第 $n$ 位与 $x_n$ 不同，故 $y$ 不在表内。因此 Cantor 集是（严格）不可数的。这里有一个关键小细节：三进制有理端点拥有两种展开，例如 $1/3=0.1=0.0222\ldots$。若机械地取第一种展开，$1/3$ 会被误判为含 $1$；好在它以 $2$ 收尾的替身写法存在，端点处“不含 $1$”的结论依然成立。一般地，形如 $k/3^n$ 的三进制有理数至多有一个展开不含 $1$：有限终止于全 $0$ 尾与以全 $2$ 尾收场二者必居其一。因此每个 Cantor 点对应唯一一条 $\{0,2\}$ 序列，上述映射是well-defined（良定义的）。
+> 这条刻画最震撼之处在于它与可数性（6.042J 的对角线论证）直接接轨。把数字 $2$ 映成 $1$（即对每个三元位执行 $c_k\mapsto c_k/2$），Cantor 集的元素就与二值无限序列全体 $\{0,1\}^{\mathbb{N}}$ 一一对应；后者与二进制小数全体一样多，正是对角线论证证明不可数的对象：假设存在序列 $x_1,x_2,\ldots$ 枚举全部二值序列，沿对角线取反构造 $y$，$y$ 在第 $n$ 位与 $x_n$ 不同，故 $y$ 不在表内。因此 Cantor 集是（严格）不可数的。这里有一个关键小细节：三进制（ternary）有理端点拥有两种展开，例如 $1/3=0.1=0.0222\ldots$。若机械地取第一种展开，$1/3$ 会被误判为含 $1$；好在它以 $2$ 收尾的替身写法存在，端点处“不含 $1$”的结论依然成立。一般地，形如 $k/3^n$ 的 ternary（三进制）有理数至多有一个展开不含 $1$：有限终止于全 $0$ 尾与以全 $2$ 尾收场二者必居其一。因此每个 Cantor 点对应唯一一条 $\{0,2\}$ 序列，上述映射是well-defined（良定义的）。
 >
-> 一个常被忽略的具体例子是 $1/4$。它的三进制展开是 $0.020202\ldots=(0.\overline{02})_3$，数字 $0$ 与 $2$ 交替出现，永不出现 $1$，所以 $1/4$ 属于 Cantor 集。更妙的是 $1/4$ 不是任何被挖区间的端点：端点对应有限终止或全 $2$ 尾的展开，而 $1/4$ 的展开无限交替，因而它每一步都落在剩余闭区间的内部附近，永远不被删除却也不是边界。这说明 Cantor 集远不止可数个挖洞端点，还装着不可数个像 $1/4$ 这样的内部幸存者——这与 6.042J 里“有理数可数但实数不可数”的结构呼应：可数族删除过程留下的边界只是骨架，真正填满集合的是不可数的展开。
+> 一个常被忽略的具体例子是 $1/4$。它的 ternary（三进制）展开是 $0.020202\ldots=(0.\overline{02})_3$，数字 $0$ 与 $2$ 交替出现，永不出现 $1$，所以 $1/4$ 属于 Cantor 集。更妙的是 $1/4$ 不是任何被挖区间的端点：端点对应有限终止或全 $2$ 尾的展开，而 $1/4$ 的展开无限交替，因而它每一步都落在剩余闭区间的内部附近，永远不被删除却也不是 boundary（边界）。这说明 Cantor 集远不止可数个挖洞端点，还装着不可数个像 $1/4$ 这样的内部幸存者——这与 6.042J 里“有理数可数但实数不可数”的结构呼应：可数族删除过程留下的 boundary（边界）只是骨架，真正填满集合的是不可数的展开。
 
 ---
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 先把概念定义摆齐：Cantor 集指非空、无处稠密、紧致、无孤立点的 $[0,1]$ 闭子集。逐个拆开：非空即至少有一个点；无处稠密指闭包的内部为空，直观上“不填满任何一小段”；紧致在 $[0,1]$ 的闭子集情形自动等价于闭且有界；无孤立点指集合的每一点都能被集合中其他点任意逼近，点与点之间没有断层。配上本节最惊艳的结论：在所有闭子集构成的空间 $\mathcal{K}$（以 Hausdorff metric 为距离，中文称 Hausdorff 度量）里，大多数闭集竟都是 Cantor 集（定理 13.121）。所谓“大多数”，精确含义是 Baire 纲意义下的典型：坏集合的并只占第一纲，好集合的补集是剩余集。这是对 19 世纪数学家认知的一次彻底翻案——当初 Cantor 三分集（约 1883 年构造）被当作病态怪物，如今在纲的意义下，Cantor 集恰是 $[0,1]$ 之闭子集的典型长相，怪物反而是常态。
+> 先把概念定义摆齐：Cantor 集指非空、 nowhere dense（无处稠密）、紧致、无 isolated points（孤立点）的 $[0,1]$ 闭子集。逐个拆开：非空即至少有一个点；无处稠密（nowhere dense）指 closure（闭包）的内部为空，直观上“不填满任何一小段”；紧致在 $[0,1]$ 的闭子集情形自动等价于闭且有界；无 isolated points（孤立点）指集合的每一点都能被集合中其他点任意逼近，点与点之间没有断层。配上本节最惊艳的结论：在所有闭子集构成的空间 $\mathcal{K}$（以 Hausdorff metric 为距离，中文称 Hausdorff 度量）里，大多数 closed set（闭集）竟都是 Cantor 集（定理 13.121）。所谓“大多数”，精确含义是 Baire 纲意义下的典型：坏集合的并只占 first category（第一纲），好集合的补集是 residual set（剩余集）。这是对 19 世纪数学家认知的一次彻底翻案——当初 Cantor 三分集（约 1883 年构造）被当作病态怪物，如今在纲的意义下，Cantor 集恰是 $[0,1]$ 之闭子集的典型长相，怪物反而是常态。
 >
-> 这里要与 6.042J 的可数性作一次精确区分：第一纲是拓扑意义上的“小”，与基数意义上的“少”是两把尺子。可数集在无孤立点的完备度量空间里必是第一纲，但反过来不对：Cantor 集本身无处稠密，在 $[0,1]$ 中属第一纲，却不可数。所以“典型”不等于“概率一”，也不等于“测度一”。一个具体提醒来自fat Cantor set（胖 Cantor 集）：若删中段时改用越来越小的比例，使删除总长严格小于 $1$，得到的集合仍是拓扑意义上的 Cantor 集（非空、无处稠密、紧致、无孤立点），却有正长度。这说明定理 13.121 说典型闭集是 Cantor 集，并不承诺它们测度为零，测度与纲再次分道扬镳。
+> 这里要与 6.042J 的可数性作一次精确区分：第一纲（first category）是拓扑意义上的“小”，与基数意义上的“少”是两把尺子。可数集在无 isolated points（孤立点）的 complete metric space（完备度量空间）里必是 first category（第一纲），但反过来不对：Cantor 集本身 nowhere dense（无处稠密），在 $[0,1]$ 中属 first category（第一纲），却不可数。所以“典型”不等于“概率一”，也不等于“测度一”。一个具体提醒来自fat Cantor set（胖 Cantor 集）：若删中段时改用越来越小的比例，使删除总长严格小于 $1$，得到的集合仍是拓扑意义上的 Cantor 集（非空、 nowhere dense（无处稠密）、紧致、无 isolated points（孤立点）），却有正长度。这说明定理 13.121 说典型 closed set（闭集）是 Cantor 集，并不承诺它们测度为零，测度与纲再次分道扬镳。
 
 > <span style="color:#7f8c8d;">TBB §13.14, p.625</span>
 
@@ -2306,9 +2306,9 @@ $\square$
 
 <span style="color:#2471a3;font-weight:bold;">[question]</span> **问题 1**：$[0,1]$ 的大多数非空闭子集是否包含 interior points（内点）？
 
-若一个闭集含有内点，则存在一个端点取有理数的闭区间 $I$ 含于该集合之中。
+若一个 closed set（闭集）含有 interior points（内点），则存在一个端点取有理数的闭区间 $I$ 含于该集合之中。
 
-于是，每个确实含有内点的闭集，对某个这样的区间 $I$，都属于族
+于是，每个确实含有 interior points（内点）的 closed set（闭集），对某个这样的区间 $I$，都属于族
 ```math
 \{K\in K : K\supset I\}.
 ```
@@ -2328,7 +2328,7 @@ B(S,\delta)\subset B(F,\varepsilon).
 
 若 $T\in B(S,\delta)$，那么 $T$ 不能含有点 $m=(s_1+s_2)/2$（图 13.11）。
 
-<span style="color:#2471a3;font-weight:bold;">[figure]</span> 图 **Figure 13.11**：在证明 $K$ 中"大多数"成员无处稠密时的区间 $I$。
+<span style="color:#2471a3;font-weight:bold;">[figure]</span> 图 **Figure 13.11**：在证明 $K$ 中"大多数"成员 nowhere dense（无处稠密）时的区间 $I$。
 
 ![图 13.11](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAvMAAABECAMAAAA7i0oBAAAAYFBMVEX////9/f37+/v5+fn09PTt7e3l5eXb29vQ0NDFxcW1tbWqqqqenp6Tk5OHh4d6enpxcXFpaWlmZmZlZWVdXV1SUlJJSUlAQEA5OTkwMDArKyskJCQhISEgICAWFhYDAwPebszmAAAFoElEQVR42u2d6XKjOhCFhdk3ATaIVcn7v+UVyMbmmpkxASw5nO9PUqkUbquPmpYE3YQAAAAAAAAAAACaYoU3XAwGOIbmg6TlgjJyMBjgKCS95C2MAzgOVGg+2ufSdqjf13U2s8kJtrqSG+g3Tq7/izWfC83vlNgk3/p93exrsyvxzVzQ6DdOrPq9kjdqkdoQaB6aP47mPRHmE2gemj+Q5mOh+QCah+YPpPmC89aC5qH542je7jjPCTQPzR9H84FIbWJoHpo/kOb7Eylv+ie37jbi67vTju1s2u5K3xqOk442dducrVScV8b0T1Z62Yj6+6Idzbd+V2q/9BsnrqFNl03OyVwR5lOC3Aa5zXFym2jHnUpoHponmj54YEPz0PxxNG+KB4kZgeah+eNo3hdhnkLz0PyBNN8/R+xD89D8gTRfct6cdpxSX0TDA4nNrrSZUlMN9ZWz3yl5R4T5847XNzwNlzCb2WS5+l1pO+xf+rJouN8rUgBoyXnfdB4A3bDaXXfnAdAus0054jw4EkndS553DBk9AAAAAAAAAAAAAAAAAAAAAAAAAAAA4FUMR8fOQpZjwDVgH+Ki5lWimcDcnLVtgWdewR74MTGiujL1siqziHvBO2wfhCNeRNHhdUpT5AfGP16KifsybuYiyVv9f1vWNTHaxa7hBWzryL77LKLqnLK8UD/z8jLJGftHacJgmaFenJWdTayka0WRXCOulzcmesUu5h/bd+TTKtoLFTjVRbkhrG+HSMdK48YYNn1vUvshXNbWshaV3+yc5rwg5iXJeGOus2s2nCdqOvZq47sPIxt6OMRUtR0ub4UarXoQj0fzZsyOy3RaUMldKFlq5a7ow5UbqS9KRzTGCruc6DKrMG+3vnYf4TvyccUUSlEmygv/F1yJgoaIvQ3JWI3Wnde8z9mSSG2LV4gTt79eTIO+RFS+zq54fqVa8ECx72z0hicLiuZc48QkuL4do+K1PVuLbqJ5O24WNRcKeBMJOZ4aHsVDJbh4nV2Uz91m/GLyT+/3nc94l2Mt+yInMVr+c3BV0iorfwjP6azmI+b7vHWW1P5jdIjWdWoMleC8VXaRcqZun1NQu1CR3Yy+C1kcsyHog5du3h2/rcDUFvo88/v6NHzIFR40T/toWiyJ1SJKW7KtrjdctjZW2eXMSNut4j7lakxlvrMy8dkmQyEYsqDaMX0Krgqwa97Y4+qs/+00UKby520mxAvMdK9tFgsZqxOerbMrfM7bzbJfYBiNknuk9J1tyyY0OBR7KVAMTuP1nxz6tl0bU6anV68ZNbuW23+AWFUhV7H5gmZErS1LwAWysHO4yi5y7uznj/DlrPJU+u5uCPg7Zi613pn34KrmXuPJ5eJtOT384sQDNZM/b4HMWZA6X+T8CHhtysLODvFX2GU2w6w7jYhMqZaNHNN3D97Ud/2syyHoV8JYaw0KY/fgqoaMyjV0cNsRfFDmmM+n3JET4uV7uNnIwJ7IdCjkZf/Azs/t8odM6XS/9zTjDHx7I4aJ7/ovV2HfhrzUrIfe95w9ru5wo6id/uDntpguHheEo+avS+zw9SzCl6nNLaehvAiSNXZdj2OdO+IWItOlKlfpOzEFShd6fu15jToLaRU9B9c3U5VlHBa3HWa7exTQqPlChrRLsWCJl5NbTjNkvB01V9hF2PMpri/vAd7bB2/iO2IzD3J+bRlkEsf3zJng+vb1mOn5zn1LPJrTPB2Wa04b/LyRir3KLnumzYvdDrYmzFDpOyuH5H/ANLgqJZ3s+42at+te7TlVeGY9s5Kgvdq9SmlmYV4gefKjc1BNtnfDpOM0mNE88VgcZMrekfJpzc/h073QpHkQFZ7a1gT9x1vYnl8XXPXEcH0NNycs31N66m9kRZIkaYnt+XXBFZCPahssKDESAAAAAAAAAK35D9GI1adoFXW5AAAAAElFTkSuQmCC)
 
@@ -2341,7 +2341,7 @@ B(S,\delta)\subset B(F,\varepsilon).
 <!-- page 642: 书页 626, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 626 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
 
-由此可知，对区间 $I$ 的任何选择，后一集合在 $K$ 中都是无处稠密的。
+由此可知，对区间 $I$ 的任何选择，后一集合在 $K$ 中都是 nowhere dense（无处稠密）的。
 
 现在令 $\{I_k\}$ 为 $[0,1]$ 的端点取有理数的闭子区间的一个枚举。
 
@@ -2350,23 +2350,23 @@ B(S,\delta)\subset B(F,\varepsilon).
 A_k=\{K\in K : K\supset I_k\}.
 ```
 
-我们已经说明每一个集合 $A_k$ 在 $K$ 中都是无处稠密的，因此
+我们已经说明每一个集合 $A_k$ 在 $K$ 中都是 nowhere dense（无处稠密）的，因此
 ```math
 A=\bigcup_{k=1}^{\infty}A_k
 ```
 是一个第一纲（first category）集合。
 
-这表明集合 $\{K\in K : K \text{ 含有非空内部}\}$ 是第一纲的。
+这表明集合 $\{K\in K : K \text{ 含有非空内部}\}$ 是 first category（第一纲）的。
 
 于是我们已回答了第一个问题，并可以断言：
 
-> $K$ 中的大多数成员都是无处稠密的。（47）
+> $K$ 中的大多数成员都是 nowhere dense（无处稠密）的。（47）
 
-接下来我们探讨孤立点。
+接下来我们探讨 isolated points（孤立点）。
 
 <span style="color:#2471a3;font-weight:bold;">[question]</span> **问题 2**：$K$ 中的大多数成员是否有 isolated points（孤立点）？
 
-若 $K\in K$ 有一个孤立点 $x$，则存在 $n\in\mathbb{N}$ 使得
+若 $K\in K$ 有一个 isolated points（孤立点） $x$，则存在 $n\in\mathbb{N}$ 使得
 ```math
 \operatorname{dist}(x,K\setminus\{x\})\ge 1/n.
 ```
@@ -2377,28 +2377,28 @@ A=\bigcup_{k=1}^{\infty}A_k
 B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus\{x\})\ge 1/n\}.
 ```
 
-我们容易验证（习题 13.14.3）每一个集合 $B_n$ 在 $K$ 中都是无处稠密的。
+我们容易验证（习题 13.14.3）每一个集合 $B_n$ 在 $K$ 中都是 nowhere dense（无处稠密）的。
 
-令 $B=\bigcup_{n=1}^{\infty}B_n$，则 $B$ 在 $K$ 中是第一纲的。
+令 $B=\bigcup_{n=1}^{\infty}B_n$，则 $B$ 在 $K$ 中是 first category（第一纲）的。
 
-若 $K$ 有任何孤立点，则 $K\in B$。
+若 $K$ 有任何 isolated points（孤立点），则 $K\in B$。
 
 于是我们已回答了第二个问题，并可以断言：
 
-> $K$ 中的大多数成员都没有孤立点。（48）
+> $K$ 中的大多数成员都没有 isolated points（孤立点）。（48）
 
 把（47）与（48）结合起来，我们看到我们已证明了如下定理。
 
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**Theorem 13.121**：设 $K$ 为 $[0,1]$ 的非空闭子集配上 Hausdorff 度量所成的度量空间，并设 $S$ 由 $[0,1]$ 中的 Cantor 集组成，则 $S$ 在 $K$ 中是 residual（剩余集）。</span>
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**Theorem 13.121**：设 $K$ 为 $[0,1]$ 的非空闭子集配上 Hausdorff 度量所成的 metric space（度量空间），并设 $S$ 由 $[0,1]$ 中的 Cantor 集组成，则 $S$ 在 $K$ 中是 residual（剩余集）。</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 定理 13.121 的证明是一台教科书级的 Baire 纲机器，值得提炼成可反复套用的三步骤模板，给它起名为“坏对象可数并 + 逐项无处稠密 + Baire 收口”。第一步，把坏集合（不满足目标性质的对象）写成可数并 $\bigcup_k A_k$。坏对象是含有内点的闭集：只要 $K$ 有内点，就包含某个端点取有理数的闭区间，于是用可数族 $\{I_k\}$ 枚举全部这种区间，得到 $A_k=\{K\in\mathcal{K}:K\supset I_k\}$。用有理端点是为了把不可数的连续选择压成可数枚举，这正是 6.042J 可数性的记账功能：$\mathbb{Q}$ 可数保证区间族可数，否则后续“并集仍是第一纲”的句法根本不合法——Baire 纲定理只接受可数并。孤立点情形则化作 $B=\bigcup_n B_n$，把“存在孤立点”这一存在量词拆成可数个带参数的有理球判定条件。这一步的直觉模板是“坏性质 = 存在一个可数测试证伪”：只要坏对象能被某个可数族成员作证，坏集合就被这个可数并一网打尽。
+> 定理 13.121 的证明是一台教科书级的 Baire 纲机器，值得提炼成可反复套用的三步骤模板，给它起名为“坏对象可数并 + 逐项 nowhere dense（无处稠密） + Baire 收口”。第一步，把坏集合（不满足目标性质的对象）写成可数并 $\bigcup_k A_k$。坏对象是含有 interior points（内点）的 closed set（闭集）：只要 $K$ 有 interior points（内点），就包含某个端点取有理数的闭区间，于是用可数族 $\{I_k\}$ 枚举全部这种区间，得到 $A_k=\{K\in\mathcal{K}:K\supset I_k\}$。用有理端点是为了把不可数的连续选择压成可数枚举，这正是 6.042J 可数性的记账功能：$\mathbb{Q}$ 可数保证区间族可数，否则后续“并集仍是 first category（第一纲）”的句法根本不合法——Baire 纲定理只接受可数并。孤立点（isolated points）情形则化作 $B=\bigcup_n B_n$，把“存在 isolated points（孤立点）”这一存在量词拆成可数个带参数的有理球判定条件。这一步的直觉模板是“坏性质 = 存在一个可数测试证伪”：只要坏对象能被某个可数族成员作证，坏集合就被这个可数并一网打尽。
 >
-> 第二步，逐个证明 $A_k$、$B_n$ 在 $\mathcal{K}$ 中无处稠密。固定一个 $A_k$，任取非空开球 $B(F,\varepsilon)$（以闭集 $F$ 为心、$\varepsilon$ 为半径的 Hausdorff 球）。先用有限有理点集 $S$ 逼近 $F$（习题 13.7.3 保证有限集在 $\mathcal{K}$ 中稠密，正如 $\mathbb{Q}$ 在 $\mathbb{R}$ 中稠密），使 $d_H(S,F)$ 足够小。再构造一个不含任何 $A_k$ 元素的更小球 $B(S,\delta)$：让 $S$ 在目标区间 $I_k$ 内部留出一个洞，取相邻点中点（图 13.11 的技巧），这个动作可命名为“中点戳洞法”。洞的中点距 $S$ 的距离等于洞长的一半，取 $\delta$ 小于这个距离，则任何与 $S$ 的 Hausdorff 距离小于 $\delta$ 的闭集 $K$ 必整体落在 $S$ 的 $\delta$-邻域内，从而 $K$ 不含那个中点，更不可能包含整个 $I_k$。于是 $B(S,\delta)\cap A_k=\varnothing$，$A_k$ 在每个开球里都不稠密，闭包无内点，即无处稠密。这里的机制是：用有限网格去近似无限对象，误差由 $\delta$ 控制，正如 CSAPP 里浮点数网格逼近实数、舍入误差由 ULP（unit in the last place，末位单位）控制——区别是浮点网格固定，而这里网格 $S$ 按证明需要自适应加细。
+> 第二步，逐个证明 $A_k$、$B_n$ 在 $\mathcal{K}$ 中 nowhere dense（无处稠密）。固定一个 $A_k$，任取非空 open ball（开球） $B(F,\varepsilon)$（以 closed set（闭集） $F$ 为心、$\varepsilon$ 为半径的 Hausdorff 球）。先用有限有理点集 $S$ 逼近 $F$（习题 13.7.3 保证有限集在 $\mathcal{K}$ 中稠密，正如 $\mathbb{Q}$ 在 $\mathbb{R}$ 中稠密），使 $d_H(S,F)$ 足够小。再构造一个不含任何 $A_k$ 元素的更小球 $B(S,\delta)$：让 $S$ 在目标区间 $I_k$ 内部留出一个洞，取相邻点中点（图 13.11 的技巧），这个动作可命名为“中点戳洞法”。洞的中点距 $S$ 的距离等于洞长的一半，取 $\delta$ 小于这个距离，则任何与 $S$ 的 Hausdorff 距离小于 $\delta$ 的 closed set（闭集） $K$ 必整体落在 $S$ 的 $\delta$-邻域内，从而 $K$ 不含那个中点，更不可能包含整个 $I_k$。于是 $B(S,\delta)\cap A_k=\varnothing$，$A_k$ 在每个 open ball（开球）里都不稠密， closure（闭包）无 interior points（内点），即 nowhere dense（无处稠密）。这里的机制是：用有限网格去近似无限对象，误差由 $\delta$ 控制，正如 CSAPP 里浮点数网格逼近实数、舍入误差由 ULP（unit in the last place，末位单位）控制——区别是浮点网格固定，而这里网格 $S$ 按证明需要自适应加细。
 >
-> 用一个具体数值例子走一遍这套动作。取六等分网格 $F=\{0,\frac16,\frac13,\frac12,\frac23,\frac56,1\}$，半径 $\varepsilon=\frac14$，目标坏族取 $I_k=[\frac13,\frac23]$。令 $S=F\setminus\{\frac12\}$，则 $d_H(S,F)=\frac16<\frac14$，由三角不等式 $d_H(K,F)\le d_H(K,S)+d_H(S,F)$，对足够小的 $\delta$ 有 $B(S,\delta)\subseteq B(F,\varepsilon)$。$S$ 在 $[\frac13,\frac23]$ 内留下以 $\frac12$ 为中点、长 $\frac13$ 的洞，取 $\delta=\frac1{12}$，则 $\frac12$ 到 $S$ 的距离为 $\frac16>\delta$，任何 $K\in B(S,\delta)$ 都不含 $\frac12$，自然不含 $[\frac13,\frac23]$。于是开球 $B(F,\frac14)$ 里被戳出一个与 $A_k$ 不交的子球 $B(S,\frac1{12})$。这就是无处稠密的操作化定义：每个开球里都能再戳一个避开坏族的洞。
+> 用一个具体数值例子走一遍这套动作。取六等分网格 $F=\{0,\frac16,\frac13,\frac12,\frac23,\frac56,1\}$，半径 $\varepsilon=\frac14$，目标坏族取 $I_k=[\frac13,\frac23]$。令 $S=F\setminus\{\frac12\}$，则 $d_H(S,F)=\frac16<\frac14$，由 triangle inequality（三角不等式） $d_H(K,F)\le d_H(K,S)+d_H(S,F)$，对足够小的 $\delta$ 有 $B(S,\delta)\subseteq B(F,\varepsilon)$。$S$ 在 $[\frac13,\frac23]$ 内留下以 $\frac12$ 为中点、长 $\frac13$ 的洞，取 $\delta=\frac1{12}$，则 $\frac12$ 到 $S$ 的距离为 $\frac16>\delta$，任何 $K\in B(S,\delta)$ 都不含 $\frac12$，自然不含 $[\frac13,\frac23]$。于是 open ball（开球） $B(F,\frac14)$ 里被戳出一个与 $A_k$ 不交的子球 $B(S,\frac1{12})$。这就是 nowhere dense（无处稠密）的操作化定义：每个 open ball（开球）里都能再戳一个避开坏族的洞。
 >
-> 第三步，调用 Baire 纲定理收口：$\mathcal{K}$ 完备（习题 13.8.13/13.3.9），完备度量空间不能表成自身中可数个无处稠密集的并，故 $A=\bigcup_k A_k$ 与 $B=\bigcup_n B_n$ 的并仍是第一纲，其补集是residual（剩余集）。剩余集非空且稠密，所以“大多数闭集”有了严格含义。注意完备性是整台机器的燃料，这与 Strang 里 Jacobi 迭代需spectral radius（谱半径）小于 $1$ 才能收敛到唯一不动点异曲同工：压缩映射定理与 Baire 定理都要求空间完备，区别在于前者产出唯一不动点，后者产出稠密的剩余集。这一步与 CLRS 的loop invariant（循环不变量）思维也能对上：枚举坏集族对应“初始化”，逐项证无处稠密对应“保持”，Baire 定理收口对应“终止”时整体性质成立——机器每前进一步都维护一个可数并结构，最后一次性兑换成纲的结论。
+> 第三步，调用 Baire 纲定理收口：$\mathcal{K}$ 完备（习题 13.8.13/13.3.9）， complete metric space（完备度量空间）不能表成自身中可数个 nowhere dense（无处稠密）集的并，故 $A=\bigcup_k A_k$ 与 $B=\bigcup_n B_n$ 的并仍是 first category（第一纲），其补集是residual（剩余集）。剩余集（residual set）非空且稠密，所以“大多数 closed set（闭集）”有了严格含义。注意 completeness（完备性）是整台机器的燃料，这与 Strang 里 Jacobi 迭代需spectral radius（谱半径）小于 $1$ 才能收敛到唯一 fixed point（不动点）异曲同工：压缩映射（contraction map）定理与 Baire 定理都要求空间完备，区别在于前者产出唯一 fixed point（不动点），后者产出稠密的 residual set（剩余集）。这一步与 CLRS 的loop invariant（循环不变量）思维也能对上：枚举坏集族对应“初始化”，逐项证 nowhere dense（无处稠密）对应“保持”，Baire 定理收口对应“终止”时整体性质成立——机器每前进一步都维护一个可数并结构，最后一次性兑换成纲的结论。
 
 ---
 
@@ -2413,13 +2413,13 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 
 > <span style="color:#7f8c8d;">TBB §13.14, p.626</span>
 
-现在，对十九世纪的数学家（以及对初等微积分的学生）来说，$[0,1]$ 中的闭集相当简单。
+现在，对十九世纪的数学家（以及对初等微积分的学生）来说，$[0,1]$ 中的 closed set（闭集）相当简单。
 
-它们由区间、孤立点及孤立点的极限所组成。
+它们由区间、 isolated points（孤立点）及 isolated points（孤立点）的极限所组成。
 
-再多花些力气，或许还能想象出含有限点的极限、或极限点的极限点的集合（习题 4.2.24）。
+再多花些力气，或许还能想象出含有限点的极限、或 limit point（极限点）的 limit point（极限点）的集合（习题 4.2.24）。
 
-我们的定理说明：事实上，当"大多数"按"纲"（category）的意义来理解时，大多数闭集都是 Cantor 集。
+我们的定理说明：事实上，当"大多数"按"纲"（category）的意义来理解时，大多数 closed set（闭集）都是 Cantor 集。
 
 > <span style="color:#7f8c8d">*（本页其余部分为 §13.14 Exercises 习题区（13.14.3），按约定跳过。）*</span>
 
@@ -2463,13 +2463,13 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 >
 > 提示 289（题 13.1.4）：例如可定义 $f\preceq g$，当 $g-f$ 在 $[0,1]$ 上既非负又可微。
 >
-> 提示 290（题 13.2.1）：前两个并非度量；(d)、(e) 中的度量较有意思，因它们有界（即对所有 $x,y$ 有 $d(x,y)\le 1$），却仍与通常度量密切相关：在这些度量下开集、闭集、收敛序列等皆相同。验证 (e) 的三角不等式时，先证 $f(t)=t/(1+t)$ 在 $[0,\infty)$ 上递增，再使用 $f(|x-y|)\le f(|x-y|+|y-z|)$；最后注意 (f) 是 discrete metric（离散度量）。
+> 提示 290（题 13.2.1）：前两个并非度量；(d)、(e) 中的度量较有意思，因它们有界（即对所有 $x,y$ 有 $d(x,y)\le 1$），却仍与通常度量密切相关：在这些度量下 open set（开集）、 closed set（闭集）、 convergent sequence（收敛序列）等皆相同。验证 (e) 的 triangle inequality（三角不等式）时，先证 $f(t)=t/(1+t)$ 在 $[0,\infty)$ 上递增，再使用 $f(|x-y|)\le f(|x-y|+|y-z|)$；最后注意 (f) 是 discrete metric（离散度量）。
 >
 > 提示 291（题 13.2.7）：这一想法已用于 $X=\mathbb{R}$ 上的度量 $d(x,y)=|x-y|$，参见题 13.2.1。
 >
 > 提示 292（题 13.3.5）：验证度量诸性质除条件 (2) 外全部成立。
 >
-> 提示 293（题 13.3.6）：此处虽有子集关系，却无子空间关系，因为三个空间中的度量并不一致。
+> 提示 293（题 13.3.6）：此处虽有子集关系，却无 subspace（子空间）关系，因为三个空间中的度量并不一致。
 >
 > 提示 294（题 13.3.7）：本题只需判断所给集合中哪一个属于 $M(\mathbb{R})$ 的子集（这些类中哪一个可能含有无界函数）。
 >
@@ -2479,9 +2479,9 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 >
 > 提示 297（题 13.4.3）：记号 $x^{(n)}=(x^{(n)}_1,x^{(n)}_2,x^{(n)}_3,\ldots)$ 起初可能有些费解；此处是空间 $\ell^2$ 中的点序列 $x^{(1)},x^{(2)},x^{(3)},\ldots$，而其中每个点本身又都是实数列。题中仅有一个方向为真：证明该条件必要但不充分，并找使得 $x^{(n)}=(x^{(n)}_1,x^{(n)}_2,x^{(n)}_3,\ldots)$ 逐坐标收敛到零却在度量下不收敛的反例。
 >
-> 提示 298（题 13.4.5）：这是错误的。构造一个连续函数序列，使 $d(f_n,0)\to 0$ 但不逐点收敛到零函数。
+> 提示 298（题 13.4.5）：这是错误的。构造一个连续函数序列，使 $d(f_n,0)\to 0$ 但不 pointwise convergence（逐点收敛）到零函数。
 >
-> 提示 299（题 13.4.6）：(a)、(b) 的证明可相当接近地照抄实数列的相应证明；此处还可利用实数列理论这一便利。例如证 (a) 可直接由不等式 $d(x,y)\le d(x,x_n)+d(y,x_n)$ 推出。进一步推广要小心：一般度量空间没有加法、乘法与序。即便度量空间确有加法等额外结构，仍须对空间上的度量添加某些特殊性质，才能获得诸如 $\lim_{n\to\infty}(x_n+y_n)=\lim_{n\to\infty}x_n+\lim_{n\to\infty}y_n$ 一类的性质。
+> 提示 299（题 13.4.6）：(a)、(b) 的证明可相当接近地照抄实数列的相应证明；此处还可利用实数列理论这一便利。例如证 (a) 可直接由不等式 $d(x,y)\le d(x,x_n)+d(y,x_n)$ 推出。进一步推广要小心：一般 metric space（度量空间）没有加法、乘法与序。即便 metric space（度量空间）确有加法等额外结构，仍须对空间上的度量添加某些特殊性质，才能获得诸如 $\lim_{n\to\infty}(x_n+y_n)=\lim_{n\to\infty}x_n+\lim_{n\to\infty}y_n$ 一类的性质。
 >
 <!-- page 647: 书页 631, Notes（注释） -->
 > <span style="color:#7f8c8d;"> p 631 ｜ Notes（注释）</span>
@@ -2512,4 +2512,4 @@ B_n=\{K\in K : \exists\, x\in K\ \text{使得}\ \operatorname{dist}(x,K\setminus
 ---
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
-> 第 13 章至此收官，把走过的路线串成一张知识地图会更通透。起点是 metric space（度量空间）（13.1–13.4）：把实数轴、$\mathbb{R}^n$ 与函数空间中“距离”的本质抽象为度量公理——nonnegativity（非负性）、symmetry（对称性）、triangle inequality（三角不等式）、$d(x,y)=0$ 当且仅当 $x=y$；有了距离，开/闭集、收敛、Cauchy sequence（柯西序列）、completeness（完备性）逐一登场。三角不等式是灵魂，因为它保证逐段估计能拼接成整体估计，这是所有 $\varepsilon$-论证的骨架。这一步是第 1–2 章实数完备性从数到空间的迁移：$\mathbb{R}$ 上 $|x-y|$ 的性质被提炼成任意集合上的公理。一个反例能钉住完备的实质：$\mathbb{Q}$ 中序列 $x_n=(1+1/n)^n$ 是 Cauchy 序列，极限却是 $e\notin\mathbb{Q}$，可见 $\mathbb{Q}$ 有洞；$\mathbb{R}$ 正是把洞填上之后的完备化。
+> 第 13 章至此收官，把走过的路线串成一张知识地图会更通透。起点是 metric space（度量空间）（13.1–13.4）：把实数轴、$\mathbb{R}^n$ 与函数空间中“距离”的本质抽象为度量公理——nonnegativity（非负性）、symmetry（对称性）、triangle inequality（三角不等式）、$d(x,y)=0$ 当且仅当 $x=y$；有了距离，开/ closed set（闭集）、收敛、Cauchy sequence（柯西序列）、completeness（完备性）逐一登场。三角不等式（triangle inequality）是灵魂，因为它保证逐段估计能拼接成整体估计，这是所有 $\varepsilon$-论证的骨架。这一步是第 1–2 章实数 completeness（完备性）从数到空间的迁移：$\mathbb{R}$ 上 $|x-y|$ 的性质被提炼成任意集合上的公理。一个反例能钉住完备的实质：$\mathbb{Q}$ 中序列 $x_n=(1+1/n)^n$ 是 Cauchy 序列，极限却是 $e\notin\mathbb{Q}$，可见 $\mathbb{Q}$ 有洞；$\mathbb{R}$ 正是把洞填上之后的 completion（完备化）。
