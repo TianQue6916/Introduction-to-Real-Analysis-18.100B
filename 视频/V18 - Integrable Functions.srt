@@ -1,4485 +1,4153 @@
 ﻿1
-00:00:00,000 --> 00:00:02,400
+00:00:00,000 --> 00:00:02,294
 [SQUEAKING]
 
 2
-00:00:02,400 --> 00:00:04,320
+00:00:02,419 --> 00:00:04,213
 [RUSTLING]
 
 3
-00:00:04,320 --> 00:00:05,760
+00:00:04,338 --> 00:00:05,756
 [CLICKING]
 
 4
-00:00:10,560 --> 00:00:12,280
-TOBIAS COLDING: Last
-time, we started
+00:00:10,552 --> 00:00:12,137
+TOBIAS COLDING:
+Last time, we started
 
 5
-00:00:12,280 --> 00:00:15,300
+00:00:12,262 --> 00:00:15,307
 looking at what's called
 the Riemann integrals.
 
 6
-00:00:24,760 --> 00:00:27,960
+00:00:24,775 --> 00:00:27,819
 For the Riemann integrals,
 we have a function,
 
 7
-00:00:27,960 --> 00:00:34,920
+00:00:27,945 --> 00:00:34,785
 f, that is defined on some
 interval from a to b into R.
 
 8
-00:00:34,920 --> 00:00:36,910
-And this function is bounded.
+00:00:34,910 --> 00:00:36,912
+And this function
+is bounded.
 
 9
-00:00:40,160 --> 00:00:50,390
-And then we have P here is a
-partition of this interval.
+00:00:40,165 --> 00:00:47,172
+And then we have P here
+is a partition of this interval.
 
 10
-00:00:53,520 --> 00:00:58,880
-And so this means that we have
-a number of dividing points,
+00:00:53,512 --> 00:00:58,767
+And so this means that we
+have a number of dividing points,
 
 11
-00:00:58,880 --> 00:01:06,900
+00:00:58,892 --> 00:01:05,899
 where a is the first,
 and then we have x1, x0.
 
 12
-00:01:06,900 --> 00:01:14,860
+00:01:06,900 --> 00:01:14,741
 That's a, x1, x2, and
 so on, up to, say, xn.
 
 13
-00:01:14,860 --> 00:01:22,420
+00:01:14,866 --> 00:01:22,291
 And that is the final point,
 end point, of the interval.
 
 14
-00:01:22,420 --> 00:01:24,460
-So this here is a partition.
+00:01:22,416 --> 00:01:24,334
+So this here
+is a partition.
 
 15
-00:01:24,460 --> 00:01:26,090
-These are the dividing points.
+00:01:24,459 --> 00:01:26,086
+These are the
+dividing points.
 
 16
-00:01:33,140 --> 00:01:38,160
-Then we look at the length of
-each of these subintervals.
+00:01:33,135 --> 00:01:38,015
+Then we look at the length
+of each of these subintervals.
 
 17
-00:01:38,160 --> 00:01:44,620
+00:01:38,140 --> 00:01:44,479
 So we have the subintervals
 from xi minus 1 to xi.
 
 18
-00:01:44,620 --> 00:01:49,140
-And the length of one
-of these subintervals
+00:01:44,604 --> 00:01:52,154
+And the length of one of these
+subintervals we denote by delta xi.
 
 19
-00:01:49,140 --> 00:01:52,260
-we denote by delta xi.
-
-20
-00:01:52,260 --> 00:01:56,000
+00:01:52,279 --> 00:01:55,991
 And so this is xi
 minus xi minus 1.
 
+20
+00:01:59,369 --> 00:02:03,540
+And then
+we look at--
+
 21
-00:01:59,360 --> 00:02:03,660
-And then we look at--
+00:02:03,665 --> 00:02:08,086
+so here, if you have the
+function here, this is the function f.
 
 22
-00:02:03,660 --> 00:02:06,740
-so here, if you have
-the function here,
+00:02:12,257 --> 00:02:17,304
+And here, we have
+the integral from a to b.
 
 23
-00:02:06,740 --> 00:02:08,100
-this is the function f.
+00:02:17,429 --> 00:02:20,349
+And so this here is
+the first dividing point.
 
 24
-00:02:12,240 --> 00:02:17,440
-And here, we have the
-integral from a to b.
+00:02:20,474 --> 00:02:22,225
+This is the last
+dividing point.
 
 25
-00:02:17,440 --> 00:02:20,460
-And so this here is the
-first dividing point.
-
-26
-00:02:20,460 --> 00:02:22,360
-This is the last dividing point.
-
-27
-00:02:22,360 --> 00:02:26,750
+00:02:22,351 --> 00:02:26,730
 And then we have these other
 dividing points in between.
 
-28
-00:02:29,960 --> 00:02:32,880
-And this is maybe like that.
+26
+00:02:29,941 --> 00:02:32,736
+And this is
+maybe like that.
 
-29
-00:02:32,880 --> 00:02:38,880
+27
+00:02:32,861 --> 00:02:38,742
 Then we look at the function
 on one of these subintervals.
 
-30
-00:02:38,880 --> 00:02:39,970
+28
+00:02:38,867 --> 00:02:39,951
 So we look at--
 
+29
+00:02:45,415 --> 00:02:47,000
+we look at
+the function.
+
+30
+00:02:47,125 --> 00:02:50,921
+And we restrict it to
+one of these subintervals.
+
 31
-00:02:45,400 --> 00:02:47,120
-we look at the function.
+00:02:56,176 --> 00:02:59,304
+And then remember
+the function is bounded.
 
 32
-00:02:47,120 --> 00:02:50,900
-And we restrict it to one
-of these subintervals.
-
-33
-00:02:56,160 --> 00:02:59,440
-And then remember the
-function is bounded.
-
-34
-00:02:59,440 --> 00:03:02,140
+00:02:59,429 --> 00:03:02,015
 And so we're looking
 at it on one of these.
 
-35
-00:03:02,140 --> 00:03:06,340
-And we defined capital
-Mi to be the sup
+33
+00:03:02,140 --> 00:03:09,147
+And we defined capital Mi to be
+the sup of f over this subinterval.
 
-36
-00:03:06,340 --> 00:03:09,400
-of f over this subinterval.
-
-37
-00:03:14,000 --> 00:03:17,920
+34
+00:03:13,985 --> 00:03:17,906
 Likewise, we defined
 little mi to be the inf.
 
-38
-00:03:22,540 --> 00:03:25,900
-And this makes sense,
-the finite number,
+35
+00:03:22,536 --> 00:03:27,374
+And this makes sense, the finite
+number, because the function is bounded.
 
-39
-00:03:25,900 --> 00:03:27,390
-because the function is bounded.
-
-40
-00:03:30,060 --> 00:03:34,080
+36
+00:03:30,043 --> 00:03:33,964
 And then we look at the
 upper and the lower sum.
 
-41
-00:03:34,080 --> 00:03:39,780
+37
+00:03:34,089 --> 00:03:39,636
 So the upper sum.
 
-42
-00:03:39,780 --> 00:03:44,180
-So the upper sum is that we
-have this given partition.
+38
+00:03:39,761 --> 00:03:44,057
+So the upper sum is that
+we have this given partition.
 
-43
-00:03:44,180 --> 00:03:52,740
-And we look at the sum here
-of the Mi times delta xi.
+39
+00:03:44,182 --> 00:03:51,189
+And we look at the sum
+here of the Mi times delta xi.
 
-44
-00:03:52,740 --> 00:03:54,100
+40
+00:03:52,732 --> 00:03:53,984
 And we're summing.
 
-45
-00:03:54,100 --> 00:03:56,400
-This is from 1 to n.
+41
+00:03:54,109 --> 00:03:56,278
+This is
+from 1 to n.
 
-46
-00:03:56,400 --> 00:04:03,440
-So this is the upper sum of the
-function for this partition.
+42
+00:03:56,403 --> 00:04:03,326
+So this is the upper sum of
+the function for this partition.
 
-47
-00:04:03,440 --> 00:04:05,790
-And likewise, we look
-at the lower sum.
+43
+00:04:03,452 --> 00:04:05,787
+And likewise, we
+look at the lower sum.
 
-48
-00:04:10,600 --> 00:04:13,200
+44
+00:04:10,584 --> 00:04:13,086
 This is where we
 sum the infimum.
 
-49
-00:04:13,200 --> 00:04:17,120
-And we weight them by the
-length of the intervals.
+45
+00:04:13,211 --> 00:04:17,007
+And we weight them by
+the length of the intervals.
 
-50
-00:04:17,120 --> 00:04:24,200
+46
+00:04:17,132 --> 00:04:24,055
 So we look at mi and then
 delta xi and i equal to 1 to n.
 
-51
-00:04:24,200 --> 00:04:29,780
+47
+00:04:24,181 --> 00:04:29,769
 And this is the lower
 sum for this partition.
 
-52
-00:04:33,280 --> 00:04:35,250
-And then just using--
+48
+00:04:33,273 --> 00:04:35,233
+And then
+just using--
 
-53
-00:04:38,640 --> 00:04:41,480
-then just using that--
+49
+00:04:38,653 --> 00:04:41,364
+then just
+using that--
 
-54
-00:04:41,480 --> 00:04:46,560
+50
+00:04:41,490 --> 00:04:46,453
 so of course, for these
 mi, like these here,
 
-55
-00:04:46,560 --> 00:04:49,760
+51
+00:04:46,578 --> 00:04:49,623
 it's the inf and sum
 on the same interval.
 
-56
-00:04:49,760 --> 00:04:54,700
+52
+00:04:49,748 --> 00:04:54,586
 So little mi is less than
 or equal to capital Mi.
 
-57
-00:04:54,700 --> 00:04:59,040
+53
+00:04:54,711 --> 00:04:58,924
 But this also means that
 these weights are the same.
 
-58
-00:04:59,040 --> 00:05:01,140
+54
+00:04:59,049 --> 00:05:01,009
 If this here is
 less than that, it
 
-59
-00:05:01,140 --> 00:05:07,080
+55
+00:05:01,134 --> 00:05:07,098
 means that the lower sum is less
 than or equal to the upper sum.
 
-60
-00:05:11,100 --> 00:05:14,260
-Now, the second thing
-we looked at is--
+56
+00:05:11,102 --> 00:05:14,147
+Now, the second
+thing we looked at is--
 
-61
-00:05:14,260 --> 00:05:16,880
-so again, we looked at--
+57
+00:05:14,272 --> 00:05:16,775
+so again, we
+looked at--
 
-62
-00:05:16,880 --> 00:05:19,780
+58
+00:05:16,900 --> 00:05:19,653
 so again, we have
 this partition P.
 
+59
+00:05:19,778 --> 00:05:23,615
+And we looked at
+P1 as a subpartition--
+
+60
+00:05:31,540 --> 00:05:34,334
+subpartition
+or a refinement.
+
+61
+00:05:38,338 --> 00:05:45,345
+This is if P1 has the same dividing
+points as P and then presumably some--
+
+62
+00:06:03,280 --> 00:06:06,366
+then-- I mean,
+then some more.
+
 63
-00:05:19,780 --> 00:05:23,600
-And we looked at P1
-as a subpartition--
-
-64
-00:05:31,540 --> 00:05:34,320
-subpartition or a refinement.
-
-65
-00:05:38,340 --> 00:05:58,000
-This is if P1 has the
-same dividing points as P
-
-66
-00:05:58,000 --> 00:05:59,820
-and then presumably some--
-
-67
-00:06:03,280 --> 00:06:06,380
-then-- I mean, then some more.
-
-68
-00:06:09,800 --> 00:06:12,040
+00:06:09,786 --> 00:06:11,913
 But I mean, you
 could have that-- you
 
-69
-00:06:12,040 --> 00:06:15,700
+64
+00:06:12,038 --> 00:06:15,584
 could have that the true
 partition was exactly the same.
 
-70
-00:06:15,700 --> 00:06:19,840
-And you would still say that
-one is a trivial subpartition
+65
+00:06:15,709 --> 00:06:22,090
+And you would still say that one
+is a trivial subpartition of the other.
 
-71
-00:06:19,840 --> 00:06:22,200
-of the other.
-
-72
-00:06:22,200 --> 00:06:27,260
+66
+00:06:22,215 --> 00:06:27,137
 But in general, a subpartition
 would have more dividing points.
 
-73
-00:06:27,260 --> 00:06:33,520
+67
+00:06:27,262 --> 00:06:34,269
 And so then the thing is that if
-you're looking at-- so let's say
+you're looking at-- so let's say that--
 
-74
-00:06:33,520 --> 00:06:35,560
-that--
-
-75
-00:06:35,560 --> 00:06:41,960
+68
+00:06:35,562 --> 00:06:41,818
 so that P here, again,
 has the partitions.
 
+69
+00:06:41,943 --> 00:06:48,950
+This is the partition that comes
+from P. And let's say that P1 here--
+
+70
+00:06:53,538 --> 00:06:57,334
+let me illustrate it as if
+P1 had one additional.
+
+71
+00:06:57,459 --> 00:07:00,879
+So here, you
+have x0, which is a.
+
+72
+00:07:01,004 --> 00:07:03,923
+Here, you have
+xn, which is b.
+
+73
+00:07:04,049 --> 00:07:06,718
+And then you
+have two other.
+
+74
+00:07:06,843 --> 00:07:09,262
+Say this is
+x1 maybe.
+
+75
+00:07:09,387 --> 00:07:11,765
+And this
+here is xk.
+
 76
-00:06:41,960 --> 00:06:50,700
-This is the partition that
-comes from P. And let's
+00:07:11,890 --> 00:07:13,391
+Then you have
+a bunch of other.
 
 77
-00:06:50,700 --> 00:06:53,540
-say that P1 here--
+00:07:13,516 --> 00:07:15,393
+This is the
+partition p.
 
 78
-00:06:53,540 --> 00:06:57,460
-let me illustrate it as
-if P1 had one additional.
-
-79
-00:06:57,460 --> 00:07:01,020
-So here, you have
-x0, which is a.
-
-80
-00:07:01,020 --> 00:07:04,060
-Here, you have xn, which is b.
-
-81
-00:07:04,060 --> 00:07:06,860
-And then you have two other.
-
-82
-00:07:06,860 --> 00:07:09,380
-Say this is x1 maybe.
-
-83
-00:07:09,380 --> 00:07:11,900
-And this here is xk.
-
-84
-00:07:11,900 --> 00:07:13,520
-Then you have a bunch of other.
-
-85
-00:07:13,520 --> 00:07:15,500
-This is the partition p.
-
-86
-00:07:15,500 --> 00:07:25,480
+00:07:15,518 --> 00:07:22,484
 And then p1, let's say, have
 one more dividing point.
 
-87
-00:07:25,480 --> 00:07:27,500
+79
+00:07:25,487 --> 00:07:27,364
 It could have many
 more dividing points.
 
-88
-00:07:27,500 --> 00:07:29,520
-But if you're looking at--
+80
+00:07:27,489 --> 00:07:29,407
+But if you're
+looking at--
 
-89
-00:07:29,520 --> 00:07:34,980
-so you have here xi minus 1.
+81
+00:07:29,532 --> 00:07:34,871
+so you have
+here xi minus 1.
 
-90
-00:07:34,980 --> 00:07:43,300
-And then you have xi and then
-maybe the P1, this partition,
+82
+00:07:34,996 --> 00:07:41,961
+And then you have xi and
+then maybe the P1, this partition,
 
-91
-00:07:43,300 --> 00:07:48,444
+83
+00:07:43,296 --> 00:07:48,301
 have an additional dividing
 point, which is called that one.
 
-92
-00:07:48,444 --> 00:07:53,560
+84
+00:07:48,426 --> 00:07:53,431
 Well, then the contribution
 that you get from--
 
-93
-00:07:53,560 --> 00:07:56,960
-to the lower and upper sum--
+85
+00:07:53,556 --> 00:07:56,851
+to the lower
+and upper sum--
 
-94
-00:07:56,960 --> 00:08:00,280
+86
+00:07:56,976 --> 00:08:00,146
 so the contribution
 that you get from this
 
-95
-00:08:00,280 --> 00:08:07,120
+87
+00:08:00,271 --> 00:08:06,986
 or that for P, you can
 think about that as mi.
 
-96
-00:08:07,120 --> 00:08:10,800
+88
+00:08:07,112 --> 00:08:10,657
 This is the contribution
 from the lowest sum.
 
-97
-00:08:10,800 --> 00:08:14,580
+89
+00:08:10,782 --> 00:08:14,577
 And here, you have the
 contribution from the upper sum.
 
-98
-00:08:17,880 --> 00:08:28,080
-But now you see that for
-the subpartition, then
+90
+00:08:17,872 --> 00:08:24,879
+But now you see that for the
+subpartition, then you have that--
 
-99
-00:08:28,080 --> 00:08:29,380
-you have that--
-
-100
-00:08:29,380 --> 00:08:32,100
+91
+00:08:29,384 --> 00:08:31,970
 so the intervals for
 the subpartition--
 
-101
-00:08:32,100 --> 00:08:36,679
+92
+00:08:32,095 --> 00:08:36,558
 this here is the interval
 for the original partition P.
 
-102
-00:08:36,679 --> 00:08:41,080
+93
+00:08:36,683 --> 00:08:40,937
 But for the
 subpartition, this is now
 
-103
-00:08:41,080 --> 00:08:46,260
+94
+00:08:41,062 --> 00:08:46,151
 divided into two intervals,
 this here and that here.
 
-104
-00:08:46,260 --> 00:08:50,220
-And so you have that.
+95
+00:08:46,276 --> 00:08:50,113
+And so you
+have that.
 
-105
-00:08:50,220 --> 00:08:55,300
+96
+00:08:50,238 --> 00:08:55,160
 So this thing here, this is,
 in this case, split into two.
 
-106
-00:08:55,300 --> 00:08:59,620
+97
+00:08:55,285 --> 00:08:59,497
 And one of them is
 y minus xi minus 1.
 
-107
-00:08:59,620 --> 00:09:02,700
-And the other is xi minus 1.
+98
+00:08:59,622 --> 00:09:02,709
+And the other
+is xi minus 1.
 
-108
-00:09:08,300 --> 00:09:10,980
-If you're looking at the--
+99
+00:09:08,298 --> 00:09:10,842
+If you're
+looking at the--
 
-109
-00:09:10,980 --> 00:09:18,300
-say, the lower sum
-for this subpartition,
+100
+00:09:10,967 --> 00:09:17,974
+say, the lower sum for this subpartition,
+so this thing here, so the contribution
 
-110
-00:09:18,300 --> 00:09:21,540
-so this thing here,
-so the contribution
+101
+00:09:21,519 --> 00:09:27,609
+that you get from this here, where
+you have-- now you have two intervals.
 
-111
-00:09:21,540 --> 00:09:25,180
-that you get from this
-here, where you have-- now
+102
+00:09:27,734 --> 00:09:29,778
+And so you're
+getting a--
 
-112
-00:09:25,180 --> 00:09:27,740
-you have two intervals.
-
-113
-00:09:27,740 --> 00:09:29,900
-And so you're getting a--
-
-114
-00:09:29,900 --> 00:09:36,740
+103
+00:09:29,903 --> 00:09:36,618
 you're getting a contribution,
 which is the inf on this thing
 
-115
-00:09:36,740 --> 00:09:40,180
-here, on this
-little interval here
-
-116
-00:09:40,180 --> 00:09:46,960
+104
+00:09:36,743 --> 00:09:43,750
+here, on this little interval here
 of f, times y minus xi minus 1.
 
-117
-00:09:46,960 --> 00:09:49,060
+105
+00:09:46,961 --> 00:09:48,922
 And then you get a
 second contribution,
 
-118
-00:09:49,060 --> 00:10:00,440
+106
+00:09:49,047 --> 00:09:56,054
 which is inf on this interval
 here, from y to xi of f.
 
-119
-00:10:00,440 --> 00:10:04,480
-And then it's xi minus y.
+107
+00:10:00,433 --> 00:10:04,354
+And then it's
+xi minus y.
 
-120
-00:10:04,480 --> 00:10:12,480
+108
+00:10:04,479 --> 00:10:12,362
 So this is the contribution that
 you get from this interval here.
 
-121
-00:10:12,480 --> 00:10:17,840
+109
+00:10:12,487 --> 00:10:17,700
 But this thing here is
 smaller or equal to the--
 
-122
-00:10:17,840 --> 00:10:18,840
-it's actually-- sorry.
+110
+00:10:17,826 --> 00:10:18,701
+it's actually--
+sorry.
 
-123
-00:10:18,840 --> 00:10:22,240
+111
+00:10:18,827 --> 00:10:22,121
 This here is larger
 or equal to the inf
 
-124
-00:10:22,240 --> 00:10:25,760
+112
+00:10:22,247 --> 00:10:25,625
 where you take the inf over
 the larger interval that goes
 
-125
-00:10:25,760 --> 00:10:28,140
-from this point to that point.
+113
+00:10:25,750 --> 00:10:28,002
+from this point
+to that point.
 
-126
-00:10:28,140 --> 00:10:34,320
+114
+00:10:28,127 --> 00:10:34,175
 So you have that this is
 larger than y minus xi minus 1.
 
-127
-00:10:34,320 --> 00:10:39,760
+115
+00:10:34,300 --> 00:10:39,639
 This thing here is also
 larger than this little mi.
 
-128
-00:10:39,760 --> 00:10:44,260
-And then it's xi minus y.
+116
+00:10:39,764 --> 00:10:44,143
+And then it's
+xi minus y.
 
-129
-00:10:44,260 --> 00:10:47,660
+117
+00:10:44,269 --> 00:10:47,522
 And now you can just factor
 out-- so you're getting mi.
 
-130
-00:10:47,660 --> 00:10:50,740
-And then when you add
-these two together,
+118
+00:10:47,647 --> 00:10:50,608
+And then when you
+add these two together,
 
-131
-00:10:50,740 --> 00:10:56,020
+119
+00:10:50,733 --> 00:10:55,905
 then you see that this gives
 you exactly xi minus xi minus 1.
 
-132
-00:10:56,020 --> 00:11:01,340
+120
+00:10:56,030 --> 00:11:01,202
 So this is little
 mi times delta xi.
 
-133
-00:11:01,340 --> 00:11:03,380
-So this means that if you--
+121
+00:11:01,327 --> 00:11:03,246
+So this means
+that if you--
 
-134
-00:11:03,380 --> 00:11:05,700
-so you see that the
-contribution that you
+122
+00:11:03,371 --> 00:11:09,085
+so you see that the contribution that
+you get on this little interval for this
 
-135
-00:11:05,700 --> 00:11:09,220
-get on this little
-interval for this
-
-136
-00:11:09,220 --> 00:11:14,980
+123
+00:11:09,210 --> 00:11:14,841
 is larger than the contribution
 that you get from this--
 
-137
-00:11:14,980 --> 00:11:17,280
+124
+00:11:14,966 --> 00:11:17,135
 larger, equal to.
 
-138
-00:11:17,280 --> 00:11:21,100
-And so when you're summing
-over all intervals,
+125
+00:11:17,260 --> 00:11:20,972
+And so when you're
+summing over all intervals,
 
-139
-00:11:21,100 --> 00:11:34,500
+126
+00:11:21,097 --> 00:11:28,104
 then you get that if P1 is a
 refinement or subpartition, then
 
-140
-00:11:34,500 --> 00:11:39,640
+127
+00:11:34,485 --> 00:11:39,657
 this lower here, the
 lower sum, go up.
 
-141
-00:11:42,920 --> 00:11:45,200
-So this lower sum go up.
+128
+00:11:42,911 --> 00:11:45,079
+So this lower
+sum go up.
 
-142
-00:11:45,200 --> 00:11:50,520
-And if you do it now,
-if you do the same stuff
+129
+00:11:45,204 --> 00:11:52,962
+And if you do it now, if you do the same
+stuff for the upper sum, then this here
 
-143
-00:11:50,520 --> 00:11:53,080
-for the upper sum,
-then this here
-
-144
-00:11:53,080 --> 00:11:57,240
+130
+00:11:53,087 --> 00:11:57,133
 would-- instead of being inf,
 it would have to be the sup.
 
-145
-00:11:57,240 --> 00:12:01,160
+131
+00:11:57,258 --> 00:12:01,054
 This here would
 have to be the sup.
 
-146
-00:12:01,160 --> 00:12:03,880
-But the sup on the
-smaller interval
+132
+00:12:01,179 --> 00:12:03,765
+But the sup on
+the smaller interval
 
-147
-00:12:03,880 --> 00:12:07,720
+133
+00:12:03,890 --> 00:12:07,602
 is now then the-- this
 inequality would reverse.
 
-148
-00:12:07,720 --> 00:12:09,600
-It's less than or equal to.
+134
+00:12:07,727 --> 00:12:09,479
+It's less than
+or equal to.
 
-149
-00:12:09,600 --> 00:12:12,760
-And then it would come to
-sup on the larger interval.
+135
+00:12:09,604 --> 00:12:12,649
+And then it would come
+to sup on the larger interval.
 
-150
-00:12:12,760 --> 00:12:14,840
-This here remains the same.
+136
+00:12:12,774 --> 00:12:14,734
+This here
+remains the same.
 
-151
-00:12:14,840 --> 00:12:18,200
+137
+00:12:14,859 --> 00:12:18,071
 This here again
 becomes a larger one.
 
-152
-00:12:18,200 --> 00:12:22,180
-So this here becomes
-less than this.
+138
+00:12:18,196 --> 00:12:22,075
+So this here
+becomes less than this.
 
-153
-00:12:22,180 --> 00:12:25,520
+139
+00:12:22,200 --> 00:12:25,411
 This here becomes
 less than this.
 
-154
-00:12:25,520 --> 00:12:30,980
+140
+00:12:25,536 --> 00:12:30,875
 And so what you see is
 that the sup here go down.
 
-155
-00:12:30,980 --> 00:12:36,360
-So the lower sum go up.
+141
+00:12:31,000 --> 00:12:36,255
+So the lower
+sum go up.
 
-156
-00:12:36,360 --> 00:12:46,580
+142
+00:12:36,381 --> 00:12:43,346
 And if you're looking at the
 upper sum, this here, decrease.
 
-157
-00:12:46,580 --> 00:12:48,940
+143
+00:12:46,599 --> 00:12:48,810
 So you have that.
 
-158
-00:12:48,940 --> 00:12:54,220
-And so putting
-this together, you
+144
+00:12:48,935 --> 00:12:55,942
+And so putting this together, you have
+that the lower sum for the partition P
 
-159
-00:12:54,220 --> 00:12:59,300
-have that the lower
-sum for the partition P
-
-160
-00:12:59,300 --> 00:13:05,100
+145
+00:12:59,320 --> 00:13:04,993
 is less than the lower sum
 for this subpartition, which
 
-161
-00:13:05,100 --> 00:13:11,380
+146
+00:13:05,118 --> 00:13:11,249
 is less than the upper sum for
 the subpartition, which is less
 
-162
-00:13:11,380 --> 00:13:17,140
-than the original upper sum.
+147
+00:13:11,374 --> 00:13:17,005
+than the original
+upper sum.
 
-163
-00:13:17,140 --> 00:13:20,780
+148
+00:13:17,130 --> 00:13:20,675
 So you have that.
 
-164
-00:13:20,780 --> 00:13:24,460
-And so this is like a key fact.
+149
+00:13:20,800 --> 00:13:24,345
+And so this is
+like a key fact.
 
-165
-00:13:24,460 --> 00:13:28,130
+150
+00:13:24,470 --> 00:13:28,141
 It's an obvious fact,
 but it's a key fact.
 
-166
-00:13:32,140 --> 00:13:39,110
+151
+00:13:32,145 --> 00:13:38,985
 So that was the
 upper and lower sum.
 
-167
-00:13:39,110 --> 00:13:47,510
+152
+00:13:39,110 --> 00:13:46,117
 So now we define the
 upper and lower integrals.
 
-168
-00:13:47,510 --> 00:13:59,130
-So we define the upper and
-lower Riemann integrals.
+153
+00:13:47,493 --> 00:13:54,500
+So we define the upper
+and lower Riemann integrals.
 
-169
-00:14:07,390 --> 00:14:14,390
-You define them as
-follows, that the upper one
+154
+00:14:07,388 --> 00:14:14,395
+You define them as follows, that
+the upper one we denote like this.
 
-170
-00:14:14,390 --> 00:14:15,580
-we denote like this.
-
-171
-00:14:18,190 --> 00:14:26,010
+155
+00:14:18,191 --> 00:14:25,198
 And this here is now the inf of
 all partitions of the upper sum.
 
-172
-00:14:30,030 --> 00:14:34,390
+156
+00:14:30,036 --> 00:14:34,248
 And likewise, we define
 the lower Riemann integral
 
-173
-00:14:34,390 --> 00:14:39,090
-of this function,
-this bounded function,
+157
+00:14:34,373 --> 00:14:38,961
+of this function, this
+bounded function,
 
-174
-00:14:39,090 --> 00:14:47,250
+158
+00:14:39,087 --> 00:14:46,094
 to be the sup of the
 lower sums, like that.
 
-175
-00:14:47,250 --> 00:14:49,690
-So sup of all partitions.
+159
+00:14:47,261 --> 00:14:49,555
+So sup of
+all partitions.
 
-176
-00:14:49,690 --> 00:14:52,690
+160
+00:14:49,680 --> 00:14:52,558
 So that is the upper
 and lower sums--
 
-177
-00:14:52,690 --> 00:14:55,210
+161
+00:14:52,683 --> 00:14:55,103
 Riemann integrals.
 
-178
-00:14:55,210 --> 00:15:02,770
+162
+00:14:55,228 --> 00:15:02,652
 And so now we say that the
 function, this bounded function
 
-179
-00:15:02,770 --> 00:15:05,830
-f, is Riemann integrable.
+163
+00:15:02,777 --> 00:15:05,822
+f, is Riemann
+integrable.
 
-180
-00:15:14,450 --> 00:15:26,350
-So f here-- so f is said
-to be a Riemann integrable.
+164
+00:15:14,455 --> 00:15:21,462
+So f here-- so f is said to
+be a Riemann integrable.
 
-181
-00:15:34,050 --> 00:15:41,470
-And we write that f
-here is like this.
+165
+00:15:34,058 --> 00:15:41,357
+And we write that
+f here is like this.
 
-182
-00:15:41,470 --> 00:15:45,650
+166
+00:15:41,482 --> 00:15:45,528
 So it means that it's
 Riemann integrable.
 
-183
-00:15:45,650 --> 00:15:56,898
+167
+00:15:45,653 --> 00:15:52,660
 If the following is the case,
 so if this lower integral here
 
-184
-00:15:56,898 --> 00:16:04,970
-is equal to the upper integral,
-and if this is the case,
+168
+00:15:56,914 --> 00:16:03,880
+is equal to the upper integral, and
+if this is the case, then we just write--
 
-185
-00:16:04,970 --> 00:16:06,510
-then we just write--
+169
+00:16:06,507 --> 00:16:13,514
+and then the Riemann
+integral of f is then denoted by--
 
-186
-00:16:06,510 --> 00:16:23,590
-and then the Riemann integral
-of f is then denoted by--
-
-187
-00:16:23,590 --> 00:16:25,510
+170
+00:16:23,608 --> 00:16:25,526
 just like that.
 
-188
-00:16:30,350 --> 00:16:34,850
-And so this is so
-this is Riemann's way
+171
+00:16:30,364 --> 00:16:36,746
+And so this is so this is
+Riemann's way of defining integrals.
 
-189
-00:16:34,850 --> 00:16:36,890
-of defining integrals.
-
-190
-00:16:36,890 --> 00:16:39,690
+172
+00:16:36,871 --> 00:16:39,582
 There are other
 ways, but this is--
 
-191
-00:16:39,690 --> 00:16:49,890
-I think this was the first way
-where you have a definition that
+173
+00:16:39,707 --> 00:16:46,672
+I think this was the first way where you
+have a definition that really made sense.
 
-192
-00:16:49,890 --> 00:16:50,740
-really made sense.
+174
+00:16:54,138 --> 00:16:59,769
+So now the first
+thing I want to observe
 
-193
-00:16:54,130 --> 00:16:59,890
-So now the first thing
-I want to observe
-
-194
-00:16:59,890 --> 00:17:07,650
+175
+00:16:59,894 --> 00:17:07,526
 is that for a general
 function, you always have--
 
-195
-00:17:07,650 --> 00:17:16,609
+176
+00:17:07,652 --> 00:17:14,659
 so in general, so we always
 have-- whether the function is
 
-196
-00:17:16,609 --> 00:17:19,290
+177
+00:17:16,619 --> 00:17:19,163
 Riemann integrable
 or not, we always
 
-197
-00:17:19,290 --> 00:17:26,290
+178
+00:17:19,288 --> 00:17:26,170
 have that the lower integral
 here, the lower Riemann integral
 
-198
-00:17:26,290 --> 00:17:28,710
+179
+00:17:26,295 --> 00:17:28,714
 is less than or
 equal to the upper.
 
-199
-00:17:33,990 --> 00:17:36,790
-And so why is that the case?
+180
+00:17:33,970 --> 00:17:36,681
+And so why is
+that the case?
 
-200
-00:17:36,790 --> 00:17:38,180
-So this is because--
+181
+00:17:36,806 --> 00:17:38,182
+So this is
+because--
 
-201
-00:17:44,330 --> 00:17:44,830
+182
+00:17:44,313 --> 00:17:44,689
 why?
 
-202
-00:17:44,830 --> 00:17:48,730
+183
+00:17:44,814 --> 00:17:48,734
 This is because if
 you take a partition--
 
-203
-00:17:54,870 --> 00:17:56,690
+184
+00:17:54,865 --> 00:17:56,701
 so fix a partition.
 
-204
-00:18:04,710 --> 00:18:12,830
+185
+00:18:04,709 --> 00:18:11,716
 Then you have that
 the lower sum here
 
-205
-00:18:12,830 --> 00:18:19,630
+186
+00:18:12,842 --> 00:18:19,515
 is, of course, less than
 or equal to this thing
 
-206
-00:18:19,630 --> 00:18:28,430
-here, because this here was
-the sup of all partitions.
+187
+00:18:19,640 --> 00:18:26,647
+here, because this here
+was the sup of all partitions.
 
-207
-00:18:28,430 --> 00:18:31,570
+188
+00:18:28,441 --> 00:18:31,444
 So you have that.
 
-208
-00:18:31,570 --> 00:18:35,190
+189
+00:18:31,569 --> 00:18:35,072
 But in fact, what you
 also have, that you--
 
-209
-00:18:35,190 --> 00:18:52,810
+190
+00:18:35,197 --> 00:18:42,204
 but more importantly, you
 have that this L of f here,
 
-210
-00:18:52,810 --> 00:19:08,450
-I claim that this is a less
-than or equal to the upper sum
+191
+00:18:52,798 --> 00:18:59,805
+I claim that this is a less than
+or equal to the upper sum
 
-211
-00:19:08,450 --> 00:19:16,310
+192
+00:19:08,439 --> 00:19:15,446
 for any other partition,
 for any partition.
 
-212
-00:19:21,490 --> 00:19:23,550
+193
+00:19:21,494 --> 00:19:23,412
 So I claim that you
 always have this here.
 
-213
-00:19:23,550 --> 00:19:27,370
-If you take two
-partition P and P star,
+194
+00:19:23,537 --> 00:19:27,541
+If you take two partition P
+and P star, then the lower sum
 
-214
-00:19:27,370 --> 00:19:29,790
-then the lower sum
-for one is less than
+195
+00:19:27,666 --> 00:19:31,796
+for one is less than or equal
+to the upper sum for the other.
 
-215
-00:19:29,790 --> 00:19:31,930
-or equal to the upper
-sum for the other.
+196
+00:19:31,921 --> 00:19:33,422
+Why is that
+the case?
 
-216
-00:19:31,930 --> 00:19:33,550
-Why is that the case?
-
-217
-00:19:33,550 --> 00:19:35,810
+197
+00:19:33,547 --> 00:19:35,800
 This just uses that
 inequality over there.
 
-218
-00:19:39,150 --> 00:19:42,890
+198
+00:19:39,136 --> 00:19:42,765
 It uses that together
 with this inequality.
 
-219
-00:19:42,890 --> 00:19:46,150
+199
+00:19:42,890 --> 00:19:46,018
 So let's see.
 
-220
-00:19:46,150 --> 00:19:47,360
+200
+00:19:46,143 --> 00:19:47,353
 So if you take--
 
-221
-00:19:51,950 --> 00:20:02,830
+201
+00:19:51,941 --> 00:19:58,948
 if P here is a partition
 and P star is a partition,
 
-222
-00:20:02,830 --> 00:20:05,830
+202
+00:20:02,827 --> 00:20:05,704
 then you could
 take a partition--
 
-223
-00:20:05,830 --> 00:20:16,310
+203
+00:20:05,830 --> 00:20:12,837
 so let P bar be
 the partition that
 
-224
-00:20:16,310 --> 00:20:41,460
+204
+00:20:16,298 --> 00:20:23,305
 has all the dividing points of P
-and all the dividing points of P
+and all the dividing points of P star.
 
-225
-00:20:41,460 --> 00:20:41,960
-star.
-
-226
-00:20:44,610 --> 00:20:47,250
+205
+00:20:44,618 --> 00:20:47,121
 So the dividing
 point of P bar is
 
-227
-00:20:47,250 --> 00:20:51,950
+206
+00:20:47,246 --> 00:20:51,834
 the union of the dividing
 points of the two partitions.
 
-228
-00:20:51,950 --> 00:20:59,810
+207
+00:20:51,959 --> 00:20:59,675
 But this means that P bar here--
 so P bar here is a refinement.
 
-229
-00:20:59,810 --> 00:21:14,850
+208
+00:20:59,800 --> 00:21:06,807
 It's a refinement of
 subpartition of both P and P
 
-230
-00:21:14,850 --> 00:21:20,146
+209
+00:21:14,857 --> 00:21:20,029
 star, because it has all of
 the dividing points of either.
 
-231
-00:21:20,146 --> 00:21:22,450
-But this means that--
+210
+00:21:20,154 --> 00:21:22,323
+But this
+means that--
 
-232
-00:21:22,450 --> 00:21:26,630
-remember that the lower sum--
+211
+00:21:22,448 --> 00:21:26,494
+remember that
+the lower sum--
 
-233
-00:21:26,630 --> 00:21:28,870
-so if you're looking at this--
+212
+00:21:26,619 --> 00:21:28,746
+so if you're
+looking at this--
 
-234
-00:21:28,870 --> 00:21:35,230
-the lower sum, if you take a
-subpartition, that goes up.
+213
+00:21:28,871 --> 00:21:35,085
+the lower sum, if you take
+a subpartition, that goes up.
 
-235
-00:21:35,230 --> 00:21:41,390
+214
+00:21:35,211 --> 00:21:41,258
 So if you take a subpartition,
 the lower sum will go up.
 
-236
-00:21:41,390 --> 00:21:44,450
+215
+00:21:41,383 --> 00:21:44,345
 But the lower sum
 is always less than
 
-237
-00:21:44,450 --> 00:21:48,710
-or equal to the upper sum
-for a given partition.
+216
+00:21:44,470 --> 00:21:48,599
+or equal to the upper
+sum for a given partition.
 
-238
-00:21:48,710 --> 00:21:53,910
-But this here is now a
-refinement of P star.
+217
+00:21:48,724 --> 00:21:53,771
+But this here is now
+a refinement of P star.
 
-239
-00:21:53,910 --> 00:21:56,350
-So the upper sum goes down.
+218
+00:21:53,896 --> 00:21:56,232
+So the upper
+sum goes down.
 
-240
-00:21:56,350 --> 00:22:02,530
+219
+00:21:56,357 --> 00:22:02,404
 So this is less than or
 equal to U f of P star.
 
-241
-00:22:02,530 --> 00:22:05,190
-And so there you have it, that
-this thing here, the lower
+220
+00:22:02,530 --> 00:22:05,074
+And so there you have it,
+that this thing here, the lower
 
-242
-00:22:05,190 --> 00:22:09,350
+221
+00:22:05,199 --> 00:22:11,956
 sum for one partition, is always
-smaller than the upper sum
+smaller than the upper sum for the other.
 
-243
-00:22:09,350 --> 00:22:12,070
-for the other.
-
-244
-00:22:12,070 --> 00:22:15,930
+222
+00:22:12,081 --> 00:22:15,918
 And so this means that if
 you now take a partition--
 
-245
-00:22:26,210 --> 00:22:37,330
-so now it means that for
-a fixed partition P--
+223
+00:22:26,220 --> 00:22:33,227
+so now it means that
+for a fixed partition P--
 
-246
-00:22:37,330 --> 00:22:41,110
+224
+00:22:37,314 --> 00:22:40,985
 so if we have that this
 thing here is less than
 
-247
-00:22:41,110 --> 00:22:47,790
-or equal to this thing
-about P as being fixed,
+225
+00:22:41,110 --> 00:22:48,117
+or equal to this thing about P as being
+fixed, but this is now for all other--
 
-248
-00:22:47,790 --> 00:22:49,690
-but this is now for all other--
+226
+00:22:49,702 --> 00:22:52,162
+for all
+partitions P star.
 
-249
-00:22:49,690 --> 00:22:52,270
-for all partitions P star.
+227
+00:22:52,288 --> 00:22:56,834
+So this is
+for all P star.
 
-250
-00:22:52,270 --> 00:22:56,970
-So this is for all P star.
-
-251
-00:22:56,970 --> 00:23:00,010
+228
+00:22:56,959 --> 00:22:59,878
 But if it holds
 for all, this is--
 
-252
-00:23:00,010 --> 00:23:02,730
+229
+00:23:00,004 --> 00:23:02,590
 sorry-- is less
 than or equal to.
 
-253
-00:23:02,730 --> 00:23:06,710
-If it holds for all, then
-it-- also, this inequality,
+230
+00:23:02,715 --> 00:23:08,053
+If it holds for all, then it-- also,
+this inequality, this is a fixed number.
 
-254
-00:23:06,710 --> 00:23:08,170
-this is a fixed number.
-
-255
-00:23:08,170 --> 00:23:13,210
+231
+00:23:08,178 --> 00:23:13,100
 This means that this here is
 a lower bound for this family.
 
-256
-00:23:13,210 --> 00:23:22,490
-So this means that L f of P is
-less than or equal to the inf
+232
+00:23:13,225 --> 00:23:20,190
+So this means that L f of P is less
+than or equal to the inf of those guys.
 
-257
-00:23:22,490 --> 00:23:23,360
-of those guys.
-
-258
-00:23:30,270 --> 00:23:32,870
+233
+00:23:30,284 --> 00:23:32,745
 It's less than or
 equal to the inf.
 
-259
-00:23:32,870 --> 00:23:35,350
-But that here is just the--
+234
+00:23:32,870 --> 00:23:35,205
+But that here
+is just the--
 
-260
-00:23:35,350 --> 00:23:41,430
+235
+00:23:35,331 --> 00:23:41,295
 this here is by definition
 the upper Riemann sum--
 
-261
-00:23:41,430 --> 00:23:42,800
-or, rather, Riemann integral.
+236
+00:23:41,420 --> 00:23:42,796
+or, rather,
+Riemann integral.
 
-262
-00:23:47,570 --> 00:23:48,890
-But this is for each.
+237
+00:23:47,551 --> 00:23:48,761
+But this is
+for each.
 
-263
-00:23:48,890 --> 00:23:51,210
+238
+00:23:48,886 --> 00:23:51,096
 So now you forget
 about the P star.
 
-264
-00:23:51,210 --> 00:23:54,190
-You have that this thing here
-is less than that number.
+239
+00:23:51,221 --> 00:23:54,058
+You have that this thing
+here is less than that number.
 
-265
-00:23:54,190 --> 00:23:56,230
+240
+00:23:54,183 --> 00:24:00,606
+So this means that this number here
+is an upper bound for this whole family.
+
+241
+00:24:00,731 --> 00:24:03,442
 So this means that
-this number here
+also the sup, the
 
-266
-00:23:56,230 --> 00:24:00,716
-is an upper bound for
-this whole family.
-
-267
-00:24:00,716 --> 00:24:04,750
-So this means that also the
-sup, the smallest upper bound,
-
-268
-00:24:04,750 --> 00:24:06,990
+242
+00:24:03,567 --> 00:24:06,862
+smallest upper bound,
 must be less than that.
 
-269
-00:24:06,990 --> 00:24:15,150
+243
+00:24:06,987 --> 00:24:13,994
 So this means that
 the sup of L of f, p
 
-270
-00:24:15,150 --> 00:24:18,450
+244
+00:24:15,162 --> 00:24:18,457
 must be less than or
 equal to this thing here.
 
-271
-00:24:21,810 --> 00:24:25,580
-But the sup is by definition
-the lower integral.
+245
+00:24:21,794 --> 00:24:25,589
+But the sup is by
+definition the lower integral.
 
-272
-00:24:29,770 --> 00:24:31,530
-So you always have--
+246
+00:24:29,760 --> 00:24:31,387
+So you
+always have--
 
-273
-00:24:31,530 --> 00:24:33,550
-and this claim over here.
+247
+00:24:31,512 --> 00:24:33,555
+and this claim
+over here.
 
-274
-00:24:38,290 --> 00:24:44,890
-So that's the first.
+248
+00:24:38,310 --> 00:24:44,775
+So that's
+the first.
 
-275
-00:24:44,890 --> 00:24:53,450
+249
+00:24:44,900 --> 00:24:51,907
 So let's look at a
 function that is--
 
-276
-00:24:53,450 --> 00:24:57,670
+250
+00:24:53,450 --> 00:24:57,538
 I added just a little bit,
 if you find it interesting.
 
-277
-00:24:57,670 --> 00:24:59,290
+251
+00:24:57,663 --> 00:24:59,164
 I find it interesting,
 but maybe you
 
-278
-00:24:59,290 --> 00:25:04,330
-don't, but a little bit
-about Riemann, that he died
+252
+00:24:59,289 --> 00:25:06,296
+don't, but a little bit about Riemann,
+that he died rather young of tuberculosis.
 
-279
-00:25:04,330 --> 00:25:08,290
-rather young of tuberculosis.
+253
+00:25:08,298 --> 00:25:12,302
+But he had an
+incredible impact.
 
-280
-00:25:08,290 --> 00:25:12,413
-But he had an incredible impact.
+254
+00:25:12,428 --> 00:25:13,220
+He had an
+incredible--
 
-281
-00:25:12,413 --> 00:25:13,330
-He had an incredible--
-
-282
-00:25:13,330 --> 00:25:15,730
+255
+00:25:13,345 --> 00:25:15,597
 I mean, this is one
 of his contributions.
 
-283
-00:25:15,730 --> 00:25:20,350
+256
+00:25:15,723 --> 00:25:20,227
 His first contribution
 is he was a student
 
-284
-00:25:20,350 --> 00:25:26,750
-of another really famous
-mathematician, perhaps
+257
+00:25:20,352 --> 00:25:28,152
+of another really famous mathematician,
+perhaps the most famous of all time--
 
-285
-00:25:26,750 --> 00:25:28,290
-the most famous of all time--
-
-286
-00:25:28,290 --> 00:25:29,390
+258
+00:25:28,277 --> 00:25:29,278
 Gauss.
 
-287
-00:25:29,390 --> 00:25:35,550
+259
+00:25:29,403 --> 00:25:35,409
 And so at those times,
 when you wrote your thesis,
 
-288
-00:25:35,550 --> 00:25:38,250
+260
+00:25:35,534 --> 00:25:38,245
 then you had like six
 months to write your thesis.
 
-289
-00:25:46,950 --> 00:25:49,450
-Formally, you couldn't
-choose your subject,
+261
+00:25:46,962 --> 00:25:51,383
+Formally, you couldn't choose
+your subject, but it was always--
 
-290
-00:25:49,450 --> 00:25:51,510
-but it was always--
-
-291
-00:25:51,510 --> 00:25:54,130
+262
+00:25:51,508 --> 00:25:54,011
 anyway, you always got
 permission to choose it.
 
-292
-00:25:54,130 --> 00:25:57,350
-You had to give three
-suggestions for something
+263
+00:25:54,136 --> 00:25:59,600
+You had to give three suggestions for
+something you would write your thesis on.
 
-293
-00:25:57,350 --> 00:25:59,710
-you would write your thesis on.
-
-294
-00:25:59,710 --> 00:26:01,350
+264
+00:25:59,725 --> 00:26:01,226
 But it was always--
 
-295
-00:26:01,350 --> 00:26:05,390
-it was a unspoken rule
-that your advisor always
+265
+00:26:01,351 --> 00:26:06,315
+it was a unspoken rule that your
+advisor always picked number one.
 
-296
-00:26:05,390 --> 00:26:06,430
-picked number one.
+266
+00:26:06,440 --> 00:26:07,441
+And that's what
+you wanted.
 
-297
-00:26:06,430 --> 00:26:07,570
-And that's what you wanted.
+267
+00:26:07,566 --> 00:26:12,529
+And then you could add some other
+crazy stuff as two other suggestions.
 
-298
-00:26:07,570 --> 00:26:09,990
-And then you could add
-some other crazy stuff
-
-299
-00:26:09,990 --> 00:26:12,670
-as two other suggestions.
-
-300
-00:26:12,670 --> 00:26:15,830
+268
+00:26:12,654 --> 00:26:15,699
 So Riemann had
 three suggestions.
 
-301
-00:26:15,830 --> 00:26:21,330
+269
+00:26:15,824 --> 00:26:21,205
 And the third one, which he
 had absolutely no idea about,
 
-302
-00:26:21,330 --> 00:26:27,010
+270
+00:26:21,330 --> 00:26:26,877
 was to make sense of
 curvature in higher dimension.
 
-303
-00:26:27,010 --> 00:26:30,110
-And so he just put it in there.
+271
+00:26:27,002 --> 00:26:30,005
+And so he just
+put it in there.
 
-304
-00:26:30,110 --> 00:26:33,130
+272
+00:26:30,130 --> 00:26:33,008
 He knew it wasn't
 going to be selected.
 
-305
-00:26:33,130 --> 00:26:35,330
-But actually, at
-the time, this was
+273
+00:26:33,133 --> 00:26:37,137
+But actually, at the time, this
+was what Gauss was interested in.
 
-306
-00:26:35,330 --> 00:26:37,250
-what Gauss was interested in.
+274
+00:26:37,262 --> 00:26:39,306
+And so Gauss said,
+to hell with the rules.
 
-307
-00:26:37,250 --> 00:26:39,430
-And so Gauss said, to
-hell with the rules.
+275
+00:26:39,431 --> 00:26:40,891
+I'll pick
+number three.
 
-308
-00:26:39,430 --> 00:26:41,010
-I'll pick number three.
+276
+00:26:41,016 --> 00:26:44,019
+And so he had six months,
+and nobody had figured this out.
 
-309
-00:26:41,010 --> 00:26:44,150
-And so he had six months, and
-nobody had figured this out.
+277
+00:26:44,144 --> 00:26:50,234
+So Gauss is considered by many
+the greatest mathematician of all time.
 
-310
-00:26:44,150 --> 00:26:47,210
-So Gauss is considered
-by many the greatest
-
-311
-00:26:47,210 --> 00:26:50,370
-mathematician of all time.
-
-312
-00:26:50,370 --> 00:26:53,010
+278
+00:26:50,359 --> 00:26:52,903
 But after six months,
 actually, so Riemann
 
-313
-00:26:53,010 --> 00:26:55,930
+279
+00:26:53,028 --> 00:26:55,823
 came up with something
 called the curvature tensor,
 
-314
-00:26:55,930 --> 00:26:59,290
+280
+00:26:55,948 --> 00:26:59,159
 which is this objects
 in all dimensions.
 
-315
-00:26:59,290 --> 00:27:02,090
+281
+00:26:59,284 --> 00:27:01,954
 And that generalized
 Gauss's work.
 
-316
-00:27:02,090 --> 00:27:06,090
+282
+00:27:02,079 --> 00:27:05,958
 And this lay the foundation
 for general relativity
 
-317
-00:27:06,090 --> 00:27:14,770
-that came many years later,
-70 years or so later.
+283
+00:27:06,083 --> 00:27:13,090
+that came many years
+later, 70 years or so later.
 
-318
-00:27:14,770 --> 00:27:16,970
-So that was the Riemann's first.
+284
+00:27:14,758 --> 00:27:16,844
+So that was the
+Riemann's first.
 
-319
-00:27:16,970 --> 00:27:20,230
+285
+00:27:16,969 --> 00:27:20,097
 This is one of Riemann's
 other contributions.
 
-320
-00:27:20,230 --> 00:27:23,990
+286
+00:27:20,222 --> 00:27:23,851
 And there are other things that
 was only published a long time
 
-321
-00:27:23,990 --> 00:27:29,110
-after his death that have
-had a tremendous contribution
+287
+00:27:23,976 --> 00:27:30,941
+after his death that have had a
+tremendous contribution in other areas.
 
-322
-00:27:29,110 --> 00:27:31,070
-in other areas.
+288
+00:27:31,066 --> 00:27:32,943
+Anyway,
+so this is--
 
-323
-00:27:31,070 --> 00:27:33,070
-Anyway, so this is--
-
-324
-00:27:33,070 --> 00:27:36,450
+289
+00:27:33,068 --> 00:27:36,446
 so this was Riemann's way
 of defining the integrals.
 
-325
-00:27:44,830 --> 00:27:48,312
-Let me look at a function.
+290
+00:27:44,830 --> 00:27:48,166
+Let me look
+at a function.
 
-326
-00:27:48,312 --> 00:27:49,770
+291
+00:27:48,292 --> 00:27:49,626
 So we talk about
 that a little bit.
 
-327
-00:27:49,770 --> 00:27:52,770
+292
+00:27:49,751 --> 00:27:52,629
 But we didn't
 actually define it.
 
-328
-00:27:52,770 --> 00:27:56,870
-So here's an example
-of a function
-
-329
-00:27:56,870 --> 00:27:59,870
+293
+00:27:52,754 --> 00:27:59,761
+So here's an example of a function
 that is not Riemann integrable.
 
-330
-00:27:59,870 --> 00:28:04,750
-So it's a function defined
-on the interval from 0 to 1,
+294
+00:27:59,887 --> 00:28:07,644
+So it's a function defined on the
+interval from 0 to 1, so it's bounded.
 
-331
-00:28:04,750 --> 00:28:07,790
-so it's bounded.
+295
+00:28:07,769 --> 00:28:14,776
+And so the function is f of x is
+equal to 1 if x here is rational.
 
-332
-00:28:07,790 --> 00:28:18,970
-And so the function is
-f of x is equal to 1
+296
+00:28:25,662 --> 00:28:28,206
+And it's 0
+otherwise.
 
-333
-00:28:18,970 --> 00:28:21,600
-if x here is rational.
-
-334
-00:28:25,650 --> 00:28:28,190
-And it's 0 otherwise.
-
-335
-00:28:35,258 --> 00:28:39,510
+297
+00:28:35,255 --> 00:28:39,384
 And so of course, this function
 here is always between 0 and 1.
 
-336
-00:28:39,510 --> 00:28:42,610
-So it's definitely bounded.
+298
+00:28:39,509 --> 00:28:42,471
+So it's definitely
+bounded.
 
-337
-00:28:42,610 --> 00:28:45,190
+299
+00:28:42,596 --> 00:28:45,182
 But if you take
 now any interval--
 
-338
-00:28:50,530 --> 00:29:03,950
+300
+00:28:50,520 --> 00:28:57,527
 so this here, so I claim here
 f is not Riemann integrable.
 
-339
-00:29:13,290 --> 00:29:15,620
-And so the thing is
-that if you take--
+301
+00:29:13,293 --> 00:29:15,629
+And so the thing
+is that if you take--
 
-340
-00:29:19,070 --> 00:29:25,070
+302
+00:29:19,091 --> 00:29:24,930
 if you take a interval
 like this and you
 
-341
-00:29:25,070 --> 00:29:34,610
+303
+00:29:25,055 --> 00:29:32,062
 take a subpartition like
 that, and now you have that--
 
-342
-00:29:34,610 --> 00:29:39,070
+304
+00:29:34,606 --> 00:29:38,944
 and now you're looking
 at one of these mi.
 
-343
-00:29:39,070 --> 00:29:41,770
-So here, you have xi minus 1.
+305
+00:29:39,069 --> 00:29:41,655
+So here, you
+have xi minus 1.
 
-344
-00:29:41,770 --> 00:29:44,910
-And here you have xi.
+306
+00:29:41,780 --> 00:29:44,783
+And here
+you have xi.
 
-345
-00:29:44,910 --> 00:29:48,670
-And so you're looking at mi.
+307
+00:29:44,908 --> 00:29:48,537
+And so you're
+looking at mi.
 
-346
-00:29:48,670 --> 00:29:51,830
-So this is some little
-interval like this.
+308
+00:29:48,662 --> 00:29:51,707
+So this is some
+little interval like this.
 
-347
-00:29:51,830 --> 00:29:55,070
-But on any kind
-of small interval,
+309
+00:29:51,832 --> 00:29:56,753
+But on any kind of small interval,
+if it's really a proper integral, if
 
-348
-00:29:55,070 --> 00:29:57,010
-if it's really a
-proper integral,
+310
+00:29:56,878 --> 00:30:01,842
+it's not just a point but it's a
+proper integral-- interval, then there's
 
-349
-00:29:57,010 --> 00:29:58,510
-if it's not just
-a point but it's
+311
+00:30:01,967 --> 00:30:06,013
+always points that are rational and
+always points that are not rational.
 
-350
-00:29:58,510 --> 00:30:01,950
-a proper integral--
-interval, then there's
+312
+00:30:06,138 --> 00:30:10,809
+So this means that this
+here, this here, the sup here,
 
-351
-00:30:01,950 --> 00:30:04,790
-always points that are
-rational and always points
-
-352
-00:30:04,790 --> 00:30:06,150
-that are not rational.
-
-353
-00:30:06,150 --> 00:30:10,950
-So this means that this here,
-this here, the sup here,
-
-354
-00:30:10,950 --> 00:30:17,930
+313
+00:30:10,934 --> 00:30:17,816
 would have to be 1, but
 the inf here would be 0.
 
-355
-00:30:17,930 --> 00:30:20,080
-And so this means that for the--
+314
+00:30:17,941 --> 00:30:19,943
+And so this means
+that for the--
 
-356
-00:30:20,080 --> 00:30:22,030
-so this is just any partition.
+315
+00:30:20,068 --> 00:30:21,903
+so this is just
+any partition.
 
-357
-00:30:22,030 --> 00:30:24,250
-And so this means that for--
+316
+00:30:22,029 --> 00:30:24,114
+And so this
+means that for--
 
-358
-00:30:24,250 --> 00:30:29,610
+317
+00:30:24,239 --> 00:30:29,494
 if you're looking at
 the upper sum here,
 
-359
-00:30:29,610 --> 00:30:34,290
+318
+00:30:29,619 --> 00:30:34,166
 but it's now the sum of
 these capital Mi delta xi.
 
-360
-00:30:34,290 --> 00:30:35,730
+319
+00:30:34,291 --> 00:30:35,625
 This here is 1.
 
-361
-00:30:35,730 --> 00:30:39,450
+320
+00:30:35,751 --> 00:30:39,337
 So it's just the sum of the
 length of the small interval.
 
-362
-00:30:39,450 --> 00:30:43,730
-But that's just one because the
-whole interval is from 0 to 1.
+321
+00:30:39,463 --> 00:30:43,592
+But that's just one because
+the whole interval is from 0 to 1.
 
-363
-00:30:43,730 --> 00:30:48,650
+322
+00:30:43,717 --> 00:30:48,513
 And likewise, for the
 lower interval, lower sum,
 
-364
-00:30:48,650 --> 00:30:55,450
-this is the sum here of
-this small mi delta xi.
+323
+00:30:48,638 --> 00:30:55,312
+this is the sum here
+of this small mi delta xi.
 
-365
-00:30:55,450 --> 00:30:56,970
+324
+00:30:55,437 --> 00:30:56,855
 These here are 0.
 
-366
-00:30:56,970 --> 00:30:58,790
-So this whole thing here is 0.
+325
+00:30:56,980 --> 00:30:58,774
+So this whole
+thing here is 0.
 
-367
-00:31:01,730 --> 00:31:08,370
+326
+00:31:01,735 --> 00:31:08,241
 So you see that if you--
 this is for all partitions.
 
-368
-00:31:08,370 --> 00:31:11,170
-So this means that if you
-take the infimum of this,
+327
+00:31:08,366 --> 00:31:12,162
+So this means that if you take
+the infimum of this, you still get 1.
 
-369
-00:31:11,170 --> 00:31:12,290
-you still get 1.
+328
+00:31:12,287 --> 00:31:15,373
+And if you take the
+sup of these still get 0.
 
-370
-00:31:12,290 --> 00:31:15,510
-And if you take the sup
-of these still get 0.
-
-371
-00:31:15,510 --> 00:31:18,530
+329
+00:31:15,499 --> 00:31:18,418
 So those two numbers
 are not the same.
 
-372
-00:31:18,530 --> 00:31:22,870
-The lower and the upper Riemann
-integrals are not the same.
+330
+00:31:18,543 --> 00:31:22,756
+The lower and the upper
+Riemann integrals are not the same.
 
-373
-00:31:22,870 --> 00:31:25,170
+331
+00:31:22,881 --> 00:31:25,175
 So the function is not
 Riemann integrable.
 
-374
-00:31:32,430 --> 00:31:34,920
-So now the next thing is--
+332
+00:31:32,432 --> 00:31:34,935
+So now the
+next thing is--
 
-375
-00:31:38,390 --> 00:31:42,630
-the next thing is-- so we
-want to know which functions
+333
+00:31:38,396 --> 00:31:45,570
+the next thing is-- so we want to know
+which functions are Riemann integrable.
 
-376
-00:31:42,630 --> 00:31:45,710
-are Riemann integrable.
+334
+00:31:45,695 --> 00:31:49,825
+And so here's a
+useful little criteria.
 
-377
-00:31:45,710 --> 00:31:49,950
-And so here's a useful
-little criteria.
-
-378
-00:31:49,950 --> 00:31:56,220
+335
+00:31:49,950 --> 00:31:56,206
 So lemma-- so you have a
 function again that is bounded.
 
-379
-00:32:00,990 --> 00:32:08,170
-Then f is Riemann integrable.
+336
+00:32:01,002 --> 00:32:08,051
+Then f is Riemann
+integrable.
 
-380
-00:32:08,170 --> 00:32:11,210
+337
+00:32:08,176 --> 00:32:11,096
 And again, we
 write it like this.
 
-381
-00:32:11,210 --> 00:32:20,770
+338
+00:32:11,221 --> 00:32:18,228
 So it's Riemann integrable if
 for all epsilon greater than 0,
 
-382
-00:32:20,770 --> 00:32:40,850
+339
+00:32:20,772 --> 00:32:27,779
 there exists a partition P
 so that the upper integral--
 
-383
-00:32:40,850 --> 00:32:46,390
+340
+00:32:40,834 --> 00:32:46,256
 upper sum-- sorry-- so that the
 upper sum minus the lower sum--
 
-384
-00:32:46,390 --> 00:32:51,050
+341
+00:32:46,381 --> 00:32:50,927
 remember that this is always
 bigger than the lower sum
 
-385
-00:32:51,050 --> 00:32:55,410
+342
+00:32:51,052 --> 00:32:55,265
 if this here is
 less than epsilon.
 
-386
-00:32:55,410 --> 00:32:59,130
+343
+00:32:55,390 --> 00:32:59,019
 So if we want to check that a
 function is Riemann integrable,
 
-387
-00:32:59,130 --> 00:33:01,890
-then we just need to check
-that for all epsilon,
+344
+00:32:59,144 --> 00:33:01,771
+then we just need to
+check that for all epsilon,
 
-388
-00:33:01,890 --> 00:33:09,390
+345
+00:33:01,897 --> 00:33:09,279
 we can find a partition
 with this property.
 
-389
-00:33:09,390 --> 00:33:13,830
-And so this is a statement that
-is if and only if-- so I should
+346
+00:33:09,404 --> 00:33:13,700
+And so this is a statement
+that is if and only if-- so I should
 
-390
-00:33:13,830 --> 00:33:15,410
-say if and only if--
+347
+00:33:13,825 --> 00:33:15,410
+say if and
+only if--
 
-391
-00:33:18,430 --> 00:33:21,650
+348
+00:33:18,413 --> 00:33:21,666
 if and only if.
 
-392
-00:33:35,310 --> 00:33:37,030
-So just try to prove that.
+349
+00:33:35,305 --> 00:33:36,890
+So just try
+to prove that.
 
-393
-00:33:37,030 --> 00:33:40,790
+350
+00:33:37,015 --> 00:33:40,685
 And then we're going
 to use this later on
 
-394
-00:33:40,790 --> 00:33:45,770
+351
+00:33:40,810 --> 00:33:45,774
 to prove that a lot of functions
 are Riemann integrable.
 
-395
-00:33:50,190 --> 00:33:59,250
+352
+00:33:50,195 --> 00:33:57,202
 So suppose that f--
 
-396
-00:33:59,250 --> 00:34:03,530
+353
+00:33:59,246 --> 00:34:03,541
 so if f here is
 Riemann integrable--
 
-397
-00:34:11,889 --> 00:34:14,290
-so if it is Riemann
-integrable, then we
+354
+00:34:11,883 --> 00:34:17,597
+so if it is Riemann integrable,
+then we know that this lower
 
-398
-00:34:14,290 --> 00:34:20,138
-know that this lower
-Riemann integral
+355
+00:34:17,722 --> 00:34:23,144
+Riemann integral is equal to
+the upper Riemann integral.
 
-399
-00:34:20,138 --> 00:34:23,099
-is equal to the upper
-Riemann integral.
+356
+00:34:29,150 --> 00:34:32,070
+This here was the
+sup of all-- this here
 
-400
-00:34:29,170 --> 00:34:32,210
-This here was the sup
-of all-- this here
+357
+00:34:32,195 --> 00:34:38,910
+was the sup of all lower
+sums for all-- over all partitions.
 
-401
-00:34:32,210 --> 00:34:39,050
-was the sup of all lower sums
-for all-- over all partitions.
+358
+00:34:39,035 --> 00:34:46,042
+And this here was the inf of all
+upper sum, like that, over all partitions.
 
-402
-00:34:39,050 --> 00:34:48,170
-And this here was the
-inf of all upper sum,
+359
+00:34:57,929 --> 00:35:04,936
+So therefore, given epsilon greater
+than 0, there exists a partition P1.
 
-403
-00:34:48,170 --> 00:34:50,989
-like that, over all partitions.
-
-404
-00:34:57,930 --> 00:35:08,550
-So therefore, given
-epsilon greater than 0,
-
-405
-00:35:08,550 --> 00:35:20,350
-there exists a partition P1.
-
-406
-00:35:20,350 --> 00:35:20,850
+360
+00:35:20,368 --> 00:35:20,744
 Why?
 
-407
-00:35:20,850 --> 00:35:23,050
-Because this here has a
-sup over all partitions.
+361
+00:35:20,869 --> 00:35:22,912
+Because this here has
+a sup over all partitions.
 
-408
-00:35:23,050 --> 00:35:31,870
+362
+00:35:23,038 --> 00:35:30,045
 So it means that there exists
 a partition so that this lower
 
-409
-00:35:31,870 --> 00:35:46,010
+363
+00:35:31,880 --> 00:35:38,887
 sum here is bigger or equal to
 this here minus epsilon over 2.
 
-410
-00:35:46,010 --> 00:35:49,010
+364
+00:35:46,019 --> 00:35:48,897
 It's just because it's a
 sup of all these numbers.
 
-411
-00:35:49,010 --> 00:35:54,220
+365
+00:35:49,022 --> 00:35:54,235
 So there must exist one that
 comes this close to the sup.
 
-412
-00:36:11,330 --> 00:36:24,410
-Likewise, there exists
-a partition P2--
+366
+00:36:11,336 --> 00:36:18,343
+Likewise, there exists a partition
+P2-- sorry-- this here should be P1.
 
-413
-00:36:24,410 --> 00:36:26,930
-sorry-- this here should be P1.
+367
+00:36:26,935 --> 00:36:29,229
+This is the sup
+over-- sorry.
 
-414
-00:36:26,930 --> 00:36:29,370
-This is the sup over-- sorry.
-
-415
-00:36:29,370 --> 00:36:33,990
+368
+00:36:29,354 --> 00:36:33,858
 So there exists a
 partition P2 so that the--
 
-416
-00:36:33,990 --> 00:36:39,290
-so that for that, this is
-one where this value here
+369
+00:36:33,983 --> 00:36:40,156
+so that for that, this is one
+where this value here is really small.
 
-417
-00:36:39,290 --> 00:36:40,270
-is really small.
-
-418
-00:36:40,270 --> 00:36:43,670
+370
+00:36:40,281 --> 00:36:43,535
 So this is not too
 much larger than this.
 
-419
-00:36:43,670 --> 00:36:54,370
+371
+00:36:43,660 --> 00:36:50,667
 So this means that this for
 P2 is smaller or equal to this
 
-420
-00:36:54,370 --> 00:37:02,870
-here, upper Riemann integral
-plus epsilon over 2.
+372
+00:36:54,379 --> 00:37:01,386
+here, upper Riemann
+integral plus epsilon over 2.
 
-421
-00:37:09,470 --> 00:37:32,750
-So now let P be the partition
-with all the dividing points
+373
+00:37:09,477 --> 00:37:16,484
+So now let P be the partition with all
+the dividing points of both P1 and P2.
 
-422
-00:37:32,750 --> 00:37:40,130
-of both P1 and P2.
-
-423
-00:37:40,130 --> 00:37:43,470
+374
+00:37:40,133 --> 00:37:43,344
 So it has all of the
 dividing points from P1
 
-424
-00:37:43,470 --> 00:37:46,936
+375
+00:37:43,470 --> 00:37:46,806
 together with all of the
 dividing points from P2.
 
-425
-00:37:46,936 --> 00:37:50,910
+376
+00:37:46,931 --> 00:37:50,768
 But now for this
 partition, we have that--
 
-426
-00:37:50,910 --> 00:37:55,310
+377
+00:37:50,894 --> 00:37:55,190
 well, for-- this is
 a refinement of P1.
 
-427
-00:37:55,310 --> 00:37:58,610
+378
+00:37:55,315 --> 00:37:58,610
 So if it's refinement,
 the value here goes up.
 
-428
-00:38:03,330 --> 00:38:06,370
-And this thing here is--
+379
+00:38:03,323 --> 00:38:06,242
+And this
+thing here is--
 
-429
-00:38:06,370 --> 00:38:11,730
+380
+00:38:06,367 --> 00:38:11,623
 so this is less than the
 upper for the same thing.
 
-430
-00:38:11,730 --> 00:38:15,610
+381
+00:38:11,748 --> 00:38:15,502
 And since it's a
 refinement also of P2,
 
-431
-00:38:15,610 --> 00:38:20,150
+382
+00:38:15,627 --> 00:38:20,131
 we have that it is less
 than the upper sum for P2.
 
-432
-00:38:23,530 --> 00:38:28,210
-But now you see that
-this thing here--
+383
+00:38:23,510 --> 00:38:28,097
+But now you see
+that this thing here--
 
-433
-00:38:28,210 --> 00:38:32,750
+384
+00:38:28,223 --> 00:38:32,644
 so L-- so the difference
 between these two--
 
-434
-00:38:32,750 --> 00:38:35,330
+385
+00:38:32,769 --> 00:38:35,188
 the difference between
 these two numbers--
 
-435
-00:38:35,330 --> 00:38:37,470
-so this is the difference here.
+386
+00:38:35,313 --> 00:38:37,357
+so this is the
+difference here.
 
-436
-00:38:37,470 --> 00:38:45,610
-So U f P minus U f P-- sorry--
+387
+00:38:37,482 --> 00:38:44,489
+So U f P minus
+U f P-- sorry--
 
-437
-00:38:45,610 --> 00:38:51,870
+388
+00:38:45,615 --> 00:38:51,746
 L f P, this difference here,
 this is bigger than that.
 
-438
-00:38:51,870 --> 00:38:54,050
-So if you take this
-and subtract this,
+389
+00:38:51,871 --> 00:38:56,084
+So if you take this and subtract this,
+you're getting something non-negative.
 
-439
-00:38:54,050 --> 00:38:56,210
-you're getting
-something non-negative.
+390
+00:38:56,209 --> 00:39:01,965
+And this, the spread between these two,
+is smaller than the spread between these.
 
-440
-00:38:56,210 --> 00:38:59,190
-And this, the spread
-between these two,
-
-441
-00:38:59,190 --> 00:39:02,110
-is smaller than the
-spread between these.
-
-442
-00:39:02,110 --> 00:39:10,520
+391
+00:39:02,090 --> 00:39:09,097
 So this is less than U
 of f P2 minus L of f P1.
 
-443
-00:39:13,030 --> 00:39:16,750
-But this thing here is--
+392
+00:39:13,017 --> 00:39:16,604
+But this
+thing here is--
 
-444
-00:39:16,750 --> 00:39:25,590
-this thing here is less than U
-f P2 minus this upper integral
+393
+00:39:16,729 --> 00:39:23,736
+this thing here is less than U f
+P2 minus this upper integral here.
 
-445
-00:39:25,590 --> 00:39:26,090
-here.
+394
+00:39:30,201 --> 00:39:34,122
+Assuming that it's Riemann integral,
+so the upper and lower are the same.
 
-446
-00:39:30,190 --> 00:39:31,890
-Assuming that it's
-Riemann integral,
+395
+00:39:34,247 --> 00:39:41,212
+So this thing here we can
+write it as this plus minus L f P1
 
-447
-00:39:31,890 --> 00:39:34,230
-so the upper and
-lower are the same.
-
-448
-00:39:34,230 --> 00:39:47,870
-So this thing here we can write
-it as this plus minus L f P1
-
-449
-00:39:47,870 --> 00:39:56,730
+396
+00:39:47,885 --> 00:39:54,851
 minus the integral
 here, like that.
 
-450
-00:39:56,730 --> 00:40:02,920
+397
+00:39:56,728 --> 00:40:02,775
 I'm just subtracting and then
 adding back the same thing.
 
-451
-00:40:02,920 --> 00:40:06,320
-And this one here, we
-already found that this here
+398
+00:40:02,900 --> 00:40:10,658
+And this one here, we already found that
+this here was bounded by epsilon over 2.
 
-452
-00:40:06,320 --> 00:40:10,780
-was bounded by epsilon over 2.
+399
+00:40:10,783 --> 00:40:14,912
+This here is-- remember, we're
+assuming that it's Riemann integrable.
 
-453
-00:40:10,780 --> 00:40:12,880
-This here is--
-remember, we're assuming
-
-454
-00:40:12,880 --> 00:40:15,020
-that it's Riemann integrable.
-
-455
-00:40:15,020 --> 00:40:20,640
+400
+00:40:15,038 --> 00:40:20,501
 So this here is the same thing
 as when you have the upper one.
 
-456
-00:40:20,640 --> 00:40:24,000
-And this thing here is--
+401
+00:40:20,627 --> 00:40:23,880
+And this
+thing here is--
 
-457
-00:40:24,000 --> 00:40:29,180
+402
+00:40:24,005 --> 00:40:29,052
 this here is also bounded
 by-- this is actually right.
 
-458
-00:40:29,180 --> 00:40:33,700
-This is negative, but it's--
+403
+00:40:29,177 --> 00:40:33,556
+This is negative,
+but it's--
 
-459
-00:40:33,700 --> 00:40:40,680
+404
+00:40:33,681 --> 00:40:40,563
 so this thing here is
 bigger or equal to--
 
-460
-00:40:40,680 --> 00:40:42,070
-maybe I should write it as--
+405
+00:40:40,688 --> 00:40:42,065
+maybe I should
+write it as--
 
-461
-00:40:45,600 --> 00:40:48,280
+406
+00:40:45,610 --> 00:40:48,154
 well, let me write
 it like this-- plus.
 
-462
-00:40:48,280 --> 00:40:51,680
-And then I can write it
-as the integral from a
+407
+00:40:48,279 --> 00:40:55,286
+And then I can write it as the integral
+from a to b of f of x dx minus L f of P1.
 
-463
-00:40:51,680 --> 00:40:59,820
-to b of f of x dx
-minus L f of P1.
-
-464
-00:40:59,820 --> 00:41:04,420
+408
+00:40:59,832 --> 00:41:04,295
 But this thing here was
 bounded by epsilon over 2 also.
 
-465
-00:41:04,420 --> 00:41:08,020
+409
+00:41:04,420 --> 00:41:07,882
 So epsilon over 2
 plus epsilon over 2.
 
-466
-00:41:08,020 --> 00:41:10,900
-So this is equal to epsilon.
+410
+00:41:08,007 --> 00:41:10,885
+So this is equal
+to epsilon.
 
-467
-00:41:15,940 --> 00:41:21,460
-So again, if you want to test
-that a function is Riemann
+411
+00:41:15,932 --> 00:41:21,354
+So again, if you want to
+test that a function is Riemann
 
-468
-00:41:21,460 --> 00:41:24,560
+412
+00:41:21,479 --> 00:41:24,440
 integral, you just need
 to find-- for a given,
 
-469
-00:41:24,560 --> 00:41:26,620
+413
+00:41:24,565 --> 00:41:26,484
 for any given epsilon,
 you need to be
 
-470
-00:41:26,620 --> 00:41:32,740
+414
+00:41:26,609 --> 00:41:32,615
 able to find a partition so that
 the upper sum for that partition
 
-471
-00:41:32,740 --> 00:41:37,540
-is minus the lower sum
-for the same partition
+415
+00:41:32,740 --> 00:41:38,663
+is minus the lower sum for the
+same partition is less than epsilon.
 
-472
-00:41:37,540 --> 00:41:38,680
-is less than epsilon.
-
-473
-00:41:42,495 --> 00:41:47,740
+416
+00:41:42,500 --> 00:41:47,630
 And so now this leads
 us to the next theorem.
 
-474
-00:41:47,740 --> 00:41:52,920
-So the next theorem is that
-any continuous function
+417
+00:41:47,755 --> 00:41:54,595
+So the next theorem is that any
+continuous function is Riemann integrable.
 
-475
-00:41:52,920 --> 00:41:54,580
-is Riemann integrable.
+418
+00:42:07,275 --> 00:42:09,110
+So any
+Riemann sum--
 
-476
-00:42:07,280 --> 00:42:09,240
-So any Riemann sum--
+419
+00:42:09,235 --> 00:42:10,820
+so any continuous
+function--
 
-477
-00:42:09,240 --> 00:42:10,840
-so any continuous function--
+420
+00:42:20,496 --> 00:42:26,461
+any continuous function on
+an integral like this-- this is--
 
-478
-00:42:20,480 --> 00:42:26,600
-any continuous function on an
-integral like this-- this is--
+421
+00:42:26,586 --> 00:42:30,089
+a and b are
+real numbers--
 
-479
-00:42:26,600 --> 00:42:30,235
-a and b are real numbers--
+422
+00:42:30,214 --> 00:42:33,176
+it is Riemann
+integrable.
 
-480
-00:42:30,235 --> 00:42:33,180
-it is Riemann integrable.
-
-481
-00:42:41,800 --> 00:42:45,480
+423
+00:42:41,809 --> 00:42:45,354
 So this is the next theorem
 that we want to prove.
 
-482
-00:42:45,480 --> 00:42:48,720
+424
+00:42:45,480 --> 00:42:48,608
 But in order to prove
 that, we need a tool.
 
-483
-00:42:48,720 --> 00:42:52,800
+425
+00:42:48,733 --> 00:42:52,820
 And so this is what's
 called uniformly continuous.
 
-484
-00:42:56,620 --> 00:42:59,260
-So just to show this,
-we need the notion
+426
+00:42:56,616 --> 00:43:03,289
+So just to show this, we need the
+notion of being uniformly continuous.
 
-485
-00:42:59,260 --> 00:43:03,420
-of being uniformly continuous.
-
-486
-00:43:03,420 --> 00:43:06,500
+427
+00:43:03,414 --> 00:43:06,375
 So what is that?
 
-487
-00:43:06,500 --> 00:43:30,600
+428
+00:43:06,501 --> 00:43:13,508
 So in the proof, we need the
 notion of uniformly continuous.
 
-488
-00:43:39,820 --> 00:43:42,260
-So that's the following.
+429
+00:43:39,826 --> 00:43:42,119
+So that's the
+following.
 
-489
-00:43:42,260 --> 00:43:47,060
+430
+00:43:42,245 --> 00:43:46,916
 And you have a function
 defined on some interval, say.
 
-490
-00:43:47,060 --> 00:43:51,720
+431
+00:43:47,041 --> 00:43:51,587
 It could be all of
 R, for that matter.
 
-491
-00:43:51,720 --> 00:43:54,440
+432
+00:43:51,712 --> 00:43:54,298
 So you have a
 function like this.
 
-492
-00:43:54,440 --> 00:43:58,200
-And f is said to be--
+433
+00:43:54,423 --> 00:43:58,094
+And f is
+said to be--
 
-493
-00:43:58,200 --> 00:44:21,480
+434
+00:43:58,219 --> 00:44:05,184
 is said to be uniformly
 continuous if for all epsilon
 
-494
-00:44:21,480 --> 00:44:31,000
+435
+00:44:21,492 --> 00:44:28,499
 greater than 0, there
 exists delta greater than 0
 
-495
-00:44:31,000 --> 00:44:39,200
+436
+00:44:31,002 --> 00:44:38,009
 such that as long as x and
 y are less than delta, then
 
-496
-00:44:39,200 --> 00:44:48,344
+437
+00:44:39,218 --> 00:44:46,183
 their images is
 less than epsilon.
 
-497
-00:44:48,344 --> 00:44:52,120
+438
+00:44:48,352 --> 00:44:51,981
 So what is the difference
 between this and continuity?
 
-498
-00:44:52,120 --> 00:44:54,940
-For continuity,
-you're always-- you're
+439
+00:44:52,106 --> 00:44:55,985
+For continuity, you're
+always-- you're looking at-- a
 
-499
-00:44:54,940 --> 00:44:57,440
-looking at-- a
-function's continuous
+440
+00:44:56,110 --> 00:45:00,031
+function's continuous if
+it's continuous at all points.
 
-500
-00:44:57,440 --> 00:45:00,160
-if it's continuous
-at all points.
-
-501
-00:45:00,160 --> 00:45:02,100
+441
+00:45:00,156 --> 00:45:02,116
 And so it's
 continuous at a point.
 
-502
-00:45:05,220 --> 00:45:06,620
-To be continuous
-at a point, it's
+442
+00:45:05,202 --> 00:45:08,831
+To be continuous at a point, it's
+like you're fixing one of these two.
 
-503
-00:45:06,620 --> 00:45:08,940
-like you're fixing
-one of these two.
+443
+00:45:08,956 --> 00:45:11,167
+So it's like
+x is fixed.
 
-504
-00:45:08,940 --> 00:45:11,300
-So it's like x is fixed.
+444
+00:45:11,292 --> 00:45:16,505
+And then you're looking at if y is
+sufficiently close, then the value--
 
-505
-00:45:11,300 --> 00:45:15,220
-And then you're looking at if
-y is sufficiently close, then
+445
+00:45:16,631 --> 00:45:21,552
+the difference between the value
+at x and y is smaller than epsilon.
 
-506
-00:45:15,220 --> 00:45:16,620
-the value--
-
-507
-00:45:16,620 --> 00:45:20,020
-the difference between
-the value at x and y
-
-508
-00:45:20,020 --> 00:45:21,660
-is smaller than epsilon.
-
-509
-00:45:21,660 --> 00:45:26,880
+446
+00:45:21,677 --> 00:45:26,766
 But here, it's like that the
 same delta works for all x.
 
-510
-00:45:26,880 --> 00:45:30,380
+447
+00:45:26,891 --> 00:45:30,269
 You don't have to fix
 one of the two points.
 
-511
-00:45:30,380 --> 00:45:31,800
-The same delta work.
+448
+00:45:30,394 --> 00:45:31,687
+The same
+delta work.
 
-512
-00:45:31,800 --> 00:45:38,100
+449
+00:45:31,812 --> 00:45:37,985
 So let's see where
 this is not the case.
 
-513
-00:45:38,100 --> 00:45:41,340
-So let me look at two examples.
+450
+00:45:38,110 --> 00:45:41,197
+So let me look
+at two examples.
 
-514
-00:45:41,340 --> 00:45:43,360
+451
+00:45:41,322 --> 00:45:43,240
 So just to understand
 the difference--
 
-515
-00:45:43,360 --> 00:45:46,200
+452
+00:45:43,366 --> 00:45:46,202
 so to understand
 the difference--
 
-516
-00:45:51,200 --> 00:46:05,740
+453
+00:45:51,207 --> 00:45:58,214
 the difference between
-continuity and uniform
+continuity and uniform continuity.
 
-517
-00:46:05,740 --> 00:46:07,400
-continuity.
-
-518
-00:46:07,400 --> 00:46:14,380
+454
+00:46:07,390 --> 00:46:14,271
 Uniform, again, refer to
 that x is not fixed, or x0.
 
-519
-00:46:14,380 --> 00:46:16,680
-Usually, we call it x0 and x.
+455
+00:46:14,397 --> 00:46:16,565
+Usually, we
+call it x0 and x.
 
-520
-00:46:16,680 --> 00:46:20,500
+456
+00:46:16,691 --> 00:46:20,361
 So one of the two
 points was fixed.
 
-521
-00:46:20,500 --> 00:46:23,340
-And uniform means that
-you don't need to fix.
+457
+00:46:20,486 --> 00:46:23,197
+And uniform means
+that you don't need to fix.
 
-522
-00:46:23,340 --> 00:46:28,080
-It's like the same delta
-works for all x0's.
+458
+00:46:23,322 --> 00:46:28,077
+It's like the same
+delta works for all x0's.
 
-523
-00:46:33,880 --> 00:46:41,160
+459
+00:46:33,874 --> 00:46:41,048
 And so here is an example that
 suppose you take the function f
 
-524
-00:46:41,160 --> 00:46:42,820
-of x equal to x squared.
+460
+00:46:41,173 --> 00:46:42,675
+of x equal
+to x squared.
 
-525
-00:46:42,820 --> 00:46:48,780
-This is now on R.
-Well, we already
+461
+00:46:42,800 --> 00:46:49,807
+This is now on R. Well, we already
+know that this function is continuous.
 
-526
-00:46:48,780 --> 00:46:51,420
-know that this
-function is continuous.
-
-527
-00:46:51,420 --> 00:47:04,500
+462
+00:46:51,434 --> 00:46:58,441
 And so if it was uniformly so,
 if f was uniformly continuous,
 
-528
-00:47:04,500 --> 00:47:12,820
+463
+00:47:04,488 --> 00:47:11,495
 then for a given
 epsilon greater than 0,
 
-529
-00:47:12,820 --> 00:47:18,460
-there would exist a delta
-so that the value at x
+464
+00:47:12,830 --> 00:47:18,335
+there would exist a
+delta so that the value at x
 
-530
-00:47:18,460 --> 00:47:26,020
-and the value where
-you, say, added delta,
+465
+00:47:18,461 --> 00:47:25,468
+and the value where you, say, added delta,
+this difference here would have to be
 
-531
-00:47:26,020 --> 00:47:29,460
-this difference here
-would have to be
-
-532
-00:47:29,460 --> 00:47:33,040
+466
+00:47:29,472 --> 00:47:32,933
 less than if you want--
 if you don't like it,
 
-533
-00:47:33,040 --> 00:47:36,860
-you could say delta over 2
-if you want it to be strictly
+467
+00:47:33,059 --> 00:47:38,064
+you could say delta over 2 if you want
+it to be strictly the difference between.
 
-534
-00:47:36,860 --> 00:47:38,188
-the difference between.
+468
+00:47:38,189 --> 00:47:39,356
+But that doesn't
+really matter.
 
-535
-00:47:38,188 --> 00:47:39,480
-But that doesn't really matter.
+469
+00:47:39,482 --> 00:47:41,984
+I'll just say
+like that.
 
-536
-00:47:39,480 --> 00:47:42,100
-I'll just say like that.
-
-537
-00:47:42,100 --> 00:47:44,920
+470
+00:47:42,109 --> 00:47:44,779
 This here would
 have to be the case.
 
-538
-00:47:44,920 --> 00:47:47,940
+471
+00:47:44,904 --> 00:47:47,948
 And this here would have
 to be the case for all x.
 
-539
-00:47:52,160 --> 00:47:54,080
-But what is this here?
+472
+00:47:52,161 --> 00:47:53,954
+But what
+is this here?
 
-540
-00:47:54,080 --> 00:47:58,620
+473
+00:47:54,080 --> 00:47:58,501
 This here is x
 plus delta squared.
 
-541
-00:47:58,620 --> 00:48:01,560
+474
+00:47:58,626 --> 00:48:01,420
 That's the value of
 the function in this.
 
-542
-00:48:01,560 --> 00:48:04,300
+475
+00:48:01,545 --> 00:48:04,298
 And this is the value
 of the function in x.
 
-543
-00:48:07,380 --> 00:48:09,760
+476
+00:48:07,384 --> 00:48:09,637
 But this thing here,
 it's a squaring out.
 
-544
-00:48:09,760 --> 00:48:17,880
+477
+00:48:09,762 --> 00:48:16,769
 It gives you x squared plus
 delta squared plus 2x delta.
 
-545
-00:48:17,880 --> 00:48:22,090
+478
+00:48:17,895 --> 00:48:22,108
 And this thing here would
 have to be less than epsilon.
 
-546
-00:48:25,704 --> 00:48:29,840
+479
+00:48:25,694 --> 00:48:29,698
 Delta is positive.
 
-547
-00:48:29,840 --> 00:48:30,400
+480
+00:48:29,824 --> 00:48:30,282
 Sorry.
 
-548
-00:48:30,400 --> 00:48:33,680
-This here, minus x
-squared, would have
+481
+00:48:30,407 --> 00:48:35,162
+This here, minus x squared, would
+have to be less than delta epsilon.
 
-549
-00:48:33,680 --> 00:48:35,160
-to be less than delta epsilon.
+482
+00:48:38,749 --> 00:48:43,379
+And so you get
+rid of these two.
 
-550
-00:48:38,760 --> 00:48:43,500
-And so you get rid of these two.
-
-551
-00:48:43,500 --> 00:48:45,660
+483
+00:48:43,504 --> 00:48:45,548
 Delta is positive.
 
-552
-00:48:45,660 --> 00:48:50,440
-So if you have this, you would
-definitely also have that
+484
+00:48:45,673 --> 00:48:50,302
+So if you have this, you
+would definitely also have that
 
-553
-00:48:50,440 --> 00:48:53,580
+485
+00:48:50,427 --> 00:48:53,472
 so this would imply
 that-- or delta--
 
-554
-00:48:53,580 --> 00:48:56,460
+486
+00:48:53,597 --> 00:48:56,350
 this here, delta square, I
 guess, is positive regardless.
 
-555
-00:48:56,460 --> 00:49:01,020
-But you would have
-that 2x delta here,
+487
+00:48:56,475 --> 00:49:03,440
+But you would have that 2x delta
+here, would have to be less than epsilon.
 
-556
-00:49:01,020 --> 00:49:03,710
-would have to be
-less than epsilon.
+488
+00:49:06,902 --> 00:49:08,988
+Now I'm using
+the delta is positive.
 
-557
-00:49:06,900 --> 00:49:09,120
-Now I'm using the
-delta is positive.
-
-558
-00:49:09,120 --> 00:49:12,120
+489
+00:49:09,113 --> 00:49:12,116
 So this here would have
 to be the case for all x.
 
-559
-00:49:14,780 --> 00:49:19,220
-But if you just let x be
-delta is now supposed to be--
+490
+00:49:14,785 --> 00:49:19,081
+But if you just let x be delta
+is now supposed to be--
 
-560
-00:49:19,220 --> 00:49:21,700
-you're supposed to
-find some delta so that
+491
+00:49:19,206 --> 00:49:23,002
+you're supposed to find some
+delta so that this here works for all x.
 
-561
-00:49:21,700 --> 00:49:23,120
-this here works for all x.
+492
+00:49:23,127 --> 00:49:25,379
+So this means
+that delta is fixed.
 
-562
-00:49:23,120 --> 00:49:25,500
-So this means that
-delta is fixed.
-
-563
-00:49:25,500 --> 00:49:28,580
+493
+00:49:25,504 --> 00:49:28,465
 But if now delta x becomes
 incredibly large, then
 
-564
-00:49:28,580 --> 00:49:31,920
+494
+00:49:28,591 --> 00:49:31,802
 of course, you don't have
 this inequality anymore.
 
-565
-00:49:31,920 --> 00:49:36,340
-So this function is
-not uniform continuous.
+495
+00:49:31,927 --> 00:49:36,223
+So this function is not
+uniform continuous.
 
-566
-00:49:36,340 --> 00:49:37,100
+496
+00:49:36,348 --> 00:49:36,974
 Yeah?
 
-567
-00:49:37,100 --> 00:49:38,300
-AUDIENCE: [INAUDIBLE]
+497
+00:49:37,099 --> 00:49:38,184
+AUDIENCE:
+[INAUDIBLE]
 
-568
-00:49:38,300 --> 00:49:41,160
-TOBIAS COLDING: Because
-it only helps us.
+498
+00:49:38,309 --> 00:49:41,020
+TOBIAS COLDING:
+Because it only helps us.
 
-569
-00:49:41,160 --> 00:49:47,260
+499
+00:49:41,145 --> 00:49:47,151
 So if this here is less
 than that, this is positive.
 
-570
-00:49:47,260 --> 00:49:52,612
-This means that this here surely
-is also less than epsilon.
+500
+00:49:47,276 --> 00:49:52,489
+This means that this here
+surely is also less than epsilon.
 
-571
-00:49:52,612 --> 00:49:53,950
-So that's one example.
+501
+00:49:52,615 --> 00:49:53,949
+So that's
+one example.
 
-572
-00:49:58,440 --> 00:50:02,440
-The other example is--
+502
+00:49:58,454 --> 00:50:02,333
+The other
+example is--
 
-573
-00:50:02,440 --> 00:50:08,160
-and actually, let me draw a
-picture to just illustrate it.
+503
+00:50:02,458 --> 00:50:08,047
+and actually, let me draw
+a picture to just illustrate it.
 
-574
-00:50:08,160 --> 00:50:10,540
+504
+00:50:08,172 --> 00:50:10,424
 So if you take.
 
-575
-00:50:10,540 --> 00:50:13,840
+505
+00:50:10,549 --> 00:50:13,719
 So again the function
 roughly looks like this.
 
-576
-00:50:13,840 --> 00:50:16,830
+506
+00:50:13,844 --> 00:50:16,847
 This is f of x
 equal to x squared.
 
-577
-00:50:20,920 --> 00:50:26,360
+507
+00:50:20,935 --> 00:50:26,232
 This meaning of that it's
 uniform continuous means that
 
-578
-00:50:26,360 --> 00:50:32,640
+508
+00:50:26,357 --> 00:50:32,529
 if you take some epsilon
 for any given epsilon,
 
-579
-00:50:32,640 --> 00:50:38,240
-so if you're looking at a
-interval over on the y-axis
+509
+00:50:32,655 --> 00:50:39,620
+so if you're looking at a interval over
+on the y-axis here, so this is between--
 
-580
-00:50:38,240 --> 00:50:42,580
-here, so this is between--
-
-581
-00:50:42,580 --> 00:50:46,340
+510
+00:50:42,581 --> 00:50:46,210
 this here is like
 a epsilon interval.
 
-582
-00:50:46,340 --> 00:50:48,500
-And you're looking at--
+511
+00:50:46,335 --> 00:50:48,379
+And you're
+looking at--
 
-583
-00:50:48,500 --> 00:50:51,740
-so if you're looking
-at some point here,
+512
+00:50:48,504 --> 00:50:54,134
+so if you're looking at some point
+here, this here is this point here--
 
-584
-00:50:51,740 --> 00:50:54,260
-this here is this point here--
+513
+00:50:54,260 --> 00:50:57,096
+is taken to
+this here.
 
-585
-00:50:54,260 --> 00:50:57,220
-is taken to this here.
+514
+00:50:57,221 --> 00:51:01,100
+And now you want to
+look at some small interval.
 
-586
-00:50:57,220 --> 00:51:01,240
-And now you want to look
-at some small interval.
+515
+00:51:01,225 --> 00:51:03,435
+So that you end
+up in that interval.
 
-587
-00:51:01,240 --> 00:51:03,560
-So that you end up
-in that interval.
-
-588
-00:51:03,560 --> 00:51:06,940
+516
+00:51:03,560 --> 00:51:06,814
 And the thing is that as you're
 moving further and further
 
-589
-00:51:06,940 --> 00:51:09,780
-out this-- the length
-of that interval
+517
+00:51:06,939 --> 00:51:12,069
+out this-- the length of that interval
+would have to be smaller and smaller.
 
-590
-00:51:09,780 --> 00:51:12,200
-would have to be
-smaller and smaller.
+518
+00:51:12,194 --> 00:51:14,196
+But you can't use
+the same uniform size.
 
-591
-00:51:12,200 --> 00:51:14,320
-But you can't use the
-same uniform size.
-
-592
-00:51:14,320 --> 00:51:19,300
+519
+00:51:14,321 --> 00:51:19,159
 So that's why it's not
 uniformly continuous.
 
-593
-00:51:19,300 --> 00:51:23,740
-The other example
-I want to look at
+520
+00:51:19,285 --> 00:51:26,292
+The other example I want to look
+at is where you take a function--
 
-594
-00:51:23,740 --> 00:51:26,300
-is where you take a function--
-
-595
-00:51:29,730 --> 00:51:34,700
+521
+00:51:29,712 --> 00:51:34,591
 where you're taking f of
 x equal to 1 over x, and x
 
-596
-00:51:34,700 --> 00:51:40,800
+522
+00:51:34,717 --> 00:51:40,681
 here is now in the
 interval, from 0 to 1.
 
-597
-00:51:40,800 --> 00:51:45,120
-1 is included, but 0 is not.
+523
+00:51:40,806 --> 00:51:44,977
+1 is included,
+but 0 is not.
 
-598
-00:51:45,120 --> 00:51:52,120
+524
+00:51:45,102 --> 00:51:51,984
 And so there, the picture is
 that this here is the function.
 
-599
-00:51:52,120 --> 00:51:57,680
-And so you see that as you're
-getting closer, here is 1.
+525
+00:51:52,109 --> 00:51:57,573
+And so you see that as
+you're getting closer, here is 1.
 
-600
-00:51:57,680 --> 00:52:00,800
-And as you're looking
-at things closer
+526
+00:51:57,698 --> 00:52:00,659
+And as you're
+looking at things closer
 
-601
-00:52:00,800 --> 00:52:06,460
+527
+00:52:00,784 --> 00:52:06,332
 to 0, then even a really
 small interval, the functions,
 
-602
-00:52:06,460 --> 00:52:10,160
-the value of the function
-would deviate a lot
+528
+00:52:06,457 --> 00:52:12,588
+the value of the function would deviate
+a lot on even a very small interval.
 
-603
-00:52:10,160 --> 00:52:12,700
-on even a very small interval.
+529
+00:52:12,713 --> 00:52:17,551
+So you couldn't use the
+same interval size to say that
 
-604
-00:52:12,700 --> 00:52:17,120
-So you couldn't use
-the same interval size
+530
+00:52:17,676 --> 00:52:22,556
+the value of the function is
+smaller than some epsilon.
 
-605
-00:52:17,120 --> 00:52:21,040
-to say that the
-value of the function
+531
+00:52:22,681 --> 00:52:25,351
+So just make
+that precise.
 
-606
-00:52:21,040 --> 00:52:22,700
-is smaller than some epsilon.
+532
+00:52:25,476 --> 00:52:32,483
+If you take a sequence xn equal to 1
+over n and yn equal to 1 over 2n, then--
 
-607
-00:52:22,700 --> 00:52:25,480
-So just make that precise.
+533
+00:52:37,821 --> 00:52:38,989
+and you're
+looking at--
 
-608
-00:52:25,480 --> 00:52:34,480
-If you take a sequence xn equal
-to 1 over n and yn equal to 1
+534
+00:52:43,911 --> 00:52:46,205
+you're looking
+at the difference,
 
-609
-00:52:34,480 --> 00:52:37,820
-over 2n, then--
-
-610
-00:52:37,820 --> 00:52:39,010
-and you're looking at--
-
-611
-00:52:43,900 --> 00:52:46,340
-you're looking at
-the difference,
-
-612
-00:52:46,340 --> 00:52:55,012
+535
+00:52:46,330 --> 00:52:53,337
 so if you're looking at xn
 minus 1, here, you have--
 
-613
-00:52:55,012 --> 00:52:56,720
-we don't even need to
-calculate anything.
+536
+00:52:55,005 --> 00:52:56,590
+we don't even need
+to calculate anything.
 
-614
-00:52:56,720 --> 00:52:58,860
+537
+00:52:56,715 --> 00:52:58,717
 For the first thing
 here, you have xn.
 
-615
-00:52:58,860 --> 00:53:01,220
+538
+00:52:58,842 --> 00:53:01,095
 Here, you have yn.
 
-616
-00:53:01,220 --> 00:53:03,820
+539
+00:53:01,220 --> 00:53:03,680
 So this means that the
 difference between these two
 
-617
-00:53:03,820 --> 00:53:06,980
+540
+00:53:03,806 --> 00:53:06,850
 is certainly bounded
 by this here.
 
-618
-00:53:06,980 --> 00:53:09,300
-So of course, you always have--
+541
+00:53:06,975 --> 00:53:09,186
+So of course,
+you always have--
 
-619
-00:53:09,300 --> 00:53:11,040
+542
+00:53:09,311 --> 00:53:10,896
 you have actually
 something much better.
 
-620
-00:53:11,040 --> 00:53:13,440
+543
+00:53:11,021 --> 00:53:13,440
 But this is actually
 smaller than 1 over n.
 
-621
-00:53:16,260 --> 00:53:21,860
-And if you're now looking at
-the value of the function,
+544
+00:53:16,276 --> 00:53:21,740
+And if you're now looking
+at the value of the function,
 
-622
-00:53:21,860 --> 00:53:25,540
-this thing here is 1 over xn.
+545
+00:53:21,865 --> 00:53:25,411
+this thing here
+is 1 over xn.
 
-623
-00:53:25,540 --> 00:53:27,780
+546
+00:53:25,536 --> 00:53:27,663
 So that's n.
 
-624
-00:53:27,780 --> 00:53:34,500
-And f of yn is 1 over 2n.
+547
+00:53:27,788 --> 00:53:34,378
+And f of yn
+is 1 over 2n.
 
-625
-00:53:34,500 --> 00:53:36,280
+548
+00:53:34,503 --> 00:53:36,171
 So this is 2n.
 
-626
-00:53:36,280 --> 00:53:44,680
-So this means that f of
-xn minus f of yn here,
+549
+00:53:36,296 --> 00:53:43,262
+So this means that f
+of xn minus f of yn here,
 
-627
-00:53:44,680 --> 00:53:50,905
+550
+00:53:44,680 --> 00:53:50,894
 this here is equal to this
 difference here, is equal to 2n.
 
-628
-00:53:54,760 --> 00:53:58,088
+551
+00:53:54,773 --> 00:53:57,943
 And so you see
 that you couldn't--
 
-629
-00:53:58,088 --> 00:54:02,440
+552
+00:53:58,068 --> 00:54:02,322
 it's not like-- it's not--
 for any given epsilon,
 
-630
-00:54:02,440 --> 00:54:06,560
-it doesn't work that if
-these two points are,
+553
+00:54:02,448 --> 00:54:06,452
+it doesn't work that
+if these two points are,
 
-631
-00:54:06,560 --> 00:54:09,000
+554
+00:54:06,577 --> 00:54:08,871
 doesn't exist a delta
 so that if these two
 
-632
-00:54:09,000 --> 00:54:15,420
+555
+00:54:08,996 --> 00:54:15,294
 points are delta closed, then
 the images is at most epsilon.
 
-633
-00:54:15,420 --> 00:54:15,920
+556
+00:54:15,419 --> 00:54:15,794
 Yeah?
 
-634
-00:54:15,920 --> 00:54:16,800
-AUDIENCE: I don't know
-if this is too broad
+557
+00:54:15,919 --> 00:54:16,670
+AUDIENCE: I don't
+know if this is too broad
 
-635
-00:54:16,800 --> 00:54:19,467
+558
+00:54:16,795 --> 00:54:19,339
 of a generalization, but is that
 essentially just the same thing
 
-636
-00:54:19,467 --> 00:54:21,558
+559
+00:54:19,465 --> 00:54:21,425
 as saying that the
 slope is bounded.
 
-637
-00:54:21,558 --> 00:54:23,100
+560
+00:54:21,550 --> 00:54:22,968
 TOBIAS COLDING:
 Yeah, it's like that.
 
-638
-00:54:23,100 --> 00:54:24,740
-I mean, it's sort of like that.
+561
+00:54:23,093 --> 00:54:24,595
+I mean, it's
+sort of like that.
 
-639
-00:54:24,740 --> 00:54:25,640
+562
+00:54:24,720 --> 00:54:25,512
 I mean, it's not--
 
-640
-00:54:25,640 --> 00:54:31,240
-I mean, uniform continuity
-doesn't require--
+563
+00:54:25,637 --> 00:54:31,101
+I mean, uniform
+continuity doesn't require--
 
-641
-00:54:31,240 --> 00:54:35,566
+564
+00:54:31,226 --> 00:54:35,439
 I mean, sort of like that but
 not exactly, because uniformly--
 
-642
-00:54:35,566 --> 00:54:39,760
-slope is something about
-being differentiable,
+565
+00:54:35,564 --> 00:54:39,651
+slope is something
+about being differentiable,
 
-643
-00:54:39,760 --> 00:54:44,020
-and you can have a uniformly
-continuous function
+566
+00:54:39,776 --> 00:54:45,491
+and you can have a uniformly continuous
+function that is not differentiable.
 
-644
-00:54:44,020 --> 00:54:45,480
-that is not differentiable.
+567
+00:54:48,160 --> 00:54:49,953
+But it's
+definitely related.
 
-645
-00:54:48,180 --> 00:54:50,080
-But it's definitely related.
-
-646
-00:54:50,080 --> 00:54:50,580
+568
+00:54:50,078 --> 00:54:50,913
 Yeah.
 
-647
-00:54:54,680 --> 00:54:59,860
+569
+00:54:54,666 --> 00:54:59,755
 So anyway, so uniform again
 means that for a given delta--
 
-648
-00:54:59,860 --> 00:55:05,300
+570
+00:54:59,880 --> 00:55:05,177
 for a given epsilon, you
 can use the same delta for--
 
-649
-00:55:05,300 --> 00:55:06,920
+571
+00:55:05,302 --> 00:55:06,803
 at all points.
 
-650
-00:55:06,920 --> 00:55:09,060
-Otherwise, for
-continuity, you are always
+572
+00:55:06,929 --> 00:55:10,140
+Otherwise, for continuity, you
+are always fixing one of the points.
 
-651
-00:55:09,060 --> 00:55:10,280
-fixing one of the points.
+573
+00:55:10,265 --> 00:55:14,645
+And then you were looking at
+other points close to that point.
 
-652
-00:55:10,280 --> 00:55:13,580
-And then you were
-looking at other points
-
-653
-00:55:13,580 --> 00:55:14,650
-close to that point.
-
-654
-00:55:17,680 --> 00:55:22,420
+574
+00:55:17,689 --> 00:55:22,277
 So now the first thing
 that we want to prove is--
 
-655
-00:55:22,420 --> 00:55:24,980
+575
+00:55:22,402 --> 00:55:24,863
 so we want to prove
 that-- so we want--
 
-656
-00:55:24,980 --> 00:55:28,600
+576
+00:55:24,988 --> 00:55:28,492
 our goal here is to
 prove this theorem.
 
-657
-00:55:28,600 --> 00:55:34,800
+577
+00:55:28,617 --> 00:55:34,665
 Let's say that if you have a
 continuous function on a closed
 
-658
-00:55:34,800 --> 00:55:38,520
+578
+00:55:34,790 --> 00:55:38,377
 interval-- so a closed bounded
 interval, compact interval,
 
-659
-00:55:38,520 --> 00:55:43,420
+579
+00:55:38,502 --> 00:55:43,423
 from a to b, then the function
 is actually Riemann integrable.
 
-660
-00:55:46,280 --> 00:55:49,840
-And to prove that, we
-need again this notion
+580
+00:55:46,260 --> 00:55:52,140
+And to prove that, we need again
+this notion of uniformly continuous.
 
-661
-00:55:49,840 --> 00:55:52,280
-of uniformly continuous.
+581
+00:55:52,266 --> 00:55:53,892
+And so the first thing
+we want to prove
 
-662
-00:55:52,280 --> 00:55:54,000
-And so the first
-thing we want to prove
+582
+00:55:54,017 --> 00:56:00,607
+is we want to upgrade
+continuity to uniform continuity.
 
-663
-00:55:54,000 --> 00:56:00,720
-is we want to upgrade continuity
-to uniform continuity.
+583
+00:56:00,732 --> 00:56:02,317
+So what does
+that mean?
 
-664
-00:56:00,720 --> 00:56:02,440
-So what does that mean?
-
-665
-00:56:02,440 --> 00:56:08,280
+584
+00:56:02,442 --> 00:56:10,242
 So it means that if you take a
-function on a compact interval
+function on a compact interval like this--
 
-666
-00:56:08,280 --> 00:56:10,360
-like this--
+585
+00:56:10,367 --> 00:56:17,374
+so if you have a continuous
+function, then f is uniformly continuous.
 
-667
-00:56:10,360 --> 00:56:17,560
-so if you have a
-continuous function,
+586
+00:56:31,763 --> 00:56:35,809
+So if the interval actually
+is compact, then the-- and
 
-668
-00:56:17,560 --> 00:56:24,140
-then f is uniformly continuous.
-
-669
-00:56:31,780 --> 00:56:35,540
-So if the interval
-actually is compact,
-
-670
-00:56:35,540 --> 00:56:37,940
-then the-- and then
-a continuous function
-
-671
-00:56:37,940 --> 00:56:39,740
+587
+00:56:35,934 --> 00:56:39,605
+then a continuous function
 is uniformly continuous.
 
-672
-00:56:39,740 --> 00:56:42,380
+588
+00:56:39,730 --> 00:56:42,274
 Let's just look at the
 two examples we had.
 
-673
-00:56:42,380 --> 00:56:44,180
-We had two examples.
+589
+00:56:42,399 --> 00:56:44,067
+We had two
+examples.
 
-674
-00:56:44,180 --> 00:56:49,100
+590
+00:56:44,192 --> 00:56:48,989
 In the first one, f of x
 was equal to x squared.
 
-675
-00:56:49,100 --> 00:56:51,140
-But it was defined on all of--
+591
+00:56:49,114 --> 00:56:51,033
+But it was
+defined on all of--
 
-676
-00:56:51,140 --> 00:56:52,980
-it was continuous of course.
+592
+00:56:51,158 --> 00:56:52,868
+it was continuous
+of course.
 
-677
-00:56:52,980 --> 00:56:56,520
+593
+00:56:52,993 --> 00:56:56,413
 But the thing is it wasn't
 on a compact interval.
 
-678
-00:56:56,520 --> 00:56:58,020
+594
+00:56:56,538 --> 00:56:57,914
 It was on all of R.
 
-679
-00:56:58,020 --> 00:57:02,260
+595
+00:56:58,040 --> 00:57:02,127
 In the second, this function
 here is also continuous,
 
-680
-00:57:02,260 --> 00:57:06,240
+596
+00:57:02,252 --> 00:57:06,131
 but it's not a compact interval,
 because 0 is not included.
 
-681
-00:57:06,240 --> 00:57:07,740
+597
+00:57:06,256 --> 00:57:07,633
 Yeah?
 
-682
-00:57:07,740 --> 00:57:11,900
+598
+00:57:07,758 --> 00:57:11,762
 AUDIENCE: Compact in
 the sense of the before?
 
-683
-00:57:11,900 --> 00:57:16,140
+599
+00:57:11,887 --> 00:57:16,016
 TOBIAS COLDING:
 So remember that--
 
-684
-00:57:16,140 --> 00:57:24,300
+600
+00:57:16,141 --> 00:57:23,148
 so compact, you can
 either think about it as--
 
-685
-00:57:24,300 --> 00:57:28,560
+601
+00:57:24,316 --> 00:57:28,445
 we talked about compact
 metric spaces or compact sets.
 
-686
-00:57:28,560 --> 00:57:35,880
+602
+00:57:28,570 --> 00:57:35,744
 But for a subset
 of the real line,
 
-687
-00:57:35,880 --> 00:57:41,720
+603
+00:57:35,869 --> 00:57:41,583
 compact is the same as saying
 that it's bounded and closed.
 
-688
-00:57:41,720 --> 00:57:46,760
-And so this thing here, when I'm
-writing it like this, a and b
+604
+00:57:41,708 --> 00:57:48,048
+And so this thing here, when I'm writing
+it like this, a and b are real numbers.
 
-689
-00:57:46,760 --> 00:57:48,160
-are real numbers.
+605
+00:57:48,173 --> 00:57:49,508
+And they are
+both included.
 
-690
-00:57:48,160 --> 00:57:49,620
-And they are both included.
-
-691
-00:57:49,620 --> 00:57:54,520
+606
+00:57:49,633 --> 00:57:54,388
 And again, if it was this here,
 then one end point is included,
 
-692
-00:57:54,520 --> 00:57:55,700
-but the other one is not.
+607
+00:57:54,513 --> 00:57:55,555
+but the other
+one is not.
 
-693
-00:57:55,700 --> 00:57:57,500
-So it's not actually compact.
+608
+00:57:55,681 --> 00:57:57,516
+So it's not
+actually compact.
 
-694
-00:58:00,306 --> 00:58:04,460
-And so if the function
-here is continuous,
-
-695
-00:58:04,460 --> 00:58:06,100
+609
+00:58:00,310 --> 00:58:05,982
+And so if the function here is continuous,
 then it's uniformly continuous.
 
-696
-00:58:06,100 --> 00:58:09,120
-So that's what we want to prove.
+610
+00:58:06,108 --> 00:58:08,985
+So that's what
+we want to prove.
 
-697
-00:58:09,120 --> 00:58:16,160
-Again, if the interval is
-compact, then actually,
+611
+00:58:09,111 --> 00:58:16,118
+Again, if the interval is compact, then
+actually, you get the stronger continuity.
 
-698
-00:58:16,160 --> 00:58:19,760
-you get the stronger continuity.
+612
+00:58:19,746 --> 00:58:21,498
+So now let's try
+to prove that.
 
-699
-00:58:19,760 --> 00:58:21,500
-So now let's try to prove that.
-
-700
-00:58:24,200 --> 00:58:24,950
+613
+00:58:24,209 --> 00:58:25,043
 Suppose not.
 
-701
-00:58:30,060 --> 00:58:33,020
-If this here was not
-the case, then it
+614
+00:58:30,048 --> 00:58:32,884
+If this here was
+not the case, then it
 
-702
-00:58:33,020 --> 00:58:36,260
-meant that-- so we take the
-negation of the definition
+615
+00:58:33,009 --> 00:58:38,056
+meant that-- so we take the negation
+of the definition of uniform continuity.
 
-703
-00:58:36,260 --> 00:58:38,180
-of uniform continuity.
-
-704
-00:58:38,180 --> 00:58:41,460
+616
+00:58:38,181 --> 00:58:41,351
 So this means that
 there exists an epsilon.
 
-705
-00:58:41,460 --> 00:58:43,140
+617
+00:58:41,476 --> 00:58:43,019
 So suppose not.
 
-706
-00:58:43,140 --> 00:58:52,580
+618
+00:58:43,145 --> 00:58:50,152
 Then there exists
 epsilon greater than 0
 
-707
-00:58:52,580 --> 00:59:02,260
+619
+00:58:52,571 --> 00:58:59,578
 such that no delta would
 work, such that for all delta
 
-708
-00:59:02,260 --> 00:59:07,300
+620
+00:59:02,247 --> 00:59:07,169
 greater than 0,
 there exists x comma
 
-709
-00:59:07,300 --> 00:59:19,060
+621
+00:59:07,294 --> 00:59:14,301
 y so that the difference between
 these two is less than delta
 
-710
-00:59:19,060 --> 00:59:29,880
-and the images is bigger
-or equal to epsilon.
+622
+00:59:19,055 --> 00:59:26,062
+and the images is
+bigger or equal to epsilon.
 
-711
-00:59:29,880 --> 00:59:33,880
+623
+00:59:29,900 --> 00:59:33,737
 That's just the negation
 of the statement.
 
-712
-00:59:33,880 --> 00:59:37,380
-But now we choose a
-sequence of delta.
+624
+00:59:33,862 --> 00:59:37,240
+But now we choose
+a sequence of delta.
 
-713
-00:59:37,380 --> 00:59:39,340
+625
+00:59:37,365 --> 00:59:39,201
 And so we do this--
 
-714
-00:59:39,340 --> 00:59:41,120
-so this is for all delta.
+626
+00:59:39,326 --> 00:59:40,994
+so this is
+for all delta.
 
-715
-00:59:41,120 --> 00:59:43,800
+627
+00:59:41,119 --> 00:59:43,663
 So we should take
 advantage of that.
 
-716
-00:59:43,800 --> 00:59:48,080
-We look at a sequence
-of such delta.
+628
+00:59:43,789 --> 00:59:47,959
+We look at a
+sequence of such delta.
 
-717
-00:59:48,080 --> 00:59:51,820
+629
+00:59:48,084 --> 00:59:51,713
 So we look at a
 sequence of delta.
 
-718
-00:59:51,820 --> 01:00:03,280
-And this is where we use this
-for delta equal to 1 over n.
+630
+00:59:51,838 --> 00:59:58,804
+And this is where we use
+this for delta equal to 1 over n.
 
-719
-01:00:03,280 --> 01:00:12,200
+631
+01:00:03,266 --> 01:00:10,273
 So n here is, again, a positive
 natural number, like that.
 
-720
-01:00:12,200 --> 01:00:21,120
+632
+01:00:12,192 --> 01:00:19,199
 So this means that we-- for each
 n, you have xn, and you have yn.
 
-721
-01:00:21,120 --> 01:00:25,020
+633
+01:00:21,117 --> 01:00:24,913
 They're both in the
 interval from a to b.
 
-722
-01:00:25,020 --> 01:00:31,120
-And you have that xn minus
-yn is less than 1 over n.
+634
+01:00:25,038 --> 01:00:31,002
+And you have that xn
+minus yn is less than 1 over n.
 
-723
-01:00:31,120 --> 01:00:39,820
-And you have that the
-images f of xn minus f of yn
+635
+01:00:31,127 --> 01:00:38,134
+And you have that the images f of xn minus
+f of yn is bigger or equal to epsilon.
 
-724
-01:00:39,820 --> 01:00:42,380
-is bigger or equal to epsilon.
-
-725
-01:00:42,380 --> 01:00:44,960
+636
+01:00:42,389 --> 01:00:44,975
 Epsilon was positive,
 strictly positive.
 
-726
-01:00:47,860 --> 01:00:51,100
+637
+01:00:47,853 --> 01:00:50,981
 But this means--
 so now we have xn.
 
-727
-01:00:51,100 --> 01:00:53,540
-So these are in this interval.
+638
+01:00:51,106 --> 01:00:53,400
+So these are
+in this interval.
 
-728
-01:00:53,540 --> 01:00:57,440
+639
+01:00:53,525 --> 01:00:57,320
 So this means that we can find
 a subsequence by compactness.
 
-729
-01:00:57,440 --> 01:01:02,620
+640
+01:00:57,445 --> 01:01:02,492
 We can find of the
 Bolzano-Weierstrass theorem.
 
-730
-01:01:02,620 --> 01:01:07,900
+641
+01:01:02,617 --> 01:01:07,789
 We have a subsequence
 that converges to some x.
 
-731
-01:01:07,900 --> 01:01:12,780
+642
+01:01:07,914 --> 01:01:12,669
 This is just a
 subsequence of these xn's.
 
-732
-01:01:12,780 --> 01:01:16,420
-But now you can just look at--
+643
+01:01:12,794 --> 01:01:16,298
+But now you
+can just look at--
 
-733
-01:01:16,420 --> 01:01:19,700
+644
+01:01:16,423 --> 01:01:19,593
 so now, if you're looking at
 the corresponding subsequence
 
-734
-01:01:19,700 --> 01:01:29,120
+645
+01:01:19,718 --> 01:01:26,683
 of the yn's, so you
 have that yn k minus x,
 
-735
-01:01:29,120 --> 01:01:32,160
+646
+01:01:29,102 --> 01:01:32,022
 this thing here is
 less than or equal to--
 
-736
-01:01:32,160 --> 01:01:35,400
+647
+01:01:32,147 --> 01:01:35,275
 by the triangle inequality,
 this is less than or equal
 
-737
-01:01:35,400 --> 01:01:46,600
-to yn k minus xn k
-plus xn k minus x.
+648
+01:01:35,400 --> 01:01:42,407
+to yn k minus xn
+k plus xn k minus x.
 
-738
-01:01:50,240 --> 01:01:54,840
-And we have that this thing
-here, this here, was less than 1
+649
+01:01:50,248 --> 01:01:56,254
+And we have that this thing here,
+this here, was less than 1 over n.
 
-739
-01:01:54,840 --> 01:01:56,400
-over n.
+650
+01:01:56,379 --> 01:02:01,176
+And we have
+plus this here.
 
-740
-01:01:56,400 --> 01:02:01,320
-And we have plus this here.
-
-741
-01:02:01,320 --> 01:02:03,680
+651
+01:02:01,301 --> 01:02:03,553
 But this thing here
 is actually over nk.
 
-742
-01:02:03,680 --> 01:02:04,455
+652
+01:02:03,678 --> 01:02:04,346
 Sorry.
 
-743
-01:02:04,455 --> 01:02:04,955
+653
+01:02:04,471 --> 01:02:05,305
 nk.
 
-744
-01:02:08,560 --> 01:02:12,080
-But you have that this
-thing here, this here,
+654
+01:02:08,558 --> 01:02:13,813
+But you have that this thing here,
+this here, this subsequence go to x.
 
-745
-01:02:12,080 --> 01:02:13,940
-this subsequence go to x.
+655
+01:02:13,939 --> 01:02:15,774
+So this here
+goes to 0.
 
-746
-01:02:13,940 --> 01:02:15,880
-So this here goes to 0.
+656
+01:02:15,899 --> 01:02:18,151
+And this here
+goes to 0.
 
-747
-01:02:15,880 --> 01:02:18,280
-And this here goes to 0.
+657
+01:02:18,276 --> 01:02:25,033
+So this means that these yn
+k actually also converge to x.
 
-748
-01:02:18,280 --> 01:02:25,020
-So this means that these yn k
-actually also converge to x.
-
-749
-01:02:29,740 --> 01:02:31,500
+658
+01:02:29,746 --> 01:02:31,373
 But now you have--
 
-750
-01:02:31,500 --> 01:02:38,620
+659
+01:02:31,498 --> 01:02:38,505
 so you have this, and you
 have that yn k converge to x.
 
-751
-01:02:38,620 --> 01:02:42,220
+660
+01:02:38,630 --> 01:02:42,092
 So now this here together
 with that the function
 
-752
-01:02:42,220 --> 01:02:52,740
-is continuous means that f
-xn k converges to f of x.
+661
+01:02:42,217 --> 01:02:49,224
+is continuous means that
+f xn k converges to f of x.
 
-753
-01:02:52,740 --> 01:03:02,660
-And you have that f yn k
-converge to also f of x.
+662
+01:02:52,727 --> 01:02:59,734
+And you have that f yn
+k converge to also f of x.
 
-754
-01:03:02,660 --> 01:03:08,800
+663
+01:03:02,654 --> 01:03:08,785
 This is just because
 since f is continuous.
 
-755
-01:03:14,860 --> 01:03:18,760
-But now you just look at--
+664
+01:03:14,874 --> 01:03:18,628
+But now you
+just look at--
 
-756
-01:03:18,760 --> 01:03:22,460
-now you just look at the--
+665
+01:03:18,753 --> 01:03:22,340
+now you just
+look at the--
 
-757
-01:03:22,460 --> 01:03:24,600
-so now you have that--
+666
+01:03:22,465 --> 01:03:24,467
+so now you
+have that--
 
-758
-01:03:24,600 --> 01:03:31,360
+667
+01:03:24,592 --> 01:03:31,224
 so again, f xn k
 converges to f of x.
 
-759
-01:03:31,360 --> 01:03:39,360
+668
+01:03:31,349 --> 01:03:38,356
 And this here
 converges to f of x.
 
-760
-01:03:39,360 --> 01:03:46,820
-But I claim that this here-- but
-we also have that f xn k minus f
+669
+01:03:39,357 --> 01:03:46,364
+But I claim that this here-- but we
+also have that f xn k minus f yn k--
 
-761
-01:03:46,820 --> 01:03:49,640
-yn k--
-
-762
-01:03:49,640 --> 01:03:55,920
+670
+01:03:49,659 --> 01:03:55,790
 we have that this thing here
 is bigger or equal to epsilon.
 
-763
-01:03:55,920 --> 01:03:58,680
+671
+01:03:55,915 --> 01:03:58,543
 But then you can't
 have-- if this here--
 
-764
-01:03:58,680 --> 01:04:00,880
-this here is clearly
-a contradiction,
+672
+01:03:58,668 --> 01:04:01,671
+this here is clearly a
+contradiction, because if this
 
-765
-01:04:00,880 --> 01:04:03,080
-because if this
-converges to that,
+673
+01:04:01,796 --> 01:04:04,924
+converges to that, this here
+converges to the same thing.
 
-766
-01:04:03,080 --> 01:04:05,040
-this here converges
-to the same thing.
-
-767
-01:04:05,040 --> 01:04:09,080
+674
+01:04:05,050 --> 01:04:08,970
 Then these two things here must
 get closer and closer together.
 
-768
-01:04:09,080 --> 01:04:12,240
+675
+01:04:09,095 --> 01:04:12,098
 But they're saying that they
 are some fixed thing apart.
 
-769
-01:04:12,240 --> 01:04:16,400
+676
+01:04:12,223 --> 01:04:16,269
 So that's clearly
 a contradiction.
 
-770
-01:04:16,400 --> 01:04:19,400
-So this proof that
-if it is continuous,
-
-771
-01:04:19,400 --> 01:04:21,480
+677
+01:04:16,394 --> 01:04:21,483
+So this proof that if it is continuous,
 it's also uniformly continuous.
 
-772
-01:04:24,712 --> 01:04:32,500
+678
+01:04:24,694 --> 01:04:32,368
 So now let's use this to prove
 that if you take a function-- so
 
-773
-01:04:32,500 --> 01:04:35,980
-now we are ready to get
-back to the theorem that
+679
+01:04:32,494 --> 01:04:39,167
+now we are ready to get back to
+the theorem that was our main interest.
 
-774
-01:04:35,980 --> 01:04:39,280
-was our main interest.
-
-775
-01:04:39,280 --> 01:04:41,420
+680
+01:04:39,292 --> 01:04:41,294
 So you see also in
 the two examples
 
-776
-01:04:41,420 --> 01:04:45,820
+681
+01:04:41,419 --> 01:04:45,715
 I had, it was no accident,
 again, that in the first one,
 
-777
-01:04:45,820 --> 01:04:47,900
-the interval was unbounded.
+682
+01:04:45,840 --> 01:04:47,759
+the interval
+was unbounded.
 
-778
-01:04:47,900 --> 01:04:50,980
-In the second one, the
-interval was bounded,
+683
+01:04:47,884 --> 01:04:52,680
+In the second one, the interval
+was bounded, but it was not closed.
 
-779
-01:04:50,980 --> 01:04:52,800
-but it was not closed.
-
-780
-01:04:52,800 --> 01:04:55,660
+684
+01:04:52,806 --> 01:04:55,517
 And so either case, it
 failed to be compact.
 
-781
-01:04:55,660 --> 01:04:58,460
+685
+01:04:55,642 --> 01:04:58,353
 And that was why you could
 have a continuous function that
 
-782
-01:04:58,460 --> 01:05:02,100
-wasn't uniformly continuous.
+686
+01:04:58,478 --> 01:05:01,981
+wasn't uniformly
+continuous.
 
-783
-01:05:02,100 --> 01:05:05,580
+687
+01:05:02,107 --> 01:05:05,443
 And so now we get
 back to this theorem.
 
-784
-01:05:05,580 --> 01:05:07,840
-And so the theorem again is--
+688
+01:05:05,568 --> 01:05:07,695
+And so the
+theorem again is--
 
-785
-01:05:07,840 --> 01:05:10,100
-the theorem gives you
-this nice criterion
+689
+01:05:07,821 --> 01:05:09,989
+the theorem gives
+you this nice criterion
 
-786
-01:05:10,100 --> 01:05:12,960
+690
+01:05:10,115 --> 01:05:12,826
 for when a function
 is Riemann integrable.
 
-787
-01:05:12,960 --> 01:05:26,100
+691
+01:05:12,951 --> 01:05:19,958
 So if f here is continuous, then
 f here is Riemann integrable.
 
-788
-01:05:29,640 --> 01:05:31,680
-And again, this here
-should be-- it's
+692
+01:05:29,634 --> 01:05:34,806
+And again, this here should
+be-- it's understood that
 
-789
-01:05:31,680 --> 01:05:37,120
-understood that it's
-f here is defined
+693
+01:05:34,931 --> 01:05:40,562
+it's f here is defined on
+an integral like this integral.
 
-790
-01:05:37,120 --> 01:05:40,510
-on an integral
-like this integral.
-
-791
-01:05:46,264 --> 01:05:48,420
+694
+01:05:46,276 --> 01:05:48,403
 And so now the
 proof is like this.
 
-792
-01:05:55,880 --> 01:06:06,480
-We showed earlier that we only--
+695
+01:05:55,869 --> 01:06:02,876
+We showed earlier
+that we only--
 
-793
-01:06:06,480 --> 01:06:22,700
-that we need only show that a
-given epsilon greater than 0,
+696
+01:06:06,462 --> 01:06:13,469
+that we need only show that
+a given epsilon greater than 0,
 
-794
-01:06:22,700 --> 01:06:32,060
+697
+01:06:22,687 --> 01:06:29,694
 there exists a
 partition so that if--
 
-795
-01:06:32,060 --> 01:06:42,620
+698
+01:06:32,071 --> 01:06:39,078
 such that the upper sum minus
 the lower sum for this partition
 
-796
-01:06:42,620 --> 01:06:45,160
+699
+01:06:42,624 --> 01:06:45,043
 is less than epsilon,
 that's all we need.
 
-797
-01:06:45,160 --> 01:06:48,840
-We need to prove that
-for each epsilon,
+700
+01:06:45,168 --> 01:06:48,713
+We need to prove
+that for each epsilon,
 
-798
-01:06:48,840 --> 01:06:53,140
-there exists a partition so
-that the upper and the lower sum
+701
+01:06:48,838 --> 01:06:53,009
+there exists a partition so that
+the upper and the lower sum
 
-799
-01:06:53,140 --> 01:06:54,820
+702
+01:06:53,134 --> 01:06:54,802
 are within epsilon
 of each other.
 
-800
-01:07:04,740 --> 01:07:07,010
+703
+01:07:04,729 --> 01:07:07,023
 So now using that--
 
-801
-01:07:10,300 --> 01:07:18,510
-so now-- so given
-epsilon greater than 0--
+704
+01:07:10,318 --> 01:07:17,283
+so now-- so given epsilon greater
+than 0-- since f is uniformly continuous--
 
-802
-01:07:18,510 --> 01:07:25,090
-since f is uniformly
-continuous--
+705
+01:07:25,083 --> 01:07:29,837
+so actually, we're proving that f is
+continuous on this compact interval.
 
-803
-01:07:25,090 --> 01:07:26,790
-so actually, we're
-proving that f
+706
+01:07:29,963 --> 01:07:31,881
+It's also uniformly
+continuous.
 
-804
-01:07:26,790 --> 01:07:29,970
-is continuous on this
-compact interval.
-
-805
-01:07:29,970 --> 01:07:31,890
-It's also uniformly continuous.
-
-806
-01:07:36,830 --> 01:07:40,750
+707
+01:07:36,844 --> 01:07:40,640
 Since f is uniformly
 continuous, it
 
-807
-01:07:40,750 --> 01:07:48,710
+708
+01:07:40,765 --> 01:07:48,564
 means that there exists
 delta greater than 0 such
 
-808
-01:07:48,710 --> 01:08:03,790
+709
+01:07:48,690 --> 01:07:55,697
 that if x minus y is
 less than delta, then--
 
-809
-01:08:03,790 --> 01:08:06,860
+710
+01:08:03,788 --> 01:08:06,874
 let's say delta is, let's
 say, less than 2 delta.
 
-810
-01:08:13,290 --> 01:08:23,980
-Then the images-- then f of
-x minus f of y is now smaller
+711
+01:08:13,298 --> 01:08:20,305
+Then the images-- then f of x
+minus f of y is now smaller than--
 
-811
-01:08:23,980 --> 01:08:24,480
-than--
-
-812
-01:08:27,330 --> 01:08:30,649
+712
+01:08:27,312 --> 01:08:30,523
 and then instead of epsilon,
 I'm using epsilon divided
 
-813
-01:08:30,649 --> 01:08:32,630
-by the length of the interval.
+713
+01:08:30,648 --> 01:08:32,525
+by the length
+of the interval.
 
-814
-01:08:32,630 --> 01:08:33,130
+714
+01:08:32,650 --> 01:08:33,026
 Sorry.
 
-815
-01:08:33,130 --> 01:08:34,739
-And this would be strictly less.
+715
+01:08:33,151 --> 01:08:34,736
+And this would
+be strictly less.
 
-816
-01:08:40,409 --> 01:08:55,010
+716
+01:08:40,408 --> 01:08:47,415
 So now we let P here
 be a partition where
 
-817
-01:08:55,010 --> 01:09:03,529
-each delta xi, each
-little interval here,
+717
+01:08:55,006 --> 01:09:02,013
+each delta xi, each little
+interval here, is equal to delta.
 
-818
-01:09:03,529 --> 01:09:07,330
-is equal to delta.
-
-819
-01:09:07,330 --> 01:09:11,050
+718
+01:09:07,310 --> 01:09:10,938
 You just have to be, say,
 less than or equal to delta,
 
-820
-01:09:11,050 --> 01:09:12,820
+719
+01:09:11,064 --> 01:09:12,815
 but couldn't make
 it equal to delta.
 
-821
-01:09:19,750 --> 01:09:22,470
-So now if this is the case--
+720
+01:09:19,739 --> 01:09:22,325
+So now if this
+is the case--
 
-822
-01:09:22,470 --> 01:09:25,470
+721
+01:09:22,450 --> 01:09:25,328
 but then we have--
 
-823
-01:09:25,470 --> 01:09:28,529
+722
+01:09:25,453 --> 01:09:28,539
 so now if we're looking at one
 of these small intervals here--
 
-824
-01:09:37,630 --> 01:09:40,670
-so now, if you're looking at one
-of these small intervals here,
+723
+01:09:37,632 --> 01:09:40,551
+so now, if you're looking at
+one of these small intervals here,
 
-825
-01:09:40,670 --> 01:09:43,350
-here, you have xi minus 1.
+724
+01:09:40,676 --> 01:09:43,221
+here, you have
+xi minus 1.
 
-826
-01:09:43,350 --> 01:09:45,750
-And here, you have xi.
+725
+01:09:43,346 --> 01:09:45,640
+And here,
+you have xi.
 
-827
-01:09:45,750 --> 01:09:50,330
+726
+01:09:45,765 --> 01:09:50,186
 So if you're now looking at
 one of these small interval,
 
-828
-01:09:50,330 --> 01:09:54,630
+727
+01:09:50,311 --> 01:09:54,524
 then you have that the
 function is continuous here.
 
-829
-01:09:54,630 --> 01:10:00,950
+728
+01:09:54,649 --> 01:10:00,822
 So if you're looking at
 the sup of this interval--
 
-830
-01:10:00,950 --> 01:10:07,170
-so the sup on this
-interval, this
+729
+01:10:00,947 --> 01:10:07,954
+so the sup on this interval, this is the
+sup of one of these intervals here, of f.
 
-831
-01:10:07,170 --> 01:10:11,410
-is the sup of one of these
-intervals here, of f.
+730
+01:10:11,416 --> 01:10:16,838
+The sup here, this is-- it's actually
+achieved by the extreme value theorem.
 
-832
-01:10:11,410 --> 01:10:15,290
-The sup here, this is--
-it's actually achieved
-
-833
-01:10:15,290 --> 01:10:16,970
-by the extreme value theorem.
-
-834
-01:10:16,970 --> 01:10:23,610
+731
+01:10:16,963 --> 01:10:23,594
 This is achieved at
 some point if, say, ya--
 
-835
-01:10:26,436 --> 01:10:28,650
+732
+01:10:26,431 --> 01:10:28,516
 y and maybe this--
 
-836
-01:10:28,650 --> 01:10:33,570
-my-- let's just say y.
+733
+01:10:28,641 --> 01:10:33,438
+my-- let's
+just say y.
 
-837
-01:10:33,570 --> 01:10:37,810
-And likewise, on
-this little interval,
+734
+01:10:33,563 --> 01:10:40,570
+And likewise, on this little
+interval, the inf here is also achieved.
 
-838
-01:10:37,810 --> 01:10:41,940
-the inf here is also achieved.
+735
+01:10:45,032 --> 01:10:47,160
+And let's call
+that y star.
 
-839
-01:10:45,050 --> 01:10:47,160
-And let's call that y star.
+736
+01:10:51,289 --> 01:10:53,332
+So the infimum
+is also achieved.
 
-840
-01:10:51,290 --> 01:10:53,470
-So the infimum is also achieved.
-
-841
-01:10:53,470 --> 01:10:58,450
+737
+01:10:53,458 --> 01:10:58,337
 And that's achieved
 at some y star.
 
-842
-01:10:58,450 --> 01:11:01,110
+738
+01:10:58,463 --> 01:11:00,965
 But now this interval
 here have length.
 
-843
-01:11:01,110 --> 01:11:09,150
-This here is at most delta.
+739
+01:11:01,090 --> 01:11:08,097
+This here is
+at most delta.
 
-844
-01:11:09,150 --> 01:11:11,230
-So this means that
-the difference
+740
+01:11:09,140 --> 01:11:14,187
+So this means that the difference
+in the value of any such two points
 
-845
-01:11:11,230 --> 01:11:14,320
-in the value of
-any such two points
-
-846
-01:11:14,320 --> 01:11:17,850
+741
+01:11:14,312 --> 01:11:17,732
 so they are actually less--
 strictly less than 2 delta.
 
-847
-01:11:17,850 --> 01:11:23,350
-So that means that the value
-differ at most like this.
+742
+01:11:17,857 --> 01:11:23,237
+So that means that the
+value differ at most like this.
 
-848
-01:11:23,350 --> 01:11:28,150
+743
+01:11:23,362 --> 01:11:28,034
 So it means that f of y,
 which is actually the sup--
 
-849
-01:11:28,150 --> 01:11:31,510
-so this here-- so
-since it's a sup,
+744
+01:11:28,159 --> 01:11:32,580
+so this here-- so since it's a
+sup, I don't even need this here.
 
-850
-01:11:31,510 --> 01:11:32,710
-I don't even need this here.
+745
+01:11:32,705 --> 01:11:33,539
+It's larger
+than that.
 
-851
-01:11:32,710 --> 01:11:33,650
-It's larger than that.
+746
+01:11:33,664 --> 01:11:36,292
+So I don't need to even
+take absolute value sign on it.
 
-852
-01:11:33,650 --> 01:11:36,410
-So I don't need to even take
-absolute value sign on it.
+747
+01:11:36,417 --> 01:11:43,424
+But it means that the difference here
+is now less than epsilon over b minus a.
 
-853
-01:11:36,410 --> 01:11:42,230
-But it means that the difference
-here is now less than epsilon
+748
+01:11:48,054 --> 01:11:54,727
+And so this here again is
+M of i minus m of i, like that.
 
-854
-01:11:42,230 --> 01:11:43,530
-over b minus a.
+749
+01:11:57,563 --> 01:12:01,734
+And so now you see that-- so
+now let's look at the contribution.
 
-855
-01:11:48,038 --> 01:11:54,710
-And so this here again is M
-of i minus m of i, like that.
+750
+01:12:01,859 --> 01:12:08,866
+So for the upper sum, we have that this
+here is this capital Mi and then delta xi.
 
-856
-01:11:57,550 --> 01:12:01,850
-And so now you see that-- so now
-let's look at the contribution.
-
-857
-01:12:01,850 --> 01:12:08,530
-So for the upper sum, we have
-that this here is this capital
-
-858
-01:12:08,530 --> 01:12:11,850
-Mi and then delta xi.
-
-859
-01:12:11,850 --> 01:12:18,890
+751
+01:12:11,869 --> 01:12:18,834
 For the lower sum, we have that
-this is the sum of the small mi
+this is the sum of the small mi delta xi.
 
-860
-01:12:18,890 --> 01:12:19,810
-delta xi.
-
-861
-01:12:22,330 --> 01:12:26,890
+752
+01:12:22,338 --> 01:12:26,759
 And so now let's look at the
 difference between these two.
 
-862
-01:12:26,890 --> 01:12:31,450
-That's the one we need to prove
-is strictly less than epsilon.
+753
+01:12:26,884 --> 01:12:31,305
+That's the one we need to
+prove is strictly less than epsilon.
 
-863
-01:12:31,450 --> 01:12:40,850
-So if you're looking at
-this U f of P minus L f P,
+754
+01:12:31,430 --> 01:12:37,019
+So if you're looking
+at this U f of P
 
-864
-01:12:40,850 --> 01:12:43,650
-this here is now the sum here.
+755
+01:12:37,144 --> 01:12:43,526
+minus L f P, this here
+is now the sum here.
 
-865
-01:12:43,650 --> 01:12:46,530
+756
+01:12:43,651 --> 01:12:46,404
 And then it's-- so
 you're summing--
 
-866
-01:12:46,530 --> 01:12:47,830
-this thing is the same.
+757
+01:12:46,529 --> 01:12:47,697
+this thing
+is the same.
 
-867
-01:12:47,830 --> 01:12:50,690
-So you can write the sum
-here-- the difference.
+758
+01:12:47,822 --> 01:12:50,575
+So you can write the
+sum here-- the difference.
 
-868
-01:12:50,690 --> 01:12:53,090
-Well, let's just write it first.
+759
+01:12:50,700 --> 01:12:52,952
+Well, let's just
+write it first.
 
-869
-01:12:53,090 --> 01:12:55,730
-Just write it out like this.
+760
+01:12:53,077 --> 01:12:55,621
+Just write it
+out like this.
 
-870
-01:12:55,730 --> 01:12:57,090
-But then now I can--
+761
+01:12:55,746 --> 01:12:56,956
+But then
+now I can--
 
-871
-01:12:57,090 --> 01:12:59,450
+762
+01:12:57,081 --> 01:12:59,333
 once I have written
 it out like this,
 
-872
-01:12:59,450 --> 01:13:05,230
+763
+01:12:59,458 --> 01:13:05,089
 see that I can write this thing
 here is the sum of capital Mi
 
-873
-01:13:05,230 --> 01:13:09,070
-minus little mi times delta xi.
+764
+01:13:05,214 --> 01:13:09,051
+minus little mi
+times delta xi.
 
-874
-01:13:12,470 --> 01:13:15,350
+765
+01:13:12,471 --> 01:13:15,224
 And this thing here
 I already figured--
 
-875
-01:13:15,350 --> 01:13:16,730
-I already have a bound.
+766
+01:13:15,349 --> 01:13:16,601
+I already
+have a bound.
 
-876
-01:13:16,730 --> 01:13:19,350
+767
+01:13:16,726 --> 01:13:19,228
 So this is each of
 these is less than this.
 
-877
-01:13:19,350 --> 01:13:21,290
-So I just write in that bound.
+768
+01:13:19,353 --> 01:13:21,147
+So I just write
+in that bound.
 
-878
-01:13:21,290 --> 01:13:24,470
-So this here is less than--
+769
+01:13:21,272 --> 01:13:24,358
+So this here
+is less than--
 
-879
-01:13:24,470 --> 01:13:29,110
+770
+01:13:24,483 --> 01:13:28,988
 and then the sum here,
 epsilon over b minus a--
 
-880
-01:13:29,110 --> 01:13:32,990
+771
+01:13:29,113 --> 01:13:32,867
 and then like this.
 
-881
-01:13:32,990 --> 01:13:34,770
-But now this is just a constant.
+772
+01:13:32,992 --> 01:13:34,660
+But now this is
+just a constant.
 
-882
-01:13:34,770 --> 01:13:37,820
+773
+01:13:34,785 --> 01:13:37,830
 So this just-- I can just take
 this out of the summation sign.
 
-883
-01:13:41,230 --> 01:13:42,990
-And so I get this thing.
+774
+01:13:41,250 --> 01:13:42,877
+And so I get
+this thing.
 
-884
-01:13:42,990 --> 01:13:45,570
-So this is the sum of
-the small interval.
+775
+01:13:43,002 --> 01:13:45,463
+So this is the sum
+of the small interval.
 
-885
-01:13:45,570 --> 01:13:49,070
+776
+01:13:45,588 --> 01:13:48,924
 But the sum of the small
 interval is the whole interval.
 
-886
-01:13:49,070 --> 01:13:54,890
+777
+01:13:49,050 --> 01:13:54,764
 So this is epsilon b
 minus a times b minus a.
 
-887
-01:13:54,890 --> 01:13:58,030
-And so this here is epsilon.
+778
+01:13:54,889 --> 01:13:57,892
+And so this
+here is epsilon.
 
-888
-01:13:58,030 --> 01:13:59,950
-And so you have exactly--
+779
+01:13:58,017 --> 01:13:59,810
+And so you
+have exactly--
 
-889
-01:13:59,950 --> 01:14:06,510
+780
+01:13:59,935 --> 01:14:06,400
 it's a-- this difference here
 is strictly bounded by epsilon.
 
-890
-01:14:06,510 --> 01:14:13,230
+781
+01:14:06,525 --> 01:14:13,115
 So let's prove that if the
 function is continuous,
 
-891
-01:14:13,230 --> 01:14:16,090
+782
+01:14:13,240 --> 01:14:15,951
 then it is on a
 compact interval.
 
-892
-01:14:16,090 --> 01:14:19,090
-Then it is Riemann integral.
+783
+01:14:16,077 --> 01:14:18,954
+Then it is
+Riemann integral.
 
-893
-01:14:19,090 --> 01:14:23,330
-And now let me at least state
-some of the basic formulas
+784
+01:14:19,080 --> 01:14:26,003
+And now let me at least state some of
+the basic formulas for Riemann integrals.
 
-894
-01:14:23,330 --> 01:14:25,990
-for Riemann integrals.
+785
+01:14:29,423 --> 01:14:33,302
+And so maybe we might
+prove some of these next time.
 
-895
-01:14:29,410 --> 01:14:33,320
-And so maybe we might prove
-some of these next time.
+786
+01:14:42,603 --> 01:14:47,066
+So the first one
+is that if you take--
 
-896
-01:14:42,610 --> 01:14:47,190
-So the first one is
-that if you take--
+787
+01:14:47,191 --> 01:14:49,652
+so you have this
+theorem here.
 
-897
-01:14:47,190 --> 01:14:49,670
-so you have this theorem here.
+788
+01:14:52,988 --> 01:14:57,159
+The first one is-- so
+suppose you take a function
 
-898
-01:14:52,970 --> 01:14:54,770
-The first one is--
-so suppose you
-
-899
-01:14:54,770 --> 01:14:58,450
-take a function that
-is Riemann integrable
-
-900
-01:14:58,450 --> 01:15:01,910
+789
+01:14:57,284 --> 01:15:01,789
+that is Riemann integrable
 on some integral like this.
 
-901
-01:15:01,910 --> 01:15:04,630
-And c here is constant.
+790
+01:15:01,914 --> 01:15:04,500
+And c here
+is constant.
 
-902
-01:15:04,630 --> 01:15:07,350
+791
+01:15:04,625 --> 01:15:07,211
 It's a real number.
 
-903
-01:15:07,350 --> 01:15:13,210
+792
+01:15:07,336 --> 01:15:13,217
 Then this constant times f
 is also Riemann integrable.
 
-904
-01:15:16,910 --> 01:15:20,470
+793
+01:15:16,929 --> 01:15:20,349
 And the integral
 of this function
 
-905
-01:15:20,470 --> 01:15:29,310
+794
+01:15:20,474 --> 01:15:27,481
 here is equal to c times the
-integral, Riemann integral,
+integral, Riemann integral, like that.
 
-906
-01:15:29,310 --> 01:15:30,670
-like that.
+795
+01:15:30,651 --> 01:15:31,986
+So that's
+the first one.
 
-907
-01:15:30,670 --> 01:15:31,970
-So that's the first one.
-
-908
-01:15:34,950 --> 01:15:45,270
+796
+01:15:34,947 --> 01:15:41,954
 The next one is that if you
 take two functions, f and g.
 
-909
-01:15:45,270 --> 01:15:52,390
-Suppose you take two
-functions, f and g,
+797
+01:15:45,291 --> 01:15:52,256
+Suppose you take two functions,
+f and g, that are Riemann integral.
 
-910
-01:15:52,390 --> 01:15:53,520
-that are Riemann integral.
+798
+01:15:59,096 --> 01:16:04,977
+And now let's look at the function
+that is the sum of these two.
 
-911
-01:15:59,090 --> 01:16:02,770
-And now let's look
-at the function that
+799
+01:16:05,102 --> 01:16:06,937
+So this is a
+new function.
 
-912
-01:16:02,770 --> 01:16:05,090
-is the sum of these two.
+800
+01:16:07,062 --> 01:16:10,858
+And the claim is that this
+here is also Riemann integrable.
 
-913
-01:16:05,090 --> 01:16:07,050
-So this is a new function.
-
-914
-01:16:07,050 --> 01:16:10,870
-And the claim is that this here
-is also Riemann integrable.
-
-915
-01:16:15,170 --> 01:16:26,910
+801
+01:16:15,154 --> 01:16:22,161
 And the integral of the sum
 is the sum of the integrals.
 
-916
-01:16:26,910 --> 01:16:27,410
+802
+01:16:26,916 --> 01:16:27,750
 Oops.
 
-917
-01:16:37,330 --> 01:16:40,650
-That's the second one.
+803
+01:16:37,343 --> 01:16:40,513
+That's the
+second one.
 
-918
-01:16:40,650 --> 01:16:43,930
-And the third one is that--
+804
+01:16:40,638 --> 01:16:43,808
+And the third
+one is that--
 
-919
-01:16:43,930 --> 01:16:51,130
+805
+01:16:43,933 --> 01:16:51,023
 so the third one is that if you
 take a function-- two functions,
 
-920
-01:16:51,130 --> 01:16:53,630
+806
+01:16:51,148 --> 01:16:53,651
 again, they are both
 Riemann integrable.
 
-921
-01:16:56,150 --> 01:17:00,590
+807
+01:16:56,153 --> 01:17:00,449
 And you have that f here
 is less than or equal to g.
 
-922
-01:17:00,590 --> 01:17:05,710
+808
+01:17:00,574 --> 01:17:06,747
 Then the Riemann
-integral of f is
+integral of f is less than or
 
-923
-01:17:05,710 --> 01:17:12,470
-less than or equal to the
-Riemann integral of g,
+809
+01:17:06,872 --> 01:17:13,128
+equal to the Riemann
+integral of g, like that.
 
-924
-01:17:12,470 --> 01:17:13,090
-like that.
+810
+01:17:15,798 --> 01:17:21,595
+And the fourth
+rule is that--
 
-925
-01:17:15,790 --> 01:17:21,710
-And the fourth rule is that--
+811
+01:17:21,720 --> 01:17:23,848
+the fourth rule is
+a little bit different.
 
-926
-01:17:21,710 --> 01:17:23,990
-the fourth rule is a
-little bit different.
-
-927
-01:17:23,990 --> 01:17:28,170
+812
+01:17:23,973 --> 01:17:28,185
 So this is if you
 split the integral.
 
-928
-01:17:31,394 --> 01:17:35,810
-So the fourth rule is like this.
+813
+01:17:31,397 --> 01:17:35,693
+So the fourth
+rule is like this.
 
-929
-01:17:35,810 --> 01:17:38,650
+814
+01:17:35,818 --> 01:17:38,529
 Again, I will prove some
 of them, not all of them,
 
-930
-01:17:38,650 --> 01:17:42,490
+815
+01:17:38,654 --> 01:17:42,366
 but I'll prove some of them
 next time but not all of them.
 
-931
-01:17:42,490 --> 01:17:45,190
+816
+01:17:42,491 --> 01:17:45,077
 I won't prove the
 first one for sure.
 
-932
-01:17:45,190 --> 01:17:48,610
+817
+01:17:45,202 --> 01:17:48,497
 So the fourth is
 that if you take--
 
-933
-01:17:48,610 --> 01:17:53,670
-so imagine-- so you have this
-integral here from a to b.
+818
+01:17:48,622 --> 01:17:53,544
+so imagine-- so you have
+this integral here from a to b.
 
-934
-01:17:53,670 --> 01:17:56,902
+819
+01:17:53,669 --> 01:17:56,797
 But imagine that--
 so here, you have a.
 
-935
-01:17:56,902 --> 01:17:59,010
+820
+01:17:56,922 --> 01:17:58,883
 Here, you have b.
 
-936
-01:17:59,010 --> 01:18:04,650
+821
+01:17:59,008 --> 01:18:04,513
 Imagine that c is somewhere
 in between a and b.
 
-937
-01:18:04,650 --> 01:18:08,450
-And suppose that you have
-a function that is Riemann
+822
+01:18:04,638 --> 01:18:11,645
+And suppose that you have a function that
+is Riemann integrable on this interval.
 
-938
-01:18:08,450 --> 01:18:13,010
-integrable on this interval.
+823
+01:18:13,022 --> 01:18:17,902
+Then the claim is that
+then, if you take the function
 
-939
-01:18:13,010 --> 01:18:18,010
-Then the claim is that then,
-if you take the function
+824
+01:18:18,027 --> 01:18:23,616
+and you restrict it to either
+of this interval or that interval,
 
-940
-01:18:18,010 --> 01:18:23,730
-and you restrict it to either of
-this interval or that interval,
+825
+01:18:23,741 --> 01:18:25,492
+it's still Riemann
+integrable.
 
-941
-01:18:23,730 --> 01:18:25,510
-it's still Riemann integrable.
+826
+01:18:31,624 --> 01:18:35,920
+And f here
+is also in--
 
-942
-01:18:31,610 --> 01:18:36,050
-And f here is also in--
-
-943
-01:18:36,050 --> 01:18:37,350
+827
+01:18:36,045 --> 01:18:37,338
 from c to b.
 
-944
-01:18:40,130 --> 01:18:45,330
+828
+01:18:40,132 --> 01:18:45,220
 And the claim is that
 the Riemann integral
 
-945
-01:18:45,330 --> 01:18:56,790
-on the original integral is the
-sum of the Riemann integral,
+829
+01:18:45,346 --> 01:18:52,311
+on the original integral is the sum
+of the Riemann integral, like that.
 
-946
-01:18:56,790 --> 01:18:58,775
-like that.
-
-947
-01:18:58,775 --> 01:19:03,390
+830
+01:18:58,776 --> 01:19:03,280
 And so if you think about it in
 terms of area below the graph,
 
-948
-01:19:03,390 --> 01:19:06,510
-if you take a
-function like this,
+831
+01:19:03,405 --> 01:19:08,452
+if you take a function
+like this, if this here was-- if
 
-949
-01:19:06,510 --> 01:19:10,270
-if this here was-- if
-this here was c, then
+832
+01:19:08,577 --> 01:19:14,041
+this here was c, then the area
+below the graph here, I guess
 
-950
-01:19:10,270 --> 01:19:14,150
-the area below the
-graph here, I guess
-
-951
-01:19:14,150 --> 01:19:16,490
+833
+01:19:14,166 --> 01:19:16,377
 this here would be sign
 area below the graph.
 
-952
-01:19:16,490 --> 01:19:19,190
+834
+01:19:16,502 --> 01:19:19,046
 But if you just took the
 area below the function
 
-953
-01:19:19,190 --> 01:19:22,390
+835
+01:19:19,171 --> 01:19:22,257
 was actually positive and
 you think about the Riemann
 
-954
-01:19:22,390 --> 01:19:26,565
+836
+01:19:22,383 --> 01:19:26,428
 integral as the area below
 the graph, if this here is c,
 
-955
-01:19:26,565 --> 01:19:31,990
-this here is a, this here
-is b, then this area here
+837
+01:19:26,553 --> 01:19:33,852
+this here is a, this here is b, then
+this area here plus this area is--
 
-956
-01:19:31,990 --> 01:19:33,990
-plus this area is--
-
-957
-01:19:33,990 --> 01:19:38,370
+838
+01:19:33,978 --> 01:19:38,232
 the sum of these two is the
 sum underneath the whole graph.
 
-958
-01:19:38,370 --> 01:19:40,020
+839
+01:19:38,357 --> 01:19:40,025
 So it makes sense.
 
-959
-01:19:43,430 --> 01:19:44,610
+840
+01:19:43,445 --> 01:19:44,613
 Any questions?
 
-960
-01:19:47,190 --> 01:19:47,850
+841
+01:19:47,199 --> 01:19:47,741
 OK, great.
 
-961
-01:19:47,850 --> 01:19:49,980
+842
+01:19:47,866 --> 01:19:49,994
 See you next time.
 
