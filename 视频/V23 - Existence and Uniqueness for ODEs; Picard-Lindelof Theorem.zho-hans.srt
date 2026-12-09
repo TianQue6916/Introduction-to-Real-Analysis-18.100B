@@ -132,11 +132,11 @@ x 是一个实数。
 
 34
 00:03:32,462 --> 00:03:35,757
-而 Picard-Lindelöf 定理（Picard-Lindelöf theorem）是——
+而 Picard-Lindelöf 定理(Picard-Lindelöf theorem)是——
 
 35
 00:03:35,882 --> 00:03:42,889
-再说一遍，Picard-Lindelöf 定理（Picard-Lindelöf theorem）的内容如下，
+再说一遍，Picard-Lindelöf 定理(Picard-Lindelöf theorem)的内容如下，
 
 36
 00:03:49,020 --> 00:03:56,027
@@ -3204,7 +3204,7 @@ R 的定义。所以你就有了这个。
 
 802
 01:13:19,020 --> 01:13:23,608
-这个区间包含在取 delta zero（δ₀）时对应的那个区间之内。
+这个区间包含在取 delta zero(δ₀)时对应的那个区间之内。
 
 803
 01:13:23,733 --> 01:13:28,738
